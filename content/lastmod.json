@@ -60,8 +60,8 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/": {
-  "hash": "46e1cd2ccbd3d970",
-  "modified": "2026-11-27",
+  "hash": "ff079bff7ab096c1",
+  "modified": "2026-11-29",
   "published": "2026-11-24"
  },
  "/pedalability-index/austria/": {
@@ -200,9 +200,19 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/romania/": {
-  "hash": "83c36c6d519c644e",
-  "modified": "2026-11-27",
+  "hash": "97a22b3800e4ef04",
+  "modified": "2026-11-29",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/romania/brasov/": {
+  "hash": "aa9351a9bdbbb1a1",
+  "modified": "2026-11-29",
+  "published": "2026-11-29"
+ },
+ "/pedalability-index/romania/bucharest/": {
+  "hash": "8ba4a36ebae8488d",
+  "modified": "2026-11-29",
+  "published": "2026-11-29"
  },
  "/pedalability-index/slovakia/": {
   "hash": "655fc83a6367bf7b",
@@ -230,9 +240,19 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/united-kingdom/": {
-  "hash": "97ec844d450e6fbb",
-  "modified": "2026-11-27",
+  "hash": "0df74808c2533f95",
+  "modified": "2026-11-29",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/united-kingdom/bristol/": {
+  "hash": "12b6f85615b6c8b0",
+  "modified": "2026-11-29",
+  "published": "2026-11-29"
+ },
+ "/pedalability-index/united-kingdom/london/": {
+  "hash": "4975274faa18ee67",
+  "modified": "2026-11-29",
+  "published": "2026-11-29"
  },
  "/pitch": {
   "hash": "ed744d19725c8068",

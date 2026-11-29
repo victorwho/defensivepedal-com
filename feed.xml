@@ -5,10 +5,58 @@
     <link>https://defensivepedal.tech/</link>
     <description>What changed on defensivepedal.tech and in the Defensive Pedal cycling navigation app: new figures, new pages, new platforms.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://defensivepedal.tech/feed.xml" rel="self" type="application/rss+xml" />
 
     <!-- build:feed -->
+    <item>
+      <title>Is it safe to cycle in Romania?</title>
+      <link>https://defensivepedal.tech/pedalability-index/romania/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/romania/#2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <description>The 20 ranked cities in Romania average 14.3 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Cluj-Napoca ranks highest (246th of 300, score 35.5) and Iasi lowest (299th, score 0.0). The average is a simple mean of the ranked cities, not weighted by population.</description>
+    </item>
+
+    <item>
+      <title>Is it safe to cycle in Brașov?</title>
+      <link>https://defensivepedal.tech/pedalability-index/romania/brasov/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/romania/brasov/#2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Brașov is one of the higher-risk cities in Europe for cycling, by our measure. It ranks 275th of 300 in the Pedalability Index 2026, with a score of 21.7 out of 100 (higher means lower assessed risk), sixth of 20 Romanian cities. About 18% of its street length is rated High risk, against 23% in Bucharest.</description>
+    </item>
+
+    <item>
+      <title>Is it safe to cycle in Bucharest?</title>
+      <link>https://defensivepedal.tech/pedalability-index/romania/bucharest/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/romania/bucharest/#2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Bucharest is one of the higher-risk cities in Europe to cycle in, by our measure. It ranks 286th of 300 in the Pedalability Index 2026, with a score of 14.6 out of 100 (higher means lower assessed risk). About 23% of its street length is rated High risk, against 6% in Paris. Lower-risk streets exist, so the route matters.</description>
+    </item>
+
+    <item>
+      <title>Is it safe to cycle in the United Kingdom?</title>
+      <link>https://defensivepedal.tech/pedalability-index/united-kingdom/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/united-kingdom/#2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <description>The 42 ranked cities in the United Kingdom average 44.3 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Milton Keynes ranks highest (71st of 300, score 70.7) and Bournemouth lowest (278th, score 20.4). The average is a simple mean of the ranked cities, not weighted by population.</description>
+    </item>
+
+    <item>
+      <title>Is it safe to cycle in Bristol?</title>
+      <link>https://defensivepedal.tech/pedalability-index/united-kingdom/bristol/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/united-kingdom/bristol/#2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Bristol sits in the middle of Europe for cycling risk, by our measure. It ranks 152nd of 300 cities in the Pedalability Index 2026, with a score of 55.7 out of 100 (higher means lower assessed risk), and 7th of 42 UK cities. About 11% of its street length is rated High risk, against 16% in London.</description>
+    </item>
+
+    <item>
+      <title>Is it safe to cycle in London?</title>
+      <link>https://defensivepedal.tech/pedalability-index/united-kingdom/london/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/united-kingdom/london/#2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <description>London is riskier to cycle than most large European cities, by our measure. Greater London ranks 199th of 300 European cities in the Pedalability Index 2026, with a score of 48.2 out of 100 (higher means lower assessed risk). About 16% of its street length is rated High risk, against 6% in Paris.</description>
+    </item>
+
     <item>
       <title>Guides : se mettre au vélo dans une ville européenne</title>
       <link>https://defensivepedal.tech/fr/guides/</link>
@@ -266,14 +314,6 @@
     </item>
 
     <item>
-      <title>Is it safe to cycle in Romania?</title>
-      <link>https://defensivepedal.tech/pedalability-index/romania/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/romania/#2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-      <description>The 20 ranked cities in Romania average 14.3 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Cluj-Napoca ranks highest (246th of 300, score 35.5) and Iasi lowest (299th, score 0.0). The average is a simple mean of the ranked cities, not weighted by population.</description>
-    </item>
-
-    <item>
       <title>Is it safe to cycle in Slovakia?</title>
       <link>https://defensivepedal.tech/pedalability-index/slovakia/</link>
       <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/slovakia/#2026-11-27</guid>
@@ -311,14 +351,6 @@
       <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/switzerland/#2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
       <description>The 5 ranked cities in Switzerland average 53.5 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Bern ranks highest (129th of 300, score 58.8) and Lausanne lowest (200th, score 47.9). The average is a simple mean of the ranked cities, not weighted by population.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in the United Kingdom?</title>
-      <link>https://defensivepedal.tech/pedalability-index/united-kingdom/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/united-kingdom/#2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-      <description>The 42 ranked cities in the United Kingdom average 44.3 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Milton Keynes ranks highest (71st of 300, score 70.7) and Bournemouth lowest (278th, score 20.4). The average is a simple mean of the ranked cities, not weighted by population.</description>
     </item>
 
     <!-- /build:feed -->

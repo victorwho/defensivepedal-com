@@ -1,6 +1,7 @@
 {
   "_note": "Fixed wording used by the page generators. Sources: seo-geo/question-bank.md and brand-profile.md. Every string here needs Victor's approval before the pages go live. Placeholders in {braces} are filled from the index CSV.",
   "direction": "Higher score = lower assessed risk.",
+  "city_names": { "brasov": "Brașov" },
   "shell": {
     "app_button": "Get the app",
     "home": "Home",

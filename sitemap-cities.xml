@@ -175,9 +175,21 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/pedalability-index/romania/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/romania/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/romania/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/pedalability-index/romania/brasov/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/romania/brasov/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/romania/brasov/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/pedalability-index/romania/bucharest/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/romania/bucharest/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/romania/bucharest/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/pedalability-index/slovakia/</loc>
@@ -211,8 +223,20 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/pedalability-index/united-kingdom/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/united-kingdom/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/united-kingdom/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/pedalability-index/united-kingdom/bristol/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/united-kingdom/bristol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/united-kingdom/bristol/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/pedalability-index/united-kingdom/london/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/united-kingdom/london/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/united-kingdom/london/" />
   </url>
 </urlset>

@@ -213,7 +213,7 @@ export function plan(texts, cityDrafts = []) {
   }
   const cityPages = built.map((c) => register({
     url: cityUrl(c), file: `${cityUrl(c).slice(1)}index.html`, lang: 'en',
-    key: cityUrl(c), group: 'cities', title: fill(texts.city.h1, { city: c.city }), city: c,
+    key: cityUrl(c), group: 'cities', title: fill(texts.city.h1, { city: nameOf(c, texts) }), city: c,
   }));
   const translatedPages = translated.map(({ city, d }) => register({
     url: d.url, file: `${d.url.slice(1)}index.html`, lang: d.language,
