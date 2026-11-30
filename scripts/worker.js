@@ -3,7 +3,15 @@
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    const wantsMarkdown = /\btext\/markdown\b/i.test(request.headers.get('Accept') || '');
+    // Markdown only when the client ranks it above HTML; a crawler that merely lists it must still get the page.
+    const accept = (request.headers.get('Accept') || '').toLowerCase();
+    const q = (type) => {
+      const m = accept.match(new RegExp(`(?:^|,)\\s*${type}\\s*(?:;([^,]*))?(?:,|$)`));
+      if (!m) return 0;
+      const v = /(?:^|;)\s*q=([\d.]+)/.exec(m[1] || '');
+      return v ? Number(v[1]) : 1;
+    };
+    const wantsMarkdown = q('text/markdown') > q('text/html');
     if (wantsMarkdown && (request.method === 'GET' || request.method === 'HEAD') && !/\.[a-z0-9]+$/i.test(url.pathname)) {
       const file = url.pathname.endsWith('/') ? `${url.pathname}index.md` : `${url.pathname}.md`;
       const copy = await env.ASSETS.fetch(new URL(file, url));
