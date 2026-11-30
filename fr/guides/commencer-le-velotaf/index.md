@@ -1,0 +1,75 @@
+# Comment se mettre au vélotaf quand la circulation fait peur ?
+
+Commencez par l’itinéraire, pas par le vélo. La circulation freine la plupart des candidats au vélo : pour une personne qui pédale, environ six aimeraient s’y mettre. Un trajet par des rues calmes n’est en général qu’un peu plus long (environ 5 % de plus que le plus court, en moyenne, avec Defensive Pedal). Testez-le un week-end avant de vous lancer.
+
+Mis à jour le 28 novembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+
+## Est-ce normal d’avoir peur de faire du vélo dans la circulation ?
+
+Oui, et vous êtes loin d’être un cas isolé. Pour une personne qui fait régulièrement du vélo, environ six aimeraient en faire sans franchir le pas. Pour la plupart d’entre elles, c’est la circulation qui les retient.
+
+Et cette peur n’est pas sans fondement. Nous avons confronté notre score de risque aux données officielles sur les accidents de cinq pays européens. Sur les rues qu’il classe les plus risquées, les cyclistes avaient, par trajet, environ deux fois plus de risques d’être gravement blessés que sur celles qu’il classe les moins risquées. Les grands axes rapides et chargés, ceux qui font le plus peur, sont aussi ceux qui ressortent le plus mal dans les données.
+
+## Qu’est-ce qui rend une rue plus calme qu’une autre ?
+
+Avant tout, la vitesse et la circulation. Les rues que notre modèle classe les plus risquées sont en général limitées à 50 km/h ou plus, avec plusieurs voies, un trafic dense et des poids lourds. Ces caractéristiques prédisent la gravité d’un accident plutôt que sa fréquence, et c’est pour cela qu’elles pèsent autant.
+
+Le type d’aménagement cyclable compte aussi. Une piste cyclable séparée des voitures par une bordure ou une barrière obtient la meilleure note. Une bande cyclable peinte est utile sur une rue à 30 ou 40 km/h, mais ne compte plus guère à côté d’une circulation rapide. Une bande cyclable suggérée en pointillés, que les voitures ont le droit d’emprunter, est notée comme une chaussée ordinaire.
+
+## Comment trouver un itinéraire plus calme pour aller au travail ?
+
+Cherchez un trajet qui coupe les grands axes au lieu de les longer. Les villes bien classées ont en général assez de rues calmes pour cela. Paris, par exemple, se classe 6e sur 300 villes européennes pour la part des destinations du quotidien que l’on peut rejoindre par des rues calmes reliées entre elles.
+
+Une application d’itinéraires conçue dans ce but peut trouver ces rues pour vous. Defensive Pedal en est une. Sur 10 149 trajets tirés au hasard dans des villes roumaines, ses itinéraires présentaient un risque modélisé plus faible que les itinéraires vélo de Google Maps pour 99 trajets sur 100, et en moyenne 2,1 fois plus faible. Google Maps est conçu pour trouver le trajet le plus rapide : la comparaison montre surtout ce pour quoi chacun est conçu.
+
+Le prix à payer, c’est la distance. Nos itinéraires sont en moyenne environ 5 % plus longs que le plus court, soit à peu près 250 mètres de plus sur un trajet de 5 km.
+
+## Comment faire le trajet la première fois ?
+
+Un week-end, quand les rues sont plus calmes et que personne ne vous attend au bureau. Faites tout le trajet une fois, à votre rythme, et notez les passages qui vous ont mis mal à l’aise. Si un tronçon vous a paru pénible, cherchez un moyen de l’éviter et gardez le reste. Ensuite, refaites-le un jour de semaine.
+
+Si même ce trajet du week-end vous semble trop, commencez par plus court : aller faire les courses ou rendre visite à un ami, par des rues que vous connaissez déjà.
+
+## Et les carrefours et les ronds-points ?
+
+Sur ce point, notre score ne vous sera pas d’une grande aide. Il évalue le risque le long des rues, mais confronté aux données d’accidents, il n’a montré aucun signal aux carrefours, alors que c’est là qu’une grande partie des cyclistes sont blessés en ville. Abordez donc les grands carrefours en redoublant d’attention. Si l’un d’eux vous paraît trop difficile, vous pouvez descendre de vélo et traverser à pied, comme un piéton.
+
+## Ce que ce guide ne dit pas
+
+- Notre score de risque prédit la gravité d’un accident, pas sa probabilité.
+
+- Il ne montre aucun signal aux carrefours.
+
+- Il s’agit d’associations, pas de liens de cause à effet. Rien ne montre encore qu’en changeant d’itinéraire, un cycliste modifie son propre risque.
+
+- L’équipement, le choix du vélo et les aides au vélotaf varient d’un pays à l’autre : ce guide les laisse de côté.
+
+## Questions fréquentes
+
+**Est-ce dangereux d’aller au travail à vélo ?** Cela dépend des rues que vous empruntez. Sur celles que notre modèle classe les plus risquées, les cyclistes avaient, par trajet, environ deux fois plus de risques d’être gravement blessés que sur celles qu’il classe les moins risquées. C’est pourquoi, de tout ce guide, c’est le choix de l’itinéraire qui compte le plus.
+
+**Faut-il un vélo spécial pour le vélotaf ?** Ce guide ne parle ni de vélos ni d’équipement. Il porte sur l’itinéraire, que vous pouvez préparer avant même d’avoir un vélo.
+
+**Un itinéraire plus calme est-il beaucoup plus long ?** Environ 5 % de plus que le plus court, en moyenne, avec Defensive Pedal. Sur un trajet de 5 km, cela fait à peu près 250 mètres de plus.
+
+## Questions liées
+
+- [Est-ce dangereux de faire du vélo à Paris ?](https://defensivepedal.tech/fr/pedalability-index/france/paris/)
+
+- [Est-ce dangereux de faire du vélo à Lyon ?](https://defensivepedal.tech/fr/pedalability-index/france/lyon/)
+
+## Sources
+
+- Estimation Defensive Pedal des cyclistes potentiels, publiée sur defensivepedal.tech
+
+- Test d’itinéraires Defensive Pedal : 10 149 trajets entre des points tirés au hasard dans des villes roumaines (defensivepedal.tech)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation dans cinq pays ; § 3.8 sur les carrefours)
+
+- Comment Defensive Pedal évalue le risque d’une rue : defensivepedal.tech/methodology
+
+- Pedalability Index 2026 : defensivepedal.tech/pedalability-index/
+
+© 2026 Defensive Pedal SRL · [Accueil](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/fr/guides/) · [Méthodologie](https://defensivepedal.tech/methodology) · [Confidentialité](https://defensivepedal.tech/privacy) · [Conditions d’utilisation](https://defensivepedal.tech/terms) · [Actualités (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+Source: https://defensivepedal.tech/fr/guides/commencer-le-velotaf/

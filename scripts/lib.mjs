@@ -158,6 +158,7 @@ export function saveManifest() {
     const file = path.resolve(ROOT, `${url.slice(1)}index.html`);
     if (!fs.existsSync(file)) continue;
     fs.rmSync(file);
+    fs.rmSync(file.replace(/\.html$/, '.md'), { force: true });
     if (!fs.readdirSync(path.dirname(file)).length) fs.rmdirSync(path.dirname(file));
     console.log(`Removed ${url} (no longer built). If it was live, add a 301 for it in _redirects.`);
   }

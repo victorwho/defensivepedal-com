@@ -4,6 +4,7 @@
 import { read, saveManifest, pages } from './lib.mjs';
 import { plan as planCities } from './build-cities.mjs';
 import { plan as planPages } from './build-pages.mjs';
+import { writeMarkdown } from './build-markdown.mjs';
 import { plan as planSite, renderHandPages, writeSitemaps, writeLlms, writeFeed } from './build-site.mjs';
 
 const texts = JSON.parse(read('content/template_text.json'));
@@ -17,6 +18,7 @@ for (const d of index.unusedDrafts) console.log(`City draft not used: ${d.file} 
 answers.render();
 const { indexNodes } = index.render({ guide: answers.guide, research: answers.research });
 renderHandPages({ '/pedalability-index/': indexNodes }, texts);
+writeMarkdown();
 writeSitemaps();
 writeLlms({ cities: index.cities, texts });
 writeFeed();

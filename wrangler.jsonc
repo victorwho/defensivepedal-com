@@ -5,8 +5,12 @@
   "observability": {
     "enabled": true
   },
+  "main": "scripts/worker.js",
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "binding": "ASSETS",
+    // The Worker runs for pages only; images, CSS and JS go straight to the static files.
+    "run_worker_first": ["/*", "!/*.png", "!/*.jpg", "!/*.webp", "!/*.svg", "!/*.ico", "!/*.css", "!/*.js", "!/*.woff2", "!/*.mp4", "!/*.webm"]
   },
   "compatibility_flags": [
     "nodejs_compat"

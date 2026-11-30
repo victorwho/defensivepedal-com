@@ -23,6 +23,8 @@ Run it, review `git diff`, commit. Running it twice gives no diff.
 
 Also written: `sitemap.xml` (an index) with `sitemap-core.xml`, `sitemap-cities.xml`, `sitemap-guides.xml`;
 `llms.txt`; `llms-full.txt`; the generated items in `feed.xml`; `content/lastmod.json`.
+A Markdown copy of every public page (`index.md` next to `index.html`), which `scripts/worker.js` serves to
+requests that send `Accept: text/markdown`.
 
 ### Rules the build enforces
 
