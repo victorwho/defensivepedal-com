@@ -1,5 +1,10 @@
 // Content negotiation in front of the static assets: a request that sends `Accept: text/markdown`
 // gets the page's Markdown copy (written by scripts/build-markdown.mjs). Everything else is the static file.
+// The homepage's Link header for agent discovery (RFC 8288). Keep it identical to the `/` rule in _headers,
+// which sets it on the HTML response; this copy covers the Markdown response built below.
+const HOME_LINK = '</llms.txt>; rel="describedby"; type="text/plain", </methodology>; rel="service-doc"; type="text/html", '
+  + '</sitemap.xml>; rel="sitemap"; type="application/xml", </feed.xml>; rel="alternate"; type="application/rss+xml"';
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -24,6 +29,7 @@ export default {
             'Vary': 'Accept',
             'X-Markdown-Tokens': String(Math.ceil(text.length / 4)),
             'X-Content-Type-Options': 'nosniff',
+            ...(url.pathname === '/' && { Link: HOME_LINK }),
           },
         });
       }
