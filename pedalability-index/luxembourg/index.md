@@ -2,7 +2,7 @@
 
 Luxembourg is the only city in Luxembourg ranked in the Pedalability Index 2026. It ranks 92nd of 300 European cities, with a score of 65.7 out of 100 (likely rank 83rd–118th). Higher score = lower assessed risk. About 12.7% of its street length rates High risk for cyclists, against 12.6% on average across the 300 cities.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Luxembourg ranked by cycling risk
 

@@ -20,6 +20,10 @@ Mis à jour le 3 décembre 2026 · Victor Rotariu · [Comment le score est calcu
 
 L’indice va de 0 à 100 sur une échelle fixe. Plus le score est élevé, plus le risque évalué est faible. Un score de 0,0 correspond à la ville la moins bien classée des 300, et 100 à la mieux classée ; aucun des deux n’est un niveau de risque absolu.
 
+## La carte des risques de Paris, rue par rue
+
+Chaque rue de Paris, colorée selon son niveau de risque. Sélectionnez une rue pour voir le détail. [Ouvrir la carte en plein écran (en anglais).](https://map.defensivepedal.com/paris/)
+
 ## Comment Paris se situe-t-elle par rapport aux autres villes cyclables ?
 
 | Ville | Rang sur 300 | Score | Part des rues à risque élevé (en longueur) |

@@ -2,7 +2,7 @@
 
 The 20 ranked cities in Romania average 14.3 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Cluj-Napoca ranks highest (246th of 300, score 35.5) and Iasi lowest (299th, score 0.0). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 29 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Romania ranked by cycling risk
 

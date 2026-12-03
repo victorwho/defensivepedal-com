@@ -2,7 +2,7 @@
 
 The 2 ranked cities in Ireland average 43.5 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Dublin ranks highest (159th of 300, score 54.4) and Cork lowest (250th, score 32.5). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Ireland ranked by cycling risk
 

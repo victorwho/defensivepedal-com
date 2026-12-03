@@ -2,7 +2,7 @@
 
 The 4 ranked cities in Portugal average 28.8 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Lisbon ranks highest (247th of 300, score 33.9) and Braga lowest (280th, score 19.2). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Portugal ranked by cycling risk
 

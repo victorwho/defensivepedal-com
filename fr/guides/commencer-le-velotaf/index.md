@@ -2,7 +2,7 @@
 
 Commencez par l’itinéraire, pas par le vélo. La circulation freine la plupart des candidats au vélo : pour une personne qui pédale, environ six aimeraient s’y mettre. Un trajet par des rues calmes n’est en général qu’un peu plus long (environ 5 % de plus que le plus court, en moyenne, avec Defensive Pedal). Testez-le un week-end avant de vous lancer.
 
-Mis à jour le 28 novembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 3 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Est-ce normal d’avoir peur de faire du vélo dans la circulation ?
 

@@ -2,7 +2,7 @@
 
 Tallinn is the only city in Estonia ranked in the Pedalability Index 2026. It ranks 123rd of 300 European cities, with a score of 59.8 out of 100 (likely rank 69th–157th). Higher score = lower assessed risk. About 10.8% of its street length rates High risk for cyclists, against 12.6% on average across the 300 cities.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Estonia ranked by cycling risk
 

@@ -2,7 +2,7 @@
 
 Reykjavik is the only city in Iceland ranked in the Pedalability Index 2026. It ranks 140th of 300 European cities, with a score of 57.8 out of 100 (likely rank 115th–177th). Higher score = lower assessed risk. About 12.2% of its street length rates High risk for cyclists, against 12.6% on average across the 300 cities.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Iceland ranked by cycling risk
 

@@ -20,6 +20,10 @@ Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defen
 
 The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
 
+## The street-by-street risk map of Riga
+
+Every street in Riga, coloured by its risk rating. Select a street to see its details. [Open the full map.](https://map.defensivepedal.com/riga/)
+
 ## How does Riga compare with other European cities?
 
 Riga is the only Latvian city in the index, so this table sets it beside its neighbours in the ranking, cities of a similar size, and some well-known reference points.

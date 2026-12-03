@@ -2,7 +2,7 @@
 
 Start with the route, not the bike. Traffic is what holds most would-be cyclists back: for every person who rides, about six more would like to. A route on quieter streets is usually only a little longer (Defensive Pedal's routes average about 5% more than the shortest), so ride it on a weekend before your first workday.
 
-Updated 28 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Is it normal to be scared of cycling in traffic?
 

@@ -238,7 +238,7 @@ ${hreflangLinks(page)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css?v=2" />
-  <link rel="stylesheet" href="/answers.css?v=1" />
+  <link rel="stylesheet" href="/answers.css?v=2" />
   ${jsonLd(graph)}
   ${UMAMI}
 </head>

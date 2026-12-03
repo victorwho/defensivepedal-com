@@ -2,7 +2,7 @@
 
 Valletta is the only city in Malta ranked in the Pedalability Index 2026. It ranks 143rd of 300 European cities, with a score of 57.4 out of 100 (likely rank 75th–210th). Higher score = lower assessed risk. About 1.5% of its street length rates High risk for cyclists, against 12.6% on average across the 300 cities.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Malta ranked by cycling risk
 

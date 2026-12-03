@@ -47,6 +47,9 @@
       "city": {
         "description": "{city} ocupă locul {rank_ord} din 300 de orașe europene în Pedalability Index 2026, cu un scor de {score} din 100. Circa {hr}% din lungimea străzilor are risc ridicat pentru bicicliști.",
         "numbers_heading": "Cifre-cheie pentru {city}",
+        "map_heading": "Harta riscului din {city}, stradă cu stradă",
+        "map_intro": "Fiecare stradă din {city}, colorată după nivelul de risc. Alege o stradă ca să vezi detaliile.",
+        "map_link": "Deschide harta completă (în engleză).",
         "rows": {
           "rank": "Locul între 300 de orașe europene",
           "range": "Interval probabil al locului (90% din 2.000 de recalculări)",
@@ -142,6 +145,9 @@
       "city": {
         "description": "{city} se classe {rank_ord} sur 300 villes européennes au Pedalability Index 2026, avec un score de {score} sur 100. Environ {hr} % de ses rues (en longueur) sont classées à risque élevé pour les cyclistes.",
         "numbers_heading": "Chiffres clés pour {city}",
+        "map_heading": "La carte des risques de {city}, rue par rue",
+        "map_intro": "Chaque rue de {city}, colorée selon son niveau de risque. Sélectionnez une rue pour voir le détail.",
+        "map_link": "Ouvrir la carte en plein écran (en anglais).",
         "rows": {
           "rank": "Rang parmi 300 villes européennes",
           "range": "Fourchette de rang probable (90 % de 2 000 recalculs)",
@@ -230,6 +236,9 @@
     "answer": "{city} ranks {rank_ord} of 300 European cities in the Pedalability Index 2026, with a score of {score} out of 100 (likely rank {lo_ord}–{hi_ord}). Higher score = lower assessed risk. About {hr}% of its street length rates High risk for cyclists, against {peer_hr}% in {peer} ({peer_rank_ord}).",
     "answer_route": "Risk changes street by street, so the route you choose matters more than the city average.",
     "numbers_heading": "Key numbers for {city}",
+    "map_heading": "The street-by-street risk map of {city}",
+    "map_intro": "Every street in {city}, coloured by its risk rating. Select a street to see its details.",
+    "map_link": "Open the full map.",
     "rows": {
       "rank": "Rank among 300 European cities",
       "range": "Likely rank range (90% of 2,000 re-runs)",

@@ -10,6 +10,22 @@
 
     <!-- build:feed -->
     <item>
+      <title>Guides : se mettre au vélo dans une ville européenne</title>
+      <link>https://defensivepedal.tech/fr/guides/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/guides/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Une question par page, et la réponse d’abord.</description>
+    </item>
+
+    <item>
+      <title>Comment se mettre au vélotaf quand la circulation fait peur ?</title>
+      <link>https://defensivepedal.tech/fr/guides/commencer-le-velotaf/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/guides/commencer-le-velotaf/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Commencez par l’itinéraire, pas par le vélo. La circulation freine la plupart des candidats au vélo : pour une personne qui pédale, environ six aimeraient s’y mettre. Un trajet par des rues calmes n’est en général qu’un peu plus long (environ 5 % de plus que le plus court, en moyenne, avec Defensive Pedal). Testez-le un week-end avant de vous lancer.</description>
+    </item>
+
+    <item>
       <title>Est-ce dangereux de faire du vélo à Lyon ?</title>
       <link>https://defensivepedal.tech/fr/pedalability-index/france/lyon/</link>
       <guid isPermaLink="false">https://defensivepedal.tech/fr/pedalability-index/france/lyon/#2026-12-03</guid>
@@ -23,6 +39,22 @@
       <guid isPermaLink="false">https://defensivepedal.tech/fr/pedalability-index/france/paris/#2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <description>D’après notre indice, Paris est l’une des grandes villes européennes les moins risquées à vélo. Elle est 13e sur 300 au Pedalability Index 2026, avec un score de 93,7 sur 100 (plus le score est élevé, plus le risque évalué est faible). Environ 6 % de ses rues (en longueur) sont classées à risque élevé, contre 16 % à Londres.</description>
+    </item>
+
+    <item>
+      <title>Guides: starting to cycle in a European city</title>
+      <link>https://defensivepedal.tech/guides/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/guides/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>One question per page, answered first.</description>
+    </item>
+
+    <item>
+      <title>How do I start cycling to work if traffic scares me?</title>
+      <link>https://defensivepedal.tech/guides/start-cycling-to-work/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/guides/start-cycling-to-work/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Start with the route, not the bike. Traffic is what holds most would-be cyclists back: for every person who rides, about six more would like to. A route on quieter streets is usually only a little longer (Defensive Pedal's routes average about 5% more than the shortest), so ride it on a weekend before your first workday.</description>
     </item>
 
     <item>
@@ -82,6 +114,22 @@
     </item>
 
     <item>
+      <title>Is it safe to cycle in Croatia?</title>
+      <link>https://defensivepedal.tech/pedalability-index/croatia/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/croatia/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The 2 ranked cities in Croatia average 30.4 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Zagreb ranks highest (197th of 300, score 48.4) and Split lowest (288th, score 12.3). The average is a simple mean of the ranked cities, not weighted by population.</description>
+    </item>
+
+    <item>
+      <title>Is it safe to cycle in Cyprus?</title>
+      <link>https://defensivepedal.tech/pedalability-index/cyprus/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/cyprus/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The 5 ranked cities in Cyprus average 10.7 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Nicosia ranks highest (271st of 300, score 25.3) and Larnaca lowest (300th, score 0.0). The average is a simple mean of the ranked cities, not weighted by population.</description>
+    </item>
+
+    <item>
       <title>Is it safe to cycle in Czechia?</title>
       <link>https://defensivepedal.tech/pedalability-index/czechia/</link>
       <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/czechia/#2026-12-03</guid>
@@ -111,6 +159,14 @@
       <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/denmark/copenhagen/#2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <description>Copenhagen is one of Europe's lower-risk cities for cycling, by our measure. It ranks 10th of 300 cities in the Pedalability Index 2026, with a score of 95.0 out of 100 (higher means lower assessed risk), and first of four Danish cities. About 3% of its street length is rated High risk, against 16% in London.</description>
+    </item>
+
+    <item>
+      <title>Is it safe to cycle in Estonia?</title>
+      <link>https://defensivepedal.tech/pedalability-index/estonia/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/estonia/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Tallinn is the only city in Estonia ranked in the Pedalability Index 2026. It ranks 123rd of 300 European cities, with a score of 59.8 out of 100 (likely rank 69th–157th). Higher score = lower assessed risk. About 10.8% of its street length rates High risk for cyclists, against 12.6% on average across the 300 cities.</description>
     </item>
 
     <item>
@@ -290,6 +346,22 @@
     </item>
 
     <item>
+      <title>Is it safe to cycle in Iceland?</title>
+      <link>https://defensivepedal.tech/pedalability-index/iceland/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/iceland/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Reykjavik is the only city in Iceland ranked in the Pedalability Index 2026. It ranks 140th of 300 European cities, with a score of 57.8 out of 100 (likely rank 115th–177th). Higher score = lower assessed risk. About 12.2% of its street length rates High risk for cyclists, against 12.6% on average across the 300 cities.</description>
+    </item>
+
+    <item>
+      <title>Is it safe to cycle in Ireland?</title>
+      <link>https://defensivepedal.tech/pedalability-index/ireland/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/ireland/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The 2 ranked cities in Ireland average 43.5 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Dublin ranks highest (159th of 300, score 54.4) and Cork lowest (250th, score 32.5). The average is a simple mean of the ranked cities, not weighted by population.</description>
+    </item>
+
+    <item>
       <title>Is it safe to cycle in Italy?</title>
       <link>https://defensivepedal.tech/pedalability-index/italy/</link>
       <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/italy/#2026-12-03</guid>
@@ -335,78 +407,6 @@
       <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/italy/palermo/#2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <description>Palermo is among the riskier cities in Europe for cycling, by our measure. It ranks 264th of 300 cities in the Pedalability Index 2026, with a score of 28.3 out of 100 (higher means lower assessed risk). It is 20th of 25 Italian cities. About 15.5% of its street length is rated High risk, against 9.5% in Bologna.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Rome?</title>
-      <link>https://defensivepedal.tech/pedalability-index/italy/rome/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/italy/rome/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Rome is one of the riskier big cities in Europe for cycling, by our measure. It ranks 255th of 300 cities in the Pedalability Index 2026, with a score of 31.2 out of 100 (higher means lower assessed risk), and 17th of 25 Italian cities. About 15% of its street length is rated High risk.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Turin?</title>
-      <link>https://defensivepedal.tech/pedalability-index/italy/turin/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/italy/turin/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Turin ranks a little worse than the middle of Europe for cycling risk, by our measure. It ranks 178th of 300 cities in the Pedalability Index 2026, with a score of 51.8 out of 100 (higher means lower assessed risk), and 7th of 25 Italian cities. About 20% of its street length is rated High risk, against 16% in Milan.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Latvia?</title>
-      <link>https://defensivepedal.tech/pedalability-index/latvia/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/latvia/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Riga is the only city in Latvia ranked in the Pedalability Index 2026. It ranks 182nd of 300 European cities, with a score of 51.2 out of 100 (likely rank 162nd–192nd). Higher score = lower assessed risk. About 12.7% of its street length rates High risk for cyclists, against 12.6% on average across the 300 cities.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Riga?</title>
-      <link>https://defensivepedal.tech/pedalability-index/latvia/riga/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/latvia/riga/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Riga sits a little below the middle of Europe for cycling risk, by our measure. It ranks 182nd of 300 cities in the Pedalability Index 2026, with a score of 51.2 out of 100 (higher means lower assessed risk). The average is 54.9. About 12.7% of its street length is rated High risk, against 6% in Paris.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in the Netherlands?</title>
-      <link>https://defensivepedal.tech/pedalability-index/netherlands/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/netherlands/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>The 15 ranked cities in the Netherlands average 86.7 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Amsterdam ranks highest (2nd of 300, score 97.9) and Alkmaar lowest (119th, score 60.5). The average is a simple mean of the ranked cities, not weighted by population.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Amsterdam?</title>
-      <link>https://defensivepedal.tech/pedalability-index/netherlands/amsterdam/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/netherlands/amsterdam/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Amsterdam is among Europe's lower-risk cities for cycling, by our measure. It ranks 2nd of 300 cities in the Pedalability Index 2026, with a score of 97.9 out of 100 (higher means lower assessed risk), behind only Stockholm. About 2.3% of its street length is rated High risk, against 16% in London.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Rotterdam?</title>
-      <link>https://defensivepedal.tech/pedalability-index/netherlands/rotterdam/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/netherlands/rotterdam/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Rotterdam is among Europe's lower-risk cities for cycling, by our measure. It ranks 15th of 300 cities in the Pedalability Index 2026, with a score of 93.2 out of 100 (higher means lower assessed risk). Among the 15 Dutch cities it is 7th. About 4% of its street length is rated High risk, against 6% in Paris.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Norway?</title>
-      <link>https://defensivepedal.tech/pedalability-index/norway/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/norway/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>The 4 ranked cities in Norway average 66.6 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Trondheim ranks highest (69th of 300, score 71.3) and Stavanger lowest (110th, score 61.7). The average is a simple mean of the ranked cities, not weighted by population.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Oslo?</title>
-      <link>https://defensivepedal.tech/pedalability-index/norway/oslo/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/norway/oslo/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Oslo is in the lower-risk quarter of European cities for cycling, by our measure. It ranks 74th of 300 cities in the Pedalability Index 2026, with a score of 70.6 out of 100 (higher means lower assessed risk). It is 2nd of 4 Norwegian cities, but has the lowest share of street length rated High risk, about 4.4%.</description>
     </item>
 
     <!-- /build:feed -->

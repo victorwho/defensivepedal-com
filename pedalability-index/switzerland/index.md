@@ -2,7 +2,7 @@
 
 The 5 ranked cities in Switzerland average 53.5 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Bern ranks highest (129th of 300, score 58.8) and Lausanne lowest (200th, score 47.9). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Switzerland ranked by cycling risk
 

@@ -2,7 +2,7 @@
 
 The 2 ranked cities in Lithuania average 43.2 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Vilnius ranks highest (204th of 300, score 46.9) and Kaunas lowest (233rd, score 39.5). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Lithuania ranked by cycling risk
 

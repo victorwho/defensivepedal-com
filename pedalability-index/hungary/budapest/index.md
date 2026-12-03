@@ -20,6 +20,10 @@ Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defen
 
 The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
 
+## The street-by-street risk map of Budapest
+
+Every street in Budapest, coloured by its risk rating. Select a street to see its details. [Open the full map.](https://map.defensivepedal.com/budapest/)
+
 ## How does Budapest compare with other cities?
 
 | City | Rank of 300 | Score | Street length rated High risk |

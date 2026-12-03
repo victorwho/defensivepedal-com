@@ -20,6 +20,10 @@ Actualizat pe 3 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](
 
 Indexul merge de la 0 la 100, pe o scală fixă. Scor mai mare înseamnă risc evaluat mai mic. Un scor de 0,0 înseamnă ultimul loc dintre cele 300 de orașe, iar 100 primul; niciunul nu este un nivel absolut de risc.
 
+## Harta riscului din Brașov, stradă cu stradă
+
+Fiecare stradă din Brașov, colorată după nivelul de risc. Alege o stradă ca să vezi detaliile. [Deschide harta completă (în engleză).](https://map.defensivepedal.com/brasov/)
+
 ## Cum se compară Brașovul cu alte orașe din România?
 
 | Oraș | Locul din 300 | Scor | Lungimea străzilor cu risc ridicat |

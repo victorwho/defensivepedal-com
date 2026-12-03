@@ -2,7 +2,7 @@
 
 The 5 ranked cities in Cyprus average 10.7 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Nicosia ranks highest (271st of 300, score 25.3) and Larnaca lowest (300th, score 0.0). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Cyprus ranked by cycling risk
 
