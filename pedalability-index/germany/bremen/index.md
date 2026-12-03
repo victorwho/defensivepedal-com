@@ -1,0 +1,133 @@
+# Is it safe to cycle in Bremen?
+
+Bremen is one of the lower-risk cities in Europe for cycling, by our measure. It ranks **25th of 300 cities** in the Pedalability Index 2026 and 3rd of 49 German cities, with a score of 86.6 out of 100 (higher means lower assessed risk). About 6% of its street length is rated High risk.
+
+Bremen's streets rate the best of any German city in the index, 14th in Europe, but a typical journey across the city comes only 67th.
+
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## Key numbers for Bremen
+
+| Rank among 300 European cities | 25th |
+| --- | --- |
+| Likely rank range (90% of 2,000 re-runs) | 20th–41st |
+| Index score (0–100) | 86.6 |
+| Likely score range | 82.6–91.7 |
+| Tier | Tier 1 (lower assessed risk) |
+| Share of street length rated High risk | 5.9% |
+| Street network scored | 2,429 km |
+| Population | 550,217 |
+
+The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
+
+## How does Bremen compare with other German cities?
+
+| City | Rank of 300 | Score | Street length rated High risk |
+| --- | --- | --- | --- |
+| Hanover | 21 | 89.0 | 5.3% |
+| Munich | 23 | 88.0 | 4.6% |
+| **Bremen** | **25** | **86.6** | **5.9%** |
+| Braunschweig | 27 | 85.2 | 5.9% |
+| Lübeck | 28 | 85.0 | 4.6% |
+| Oldenburg | 37 | 81.6 | 7.1% |
+| Münster | 44 | 79.1 | 6.6% |
+| Berlin | 64 | 72.4 | 8.7% |
+| Cologne | 88 | 67.1 | 11.5% |
+| Hamburg | 106 | 62.2 | 10.2% |
+| Frankfurt | 142 | 57.6 | 14.3% |
+
+Every rank comes with a likely range. We re-ran the whole ranking 2,000 times under different assumptions, and Bremen landed anywhere from 20th to 41st. That range overlaps with Hanover, Munich, Braunschweig and Lübeck, so read the top of the German table as a close group rather than a strict order. The same goes for [Lyon](https://defensivepedal.tech/pedalability-index/france/lyon/), one place below Bremen.
+
+Paris sits just above that group. Its worst likely rank, 19th, is one place better than Bremen's best. Paris comes out ahead under almost every assumption, but only just.
+
+Across Europe, Bremen's neighbours in the ranking are Arnhem (22nd), Ghent (24th) and Lyon (26th). The average score across all 300 cities is 54.9.
+
+## Why does Bremen rank where it does?
+
+Bremen's streets are its strength. They rank 14th in Europe, the best of the 49 German cities, and how risky a city's streets are makes up 40% of the total score. Only Hanover, Munich and Lübeck have a smaller share of street length rated High risk, and Braunschweig ties with Bremen.
+
+Typical journeys, worth 30%, are the weaker measure, at 67th. We plan 210 everyday trips across each city and score the streets those routes use. Four German cities do better here: Lübeck (26th), Hanover (27th), Braunschweig (39th) and Munich (49th).
+
+Access, the final 30%, measures how much of daily life people can reach on connected calm streets. Bremen comes 38th, fourth in Germany after Munich, Hanover and Mannheim.
+
+## Which streets in Bremen carry the most risk?
+
+We ranked 162 named main roads in Bremen. Among those with little or no separated cycle track, Beim Industriehafen rates highest-risk, followed by Oldenburger Straße, Am Erzhafen, Franz-Schütte-Allee, Habenhauser Brückenstraße, Kattenturmer Heerstraße, Am Nordhafen and Senator-Borttscheller-Straße. On each of them, a separated track is mapped along less than a quarter of the length.
+
+Of the 20 highest-risk main roads, 8 have a separated cycle track along a quarter or more of their length, and those are left off the list above. Our street ranking scores the car carriageway. Where a track runs beside it, the track is mapped on its own and usually rates lower.
+
+At the lower-risk end are main streets such as Rablinghauser Landstraße, Norderländer Straße, Bremerhavener Heerstraße, Hemelinger Heerstraße and Martinistraße.
+
+These ratings describe how each street is built: its speed limit, traffic, number of lanes, heavy vehicles, and whether the bike lane is a separated track or a line of paint. If you ride in Bremen and think we've rated a street wrong, write to contact@defensivepedal.com. Corrections go back into the map.
+
+## Is the score checked against real crashes?
+
+Yes, and Germany is one of the five countries in the test. We checked the score against official crash records from Germany, Switzerland, Belgium, France and Spain. They cover 2,034 cyclist counting sites, about 4 billion cyclist journeys and 1,169 serious or fatal injuries. On the roads the score rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best. The study is public: [Severity Without Frequency](https://doi.org/10.5281/zenodo.23051502).
+
+## I'm new to cycling. Where do I start in Bremen?
+
+Start with the route. In Bremen the streets rate better than the typical journeys across them. A calm route can still meet a busy main road somewhere along the way.
+
+Look at where your trip meets the roads named above, and find a way that crosses them rather than following them. Ride it once at a quiet time, then try it on a workday. There's more in [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+[Read the guide: How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+## What this score doesn't tell you
+
+The score predicts how badly a crash ends (injury severity), not whether a crash happens.
+
+It was checked against official crash records from major European cities in five countries. That check found the score's signal along streets and not at junctions, where much urban cycling harm happens.
+
+The figures are associations, not causes. Nothing yet shows that changing one rider's route changes their outcome.
+
+A city's score is an average over its whole street network. Risk changes street by street.
+
+## Questions about cycling in Bremen
+
+### Is Bremen safer to cycle than Munich?
+
+The two are too close to separate on this measure, because their likely rank ranges overlap. Bremen ranks 25th of 300 with a score of 86.6 (likely 20th–41st), and Munich ranks 23rd with 88.0 (likely 21st–36th). Higher score = lower assessed risk.
+
+### What does Bremen's score of 86.6 mean?
+
+It places Bremen 25th of the 300 European cities in the Pedalability Index 2026. The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities, not an absence of safety, and no score means a city is free of risk.
+
+### Does the score say how likely a crash is in Bremen?
+
+No. The score predicts how badly a crash ends, not whether one happens. It also has no signal at junctions, where much urban cycling harm happens.
+
+### Is Bremen safer to cycle in than Hamburg?
+
+By our measure, yes. Bremen ranks 25th of 300 and Hamburg 106th, and their likely ranges don't overlap. About 6% of Bremen's street length is rated High risk, against 10% of Hamburg's.
+
+### What is the best German city for cycling?
+
+On our index, Hanover (21st), then Munich (23rd) and Bremen (25th). Their likely ranges overlap, so treat the three, with Braunschweig and Lübeck, as a close group.
+
+### Why does Bremen rank below Paris?
+
+Paris is 13th. Bremen's streets actually rate a little better (14th against 17th), but Paris does better on typical journeys (33rd against 67th) and on access to calm streets (6th against 38th).
+
+## Sources
+
+- Pedalability Index 2026, city data file (CC BY 4.0): defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, likely rank ranges from 2,000 re-runs: defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, 'Three questions, one rank': defensivepedal.tech/pedalability-index/
+
+- Defensive Pedal street risk model, Bremen main roads ranked by length-weighted risk, with separated cycle-track coverage from OpenStreetMap, computed December 2026 (method: defensivepedal.tech/methodology)
+
+- How Defensive Pedal scores street risk: defensivepedal.tech/methodology
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (abstract; stated limitations; §3.8 on junctions)
+
+Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalability-index/data/eu300_city_index.csv) (CSV, CC BY 4.0). Full ranking: [Pedalability Index 2026](https://defensivepedal.tech/pedalability-index/).
+
+Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=bremen).
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
+
+Source: https://defensivepedal.tech/pedalability-index/germany/bremen/

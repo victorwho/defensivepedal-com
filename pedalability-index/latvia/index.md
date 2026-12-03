@@ -2,13 +2,13 @@
 
 Riga is the only city in Latvia ranked in the Pedalability Index 2026. It ranks 182nd of 300 European cities, with a score of 51.2 out of 100 (likely rank 162nd–192nd). Higher score = lower assessed risk. About 12.7% of its street length rates High risk for cyclists, against 12.6% on average across the 300 cities.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Latvia ranked by cycling risk
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
-| 182 | Riga | 51.2 | 162–192 | 12.7% | Tier 2 (middle) |
+| 182 | [Riga](https://defensivepedal.tech/pedalability-index/latvia/riga/) | 51.2 | 162–192 | 12.7% | Tier 2 (middle) |
 
 The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
 

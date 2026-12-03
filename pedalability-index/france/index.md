@@ -2,7 +2,7 @@
 
 The 25 ranked cities in France average 64.5 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Paris ranks highest (13th of 300, score 93.7) and Dijon lowest (252nd, score 32.1). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in France ranked by cycling risk
 
@@ -31,7 +31,7 @@ Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defe
 | 189 | Le Havre | 49.7 | 173–201 | 11.0% | Tier 2 (middle) |
 | 192 | Saint-Étienne | 49.0 | 150–228 | 7.6% | Tier 2 (middle) |
 | 212 | Nice | 45.4 | 197–219 | 16.0% | Tier 3 (higher assessed risk) |
-| 222 | Marseille | 42.3 | 207–233 | 11.8% | Tier 3 (higher assessed risk) |
+| 222 | [Marseille](https://defensivepedal.tech/pedalability-index/france/marseille/) | 42.3 | 207–233 | 11.8% | Tier 3 (higher assessed risk) |
 | 252 | Dijon | 32.1 | 233–268 | 20.7% | Tier 3 (higher assessed risk) |
 
 The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.

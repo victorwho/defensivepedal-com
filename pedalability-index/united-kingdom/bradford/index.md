@@ -1,0 +1,139 @@
+# Is it safe to cycle in Bradford?
+
+Bradford is among the riskier European cities for cycling, by our measure. It ranks **243rd of 300 cities** in the Pedalability Index 2026, with a score of 36.7 out of 100 (higher means lower assessed risk). Among 42 UK cities it is 34th. About 17% of its street length is rated High risk, against 16% in London.
+
+Bradford's streets come 23rd of 42 among UK cities. Reaching daily life on connected calm streets is where it falls behind: 273rd of 300 in Europe, and only six UK cities do worse.
+
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## Key numbers for Bradford
+
+| Rank among 300 European cities | 243rd |
+| --- | --- |
+| Likely rank range (90% of 2,000 re-runs) | 229th–250th |
+| Index score (0–100) | 36.7 |
+| Likely score range | 27.5–45.7 |
+| Tier | Tier 3 (higher assessed risk) |
+| Share of street length rated High risk | 16.7% |
+| Street network scored | 2,700 km |
+| Population | 575,683 |
+
+The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
+
+## How does Bradford compare with other UK cities?
+
+| City | Rank of 300 | Score | Street length rated High risk |
+| --- | --- | --- | --- |
+| Milton Keynes | 71 | 70.7 | 9.8% |
+| Manchester | 146 | 57.0 | 17.7% |
+| Bristol | 152 | 55.7 | 10.7% |
+| Leeds | 190 | 49.2 | 19.5% |
+| London | 199 | 48.2 | 16.0% |
+| Sheffield | 214 | 44.6 | 14.9% |
+| Kingston upon Hull | 232 | 39.5 | 21.2% |
+| Cardiff | 237 | 38.3 | 18.5% |
+| Coventry | 240 | 37.3 | 22.4% |
+| Colchester | 241 | 37.0 | 22.3% |
+| **Bradford** | **243** | **36.7** | **16.7%** |
+| Luton | 249 | 33.3 | 20.9% |
+| Liverpool | 262 | 28.6 | 22.4% |
+
+We re-ran the whole ranking 2,000 times under different assumptions, and Bradford landed anywhere from 229th to 250th. That range overlaps with Coventry, Colchester, Cardiff, Medway and Kingston upon Hull, so read that group as a close cluster rather than a strict order. Luton sits just below; its best likely rank, 248th, is near Bradford's worst.
+
+London is clear of the group. Its worst likely rank is 207th, so it comes out ahead of Bradford under almost every assumption we tested. Sheffield, the UK city closest to Bradford in size, ranks 214th.
+
+Across Europe, Bradford's neighbours in the ranking are Milan (242nd), Padua (244th) and Varna (245th). Paris is 13th.
+
+## Why does Bradford rank where it does?
+
+Each city in the index gets three scores: how risky its streets are (40% of the total), how risky a typical journey is (30%), and how much of daily life people can reach on connected calm streets (30%).
+
+Bradford's streets come 224th in Europe. In the UK that's 23rd of 42, close to the middle. Its share of street length rated High risk is lower than that of Coventry or Colchester, two of the cities just above it overall.
+
+Typical journeys come 201st. We plan 210 everyday trips across each city and score the streets those routes use. Thirty-one UK cities do better here, London among them at 155th.
+
+Access is the weak point, at 273rd. Only six UK cities rank lower for reaching daily life on connected calm streets. London is 221st and Paris 6th.
+
+## Which roads in Bradford carry the most risk?
+
+Smithy Road rates highest-risk of the 185 named main roads we ranked in Bradford. The roads named here are those with little or no separated cycle track, meaning a track is mapped along less than a quarter of their length. After Smithy Road come Aire Valley Bypass, Aire Valley Road, Shipley Airedale Road, Wakefield Road, Black Moor Road and Long Causeway. The Bradford boundary we use spans about 28 km from east to west, so not every one of them is close to the city centre.
+
+Of the 20 highest-risk main roads, 4 have a cycle track along a quarter or more of their length. A rider on that track isn't on the carriageway we rated, so we left those roads off the list.
+
+At the lower-risk end are main roads such as Sunbridge Road, Royd Ings Avenue, Laycock Lane, Apperley Road and Wheatley Lane.
+
+These ratings describe how each street is built: its speed limit, traffic, number of lanes, heavy vehicles, and whether the bike lane is a separated track or a line of paint. If you ride in Bradford and think we've rated a road wrong, write to contact@defensivepedal.com. Corrections go back into the map.
+
+## Is the score checked against real crashes?
+
+Not in Britain. The score has not been checked against crash records in the UK. It is built the same way in every country, and we tested it against official crash records from five others: Germany, Switzerland, Belgium, France and Spain. Those records cover 2,034 cyclist counting sites, about 4 billion cyclist journeys and 1,169 serious or fatal injuries. On the roads the score rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best. The study is public: [Severity Without Frequency](https://doi.org/10.5281/zenodo.23051502).
+
+## I'm new to cycling. Where do I start in Bradford?
+
+Start with the route. Bradford's weakest measure is reaching daily life on connected calm streets. A calm route may cover part of your trip, then run out where you have to join a main road.
+
+Look at where your trip meets the roads named above, and find a way that crosses them rather than following them. Ride it once at a quiet time, then try it on a workday. There's more in [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+[Read the guide: How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+## What this score doesn't tell you
+
+The score predicts how badly a crash ends (injury severity), not whether a crash happens.
+
+It was checked against official crash records from major European cities in five countries. That check found the score's signal along streets and not at junctions, where much urban cycling harm happens.
+
+The figures are associations, not causes. Nothing yet shows that changing one rider's route changes their outcome.
+
+A city's score is an average over its whole street network. Risk changes street by street.
+
+## Questions about cycling in Bradford
+
+### Is Bradford safer to cycle than Colchester?
+
+The two are too close to separate on this measure, because their likely rank ranges overlap. Bradford ranks 243rd of 300 with a score of 36.7 (likely 229th–250th), and Colchester ranks 241st with 37.0 (likely 231st–251st). Higher score = lower assessed risk.
+
+### What does Bradford's score of 36.7 mean?
+
+It places Bradford 243rd of the 300 European cities in the Pedalability Index 2026. The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities, not an absence of safety, and no score means a city is free of risk.
+
+### Does the score say how likely a crash is in Bradford?
+
+No. The score predicts how badly a crash ends, not whether one happens. It also has no signal at junctions, where much urban cycling harm happens.
+
+### Is Bradford riskier to cycle in than London?
+
+By our measure, yes. Bradford ranks 243rd of 300 and London 199th, and their likely ranges don't overlap. Their shares of high-risk street length are close (about 17% and 16%), but Bradford ranks lower on all three measures: streets, typical journeys and access to calm streets.
+
+### Is Bradford riskier than Leeds?
+
+On the overall index, yes: Leeds is 190th, Bradford 243rd. Leeds has more street length rated High risk (19.5% against 16.7%) and ranks lower on streets, but it does much better on typical journeys (76th against 201st) and access (192nd against 273rd).
+
+### What is the best UK city for cycling?
+
+On our index, Milton Keynes, at 71st of 300. Bradford is 34th of the 42 UK cities.
+
+## Sources
+
+- Pedalability Index 2026, city data file (CC BY 4.0): defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, likely rank ranges from 2,000 re-runs: defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, 'Three questions, one rank': defensivepedal.tech/pedalability-index/
+
+- Defensive Pedal street risk model, Bradford main roads ranked by length-weighted risk and checked for mapped separated cycle tracks (OpenStreetMap), computed December 2026 (method: defensivepedal.tech/methodology)
+
+- OpenStreetMap, City of Bradford administrative boundary (openstreetmap.org); Pedalability Index 2026 city data file
+
+- How Defensive Pedal scores street risk: defensivepedal.tech/methodology
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (abstract; stated limitations; §3.8 on junctions)
+
+Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalability-index/data/eu300_city_index.csv) (CSV, CC BY 4.0). Full ranking: [Pedalability Index 2026](https://defensivepedal.tech/pedalability-index/).
+
+Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=bradford).
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
+
+Source: https://defensivepedal.tech/pedalability-index/united-kingdom/bradford/

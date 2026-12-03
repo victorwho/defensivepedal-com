@@ -2,13 +2,13 @@
 
 The 6 ranked cities in Finland average 91.3 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Helsinki ranks highest (3rd of 300, score 97.9) and Oulu lowest (61st, score 73.2). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Finland ranked by cycling risk
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
-| 3 | Helsinki | 97.9 | 1–11 | 1.1% | Tier 1 (lower assessed risk) |
+| 3 | [Helsinki](https://defensivepedal.tech/pedalability-index/finland/helsinki/) | 97.9 | 1–11 | 1.1% | Tier 1 (lower assessed risk) |
 | 6 | Vantaa | 97.2 | 2–11 | 1.6% | Tier 1 (lower assessed risk) |
 | 9 | Espoo | 95.5 | 3–16 | 1.6% | Tier 1 (lower assessed risk) |
 | 11 | Tampere | 94.1 | 4–18 | 2.3% | Tier 1 (lower assessed risk) |

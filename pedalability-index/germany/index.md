@@ -2,15 +2,15 @@
 
 The 49 ranked cities in Germany average 63.5 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Hanover ranks highest (21st of 300, score 89.0) and Wiesbaden lowest (239th, score 37.7). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Germany ranked by cycling risk
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
 | 21 | Hanover | 89.0 | 19–32 | 5.3% | Tier 1 (lower assessed risk) |
-| 23 | Munich | 88.0 | 21–36 | 4.6% | Tier 1 (lower assessed risk) |
-| 25 | Bremen | 86.6 | 20–41 | 5.9% | Tier 1 (lower assessed risk) |
+| 23 | [Munich](https://defensivepedal.tech/pedalability-index/germany/munich/) | 88.0 | 21–36 | 4.6% | Tier 1 (lower assessed risk) |
+| 25 | [Bremen](https://defensivepedal.tech/pedalability-index/germany/bremen/) | 86.6 | 20–41 | 5.9% | Tier 1 (lower assessed risk) |
 | 27 | Braunschweig | 85.2 | 25–42 | 5.9% | Tier 1 (lower assessed risk) |
 | 28 | Lübeck | 85.0 | 23–44 | 4.6% | Tier 1 (lower assessed risk) |
 | 37 | Oldenburg | 81.6 | 33–54 | 7.1% | Tier 1 (lower assessed risk) |
@@ -18,21 +18,21 @@ Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defe
 | 48 | Freiburg | 77.7 | 42–66 | 7.8% | Tier 1 (lower assessed risk) |
 | 53 | Duisburg | 76.0 | 43–72 | 8.1% | Tier 1 (lower assessed risk) |
 | 58 | Mannheim | 74.6 | 45–84 | 12.3% | Tier 1 (lower assessed risk) |
-| 64 | Berlin | 72.4 | 50–83 | 8.7% | Tier 1 (lower assessed risk) |
+| 64 | [Berlin](https://defensivepedal.tech/pedalability-index/germany/berlin/) | 72.4 | 50–83 | 8.7% | Tier 1 (lower assessed risk) |
 | 66 | Bonn | 71.9 | 49–102 | 7.6% | Tier 1 (lower assessed risk) |
 | 67 | Augsburg | 71.8 | 58–82 | 6.8% | Tier 1 (lower assessed risk) |
 | 68 | Magdeburg | 71.8 | 64–84 | 9.9% | Tier 1 (lower assessed risk) |
-| 72 | Düsseldorf | 70.7 | 66–96 | 8.9% | Tier 1 (lower assessed risk) |
+| 72 | [Düsseldorf](https://defensivepedal.tech/pedalability-index/germany/dusseldorf/) | 70.7 | 66–96 | 8.9% | Tier 1 (lower assessed risk) |
 | 78 | Kiel | 70.3 | 69–93 | 9.6% | Tier 1 (lower assessed risk) |
 | 86 | Oberhausen | 67.9 | 57–125 | 9.1% | Tier 1 (lower assessed risk) |
-| 88 | Cologne | 67.1 | 74–118 | 11.5% | Tier 1 (lower assessed risk) |
+| 88 | [Cologne](https://defensivepedal.tech/pedalability-index/germany/cologne/) | 67.1 | 74–118 | 11.5% | Tier 1 (lower assessed risk) |
 | 94 | Halle (Saale) | 65.4 | 79–120 | 7.3% | Tier 1 (lower assessed risk) |
 | 95 | Karlsruhe | 65.1 | 86–133 | 10.1% | Tier 1 (lower assessed risk) |
 | 97 | Ludwigshafen am Rhein | 64.0 | 78–144 | 12.4% | Tier 1 (lower assessed risk) |
 | 102 | Leverkusen | 62.5 | 100–143 | 10.6% | Tier 2 (middle) |
 | 103 | Krefeld | 62.4 | 96–148 | 12.2% | Tier 2 (middle) |
 | 105 | Gelsenkirchen | 62.3 | 99–149 | 11.2% | Tier 2 (middle) |
-| 106 | Hamburg | 62.2 | 84–154 | 10.2% | Tier 2 (middle) |
+| 106 | [Hamburg](https://defensivepedal.tech/pedalability-index/germany/hamburg/) | 62.2 | 84–154 | 10.2% | Tier 2 (middle) |
 | 111 | Hamm | 61.4 | 99–154 | 13.1% | Tier 2 (middle) |
 | 112 | Mainz | 61.2 | 103–159 | 11.6% | Tier 2 (middle) |
 | 113 | Nuremberg | 61.2 | 111–145 | 10.8% | Tier 2 (middle) |
@@ -42,14 +42,14 @@ Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defe
 | 130 | Aachen | 58.7 | 103–182 | 9.6% | Tier 2 (middle) |
 | 136 | Mönchengladbach | 58.3 | 114–175 | 14.4% | Tier 2 (middle) |
 | 141 | Mülheim an der Ruhr | 57.7 | 126–177 | 13.0% | Tier 2 (middle) |
-| 142 | Frankfurt | 57.6 | 123–173 | 14.3% | Tier 2 (middle) |
-| 155 | Dortmund | 55.1 | 124–186 | 10.2% | Tier 2 (middle) |
+| 142 | [Frankfurt](https://defensivepedal.tech/pedalability-index/germany/frankfurt/) | 57.6 | 123–173 | 14.3% | Tier 2 (middle) |
+| 155 | [Dortmund](https://defensivepedal.tech/pedalability-index/germany/dortmund/) | 55.1 | 124–186 | 10.2% | Tier 2 (middle) |
 | 161 | Bielefeld | 54.1 | 135–191 | 9.7% | Tier 2 (middle) |
-| 163 | Stuttgart | 53.8 | 134–208 | 10.8% | Tier 2 (middle) |
+| 163 | [Stuttgart](https://defensivepedal.tech/pedalability-index/germany/stuttgart/) | 53.8 | 134–208 | 10.8% | Tier 2 (middle) |
 | 164 | Darmstadt | 53.4 | 129–217 | 11.9% | Tier 2 (middle) |
 | 169 | Kassel | 52.3 | 126–223 | 11.3% | Tier 2 (middle) |
 | 171 | Dresden | 52.2 | 132–207 | 9.7% | Tier 2 (middle) |
-| 181 | Essen | 51.3 | 161–204 | 13.8% | Tier 2 (middle) |
+| 181 | [Essen](https://defensivepedal.tech/pedalability-index/germany/essen/) | 51.3 | 161–204 | 13.8% | Tier 2 (middle) |
 | 185 | Bochum | 50.1 | 141–217 | 10.3% | Tier 2 (middle) |
 | 198 | Hagen | 48.2 | 146–235 | 8.6% | Tier 2 (middle) |
 | 205 | Saarbrücken | 46.5 | 139–244 | 8.6% | Tier 3 (higher assessed risk) |

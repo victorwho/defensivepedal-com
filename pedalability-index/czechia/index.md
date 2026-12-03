@@ -2,14 +2,14 @@
 
 The 4 ranked cities in Czechia average 44.2 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Plzeň ranks highest (176th of 300, score 51.9) and Brno lowest (238th, score 38.1). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Czechia ranked by cycling risk
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
 | 176 | Plzeň | 51.9 | 109–199 | 11.8% | Tier 2 (middle) |
-| 202 | Prague | 47.5 | 188–212 | 12.5% | Tier 3 (higher assessed risk) |
+| 202 | [Prague](https://defensivepedal.tech/pedalability-index/czechia/prague/) | 47.5 | 188–212 | 12.5% | Tier 3 (higher assessed risk) |
 | 235 | Ostrava | 39.3 | 198–247 | 15.9% | Tier 3 (higher assessed risk) |
 | 238 | Brno | 38.1 | 232–244 | 13.2% | Tier 3 (higher assessed risk) |
 

@@ -1,0 +1,136 @@
+# Is it safe to cycle in Hamburg?
+
+Hamburg rates lower-risk than the European average for cycling, by our measure. It ranks **106th of 300 cities** in the Pedalability Index 2026, with a score of 62.2 out of 100 (higher means lower assessed risk), against an average of 54.9. It is 25th of 49 German cities, and about 10% of its street length is rated High risk.
+
+Hamburg's streets rank 60th of 300 cities. A typical journey across the city ranks 200th, behind 33 other German cities.
+
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## Key numbers for Hamburg
+
+| Rank among 300 European cities | 106th |
+| --- | --- |
+| Likely rank range (90% of 2,000 re-runs) | 84th–154th |
+| Index score (0–100) | 62.2 |
+| Likely score range | 56.0–70.8 |
+| Tier | Tier 2 (middle) |
+| Share of street length rated High risk | 10.2% |
+| Street network scored | 6,052 km |
+| Population | 1,673,225 |
+
+The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
+
+## How does Hamburg compare with other German cities?
+
+| City | Rank of 300 | Score | Street length rated High risk |
+| --- | --- | --- | --- |
+| Hanover | 21 | 89.0 | 5.3% |
+| Munich | 23 | 88.0 | 4.6% |
+| Bremen | 25 | 86.6 | 5.9% |
+| Münster | 44 | 79.1 | 6.6% |
+| Berlin | 64 | 72.4 | 8.7% |
+| Düsseldorf | 72 | 70.7 | 8.9% |
+| Cologne | 88 | 67.1 | 11.5% |
+| **Hamburg** | **106** | **62.2** | **10.2%** |
+| Leipzig | 120 | 60.1 | 8.7% |
+| Frankfurt | 142 | 57.6 | 14.3% |
+| Stuttgart | 163 | 53.8 | 10.8% |
+| Dresden | 171 | 52.2 | 9.7% |
+
+Every rank comes with a likely range. We re-ran the whole ranking 2,000 times under different assumptions, and Hamburg landed anywhere from 84th to 154th. That range overlaps with Cologne, Krefeld, Gelsenkirchen, Leipzig and Nuremberg, so read that group as a close cluster rather than a strict order.
+
+Berlin sits just above the group. Its worst likely rank, 83rd, is one place ahead of Hamburg's best, so Berlin comes out ahead under almost every assumption.
+
+Across Europe, Hamburg's neighbours in the ranking are Gelsenkirchen (105th), Vigo (107th) and Gdańsk (108th). Of the cities closest to it in size, Munich is 23rd and Vienna 59th. [Paris](https://defensivepedal.tech/pedalability-index/france/paris/) is 13th and [London](https://defensivepedal.tech/pedalability-index/united-kingdom/london/) 199th.
+
+## Why does Hamburg rank where it does?
+
+Each city in the index gets three scores: how risky its streets are (40% of the total), how risky a typical journey is (30%), and how much of daily life people can reach on connected calm streets (30%). Hamburg's three results sit far apart.
+
+Its streets are the strength. They rank 60th in Europe and 14th among German cities.
+
+Typical journeys are the weak point, at 200th. We plan 210 everyday trips across each city and score the streets those routes use. Thirty-three German cities do better here, among them Hanover (27th), Munich (49th) and Berlin (119th).
+
+Access to daily life on connected calm streets comes 125th, 33rd among German cities. Munich, the German city closest to Hamburg in size, is 26th on that measure.
+
+## Which main roads in Hamburg carry the most risk?
+
+We ranked 485 named main roads in Hamburg. Among those with little or no separated cycle track, meaning a track is mapped along less than a quarter of their length, Koppelstraße carries the most risk. After it come Stein-Hardenberg-Straße, Glinder Straße, Ahrensburger Straße, Bargteheider Straße and Nettelnburger Landweg.
+
+Of the 20 highest-risk main roads, 12 are left off that list because a cycle track runs along a quarter or more of their length.
+
+At the lower-risk end are main roads such as Hummelsbüttler Hauptstraße, Essener Straße, Walddörferstraße, Spadenländer Hauptdeich and Gauerter Hauptdeich.
+
+These ratings describe how each street is built: its speed limit, traffic, number of lanes, heavy vehicles, and whether the bike lane is a separated track or a line of paint. If you ride in Hamburg and think we've rated a street wrong, write to contact@defensivepedal.com. Corrections go back into the map.
+
+## Is the score checked against real crashes?
+
+Yes, and Germany is part of the test. The score is built the same way in every country. We tested it against official crash records from five of them (Germany, Switzerland, Belgium, France and Spain), covering 2,034 cyclist counting sites, about 4 billion cyclist journeys and 1,169 serious or fatal injuries. On the roads the score rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best. The study is public: [Severity Without Frequency](https://doi.org/10.5281/zenodo.23051502).
+
+## I'm new to cycling. Where do I start in Hamburg?
+
+Start with the route. Hamburg's streets rate better than most in Europe, but a typical journey across the city rates much worse. The streets your own trip uses matter more than the city's average.
+
+Look at where your trip meets the roads named above, and find a way that crosses them rather than following them. Ride it once at a quiet time, then try it on a workday. There's more in [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+[Read the guide: How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+## What this score doesn't tell you
+
+The score predicts how badly a crash ends (injury severity), not whether a crash happens.
+
+It was checked against official crash records from major European cities in five countries. That check found the score's signal along streets and not at junctions, where much urban cycling harm happens.
+
+The figures are associations, not causes. Nothing yet shows that changing one rider's route changes their outcome.
+
+A city's score is an average over its whole street network. Risk changes street by street.
+
+## Questions about cycling in Hamburg
+
+### Is Hamburg safer to cycle than Gelsenkirchen?
+
+The two are too close to separate on this measure, because their likely rank ranges overlap. Hamburg ranks 106th of 300 with a score of 62.2 (likely 84th–154th), and Gelsenkirchen ranks 105th with 62.3 (likely 99th–149th). Higher score = lower assessed risk.
+
+### What does Hamburg's score of 62.2 mean?
+
+It places Hamburg 106th of the 300 European cities in the Pedalability Index 2026. The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities, not an absence of safety, and no score means a city is free of risk.
+
+### Does the score say how likely a crash is in Hamburg?
+
+No. The score predicts how badly a crash ends, not whether one happens. It also has no signal at junctions, where much urban cycling harm happens.
+
+### Is Hamburg safer to cycle in than Berlin?
+
+By our measure, no. Berlin ranks 64th of 300 and Hamburg 106th. The biggest gap is in typical journeys, where Berlin is 119th and Hamburg 200th.
+
+### What is the best German city for cycling?
+
+On our index, Hanover (21st), then Munich (23rd), Bremen (25th), Braunschweig (27th) and Lübeck (28th). Hamburg is 25th of the 49 German cities.
+
+### Why does Hamburg rank so far below Munich?
+
+Munich is 23rd, and the biggest gap is in typical journeys: Munich is 49th, Hamburg 200th. Munich also does better on access to daily life on calm streets (26th against 125th) and on its streets (24th against 60th).
+
+## Sources
+
+- Pedalability Index 2026, city data file (CC BY 4.0): defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, likely rank ranges from 2,000 re-runs: defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, 'Three questions, one rank': defensivepedal.tech/pedalability-index/
+
+- Defensive Pedal street risk model, Hamburg main roads ranked by length-weighted risk, with separated cycle tracks mapped in OpenStreetMap, computed December 2026 (method: defensivepedal.tech/methodology)
+
+- How Defensive Pedal scores street risk: defensivepedal.tech/methodology
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (abstract; stated limitations; §3.8 on junctions)
+
+Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalability-index/data/eu300_city_index.csv) (CSV, CC BY 4.0). Full ranking: [Pedalability Index 2026](https://defensivepedal.tech/pedalability-index/).
+
+Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=hamburg).
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
+
+Source: https://defensivepedal.tech/pedalability-index/germany/hamburg/

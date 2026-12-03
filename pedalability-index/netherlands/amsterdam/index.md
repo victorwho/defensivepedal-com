@@ -1,0 +1,137 @@
+# Is it safe to cycle in Amsterdam?
+
+Amsterdam is among Europe's lower-risk cities for cycling, by our measure. It ranks **2nd of 300 cities** in the Pedalability Index 2026, with a score of 97.9 out of 100 (higher means lower assessed risk), behind only Stockholm. About 2.3% of its street length is rated High risk, against 16% in London.
+
+Every one of Amsterdam's 20 highest-risk main roads has a separated cycle track along a quarter or more of its length, so there is no high-risk road for us to name.
+
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## Key numbers for Amsterdam
+
+| Rank among 300 European cities | 2nd |
+| --- | --- |
+| Likely rank range (90% of 2,000 re-runs) | 2nd–15th |
+| Index score (0–100) | 97.9 |
+| Likely score range | 94.0–100.0 |
+| Tier | Tier 1 (lower assessed risk) |
+| Share of street length rated High risk | 2.3% |
+| Street network scored | 1,675 km |
+| Population | 774,206 |
+
+The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
+
+## How does Amsterdam compare with other Dutch cities?
+
+| City | Rank of 300 | Score | Street length rated High risk |
+| --- | --- | --- | --- |
+| **Amsterdam** | **2** | **97.9** | **2.3%** |
+| The Hague | 4 | 97.8 | 2.0% |
+| Leiden | 7 | 97.1 | 1.8% |
+| Haarlem | 8 | 96.6 | 1.8% |
+| Eindhoven | 12 | 93.8 | 3.5% |
+| Utrecht | 14 | 93.5 | 3.7% |
+| Rotterdam | 15 | 93.2 | 4.1% |
+| Nijmegen | 18 | 90.5 | 3.9% |
+| Arnhem | 22 | 88.0 | 4.3% |
+| Almere | 29 | 84.6 | 5.0% |
+| Groningen | 32 | 83.5 | 7.8% |
+| Tilburg | 39 | 81.0 | 10.7% |
+| Apeldoorn | 70 | 71.2 | 12.9% |
+| Breda | 75 | 70.6 | 14.0% |
+| Alkmaar | 119 | 60.5 | 20.2% |
+
+Amsterdam is first of the 15 Dutch cities in the index, but the top of this table is tight. We re-ran the whole ranking 2,000 times under different assumptions, and Amsterdam landed anywhere from 2nd to 15th. That range overlaps with Stockholm, Helsinki, The Hague, Leiden and Haarlem, so read them as a close group rather than a strict order. Copenhagen (10th) and Paris (13th) also fall inside it.
+
+Across Europe, Amsterdam's neighbours in the ranking are Stockholm (1st), Helsinki (3rd), The Hague (4th) and Antwerp (5th). Berlin is 64th and London 199th. The average score across all 300 cities is 54.9.
+
+## Why does Amsterdam rank where it does?
+
+Each city in the index gets three scores: how risky its streets are (40% of the total), how risky a typical journey is (30%), and how much of daily life people can reach on connected calm streets (30%). Amsterdam is in the top ten on all three.
+
+Access is the strongest. Amsterdam comes 2nd of 300 for reaching daily life on connected calm streets, behind only Stockholm, and first among Dutch cities.
+
+Typical journeys come 9th. We plan 210 everyday trips across each city and score the streets those routes use. No Dutch city does better on this measure, though Helsinki leads Europe.
+
+Its streets rank 9th. That is fifth among Dutch cities, behind Leiden, Haarlem, The Hague and Nijmegen. The Hague, Leiden and Haarlem also have a slightly smaller share of street length rated High risk.
+
+## Which streets in Amsterdam carry the most risk?
+
+We ranked 127 named main roads in Amsterdam. On other city pages we name the highest-risk main roads that have little or no separated cycle track, meaning a track mapped along less than a quarter of their length. In Amsterdam there are none to name. Every one of the 20 highest-risk main roads has a mapped cycle track along a quarter or more of its length.
+
+That matters because our street ranking scores the car carriageway. Where a separated track runs beside it, the track is mapped as its own path and is scored separately.
+
+At the lower-risk end are main roads such as Van Boshuizenstraat, Churchill-laan, Cruquiusweg, Van Woustraat and Koninginneweg.
+
+These ratings describe how each street is built: its speed limit, traffic, number of lanes, heavy vehicles, and whether the bike lane is a separated track or a line of paint. If you ride in Amsterdam and think we've rated a street wrong, write to contact@defensivepedal.com. Corrections go back into the map.
+
+## Is the score checked against real crashes?
+
+The score has not been checked against Dutch crash records. It is built the same way in every country, and we tested it against official crash records from five others: Germany, Switzerland, Belgium, France and Spain. Those records cover 2,034 cyclist counting sites, about 4 billion cyclist journeys and 1,169 serious or fatal injuries. On the roads the score rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best. The study is public: [Severity Without Frequency](https://doi.org/10.5281/zenodo.23051502).
+
+## I'm new to cycling. Where do I start in Amsterdam?
+
+Start with the route. Reaching daily life on connected calm streets is Amsterdam's strongest measure, so look for a calm route first. Even the highest-risk main roads we ranked have a separated track along a quarter or more of their length, and our model scores that track on its own.
+
+Plan the trip before you ride it. Ride it once at a quiet time, then try it on a workday. There's more in [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+[Read the guide: How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+## What this score doesn't tell you
+
+The score predicts how badly a crash ends (injury severity), not whether a crash happens.
+
+It was checked against official crash records from major European cities in five countries. That check found the score's signal along streets and not at junctions, where much urban cycling harm happens.
+
+The figures are associations, not causes. Nothing yet shows that changing one rider's route changes their outcome.
+
+A city's score is an average over its whole street network. Risk changes street by street.
+
+## Questions about cycling in Amsterdam
+
+### Is Amsterdam safer to cycle than The Hague?
+
+The two are too close to separate on this measure, because their likely rank ranges overlap. Amsterdam ranks 2nd of 300 with a score of 97.9 (likely 2nd–15th), and The Hague ranks 4th with 97.8 (likely 2nd–14th). Higher score = lower assessed risk.
+
+### What does Amsterdam's score of 97.9 mean?
+
+It places Amsterdam 2nd of the 300 European cities in the Pedalability Index 2026. The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities, not an absence of safety, and no score means a city is free of risk.
+
+### Does the score say how likely a crash is in Amsterdam?
+
+No. The score predicts how badly a crash ends, not whether one happens. It also has no signal at junctions, where much urban cycling harm happens.
+
+### Is Amsterdam safer to cycle in than Copenhagen?
+
+By our measure, yes, but only just. Amsterdam ranks 2nd of 300 and Copenhagen 10th, and their likely ranges (2nd–15th and 4th–22nd) overlap. About 2.3% of Amsterdam's street length is rated High risk, against 3.2% of Copenhagen's.
+
+### What is the best Dutch city for cycling?
+
+On our index, Amsterdam (2nd), then The Hague (4th), Leiden (7th) and Haarlem (8th). Their likely ranges overlap, so treat the four as a close group.
+
+### Why does Amsterdam rank below Stockholm?
+
+Stockholm is 1st for its streets and for access, against Amsterdam's 9th and 2nd. Amsterdam does better on typical journeys (9th against 13th). The scores are close: 98.9 for Stockholm, 97.9 for Amsterdam.
+
+## Sources
+
+- Pedalability Index 2026, city data file (CC BY 4.0): defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, likely rank ranges from 2,000 re-runs: defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, 'Three questions, one rank': defensivepedal.tech/pedalability-index/
+
+- Defensive Pedal street risk model, Amsterdam main roads ranked by length-weighted risk, with separated cycle-track coverage from OpenStreetMap, computed December 2026 (method: defensivepedal.tech/methodology)
+
+- How Defensive Pedal scores street risk: defensivepedal.tech/methodology
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (abstract; stated limitations; §3.8 on junctions)
+
+Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalability-index/data/eu300_city_index.csv) (CSV, CC BY 4.0). Full ranking: [Pedalability Index 2026](https://defensivepedal.tech/pedalability-index/).
+
+Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=amsterdam).
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
+
+Source: https://defensivepedal.tech/pedalability-index/netherlands/amsterdam/

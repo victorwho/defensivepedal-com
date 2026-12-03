@@ -60,24 +60,44 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/": {
-  "hash": "ff079bff7ab096c1",
-  "modified": "2026-11-29",
+  "hash": "3f62d141d67e0323",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
  },
  "/pedalability-index/austria/": {
-  "hash": "bcf330f26d5cc25e",
-  "modified": "2026-11-27",
+  "hash": "da81b05d61f1ac78",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/austria/vienna/": {
+  "hash": "0c0292b6e4a4e3d8",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/pedalability-index/belgium/": {
-  "hash": "c28017de0028fad0",
-  "modified": "2026-11-27",
+  "hash": "0054398f4a3b27b9",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
  },
+ "/pedalability-index/belgium/antwerp/": {
+  "hash": "fc995f60883298e7",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/belgium/brussels/": {
+  "hash": "fe9fccbf65370416",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
  "/pedalability-index/bulgaria/": {
-  "hash": "77918d2cd3724789",
-  "modified": "2026-11-27",
+  "hash": "7aebe380cb8c76ca",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/bulgaria/sofia/": {
+  "hash": "8961edf6df3e36ac",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/pedalability-index/croatia/": {
   "hash": "a6cd847b599f8104",
@@ -90,14 +110,24 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/czechia/": {
-  "hash": "17ff6e91be6a2aa2",
-  "modified": "2026-11-27",
+  "hash": "29f50caad836b1c4",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
  },
+ "/pedalability-index/czechia/prague/": {
+  "hash": "acfa1b5a4d08a161",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
  "/pedalability-index/denmark/": {
-  "hash": "35164282bf403f31",
-  "modified": "2026-11-27",
+  "hash": "269d509960fd2043",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/denmark/copenhagen/": {
+  "hash": "ed26daaf45be3360",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/pedalability-index/estonia/": {
   "hash": "3e84dc2616093c10",
@@ -105,13 +135,18 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/finland/": {
-  "hash": "d77522dbe3a55920",
-  "modified": "2026-11-27",
+  "hash": "14fce66be2e16f83",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
  },
+ "/pedalability-index/finland/helsinki/": {
+  "hash": "0387136e5e999d66",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
  "/pedalability-index/france/": {
-  "hash": "8f1fd29cfcb131df",
-  "modified": "2026-11-27",
+  "hash": "7072edbcba49d815",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
  },
  "/pedalability-index/france/lyon/": {
@@ -119,25 +154,95 @@
   "modified": "2026-11-28",
   "published": "2026-11-27"
  },
+ "/pedalability-index/france/marseille/": {
+  "hash": "6f4650c10a2fde6e",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
  "/pedalability-index/france/paris/": {
   "hash": "d81740ab034422a1",
   "modified": "2026-11-28",
   "published": "2026-11-27"
  },
  "/pedalability-index/germany/": {
-  "hash": "051ab25d37655e28",
-  "modified": "2026-11-27",
+  "hash": "5be199a36b586876",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/germany/berlin/": {
+  "hash": "97e3b50cd9e73888",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/germany/bremen/": {
+  "hash": "8102fab378f39d8f",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/germany/cologne/": {
+  "hash": "ef194d66d47f48cd",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/germany/dortmund/": {
+  "hash": "a227b87d3961d269",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/germany/dusseldorf/": {
+  "hash": "d35a61b9d006f9ec",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/germany/essen/": {
+  "hash": "575ff456c11ed79f",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/germany/frankfurt/": {
+  "hash": "b49b71d366e4c829",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/germany/hamburg/": {
+  "hash": "add129e6b2f88fd7",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/germany/munich/": {
+  "hash": "19ecb26c7a02db65",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/germany/stuttgart/": {
+  "hash": "aa12c9044ac85f32",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/pedalability-index/greece/": {
-  "hash": "93acf69a8e4b1af5",
-  "modified": "2026-11-27",
+  "hash": "da9744098867a095",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
  },
+ "/pedalability-index/greece/athens/": {
+  "hash": "790f2b644e29ee49",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/greece/thessaloniki/": {
+  "hash": "a65a996bbd416f5b",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
  "/pedalability-index/hungary/": {
-  "hash": "72aa5a9a6f700dc2",
-  "modified": "2026-11-27",
+  "hash": "d1f203800129f160",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/hungary/budapest/": {
+  "hash": "2a55dcc39f5e540f",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/pedalability-index/iceland/": {
   "hash": "8ca109b1a375dd09",
@@ -150,14 +255,49 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/italy/": {
-  "hash": "89e068ce2eba21d4",
-  "modified": "2026-11-27",
+  "hash": "64fc780fd69e1418",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
  },
+ "/pedalability-index/italy/genoa/": {
+  "hash": "a4791d0e8ee64a47",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/italy/milan/": {
+  "hash": "e6e60c245206e45a",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/italy/naples/": {
+  "hash": "8b82b91ba94d7ce4",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/italy/palermo/": {
+  "hash": "c28c348d3ccd0e4c",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/italy/rome/": {
+  "hash": "5a9d044cb3e4dc39",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/italy/turin/": {
+  "hash": "b9ce55f9d9312de1",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
  "/pedalability-index/latvia/": {
-  "hash": "12464ed8a718eb1d",
-  "modified": "2026-11-27",
+  "hash": "954a2779aefb3895",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/latvia/riga/": {
+  "hash": "a4e95a440d0e360d",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/pedalability-index/lithuania/": {
   "hash": "893d1a08b85abc73",
@@ -175,19 +315,54 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/netherlands/": {
-  "hash": "9e0fa47649c86dcb",
-  "modified": "2026-11-27",
+  "hash": "59c89e9fd80a9f69",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/netherlands/amsterdam/": {
+  "hash": "eb94197156924683",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/netherlands/rotterdam/": {
+  "hash": "667a5848b9ac6bc6",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/pedalability-index/norway/": {
-  "hash": "cc92ca188971b3a3",
-  "modified": "2026-11-27",
+  "hash": "8a90678daeeebc8e",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
  },
+ "/pedalability-index/norway/oslo/": {
+  "hash": "691c314863ac1444",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
  "/pedalability-index/poland/": {
-  "hash": "c64e61718cc51c23",
-  "modified": "2026-11-27",
+  "hash": "f2468a4906dfdf12",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/poland/krakow/": {
+  "hash": "33c96c0410111596",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/poland/lodz/": {
+  "hash": "356d91363d5128bc",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/poland/warsaw/": {
+  "hash": "251c2caed41434b5",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/poland/wroclaw/": {
+  "hash": "f6ead5be375bbdeb",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/pedalability-index/portugal/": {
   "hash": "32cc57a56492a5a2",
@@ -225,14 +400,59 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/spain/": {
-  "hash": "3e3c248d84122ee2",
-  "modified": "2026-11-27",
+  "hash": "adba8628d3e8f868",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
  },
+ "/pedalability-index/spain/barcelona/": {
+  "hash": "189723ba59e03d27",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/spain/madrid/": {
+  "hash": "badc3944d66238a7",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/spain/malaga/": {
+  "hash": "9b39e07ad5d2221d",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/spain/murcia/": {
+  "hash": "9f5ac088f1d8d572",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/spain/seville/": {
+  "hash": "9b9af833924a264a",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/spain/valencia/": {
+  "hash": "4dcd561c6e2a8b8c",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/spain/zaragoza/": {
+  "hash": "2aa8608a2e59319d",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
  "/pedalability-index/sweden/": {
-  "hash": "3ceb7b97e8e43e22",
-  "modified": "2026-11-27",
+  "hash": "c8adaf55e749d88e",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/sweden/gothenburg/": {
+  "hash": "5d04b9477891b3da",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/sweden/stockholm/": {
+  "hash": "0b3d7e02d568a1f8",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/pedalability-index/switzerland/": {
   "hash": "1ded75d9fd1f8c58",
@@ -240,19 +460,49 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/united-kingdom/": {
-  "hash": "0df74808c2533f95",
-  "modified": "2026-11-29",
+  "hash": "1d35592fffbbf7ab",
+  "modified": "2026-12-03",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/united-kingdom/birmingham/": {
+  "hash": "054373383beb3a8b",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/united-kingdom/bradford/": {
+  "hash": "9b714f0fdfad0fab",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/pedalability-index/united-kingdom/bristol/": {
   "hash": "12b6f85615b6c8b0",
   "modified": "2026-11-29",
   "published": "2026-11-29"
  },
+ "/pedalability-index/united-kingdom/glasgow/": {
+  "hash": "2c26d974c53ba636",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/united-kingdom/leeds/": {
+  "hash": "da4ec3a7e60ebc15",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
  "/pedalability-index/united-kingdom/london/": {
   "hash": "4975274faa18ee67",
   "modified": "2026-11-29",
   "published": "2026-11-29"
+ },
+ "/pedalability-index/united-kingdom/manchester/": {
+  "hash": "b180ae928766249b",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/pedalability-index/united-kingdom/sheffield/": {
+  "hash": "d766eb6ef105538a",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/pitch": {
   "hash": "ed744d19725c8068",

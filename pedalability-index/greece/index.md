@@ -2,15 +2,15 @@
 
 The 3 ranked cities in Greece average 28.2 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Thessaloniki ranks highest (231st of 300, score 39.6) and Athens lowest (284th, score 16.2). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Greece ranked by cycling risk
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
-| 231 | Thessaloniki | 39.6 | 167–259 | 3.0% | Tier 3 (higher assessed risk) |
+| 231 | [Thessaloniki](https://defensivepedal.tech/pedalability-index/greece/thessaloniki/) | 39.6 | 167–259 | 3.0% | Tier 3 (higher assessed risk) |
 | 261 | Patras | 28.7 | 217–279 | 9.3% | Tier 3 (higher assessed risk) |
-| 284 | Athens | 16.2 | 281–285 | 20.7% | Tier 3 (higher assessed risk) |
+| 284 | [Athens](https://defensivepedal.tech/pedalability-index/greece/athens/) | 16.2 | 281–285 | 20.7% | Tier 3 (higher assessed risk) |
 
 The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
 

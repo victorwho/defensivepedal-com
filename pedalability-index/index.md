@@ -271,31 +271,31 @@ Interval = 90% rank range over the same re-runs.
 | # | City | Country | Score | Score range | Likely rank range | Tier |
 | --- | --- | --- | --- | --- | --- | --- |
 | Tier 1 — lower assessed risk |
-| 1 | 🇸🇪 Stockholm | [Sweden](https://defensivepedal.tech/pedalability-index/sweden/) | 98.9 | 96.1–100.0 | 1–8 | 1 |
-| 2 | 🇳🇱 Amsterdam | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 97.9 | 94.0–100.0 | 2–15 | 1 |
-| 3 | 🇫🇮 Helsinki | [Finland](https://defensivepedal.tech/pedalability-index/finland/) | 97.9 | 95.3–100.0 | 1–11 | 1 |
+| 1 | 🇸🇪 [Stockholm](https://defensivepedal.tech/pedalability-index/sweden/stockholm/) | [Sweden](https://defensivepedal.tech/pedalability-index/sweden/) | 98.9 | 96.1–100.0 | 1–8 | 1 |
+| 2 | 🇳🇱 [Amsterdam](https://defensivepedal.tech/pedalability-index/netherlands/amsterdam/) | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 97.9 | 94.0–100.0 | 2–15 | 1 |
+| 3 | 🇫🇮 [Helsinki](https://defensivepedal.tech/pedalability-index/finland/helsinki/) | [Finland](https://defensivepedal.tech/pedalability-index/finland/) | 97.9 | 95.3–100.0 | 1–11 | 1 |
 | 4 | 🇳🇱 The Hague | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 97.8 | 94.5–100.0 | 2–14 | 1 |
-| 5 | 🇧🇪 Antwerp | [Belgium](https://defensivepedal.tech/pedalability-index/belgium/) | 97.7 | 93.8–100.0 | 3–15 | 1 |
+| 5 | 🇧🇪 [Antwerp](https://defensivepedal.tech/pedalability-index/belgium/antwerp/) | [Belgium](https://defensivepedal.tech/pedalability-index/belgium/) | 97.7 | 93.8–100.0 | 3–15 | 1 |
 | 6 | 🇫🇮 Vantaa | [Finland](https://defensivepedal.tech/pedalability-index/finland/) | 97.2 | 94.5–100.0 | 2–11 | 1 |
 | 7 | 🇳🇱 Leiden | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 97.1 | 94.0–100.0 | 2–12 | 1 |
 | 8 | 🇳🇱 Haarlem | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 96.6 | 93.5–100.0 | 1–14 | 1 |
 | 9 | 🇫🇮 Espoo | [Finland](https://defensivepedal.tech/pedalability-index/finland/) | 95.5 | 92.8–100.0 | 3–16 | 1 |
-| 10 | 🇩🇰 Copenhagen | [Denmark](https://defensivepedal.tech/pedalability-index/denmark/) | 95.0 | 91.5–100.0 | 4–22 | 1 |
+| 10 | 🇩🇰 [Copenhagen](https://defensivepedal.tech/pedalability-index/denmark/copenhagen/) | [Denmark](https://defensivepedal.tech/pedalability-index/denmark/) | 95.0 | 91.5–100.0 | 4–22 | 1 |
 | 11 | 🇫🇮 Tampere | [Finland](https://defensivepedal.tech/pedalability-index/finland/) | 94.1 | 91.0–100.0 | 4–18 | 1 |
 | 12 | 🇳🇱 Eindhoven | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 93.8 | 89.9–99.4 | 10–26 | 1 |
 | 13 | 🇫🇷 [Paris](https://defensivepedal.tech/pedalability-index/france/paris/) | [France](https://defensivepedal.tech/pedalability-index/france/) | 93.7 | 90.4–100.0 | 6–19 | 1 |
 | 14 | 🇳🇱 Utrecht | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 93.5 | 89.7–99.6 | 10–24 | 1 |
-| 15 | 🇳🇱 Rotterdam | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 93.2 | 89.5–99.8 | 9–23 | 1 |
-| 16 | 🇪🇸 Barcelona | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 93.1 | 89.9–99.9 | 8–22 | 1 |
-| 17 | 🇧🇪 Brussels | [Belgium](https://defensivepedal.tech/pedalability-index/belgium/) | 91.6 | 86.4–100.0 | 3–26 | 1 |
+| 15 | 🇳🇱 [Rotterdam](https://defensivepedal.tech/pedalability-index/netherlands/rotterdam/) | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 93.2 | 89.5–99.8 | 9–23 | 1 |
+| 16 | 🇪🇸 [Barcelona](https://defensivepedal.tech/pedalability-index/spain/barcelona/) | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 93.1 | 89.9–99.9 | 8–22 | 1 |
+| 17 | 🇧🇪 [Brussels](https://defensivepedal.tech/pedalability-index/belgium/brussels/) | [Belgium](https://defensivepedal.tech/pedalability-index/belgium/) | 91.6 | 86.4–100.0 | 3–26 | 1 |
 | 18 | 🇳🇱 Nijmegen | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 90.5 | 86.3–96.3 | 15–30 | 1 |
 | 19 | 🇪🇸 San Sebastián | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 90.3 | 86.6–94.4 | 18–31 | 1 |
 | 20 | 🇫🇮 Turku | [Finland](https://defensivepedal.tech/pedalability-index/finland/) | 89.6 | 86.1–100.0 | 6–26 | 1 |
 | 21 | 🇩🇪 Hanover | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 89.0 | 85.5–93.7 | 19–32 | 1 |
 | 22 | 🇳🇱 Arnhem | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 88.0 | 83.8–94.5 | 19–36 | 1 |
-| 23 | 🇩🇪 Munich | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 88.0 | 84.4–92.6 | 21–36 | 1 |
+| 23 | 🇩🇪 [Munich](https://defensivepedal.tech/pedalability-index/germany/munich/) | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 88.0 | 84.4–92.6 | 21–36 | 1 |
 | 24 | 🇧🇪 Ghent | [Belgium](https://defensivepedal.tech/pedalability-index/belgium/) | 86.7 | 82.7–91.3 | 23–41 | 1 |
-| 25 | 🇩🇪 Bremen | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 86.6 | 82.6–91.7 | 20–41 | 1 |
+| 25 | 🇩🇪 [Bremen](https://defensivepedal.tech/pedalability-index/germany/bremen/) | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 86.6 | 82.6–91.7 | 20–41 | 1 |
 | 26 | 🇫🇷 [Lyon](https://defensivepedal.tech/pedalability-index/france/lyon/) | [France](https://defensivepedal.tech/pedalability-index/france/) | 85.7 | 80.8–99.8 | 13–38 | 1 |
 | 27 | 🇩🇪 Braunschweig | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 85.2 | 81.6–89.9 | 25–42 | 1 |
 | 28 | 🇩🇪 Lübeck | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 85.0 | 80.6–91.8 | 23–44 | 1 |
@@ -312,12 +312,12 @@ Interval = 90% rank range over the same re-runs.
 | 39 | 🇳🇱 Tilburg | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 81.0 | 76.1–88.5 | 32–53 | 1 |
 | 40 | 🇫🇷 Nantes | [France](https://defensivepedal.tech/pedalability-index/france/) | 80.6 | 75.4–87.2 | 29–61 | 1 |
 | 41 | 🇪🇸 Las Rozas de Madrid | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 80.1 | 76.6–84.2 | 37–55 | 1 |
-| 42 | 🇪🇸 Málaga | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 79.5 | 75.4–85.1 | 33–60 | 1 |
+| 42 | 🇪🇸 [Málaga](https://defensivepedal.tech/pedalability-index/spain/malaga/) | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 79.5 | 75.4–85.1 | 33–60 | 1 |
 | 43 | 🇸🇪 Malmö | [Sweden](https://defensivepedal.tech/pedalability-index/sweden/) | 79.1 | 72.4–99.7 | 15–65 | 1 |
 | 44 | 🇩🇪 Münster | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 79.1 | 75.8–82.9 | 41–59 | 1 |
 | 45 | 🇮🇹 Bologna | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 78.8 | 74.3–92.6 | 28–58 | 1 |
-| 46 | 🇪🇸 Seville | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 78.5 | 72.2–89.9 | 32–67 | 1 |
-| 47 | 🇪🇸 Valencia | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 77.8 | 69.2–99.6 | 18–83 | 1 |
+| 46 | 🇪🇸 [Seville](https://defensivepedal.tech/pedalability-index/spain/seville/) | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 78.5 | 72.2–89.9 | 32–67 | 1 |
+| 47 | 🇪🇸 [Valencia](https://defensivepedal.tech/pedalability-index/spain/valencia/) | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 77.8 | 69.2–99.6 | 18–83 | 1 |
 | 48 | 🇩🇪 Freiburg | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 77.7 | 74.0–82.4 | 42–66 | 1 |
 | 49 | 🇫🇷 Tours | [France](https://defensivepedal.tech/pedalability-index/france/) | 77.7 | 72.0–85.1 | 36–77 | 1 |
 | 50 | 🇪🇸 Valladolid | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 77.3 | 71.9–85.3 | 42–69 | 1 |
@@ -329,12 +329,12 @@ Interval = 90% rank range over the same re-runs.
 | 56 | 🇪🇸 Palma | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 75.3 | 71.8–80.1 | 51–67 | 1 |
 | 57 | 🇫🇷 Lille | [France](https://defensivepedal.tech/pedalability-index/france/) | 74.8 | 71.3–79.2 | 51–79 | 1 |
 | 58 | 🇩🇪 Mannheim | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 74.6 | 69.9–83.1 | 45–84 | 1 |
-| 59 | 🇦🇹 Vienna | [Austria](https://defensivepedal.tech/pedalability-index/austria/) | 74.6 | 68.2–85.7 | 42–88 | 1 |
-| 60 | 🇪🇸 Zaragoza | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 73.7 | 70.5–77.5 | 60–75 | 1 |
+| 59 | 🇦🇹 [Vienna](https://defensivepedal.tech/pedalability-index/austria/vienna/) | [Austria](https://defensivepedal.tech/pedalability-index/austria/) | 74.6 | 68.2–85.7 | 42–88 | 1 |
+| 60 | 🇪🇸 [Zaragoza](https://defensivepedal.tech/pedalability-index/spain/zaragoza/) | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 73.7 | 70.5–77.5 | 60–75 | 1 |
 | 61 | 🇫🇮 Oulu | [Finland](https://defensivepedal.tech/pedalability-index/finland/) | 73.2 | 66.2–99.9 | 12–86 | 1 |
 | 62 | 🇪🇸 Córdoba | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 73.1 | 68.8–78.7 | 49–82 | 1 |
 | 63 | 🇫🇷 Nancy | [France](https://defensivepedal.tech/pedalability-index/france/) | 72.7 | 64.6–83.8 | 39–116 | 1 |
-| 64 | 🇩🇪 Berlin | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 72.4 | 67.5–78.7 | 50–83 | 1 |
+| 64 | 🇩🇪 [Berlin](https://defensivepedal.tech/pedalability-index/germany/berlin/) | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 72.4 | 67.5–78.7 | 50–83 | 1 |
 | 65 | 🇪🇸 Sant Cugat del Vallès | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 72.1 | 67.3–78.5 | 51–100 | 1 |
 | 66 | 🇩🇪 Bonn | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 71.9 | 66.6–79.5 | 49–102 | 1 |
 | 67 | 🇩🇪 Augsburg | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 71.8 | 67.9–76.5 | 58–82 | 1 |
@@ -342,9 +342,9 @@ Interval = 90% rank range over the same re-runs.
 | 69 | 🇳🇴 Trondheim | [Norway](https://defensivepedal.tech/pedalability-index/norway/) | 71.3 | 64.8–80.0 | 53–86 | 1 |
 | 70 | 🇳🇱 Apeldoorn | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 71.2 | 65.6–80.2 | 55–100 | 1 |
 | 71 | 🇬🇧 Milton Keynes | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 70.7 | 63.2–99.9 | 12–98 | 1 |
-| 72 | 🇩🇪 Düsseldorf | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 70.7 | 67.3–74.4 | 66–96 | 1 |
+| 72 | 🇩🇪 [Düsseldorf](https://defensivepedal.tech/pedalability-index/germany/dusseldorf/) | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 70.7 | 67.3–74.4 | 66–96 | 1 |
 | 73 | 🇦🇹 Graz | [Austria](https://defensivepedal.tech/pedalability-index/austria/) | 70.6 | 66.6–77.1 | 65–89 | 1 |
-| 74 | 🇳🇴 Oslo | [Norway](https://defensivepedal.tech/pedalability-index/norway/) | 70.6 | 62.5–80.9 | 46–98 | 1 |
+| 74 | 🇳🇴 [Oslo](https://defensivepedal.tech/pedalability-index/norway/oslo/) | [Norway](https://defensivepedal.tech/pedalability-index/norway/) | 70.6 | 62.5–80.9 | 46–98 | 1 |
 | 75 | 🇳🇱 Breda | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 70.6 | 65.3–79.5 | 59–101 | 1 |
 | 76 | 🇩🇰 Odense | [Denmark](https://defensivepedal.tech/pedalability-index/denmark/) | 70.4 | 64.6–86.2 | 41–96 | 1 |
 | 77 | 🇸🇮 Maribor | [Slovenia](https://defensivepedal.tech/pedalability-index/slovenia/) | 70.3 | 63.8–78.0 | 57–91 | 1 |
@@ -357,13 +357,13 @@ Interval = 90% rank range over the same re-runs.
 | 84 | 🇮🇹 Reggio Emilia | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 68.2 | 59.3–99.9 | 13–129 | 1 |
 | 85 | 🇩🇰 Aarhus | [Denmark](https://defensivepedal.tech/pedalability-index/denmark/) | 68.1 | 61.4–81.3 | 52–106 | 1 |
 | 86 | 🇩🇪 Oberhausen | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 67.9 | 61.9–76.9 | 57–125 | 1 |
-| 87 | 🇪🇸 Murcia | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 67.9 | 62.7–74.0 | 69–104 | 1 |
-| 88 | 🇩🇪 Cologne | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 67.1 | 63.8–71.0 | 74–118 | 1 |
+| 87 | 🇪🇸 [Murcia](https://defensivepedal.tech/pedalability-index/spain/murcia/) | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 67.9 | 62.7–74.0 | 69–104 | 1 |
+| 88 | 🇩🇪 [Cologne](https://defensivepedal.tech/pedalability-index/germany/cologne/) | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 67.1 | 63.8–71.0 | 74–118 | 1 |
 | 89 | 🇪🇸 A Coruña | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 67.1 | 63.4–71.6 | 72–116 | 1 |
 | 90 | 🇪🇸 Santander | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 66.7 | 62.9–71.1 | 87–102 | 1 |
 | 91 | 🇵🇱 Białystok | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 66.5 | 61.3–75.7 | 70–118 | 1 |
 | 92 | 🇱🇺 Luxembourg | [Luxembourg](https://defensivepedal.tech/pedalability-index/luxembourg/) | 65.7 | 62.4–69.7 | 83–118 | 1 |
-| 93 | 🇵🇱 Wrocław | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 65.5 | 61.2–71.8 | 84–117 | 1 |
+| 93 | 🇵🇱 [Wrocław](https://defensivepedal.tech/pedalability-index/poland/wroclaw/) | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 65.5 | 61.2–71.8 | 84–117 | 1 |
 | 94 | 🇩🇪 Halle (Saale) | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 65.4 | 59.8–72.2 | 79–120 | 1 |
 | 95 | 🇩🇪 Karlsruhe | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 65.1 | 61.5–69.2 | 86–133 | 1 |
 | 96 | 🇸🇮 Ljubljana | [Slovenia](https://defensivepedal.tech/pedalability-index/slovenia/) | 64.2 | 58.6–70.5 | 88–121 | 1 |
@@ -377,7 +377,7 @@ Interval = 90% rank range over the same re-runs.
 | 103 | 🇩🇪 Krefeld* | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 62.4 | 59.3–65.7 | 96–148 | 2 |
 | 104 | 🇪🇸 Almería* | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 62.4 | 57.7–67.3 | 103–129 | 2 |
 | 105 | 🇩🇪 Gelsenkirchen* | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 62.3 | 58.7–66.2 | 99–149 | 2 |
-| 106 | 🇩🇪 Hamburg* | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 62.2 | 56.0–70.8 | 84–154 | 2 |
+| 106 | 🇩🇪 [Hamburg](https://defensivepedal.tech/pedalability-index/germany/hamburg/)* | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 62.2 | 56.0–70.8 | 84–154 | 2 |
 | 107 | 🇪🇸 Vigo* | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 62.2 | 55.9–71.2 | 81–161 | 2 |
 | 108 | 🇵🇱 Gdańsk* | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 61.8 | 57.0–66.9 | 106–132 | 2 |
 | 109 | 🇪🇸 Terrassa | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 61.8 | 58.4–65.6 | 94–152 | 2 |
@@ -389,20 +389,20 @@ Interval = 90% rank range over the same re-runs.
 | 115 | 🇫🇷 Angers* | [France](https://defensivepedal.tech/pedalability-index/france/) | 60.9 | 53.8–71.9 | 79–170 | 2 |
 | 116 | 🇭🇺 Debrecen* | [Hungary](https://defensivepedal.tech/pedalability-index/hungary/) | 60.9 | 55.0–70.5 | 93–143 | 2 |
 | 117 | 🇵🇱 Toruń | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 60.7 | 56.2–66.9 | 102–156 | 2 |
-| 118 | 🇵🇱 Łódź | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 60.6 | 54.9–67.2 | 109–135 | 2 |
+| 118 | 🇵🇱 [Łódź](https://defensivepedal.tech/pedalability-index/poland/lodz/) | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 60.6 | 54.9–67.2 | 109–135 | 2 |
 | 119 | 🇳🇱 Alkmaar* | [Netherlands](https://defensivepedal.tech/pedalability-index/netherlands/) | 60.5 | 54.4–68.8 | 94–169 | 2 |
 | 120 | 🇩🇪 Leipzig* | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 60.1 | 52.3–69.3 | 94–153 | 2 |
 | 121 | 🇫🇷 Clermont-Ferrand | [France](https://defensivepedal.tech/pedalability-index/france/) | 60.1 | 57.0–63.4 | 110–155 | 2 |
 | 122 | 🇪🇸 Jerez de la Frontera | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 60.0 | 54.4–65.9 | 115–140 | 2 |
 | 123 | 🇪🇪 Tallinn* | [Estonia](https://defensivepedal.tech/pedalability-index/estonia/) | 59.8 | 51.3–76.1 | 69–157 | 2 |
 | 124 | 🇪🇸 Granada | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 59.8 | 54.6–66.4 | 103–175 | 2 |
-| 125 | 🇭🇺 Budapest | [Hungary](https://defensivepedal.tech/pedalability-index/hungary/) | 59.6 | 53.7–68.9 | 103–151 | 2 |
+| 125 | 🇭🇺 [Budapest](https://defensivepedal.tech/pedalability-index/hungary/budapest/) | [Hungary](https://defensivepedal.tech/pedalability-index/hungary/) | 59.6 | 53.7–68.9 | 103–151 | 2 |
 | 126 | 🇩🇪 Potsdam | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 59.3 | 53.3–67.5 | 99–177 | 2 |
 | 127 | 🇦🇹 Linz | [Austria](https://defensivepedal.tech/pedalability-index/austria/) | 59.0 | 53.1–68.2 | 101–175 | 2 |
 | 128 | 🇫🇷 Bordeaux | [France](https://defensivepedal.tech/pedalability-index/france/) | 58.8 | 53.9–64.6 | 114–170 | 2 |
 | 129 | 🇨🇭 Bern* | [Switzerland](https://defensivepedal.tech/pedalability-index/switzerland/) | 58.8 | 49.9–72.8 | 75–198 | 2 |
 | 130 | 🇩🇪 Aachen | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 58.7 | 53.0–66.4 | 103–182 | 2 |
-| 131 | 🇵🇱 Warsaw* | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 58.7 | 51.8–72.3 | 83–172 | 2 |
+| 131 | 🇵🇱 [Warsaw](https://defensivepedal.tech/pedalability-index/poland/warsaw/)* | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 58.7 | 51.8–72.3 | 83–172 | 2 |
 | 132 | 🇧🇪 Liège | [Belgium](https://defensivepedal.tech/pedalability-index/belgium/) | 58.6 | 51.9–70.8 | 91–176 | 2 |
 | 133 | 🇨🇭 Geneva | [Switzerland](https://defensivepedal.tech/pedalability-index/switzerland/) | 58.5 | 52.6–65.8 | 108–166 | 2 |
 | 134 | 🇮🇹 Venice* | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 58.5 | 50.6–77.2 | 66–174 | 2 |
@@ -410,31 +410,31 @@ Interval = 90% rank range over the same re-runs.
 | 136 | 🇩🇪 Mönchengladbach | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 58.3 | 55.2–61.5 | 114–175 | 2 |
 | 137 | 🇵🇱 Gdynia | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 58.2 | 54.3–62.3 | 130–160 | 2 |
 | 138 | 🇬🇧 Edinburgh* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 58.2 | 50.0–71.6 | 88–163 | 2 |
-| 139 | 🇪🇸 Madrid | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 58.2 | 52.2–67.8 | 110–161 | 2 |
+| 139 | 🇪🇸 [Madrid](https://defensivepedal.tech/pedalability-index/spain/madrid/) | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 58.2 | 52.2–67.8 | 110–161 | 2 |
 | 140 | 🇮🇸 Reykjavik | [Iceland](https://defensivepedal.tech/pedalability-index/iceland/) | 57.8 | 53.2–63.5 | 115–177 | 2 |
 | 141 | 🇩🇪 Mülheim an der Ruhr | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 57.7 | 53.7–62.2 | 126–177 | 2 |
-| 142 | 🇩🇪 Frankfurt | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 57.6 | 54.7–60.7 | 123–173 | 2 |
+| 142 | 🇩🇪 [Frankfurt](https://defensivepedal.tech/pedalability-index/germany/frankfurt/) | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 57.6 | 54.7–60.7 | 123–173 | 2 |
 | 143 | 🇲🇹 Valletta* | [Malta](https://defensivepedal.tech/pedalability-index/malta/) | 57.4 | 47.4–72.3 | 75–210 | 2 |
 | 144 | 🇬🇧 Peterborough* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 57.2 | 48.9–71.7 | 85–174 | 2 |
 | 145 | 🇩🇰 Aalborg | [Denmark](https://defensivepedal.tech/pedalability-index/denmark/) | 57.0 | 48.6–69.9 | 98–171 | 2 |
-| 146 | 🇬🇧 Manchester | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 57.0 | 50.3–66.7 | 117–166 | 2 |
+| 146 | 🇬🇧 [Manchester](https://defensivepedal.tech/pedalability-index/united-kingdom/manchester/) | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 57.0 | 50.3–66.7 | 117–166 | 2 |
 | 147 | 🇬🇧 York | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 56.9 | 47.9–67.4 | 112–171 | 2 |
 | 148 | 🇪🇸 Oviedo* | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 56.8 | 47.2–72.8 | 76–207 | 2 |
 | 149 | 🇵🇱 Poznań | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 56.5 | 52.6–61.6 | 130–177 | 2 |
 | 150 | 🇮🇹 Florence | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 56.4 | 49.4–67.2 | 114–172 | 2 |
 | 151 | 🇵🇱 Lublin | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 55.9 | 48.7–66.5 | 119–175 | 2 |
 | 152 | 🇬🇧 [Bristol](https://defensivepedal.tech/pedalability-index/united-kingdom/bristol/) | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 55.7 | 46.1–65.7 | 117–181 | 2 |
-| 153 | 🇸🇪 Gothenburg | [Sweden](https://defensivepedal.tech/pedalability-index/sweden/) | 55.5 | 49.6–64.8 | 125–189 | 2 |
+| 153 | 🇸🇪 [Gothenburg](https://defensivepedal.tech/pedalability-index/sweden/gothenburg/) | [Sweden](https://defensivepedal.tech/pedalability-index/sweden/) | 55.5 | 49.6–64.8 | 125–189 | 2 |
 | 154 | 🇫🇷 Rouen | [France](https://defensivepedal.tech/pedalability-index/france/) | 55.2 | 49.2–61.6 | 110–212 | 2 |
-| 155 | 🇩🇪 Dortmund | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 55.1 | 48.4–63.1 | 124–186 | 2 |
-| 156 | 🇵🇱 Kraków | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 54.9 | 48.0–61.8 | 140–173 | 2 |
+| 155 | 🇩🇪 [Dortmund](https://defensivepedal.tech/pedalability-index/germany/dortmund/) | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 55.1 | 48.4–63.1 | 124–186 | 2 |
+| 156 | 🇵🇱 [Kraków](https://defensivepedal.tech/pedalability-index/poland/krakow/) | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 54.9 | 48.0–61.8 | 140–173 | 2 |
 | 157 | 🇬🇧 Brighton and Hove | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 54.8 | 48.0–61.8 | 136–179 | 2 |
 | 158 | 🇫🇷 Mulhouse | [France](https://defensivepedal.tech/pedalability-index/france/) | 54.6 | 50.2–59.5 | 144–191 | 2 |
 | 159 | 🇮🇪 Dublin | [Ireland](https://defensivepedal.tech/pedalability-index/ireland/) | 54.4 | 46.8–63.3 | 124–187 | 2 |
 | 160 | 🇮🇹 Modena* | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 54.3 | 43.2–73.5 | 75–219 | 2 |
 | 161 | 🇩🇪 Bielefeld | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 54.1 | 47.9–61.5 | 135–191 | 2 |
 | 162 | 🇬🇧 Nottingham | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 54.0 | 50.1–58.5 | 150–187 | 2 |
-| 163 | 🇩🇪 Stuttgart | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 53.8 | 48.4–60.5 | 134–208 | 2 |
+| 163 | 🇩🇪 [Stuttgart](https://defensivepedal.tech/pedalability-index/germany/stuttgart/) | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 53.8 | 48.4–60.5 | 134–208 | 2 |
 | 164 | 🇩🇪 Darmstadt | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 53.4 | 47.4–59.6 | 129–217 | 2 |
 | 165 | 🇸🇰 Bratislava | [Slovakia](https://defensivepedal.tech/pedalability-index/slovakia/) | 53.3 | 47.0–59.6 | 160–180 | 2 |
 | 166 | 🇵🇱 Rzeszów | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 53.2 | 47.9–59.5 | 158–183 | 2 |
@@ -449,11 +449,11 @@ Interval = 90% rank range over the same re-runs.
 | 175 | 🇮🇹 Bergamo | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 51.9 | 43.4–62.9 | 140–191 | 2 |
 | 176 | 🇨🇿 Plzeň* | [Czechia](https://defensivepedal.tech/pedalability-index/czechia/) | 51.9 | 42.9–68.1 | 109–199 | 2 |
 | 177 | 🇫🇷 Toulon | [France](https://defensivepedal.tech/pedalability-index/france/) | 51.8 | 44.6–60.8 | 139–205 | 2 |
-| 178 | 🇮🇹 Turin* | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 51.8 | 40.7–88.4 | 39–223 | 2 |
+| 178 | 🇮🇹 [Turin](https://defensivepedal.tech/pedalability-index/italy/turin/)* | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 51.8 | 40.7–88.4 | 39–223 | 2 |
 | 179 | 🇬🇧 Portsmouth | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 51.6 | 45.8–58.2 | 168–193 | 2 |
 | 180 | 🇮🇹 Parma* | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 51.6 | 41.9–72.7 | 81–218 | 2 |
-| 181 | 🇩🇪 Essen | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 51.3 | 45.7–57.4 | 161–204 | 2 |
-| 182 | 🇱🇻 Riga | [Latvia](https://defensivepedal.tech/pedalability-index/latvia/) | 51.2 | 43.3–59.5 | 162–192 | 2 |
+| 181 | 🇩🇪 [Essen](https://defensivepedal.tech/pedalability-index/germany/essen/) | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 51.3 | 45.7–57.4 | 161–204 | 2 |
+| 182 | 🇱🇻 [Riga](https://defensivepedal.tech/pedalability-index/latvia/riga/) | [Latvia](https://defensivepedal.tech/pedalability-index/latvia/) | 51.2 | 43.3–59.5 | 162–192 | 2 |
 | 183 | 🇬🇧 Telford | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 50.8 | 41.8–65.2 | 128–200 | 2 |
 | 184 | 🇬🇧 Newcastle upon Tyne | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 50.4 | 41.9–61.0 | 153–197 | 2 |
 | 185 | 🇩🇪 Bochum | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 50.1 | 42.6–60.2 | 141–217 | 2 |
@@ -461,8 +461,8 @@ Interval = 90% rank range over the same re-runs.
 | 187 | 🇵🇱 Kielce | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 50.0 | 44.7–55.7 | 180–203 | 2 |
 | 188 | 🇨🇭 Basel | [Switzerland](https://defensivepedal.tech/pedalability-index/switzerland/) | 49.9 | 46.1–53.9 | 149–223 | 2 |
 | 189 | 🇫🇷 Le Havre | [France](https://defensivepedal.tech/pedalability-index/france/) | 49.7 | 41.9–57.3 | 173–201 | 2 |
-| 190 | 🇬🇧 Leeds* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 49.2 | 40.9–64.2 | 132–213 | 2 |
-| 191 | 🇬🇧 Birmingham* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 49.1 | 38.8–67.7 | 111–213 | 2 |
+| 190 | 🇬🇧 [Leeds](https://defensivepedal.tech/pedalability-index/united-kingdom/leeds/)* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 49.2 | 40.9–64.2 | 132–213 | 2 |
+| 191 | 🇬🇧 [Birmingham](https://defensivepedal.tech/pedalability-index/united-kingdom/birmingham/)* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 49.1 | 38.8–67.7 | 111–213 | 2 |
 | 192 | 🇫🇷 Saint-Étienne* | [France](https://defensivepedal.tech/pedalability-index/france/) | 49.0 | 41.9–58.4 | 150–228 | 2 |
 | 193 | 🇬🇧 Swansea* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 48.7 | 38.4–65.2 | 127–213 | 2 |
 | 194 | 🇪🇸 Cartagena* | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 48.5 | 42.2–56.2 | 166–220 | 2 |
@@ -474,7 +474,7 @@ Interval = 90% rank range over the same re-runs.
 | 200 | 🇨🇭 Lausanne* | [Switzerland](https://defensivepedal.tech/pedalability-index/switzerland/) | 47.9 | 38.8–61.6 | 130–239 | 2 |
 | Tier 3 — higher assessed risk |
 | 201 | 🇪🇸 Alcalá de Henares* | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 47.9 | 42.2–54.7 | 167–230 | 3 |
-| 202 | 🇨🇿 Prague* | [Czechia](https://defensivepedal.tech/pedalability-index/czechia/) | 47.5 | 39.7–55.0 | 188–212 | 3 |
+| 202 | 🇨🇿 [Prague](https://defensivepedal.tech/pedalability-index/czechia/prague/)* | [Czechia](https://defensivepedal.tech/pedalability-index/czechia/) | 47.5 | 39.7–55.0 | 188–212 | 3 |
 | 203 | 🇬🇧 Southampton* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 47.3 | 40.1–54.3 | 194–211 | 3 |
 | 204 | 🇱🇹 Vilnius* | [Lithuania](https://defensivepedal.tech/pedalability-index/lithuania/) | 46.9 | 39.6–54.0 | 187–217 | 3 |
 | 205 | 🇩🇪 Saarbrücken* | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 46.5 | 37.0–60.1 | 139–244 | 3 |
@@ -482,11 +482,11 @@ Interval = 90% rank range over the same re-runs.
 | 207 | 🇬🇧 Wolverhampton* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 46.1 | 37.2–62.1 | 146–225 | 3 |
 | 208 | 🇩🇪 Wuppertal* | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 45.9 | 39.5–53.2 | 182–233 | 3 |
 | 209 | 🇬🇧 Derby* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 45.8 | 37.0–59.5 | 161–221 | 3 |
-| 210 | 🇬🇧 Glasgow* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 45.8 | 36.7–62.9 | 141–227 | 3 |
+| 210 | 🇬🇧 [Glasgow](https://defensivepedal.tech/pedalability-index/united-kingdom/glasgow/)* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 45.8 | 36.7–62.9 | 141–227 | 3 |
 | 211 | 🇮🇹 Brescia* | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 45.5 | 35.8–65.6 | 123–237 | 3 |
 | 212 | 🇫🇷 Nice | [France](https://defensivepedal.tech/pedalability-index/france/) | 45.4 | 38.9–52.9 | 197–219 | 3 |
 | 213 | 🇬🇧 Sunderland* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 44.6 | 34.2–59.2 | 164–230 | 3 |
-| 214 | 🇬🇧 Sheffield* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 44.6 | 35.7–53.2 | 198–225 | 3 |
+| 214 | 🇬🇧 [Sheffield](https://defensivepedal.tech/pedalability-index/united-kingdom/sheffield/)* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 44.6 | 35.7–53.2 | 198–225 | 3 |
 | 215 | 🇬🇧 Warrington | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 44.2 | 37.6–54.3 | 186–235 | 3 |
 | 216 | 🇵🇱 Katowice | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 43.9 | 35.8–51.5 | 205–225 | 3 |
 | 217 | 🇵🇱 Częstochowa | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 43.8 | 35.8–55.4 | 170–247 | 3 |
@@ -494,16 +494,16 @@ Interval = 90% rank range over the same re-runs.
 | 219 | 🇬🇧 Leicester | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 43.0 | 35.4–55.2 | 186–236 | 3 |
 | 220 | 🇩🇪 Chemnitz | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 42.4 | 34.7–50.7 | 199–239 | 3 |
 | 221 | 🇵🇱 Radom | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 42.3 | 36.5–50.5 | 202–237 | 3 |
-| 222 | 🇫🇷 Marseille | [France](https://defensivepedal.tech/pedalability-index/france/) | 42.3 | 34.5–49.8 | 207–233 | 3 |
+| 222 | 🇫🇷 [Marseille](https://defensivepedal.tech/pedalability-index/france/marseille/) | [France](https://defensivepedal.tech/pedalability-index/france/) | 42.3 | 34.5–49.8 | 207–233 | 3 |
 | 223 | 🇮🇹 Prato* | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 42.2 | 32.4–61.3 | 147–250 | 3 |
 | 224 | 🇵🇱 Gliwice | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 42.0 | 36.6–47.8 | 203–242 | 3 |
 | 225 | 🇬🇧 Basingstoke | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 41.9 | 36.3–48.2 | 215–232 | 3 |
 | 226 | 🇵🇱 Sosnowiec | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 41.5 | 35.2–47.6 | 219–232 | 3 |
-| 227 | 🇮🇹 Genoa | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 40.1 | 31.6–50.8 | 196–252 | 3 |
+| 227 | 🇮🇹 [Genoa](https://defensivepedal.tech/pedalability-index/italy/genoa/) | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 40.1 | 31.6–50.8 | 196–252 | 3 |
 | 228 | 🇪🇸 Fuenlabrada | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 39.7 | 33.9–45.1 | 227–238 | 3 |
 | 229 | 🇬🇧 Stoke-on-Trent | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 39.6 | 29.4–58.3 | 172–251 | 3 |
 | 230 | 🇧🇬 Plovdiv | [Bulgaria](https://defensivepedal.tech/pedalability-index/bulgaria/) | 39.6 | 29.2–60.1 | 156–256 | 3 |
-| 231 | 🇬🇷 Thessaloniki | [Greece](https://defensivepedal.tech/pedalability-index/greece/) | 39.6 | 28.0–56.7 | 167–259 | 3 |
+| 231 | 🇬🇷 [Thessaloniki](https://defensivepedal.tech/pedalability-index/greece/thessaloniki/) | [Greece](https://defensivepedal.tech/pedalability-index/greece/) | 39.6 | 28.0–56.7 | 167–259 | 3 |
 | 232 | 🇬🇧 Kingston upon Hull | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 39.5 | 31.3–51.0 | 206–243 | 3 |
 | 233 | 🇱🇹 Kaunas | [Lithuania](https://defensivepedal.tech/pedalability-index/lithuania/) | 39.5 | 34.0–45.3 | 225–240 | 3 |
 | 234 | 🇸🇰 Košice | [Slovakia](https://defensivepedal.tech/pedalability-index/slovakia/) | 39.5 | 32.6–45.9 | 218–242 | 3 |
@@ -514,8 +514,8 @@ Interval = 90% rank range over the same re-runs.
 | 239 | 🇩🇪 Wiesbaden | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 37.7 | 33.8–41.3 | 216–257 | 3 |
 | 240 | 🇬🇧 Coventry | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 37.3 | 27.9–53.4 | 196–257 | 3 |
 | 241 | 🇬🇧 Colchester | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 37.0 | 31.4–43.8 | 231–251 | 3 |
-| 242 | 🇮🇹 Milan | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 36.8 | 28.0–48.0 | 218–251 | 3 |
-| 243 | 🇬🇧 Bradford | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 36.7 | 27.5–45.7 | 229–250 | 3 |
+| 242 | 🇮🇹 [Milan](https://defensivepedal.tech/pedalability-index/italy/milan/) | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 36.8 | 28.0–48.0 | 218–251 | 3 |
+| 243 | 🇬🇧 [Bradford](https://defensivepedal.tech/pedalability-index/united-kingdom/bradford/) | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 36.7 | 27.5–45.7 | 229–250 | 3 |
 | 244 | 🇮🇹 Padua | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 36.5 | 30.6–43.4 | 234–252 | 3 |
 | 245 | 🇧🇬 Varna | [Bulgaria](https://defensivepedal.tech/pedalability-index/bulgaria/) | 35.9 | 28.2–43.4 | 227–254 | 3 |
 | 246 | 🇷🇴 Cluj-Napoca | [Romania](https://defensivepedal.tech/pedalability-index/romania/) | 35.5 | 28.6–42.4 | 230–256 | 3 |
@@ -525,9 +525,9 @@ Interval = 90% rank range over the same re-runs.
 | 250 | 🇮🇪 Cork | [Ireland](https://defensivepedal.tech/pedalability-index/ireland/) | 32.5 | 26.6–38.1 | 243–262 | 3 |
 | 251 | 🇮🇹 Trieste | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 32.4 | 24.6–39.8 | 248–258 | 3 |
 | 252 | 🇫🇷 Dijon | [France](https://defensivepedal.tech/pedalability-index/france/) | 32.1 | 28.1–36.1 | 233–268 | 3 |
-| 253 | 🇧🇬 Sofia | [Bulgaria](https://defensivepedal.tech/pedalability-index/bulgaria/) | 31.8 | 23.9–38.8 | 250–260 | 3 |
+| 253 | 🇧🇬 [Sofia](https://defensivepedal.tech/pedalability-index/bulgaria/sofia/) | [Bulgaria](https://defensivepedal.tech/pedalability-index/bulgaria/) | 31.8 | 23.9–38.8 | 250–260 | 3 |
 | 254 | 🇵🇹 Porto | [Portugal](https://defensivepedal.tech/pedalability-index/portugal/) | 31.6 | 22.4–43.1 | 224–268 | 3 |
-| 255 | 🇮🇹 Rome | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 31.2 | 21.7–41.7 | 243–266 | 3 |
+| 255 | 🇮🇹 [Rome](https://defensivepedal.tech/pedalability-index/italy/rome/) | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 31.2 | 21.7–41.7 | 243–266 | 3 |
 | 256 | 🇬🇧 Northampton | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 30.8 | 22.3–39.7 | 248–263 | 3 |
 | 257 | 🇵🇹 Sintra | [Portugal](https://defensivepedal.tech/pedalability-index/portugal/) | 30.3 | 21.0–39.7 | 244–267 | 3 |
 | 258 | 🇬🇧 Aberdeen | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 30.1 | 25.3–34.3 | 252–266 | 3 |
@@ -535,8 +535,8 @@ Interval = 90% rank range over the same re-runs.
 | 260 | 🇮🇹 Cagliari | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 29.5 | 22.3–39.4 | 245–271 | 3 |
 | 261 | 🇬🇷 Patras | [Greece](https://defensivepedal.tech/pedalability-index/greece/) | 28.7 | 17.9–44.0 | 217–279 | 3 |
 | 262 | 🇬🇧 Liverpool | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 28.6 | 22.3–35.7 | 256–268 | 3 |
-| 263 | 🇮🇹 Naples | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 28.4 | 18.8–40.8 | 232–275 | 3 |
-| 264 | 🇮🇹 Palermo | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 28.3 | 19.6–36.4 | 258–270 | 3 |
+| 263 | 🇮🇹 [Naples](https://defensivepedal.tech/pedalability-index/italy/naples/) | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 28.4 | 18.8–40.8 | 232–275 | 3 |
+| 264 | 🇮🇹 [Palermo](https://defensivepedal.tech/pedalability-index/italy/palermo/) | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 28.3 | 19.6–36.4 | 258–270 | 3 |
 | 265 | 🇮🇹 Messina | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 26.8 | 15.5–44.3 | 221–280 | 3 |
 | 266 | 🇷🇴 Arad | [Romania](https://defensivepedal.tech/pedalability-index/romania/) | 26.4 | 19.4–34.3 | 260–273 | 3 |
 | 267 | 🇷🇴 Satu Mare | [Romania](https://defensivepedal.tech/pedalability-index/romania/) | 26.2 | 16.2–41.2 | 233–284 | 3 |
@@ -556,7 +556,7 @@ Interval = 90% rank range over the same re-runs.
 | 281 | 🇷🇴 Timisoara | [Romania](https://defensivepedal.tech/pedalability-index/romania/) | 18.9 | 14.0–23.6 | 275–282 | 3 |
 | 282 | 🇮🇹 Catania | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 17.5 | 9.2–27.9 | 266–290 | 3 |
 | 283 | 🇷🇴 Constanta | [Romania](https://defensivepedal.tech/pedalability-index/romania/) | 16.6 | 12.3–20.7 | 280–286 | 3 |
-| 284 | 🇬🇷 Athens | [Greece](https://defensivepedal.tech/pedalability-index/greece/) | 16.2 | 12.2–19.7 | 281–285 | 3 |
+| 284 | 🇬🇷 [Athens](https://defensivepedal.tech/pedalability-index/greece/athens/) | [Greece](https://defensivepedal.tech/pedalability-index/greece/) | 16.2 | 12.2–19.7 | 281–285 | 3 |
 | 285 | 🇷🇴 Baia Mare | [Romania](https://defensivepedal.tech/pedalability-index/romania/) | 14.9 | 9.7–19.9 | 279–289 | 3 |
 | 286 | 🇷🇴 [Bucharest](https://defensivepedal.tech/pedalability-index/romania/bucharest/) | [Romania](https://defensivepedal.tech/pedalability-index/romania/) | 14.6 | 10.1–18.9 | 277–289 | 3 |
 | 287 | 🇨🇾 Limassol | [Cyprus](https://defensivepedal.tech/pedalability-index/cyprus/) | 14.1 | 8.8–20.6 | 279–290 | 3 |

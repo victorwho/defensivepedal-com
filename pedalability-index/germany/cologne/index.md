@@ -1,0 +1,142 @@
+# Is it safe to cycle in Cologne?
+
+Cologne carries less cycling risk than most European cities, by our measure. It ranks **88th of 300 cities** in the Pedalability Index 2026, with a score of 67.1 out of 100 (higher means lower assessed risk), and 18th of 49 German cities. About 11.5% of its street length is rated High risk, against 8.7% in Berlin.
+
+Cologne connects people to daily life on calm streets better than it builds the streets themselves: 11th of 49 German cities for access, 36th for its streets.
+
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## Key numbers for Cologne
+
+| Rank among 300 European cities | 88th |
+| --- | --- |
+| Likely rank range (90% of 2,000 re-runs) | 74th–118th |
+| Index score (0–100) | 67.1 |
+| Likely score range | 63.8–71.0 |
+| Tier | Tier 1 (lower assessed risk) |
+| Share of street length rated High risk | 11.5% |
+| Street network scored | 3,507 km |
+| Population | 1,049,893 |
+
+The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
+
+## How does Cologne compare with other German cities?
+
+| City | Rank of 300 | Score | Street length rated High risk |
+| --- | --- | --- | --- |
+| Hanover | 21 | 89.0 | 5.3% |
+| Munich | 23 | 88.0 | 4.6% |
+| Berlin | 64 | 72.4 | 8.7% |
+| Bonn | 66 | 71.9 | 7.6% |
+| Düsseldorf | 72 | 70.7 | 8.9% |
+| Kiel | 78 | 70.3 | 9.6% |
+| Oberhausen | 86 | 67.9 | 9.1% |
+| **Cologne** | **88** | **67.1** | **11.5%** |
+| Halle (Saale) | 94 | 65.4 | 7.3% |
+| Karlsruhe | 95 | 65.1 | 10.1% |
+| Hamburg | 106 | 62.2 | 10.2% |
+| Leipzig | 120 | 60.1 | 8.7% |
+| Frankfurt | 142 | 57.6 | 14.3% |
+| Stuttgart | 163 | 53.8 | 10.8% |
+
+We re-ran the whole ranking 2,000 times under different assumptions, and Cologne landed anywhere from 74th to 118th. That range overlaps with Düsseldorf, Kiel, Oberhausen, Halle (Saale) and Karlsruhe, so read that group as a close cluster rather than a strict order.
+
+Among Germany's largest cities, Berlin's likely range (50th to 83rd) overlaps the top of Cologne's, and Hamburg's (84th to 154th) overlaps it widely. Munich is clear of all of them; its worst likely rank is 36th.
+
+Across Europe, Cologne's neighbours in the ranking are Aarhus (85th), Murcia (87th) and A Coruña (89th, with the same score). Paris is 13th.
+
+## Why does Cologne rank where it does?
+
+Each city in the index gets three scores: how risky its streets are (40% of the total), how risky a typical journey is (30%), and how much of daily life people can reach on connected calm streets (30%).
+
+Cologne does best on access, at 64th in Europe and 11th of the 49 German cities.
+
+Typical journeys come 148th, which is still 16th in Germany. We plan 210 everyday trips across each city and score the streets those routes use. Lübeck does best among German cities here, at 26th.
+
+The streets themselves are the weak point. They rank 117th in Europe and 36th of 49 in Germany. Munich's streets are 24th and Bremen's 14th. In the table above, only Frankfurt has a larger share of street length rated High risk.
+
+## Which main roads in Cologne carry the most risk?
+
+We ranked 265 named main roads in Cologne. The list below is the highest-risk of them that have little or no separated cycle track, meaning a track is mapped along less than a quarter of their length. Where a separated track runs beside a road, our map rates the track on its own, so a road with a long track beside it doesn't belong on this list.
+
+Zum Forstbotanischen Garten is the highest-risk of these roads, followed by Lise-Meitner-Ring, Bayenstraße, Agrippinaufer, Militärringstraße, Dünnwalder Kommunalweg, Freimersdorfer Weg and Amsterdamer Straße. Of the 20 highest-risk main roads, 3 have a cycle track along a quarter or more of their length.
+
+At the lower-risk end are main roads such as Weyertal, Penningsfelder Weg, Neuenhöfer Allee, Kalscheurer Weg and Decksteiner Straße.
+
+These ratings describe how each street is built: its speed limit, traffic, number of lanes, heavy vehicles, and whether the bike lane is a separated track or a line of paint. If you ride in Cologne and think we've rated a street wrong, write to contact@defensivepedal.com. Corrections go back into the map.
+
+## Is the score checked against real crashes?
+
+Yes, and German records are part of the test. We tested the score against official crash records from five countries: Germany, Switzerland, Belgium, France and Spain. They cover 2,034 cyclist counting sites, about 4 billion cyclist journeys and 1,169 serious or fatal injuries. On the roads the score rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best.
+
+In the German data, roads with cycle infrastructure of any kind had a lower rate of serious injury, a rate ratio of 0.64. That's an association across many roads, not a promise about any one lane. The study is public: [Severity Without Frequency](https://doi.org/10.5281/zenodo.23051502).
+
+## I'm new to cycling. Where do I start in Cologne?
+
+Start with the route. Cologne is 11th of 49 German cities for reaching daily life on connected calm streets, so for many trips a calm way through already exists. Its main roads are where the risk sits.
+
+Look at where your trip meets the roads named above, and find a way that crosses them rather than following them. Ride it once at a quiet time, then try it on a workday. There's more in [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+[Read the guide: How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+## What this score doesn't tell you
+
+The score predicts how badly a crash ends (injury severity), not whether a crash happens.
+
+It was checked against official crash records from major European cities in five countries. That check found the score's signal along streets and not at junctions, where much urban cycling harm happens.
+
+The figures are associations, not causes. Nothing yet shows that changing one rider's route changes their outcome.
+
+A city's score is an average over its whole street network. Risk changes street by street.
+
+## Questions about cycling in Cologne
+
+### Is Cologne safer to cycle than Oberhausen?
+
+The two are too close to separate on this measure, because their likely rank ranges overlap. Cologne ranks 88th of 300 with a score of 67.1 (likely 74th–118th), and Oberhausen ranks 86th with 67.9 (likely 57th–125th). Higher score = lower assessed risk.
+
+### What does Cologne's score of 67.1 mean?
+
+It places Cologne 88th of the 300 European cities in the Pedalability Index 2026. The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities, not an absence of safety, and no score means a city is free of risk.
+
+### Does the score say how likely a crash is in Cologne?
+
+No. The score predicts how badly a crash ends, not whether one happens. It also has no signal at junctions, where much urban cycling harm happens.
+
+### Is Cologne safer to cycle in than Düsseldorf?
+
+Not by a clear margin. Düsseldorf ranks 72nd of 300 and Cologne 88th, but their likely ranges overlap, so treat them as close. About 8.9% of Düsseldorf's street length is rated High risk, against 11.5% of Cologne's.
+
+### What is the best German city for cycling?
+
+On our index, Hanover (21st), then Munich (23rd), Bremen (25th), Braunschweig (27th) and Lübeck (28th). Cologne is 18th of the 49 German cities.
+
+### Why does Cologne rank so far below Munich?
+
+Munich is 23rd and does better on all three measures. The biggest gap is in the streets themselves: Munich's rank 24th, Cologne's 117th. Munich is also 49th for typical journeys against 148th, and 26th for access against 64th.
+
+## Sources
+
+- Pedalability Index 2026, city data file (CC BY 4.0): defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, likely rank ranges from 2,000 re-runs: defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, 'Three questions, one rank': defensivepedal.tech/pedalability-index/
+
+- Defensive Pedal street risk model, Cologne main roads ranked by length-weighted risk, with separated cycle-track coverage from OpenStreetMap, computed December 2026 (method: defensivepedal.tech/methodology)
+
+- How Defensive Pedal scores street risk: defensivepedal.tech/methodology
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (§3.9)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (abstract; stated limitations; §3.8 on junctions)
+
+Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalability-index/data/eu300_city_index.csv) (CSV, CC BY 4.0). Full ranking: [Pedalability Index 2026](https://defensivepedal.tech/pedalability-index/).
+
+Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=cologne).
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
+
+Source: https://defensivepedal.tech/pedalability-index/germany/cologne/

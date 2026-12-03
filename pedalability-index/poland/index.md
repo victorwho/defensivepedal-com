@@ -2,22 +2,22 @@
 
 The 19 ranked cities in Poland average 53.6 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Białystok ranks highest (91st of 300, score 66.5) and Sosnowiec lowest (226th, score 41.5). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Poland ranked by cycling risk
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
 | 91 | Białystok | 66.5 | 70–118 | 11.1% | Tier 1 (lower assessed risk) |
-| 93 | Wrocław | 65.5 | 84–117 | 11.8% | Tier 1 (lower assessed risk) |
+| 93 | [Wrocław](https://defensivepedal.tech/pedalability-index/poland/wroclaw/) | 65.5 | 84–117 | 11.8% | Tier 1 (lower assessed risk) |
 | 108 | Gdańsk | 61.8 | 106–132 | 9.3% | Tier 2 (middle) |
 | 117 | Toruń | 60.7 | 102–156 | 10.4% | Tier 2 (middle) |
-| 118 | Łódź | 60.6 | 109–135 | 9.2% | Tier 2 (middle) |
-| 131 | Warsaw | 58.7 | 83–172 | 12.4% | Tier 2 (middle) |
+| 118 | [Łódź](https://defensivepedal.tech/pedalability-index/poland/lodz/) | 60.6 | 109–135 | 9.2% | Tier 2 (middle) |
+| 131 | [Warsaw](https://defensivepedal.tech/pedalability-index/poland/warsaw/) | 58.7 | 83–172 | 12.4% | Tier 2 (middle) |
 | 137 | Gdynia | 58.2 | 130–160 | 8.0% | Tier 2 (middle) |
 | 149 | Poznań | 56.5 | 130–177 | 12.4% | Tier 2 (middle) |
 | 151 | Lublin | 55.9 | 119–175 | 11.0% | Tier 2 (middle) |
-| 156 | Kraków | 54.9 | 140–173 | 9.6% | Tier 2 (middle) |
+| 156 | [Kraków](https://defensivepedal.tech/pedalability-index/poland/krakow/) | 54.9 | 140–173 | 9.6% | Tier 2 (middle) |
 | 166 | Rzeszów | 53.2 | 158–183 | 13.3% | Tier 2 (middle) |
 | 174 | Bydgoszcz | 51.9 | 154–197 | 13.7% | Tier 2 (middle) |
 | 186 | Szczecin | 50.1 | 171–207 | 13.6% | Tier 2 (middle) |

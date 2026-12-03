@@ -1,0 +1,133 @@
+# Is it safe to cycle in Athens?
+
+Athens has some of the highest cycling risk in Europe, by our measure. It ranks **284th of 300 cities** in the Pedalability Index 2026, with a score of 16.2 out of 100 (higher means lower assessed risk). It comes last of the three Greek cities in the index. About 21% of its street length is rated High risk.
+
+Thessaloniki's streets rank 85th in Europe and Athens's 280th, but on access to calm streets Athens comes out ahead, 261st to 267th.
+
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## Key numbers for Athens
+
+| Rank among 300 European cities | 284th |
+| --- | --- |
+| Likely rank range (90% of 2,000 re-runs) | 281st–285th |
+| Index score (0–100) | 16.2 |
+| Likely score range | 12.2–19.7 |
+| Tier | Tier 3 (higher assessed risk) |
+| Share of street length rated High risk | 20.7% |
+| Street network scored | 980 km |
+| Population | 622,088 |
+
+The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
+
+## How does Athens compare with other cities?
+
+| City | Rank of 300 | Score | Street length rated High risk |
+| --- | --- | --- | --- |
+| Paris | 13 | 93.7 | 6.0% |
+| Rotterdam | 15 | 93.2 | 4.1% |
+| Thessaloniki | 231 | 39.6 | 3.0% |
+| Rome | 255 | 31.2 | 14.8% |
+| Patras | 261 | 28.7 | 9.3% |
+| Timisoara | 281 | 18.9 | 18.3% |
+| Catania | 282 | 17.5 | 16.1% |
+| Constanta | 283 | 16.6 | 21.2% |
+| **Athens** | **284** | **16.2** | **20.7%** |
+| Baia Mare | 285 | 14.9 | 13.2% |
+| Bucharest | 286 | 14.6 | 23.3% |
+
+We re-ran the whole ranking 2,000 times under different assumptions, and Athens landed between 281st and 285th. That range overlaps with Constanta, Timisoara, Baia Mare, [Bucharest](https://defensivepedal.tech/pedalability-index/romania/bucharest/) and Catania, so read that group as a close cluster rather than a strict order. The average score across all 300 cities is 54.9.
+
+Within Greece, Thessaloniki (231st) and Patras (261st) both rank ahead. Their likely ranges don't overlap with Athens's: Patras's worst likely rank is 279th.
+
+## Why does Athens rank where it does?
+
+Athens sits near the bottom on all three measures in the index. Each city gets a score for how risky its streets are (40% of the total), how risky a typical journey is (30%), and how much of daily life people can reach on connected calm streets (30%).
+
+Its streets rank 280th in Europe, across the 980 km of street network we scored. Thessaloniki's streets rank 85th, with 3.0% of their length rated High risk.
+
+Typical journeys come 281st. We plan 210 everyday trips across each city and score the streets those routes use.
+
+Access is its best measure, at 261st, ahead of Thessaloniki (267th) and Rome (293rd). Paris is 6th.
+
+## Which streets in Athens carry the most risk?
+
+Panepistimiou carries the highest risk of the 83 named main roads we ranked in Athens, followed by Alexandras, Andrea Syngrou, Vasilissis Sofias, Panagi Tsaldari, Stadiou and Patision. This list is the highest-risk main roads with little or no separated cycle track, meaning a track is mapped along less than a quarter of their length.
+
+Of the 20 highest-risk main roads, none has a cycle track along a quarter or more of its length.
+
+At the lower-risk end are main roads such as Valtinon, Charilaou Trikoupi, Agiou Meletiou and Ippokratous.
+
+These ratings describe how each street is built: its speed limit, traffic, number of lanes, heavy vehicles, and whether the bike lane is a separated track or a line of paint. If you ride in Athens and think we've rated a street wrong, write to contact@defensivepedal.com. Corrections go back into the map.
+
+## Is the score checked against real crashes?
+
+The score has not been checked against crash records in Greece. It is built the same way in every country, and we tested it against official crash records from five others: Germany, Switzerland, Belgium, France and Spain. That test covered 2,034 cyclist counting sites, about 4 billion cyclist journeys and 1,169 serious or fatal injuries. On the roads the score rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best. The study is public: [Severity Without Frequency](https://doi.org/10.5281/zenodo.23051502).
+
+## I'm new to cycling. Where do I start in Athens?
+
+Start with the route. The main roads named above have little or no separated cycle track. A calm route may cover part of your trip and then run out where you have to join one of them.
+
+Look at where your trip meets those roads, and find a way that crosses them rather than following them. Ride it once at a quiet time, then try it on a workday. There's more in [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+[Read the guide: How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+## What this score doesn't tell you
+
+The score predicts how badly a crash ends (injury severity), not whether a crash happens.
+
+It was checked against official crash records from major European cities in five countries. That check found the score's signal along streets and not at junctions, where much urban cycling harm happens.
+
+The figures are associations, not causes. Nothing yet shows that changing one rider's route changes their outcome.
+
+A city's score is an average over its whole street network. Risk changes street by street.
+
+## Questions about cycling in Athens
+
+### Is Athens safer to cycle than Patras?
+
+On this measure Athens is higher-risk than Patras. Athens ranks 284th of 300 with a score of 16.2, and Patras ranks 261st with 28.7. Higher score = lower assessed risk. About 20.7% of street length rates High risk in Athens, against 9.3% in Patras.
+
+### What does Athens's score of 16.2 mean?
+
+It places Athens 284th of the 300 European cities in the Pedalability Index 2026. The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities, not an absence of safety, and no score means a city is free of risk.
+
+### Does the score say how likely a crash is in Athens?
+
+No. The score predicts how badly a crash ends, not whether one happens. It also has no signal at junctions, where much urban cycling harm happens.
+
+### Is Athens safer to cycle in than Thessaloniki?
+
+By our measure, no. Thessaloniki ranks 231st of 300 with a score of 39.6; Athens ranks 284th with 16.2. About 21% of Athens's street length is rated High risk, against 3.0% of Thessaloniki's.
+
+### What is the best Greek city for cycling?
+
+On our index, Thessaloniki (231st), then Patras (261st), then Athens (284th). Those are the three Greek cities in the index.
+
+### Why does Athens rank so far below Paris?
+
+Paris is 13th and leads on all three measures: its streets rank 17th against Athens's 280th, typical journeys 33rd against 281st, and access to calm streets 6th against 261st.
+
+## Sources
+
+- Pedalability Index 2026, city data file (CC BY 4.0): defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, likely rank ranges from 2,000 re-runs: defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, 'Three questions, one rank': defensivepedal.tech/pedalability-index/
+
+- Defensive Pedal street risk model, Athens main roads ranked by length-weighted risk, with separated cycle-track coverage from OpenStreetMap, computed December 2026 (method: defensivepedal.tech/methodology)
+
+- How Defensive Pedal scores street risk: defensivepedal.tech/methodology
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (abstract; stated limitations; §3.8 on junctions)
+
+Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalability-index/data/eu300_city_index.csv) (CSV, CC BY 4.0). Full ranking: [Pedalability Index 2026](https://defensivepedal.tech/pedalability-index/).
+
+Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=athens).
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
+
+Source: https://defensivepedal.tech/pedalability-index/greece/athens/

@@ -2,7 +2,7 @@
 
 The 3 ranked cities in Hungary average 63.2 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Szeged ranks highest (81st of 300, score 69.1) and Budapest lowest (125th, score 59.6). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Hungary ranked by cycling risk
 
@@ -10,7 +10,7 @@ Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defe
 | --- | --- | --- | --- | --- | --- |
 | 81 | Szeged | 69.1 | 73–93 | 6.9% | Tier 1 (lower assessed risk) |
 | 116 | Debrecen | 60.9 | 93–143 | 6.9% | Tier 2 (middle) |
-| 125 | Budapest | 59.6 | 103–151 | 13.2% | Tier 2 (middle) |
+| 125 | [Budapest](https://defensivepedal.tech/pedalability-index/hungary/budapest/) | 59.6 | 103–151 | 13.2% | Tier 2 (middle) |
 
 The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
 

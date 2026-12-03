@@ -2,13 +2,13 @@
 
 The 4 ranked cities in Denmark average 72.6 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Copenhagen ranks highest (10th of 300, score 95.0) and Aalborg lowest (145th, score 57.0). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Denmark ranked by cycling risk
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
-| 10 | Copenhagen | 95.0 | 4–22 | 3.2% | Tier 1 (lower assessed risk) |
+| 10 | [Copenhagen](https://defensivepedal.tech/pedalability-index/denmark/copenhagen/) | 95.0 | 4–22 | 3.2% | Tier 1 (lower assessed risk) |
 | 76 | Odense | 70.4 | 41–96 | 9.7% | Tier 1 (lower assessed risk) |
 | 85 | Aarhus | 68.1 | 52–106 | 9.9% | Tier 1 (lower assessed risk) |
 | 145 | Aalborg | 57.0 | 98–171 | 10.6% | Tier 2 (middle) |

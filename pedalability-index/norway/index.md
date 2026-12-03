@@ -2,14 +2,14 @@
 
 The 4 ranked cities in Norway average 66.6 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Trondheim ranks highest (69th of 300, score 71.3) and Stavanger lowest (110th, score 61.7). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Norway ranked by cycling risk
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
 | 69 | Trondheim | 71.3 | 53–86 | 6.3% | Tier 1 (lower assessed risk) |
-| 74 | Oslo | 70.6 | 46–98 | 4.4% | Tier 1 (lower assessed risk) |
+| 74 | [Oslo](https://defensivepedal.tech/pedalability-index/norway/oslo/) | 70.6 | 46–98 | 4.4% | Tier 1 (lower assessed risk) |
 | 101 | Bergen | 62.8 | 80–139 | 5.5% | Tier 2 (middle) |
 | 110 | Stavanger | 61.7 | 91–140 | 7.5% | Tier 2 (middle) |
 

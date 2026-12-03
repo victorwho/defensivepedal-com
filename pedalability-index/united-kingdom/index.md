@@ -2,7 +2,7 @@
 
 The 42 ranked cities in the United Kingdom average 44.3 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Milton Keynes ranks highest (71st of 300, score 70.7) and Bournemouth lowest (278th, score 20.4). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 29 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in the United Kingdom ranked by cycling risk
 
@@ -12,7 +12,7 @@ Updated 29 November 2026 · Victor Rotariu · [How the score works](https://defe
 | 135 | Bedford | 58.4 | 90–175 | 8.2% | Tier 2 (middle) |
 | 138 | Edinburgh | 58.2 | 88–163 | 18.1% | Tier 2 (middle) |
 | 144 | Peterborough | 57.2 | 85–174 | 12.9% | Tier 2 (middle) |
-| 146 | Manchester | 57.0 | 117–166 | 17.7% | Tier 2 (middle) |
+| 146 | [Manchester](https://defensivepedal.tech/pedalability-index/united-kingdom/manchester/) | 57.0 | 117–166 | 17.7% | Tier 2 (middle) |
 | 147 | York | 56.9 | 112–171 | 12.0% | Tier 2 (middle) |
 | 152 | [Bristol](https://defensivepedal.tech/pedalability-index/united-kingdom/bristol/) | 55.7 | 117–181 | 10.7% | Tier 2 (middle) |
 | 157 | Brighton and Hove | 54.8 | 136–179 | 15.2% | Tier 2 (middle) |
@@ -21,17 +21,17 @@ Updated 29 November 2026 · Victor Rotariu · [How the score works](https://defe
 | 179 | Portsmouth | 51.6 | 168–193 | 17.6% | Tier 2 (middle) |
 | 183 | Telford | 50.8 | 128–200 | 13.9% | Tier 2 (middle) |
 | 184 | Newcastle upon Tyne | 50.4 | 153–197 | 14.2% | Tier 2 (middle) |
-| 190 | Leeds | 49.2 | 132–213 | 19.5% | Tier 2 (middle) |
-| 191 | Birmingham | 49.1 | 111–213 | 16.8% | Tier 2 (middle) |
+| 190 | [Leeds](https://defensivepedal.tech/pedalability-index/united-kingdom/leeds/) | 49.2 | 132–213 | 19.5% | Tier 2 (middle) |
+| 191 | [Birmingham](https://defensivepedal.tech/pedalability-index/united-kingdom/birmingham/) | 49.1 | 111–213 | 16.8% | Tier 2 (middle) |
 | 193 | Swansea | 48.7 | 127–213 | 17.0% | Tier 2 (middle) |
 | 199 | [London](https://defensivepedal.tech/pedalability-index/united-kingdom/london/) | 48.2 | 181–207 | 16.0% | Tier 2 (middle) |
 | 203 | Southampton | 47.3 | 194–211 | 14.0% | Tier 3 (higher assessed risk) |
 | 206 | Plymouth | 46.1 | 182–219 | 15.6% | Tier 3 (higher assessed risk) |
 | 207 | Wolverhampton | 46.1 | 146–225 | 17.0% | Tier 3 (higher assessed risk) |
 | 209 | Derby | 45.8 | 161–221 | 15.7% | Tier 3 (higher assessed risk) |
-| 210 | Glasgow | 45.8 | 141–227 | 18.9% | Tier 3 (higher assessed risk) |
+| 210 | [Glasgow](https://defensivepedal.tech/pedalability-index/united-kingdom/glasgow/) | 45.8 | 141–227 | 18.9% | Tier 3 (higher assessed risk) |
 | 213 | Sunderland | 44.6 | 164–230 | 16.6% | Tier 3 (higher assessed risk) |
-| 214 | Sheffield | 44.6 | 198–225 | 14.9% | Tier 3 (higher assessed risk) |
+| 214 | [Sheffield](https://defensivepedal.tech/pedalability-index/united-kingdom/sheffield/) | 44.6 | 198–225 | 14.9% | Tier 3 (higher assessed risk) |
 | 215 | Warrington | 44.2 | 186–235 | 24.6% | Tier 3 (higher assessed risk) |
 | 219 | Leicester | 43.0 | 186–236 | 19.4% | Tier 3 (higher assessed risk) |
 | 225 | Basingstoke | 41.9 | 215–232 | 15.9% | Tier 3 (higher assessed risk) |
@@ -41,7 +41,7 @@ Updated 29 November 2026 · Victor Rotariu · [How the score works](https://defe
 | 237 | Cardiff | 38.3 | 222–247 | 18.5% | Tier 3 (higher assessed risk) |
 | 240 | Coventry | 37.3 | 196–257 | 22.4% | Tier 3 (higher assessed risk) |
 | 241 | Colchester | 37.0 | 231–251 | 22.3% | Tier 3 (higher assessed risk) |
-| 243 | Bradford | 36.7 | 229–250 | 16.7% | Tier 3 (higher assessed risk) |
+| 243 | [Bradford](https://defensivepedal.tech/pedalability-index/united-kingdom/bradford/) | 36.7 | 229–250 | 16.7% | Tier 3 (higher assessed risk) |
 | 249 | Luton | 33.3 | 248–256 | 20.9% | Tier 3 (higher assessed risk) |
 | 256 | Northampton | 30.8 | 248–263 | 22.5% | Tier 3 (higher assessed risk) |
 | 258 | Aberdeen | 30.1 | 252–266 | 21.3% | Tier 3 (higher assessed risk) |

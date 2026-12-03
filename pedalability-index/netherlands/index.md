@@ -2,19 +2,19 @@
 
 The 15 ranked cities in the Netherlands average 86.7 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Amsterdam ranks highest (2nd of 300, score 97.9) and Alkmaar lowest (119th, score 60.5). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in the Netherlands ranked by cycling risk
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
-| 2 | Amsterdam | 97.9 | 2–15 | 2.3% | Tier 1 (lower assessed risk) |
+| 2 | [Amsterdam](https://defensivepedal.tech/pedalability-index/netherlands/amsterdam/) | 97.9 | 2–15 | 2.3% | Tier 1 (lower assessed risk) |
 | 4 | The Hague | 97.8 | 2–14 | 2.0% | Tier 1 (lower assessed risk) |
 | 7 | Leiden | 97.1 | 2–12 | 1.8% | Tier 1 (lower assessed risk) |
 | 8 | Haarlem | 96.6 | 1–14 | 1.8% | Tier 1 (lower assessed risk) |
 | 12 | Eindhoven | 93.8 | 10–26 | 3.5% | Tier 1 (lower assessed risk) |
 | 14 | Utrecht | 93.5 | 10–24 | 3.7% | Tier 1 (lower assessed risk) |
-| 15 | Rotterdam | 93.2 | 9–23 | 4.1% | Tier 1 (lower assessed risk) |
+| 15 | [Rotterdam](https://defensivepedal.tech/pedalability-index/netherlands/rotterdam/) | 93.2 | 9–23 | 4.1% | Tier 1 (lower assessed risk) |
 | 18 | Nijmegen | 90.5 | 15–30 | 3.9% | Tier 1 (lower assessed risk) |
 | 22 | Arnhem | 88.0 | 19–36 | 4.3% | Tier 1 (lower assessed risk) |
 | 29 | Almere | 84.6 | 14–43 | 5.0% | Tier 1 (lower assessed risk) |

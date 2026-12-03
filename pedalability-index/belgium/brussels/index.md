@@ -1,0 +1,127 @@
+# Is it safe to cycle in Brussels?
+
+Brussels ranks **17th of 300 European cities** in the Pedalability Index 2026, with a score of 91.6 out of 100 (higher means lower assessed risk). That makes it one of the lower-risk cities in Europe for cycling, by our measure, and 2nd of 5 in Belgium. About 3% of its street length is rated High risk.
+
+Brussels' streets rank 5th of 300 European cities, but a typical journey across the city ranks 104th.
+
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## Key numbers for Brussels
+
+| Rank among 300 European cities | 17th |
+| --- | --- |
+| Likely rank range (90% of 2,000 re-runs) | 3rd–26th |
+| Index score (0–100) | 91.6 |
+| Likely score range | 86.4–100.0 |
+| Tier | Tier 1 (lower assessed risk) |
+| Share of street length rated High risk | 3.1% |
+| Street network scored | 2,111 km |
+| Population | 1,270,904 |
+
+The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
+
+## How does Brussels compare with other Belgian cities?
+
+| City | Rank of 300 | Score | Street length rated High risk |
+| --- | --- | --- | --- |
+| Antwerp | 5 | 97.7 | 3.9% |
+| **Brussels** | **17** | **91.6** | **3.1%** |
+| Ghent | 24 | 86.7 | 5.8% |
+| Liège | 132 | 58.6 | 16.0% |
+| Charleroi | 248 | 33.4 | 19.6% |
+
+Brussels has the smallest share of street length rated High risk of the five Belgian cities, though Antwerp ranks higher overall.
+
+We re-ran the whole ranking 2,000 times under different assumptions, and Brussels landed anywhere from 3rd to 26th. That range is wide and overlaps with Antwerp, Paris, Barcelona, Rotterdam and Utrecht, so read the six as a close group rather than a strict order. Ghent's range, 23rd to 41st, only touches Brussels' at its lower end.
+
+Across Europe, Brussels' neighbours in the ranking are Utrecht (14th), Rotterdam (15th), Barcelona (16th) and Nijmegen (18th). Paris is 13th, Copenhagen 10th and Amsterdam 2nd. Berlin is 64th and London 199th. The average score across all 300 cities is 54.9.
+
+## Why does Brussels rank where it does?
+
+Each city in the index gets three scores: how risky its streets are (40% of the total), how risky a typical journey is (30%), and how much of daily life people can reach on connected calm streets (30%).
+
+Brussels does very well on two of them. Its streets rank 5th in Europe and first in Belgium, ahead of Antwerp (10th). For access to daily life on calm streets it's 8th, again first in Belgium and close to Paris (6th).
+
+Typical journeys are the weak point, at 104th. We plan 210 everyday trips across each city and score the streets those routes use. Antwerp is 10th on this measure, Ghent 58th and Liège 61st, so Brussels comes fourth of the five Belgian cities here.
+
+## Which streets in Brussels carry the most risk?
+
+Of the 205 named main roads we ranked in Brussels, Quai des Usines (Werkhuizenkaai) is third on the risk list. It is the only one of the 30 highest-risk with little or no separated cycle track, and we name as high-risk only main roads like that: a track mapped along less than a quarter of their length.
+
+A street rating scores the car carriageway. Where a separated cycle track runs beside the road, the track is mapped on its own and usually rates lower, so naming the road alone would mislead you. Of the 20 highest-risk main roads in Brussels, 19 have a cycle track along a quarter or more of their length.
+
+At the lower-risk end are main streets such as Rue Blaes, Boulevard Guillaume Van Haelen, Avenue Wielemans Ceuppens, Avenue Jean Sobieski and Avenue Van Volxem.
+
+These ratings describe how each street is built: its speed limit, traffic, number of lanes, heavy vehicles, and whether the bike lane is a separated track or a line of paint. If you ride in Brussels and think we've rated a street wrong, write to contact@defensivepedal.com. Corrections go back into the map.
+
+## Is the score checked against real crashes?
+
+Yes, and Belgium is part of the test. The score is built the same way in every country. We tested it against official crash records from five of them (Germany, Switzerland, Belgium, France and Spain), covering 2,034 cyclist counting sites, about 4 billion cyclist journeys and 1,169 serious or fatal injuries. On the roads the score rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best. The study is public: [Severity Without Frequency](https://doi.org/10.5281/zenodo.23051502).
+
+## I'm new to cycling. Where do I start in Brussels?
+
+Start with the route. Brussels' streets and its calm-street network both rate well, but typical journeys rate much lower. A trip that begins on calm streets can still spend part of its length on busier roads.
+
+Look at the main roads your trip has to use, and check whether a separated track runs beside them. Ride the route once at a quiet time, then try it on a workday. There's more in [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+[Read the guide: How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+## What this score doesn't tell you
+
+The score predicts how badly a crash ends (injury severity), not whether a crash happens.
+
+It was checked against official crash records from major European cities in five countries. That check found the score's signal along streets and not at junctions, where much urban cycling harm happens.
+
+The figures are associations, not causes. Nothing yet shows that changing one rider's route changes their outcome.
+
+A city's score is an average over its whole street network. Risk changes street by street.
+
+## Questions about cycling in Brussels
+
+### Is Brussels safer to cycle than Ghent?
+
+The two are too close to separate on this measure, because their likely rank ranges overlap. Brussels ranks 17th of 300 with a score of 91.6 (likely 3rd–26th), and Ghent ranks 24th with 86.7 (likely 23rd–41st). Higher score = lower assessed risk.
+
+### What does Brussels's score of 91.6 mean?
+
+It places Brussels 17th of the 300 European cities in the Pedalability Index 2026. The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities, not an absence of safety, and no score means a city is free of risk.
+
+### Does the score say how likely a crash is in Brussels?
+
+No. The score predicts how badly a crash ends, not whether one happens. It also has no signal at junctions, where much urban cycling harm happens.
+
+### Is Brussels safer to cycle in than Antwerp?
+
+By our measure, Antwerp ranks higher: 5th of 300 against Brussels' 17th. But the likely ranges overlap (Antwerp 3rd–15th, Brussels 3rd–26th), and Brussels has a slightly smaller share of street length rated High risk, 3.1% against 3.9%.
+
+### How does Brussels compare with Paris?
+
+Very closely. Paris is 13th with a score of 93.7, Brussels 17th with 91.6, and their likely ranges overlap. Brussels rates better on its streets (5th against 17th); Paris does better on typical journeys (33rd against 104th).
+
+### What is the best Belgian city for cycling?
+
+On our index, Antwerp (5th), then Brussels (17th) and Ghent (24th). Liège is 132nd and Charleroi 248th.
+
+## Sources
+
+- Pedalability Index 2026, city data file (CC BY 4.0): defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, likely rank ranges from 2,000 re-runs: defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, 'Three questions, one rank': defensivepedal.tech/pedalability-index/
+
+- Defensive Pedal street risk model, Brussels main roads ranked by length-weighted risk and separated cycle-track coverage, computed December 2026 (method: defensivepedal.tech/methodology)
+
+- How Defensive Pedal scores street risk: defensivepedal.tech/methodology
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (abstract; stated limitations; §3.8 on junctions)
+
+Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalability-index/data/eu300_city_index.csv) (CSV, CC BY 4.0). Full ranking: [Pedalability Index 2026](https://defensivepedal.tech/pedalability-index/).
+
+Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=brussels).
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
+
+Source: https://defensivepedal.tech/pedalability-index/belgium/brussels/

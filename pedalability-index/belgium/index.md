@@ -2,14 +2,14 @@
 
 The 5 ranked cities in Belgium average 73.6 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Antwerp ranks highest (5th of 300, score 97.7) and Charleroi lowest (248th, score 33.4). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Belgium ranked by cycling risk
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
-| 5 | Antwerp | 97.7 | 3–15 | 3.9% | Tier 1 (lower assessed risk) |
-| 17 | Brussels | 91.6 | 3–26 | 3.1% | Tier 1 (lower assessed risk) |
+| 5 | [Antwerp](https://defensivepedal.tech/pedalability-index/belgium/antwerp/) | 97.7 | 3–15 | 3.9% | Tier 1 (lower assessed risk) |
+| 17 | [Brussels](https://defensivepedal.tech/pedalability-index/belgium/brussels/) | 91.6 | 3–26 | 3.1% | Tier 1 (lower assessed risk) |
 | 24 | Ghent | 86.7 | 23–41 | 5.8% | Tier 1 (lower assessed risk) |
 | 132 | Liège | 58.6 | 91–176 | 16.0% | Tier 2 (middle) |
 | 248 | Charleroi | 33.4 | 228–261 | 19.6% | Tier 3 (higher assessed risk) |

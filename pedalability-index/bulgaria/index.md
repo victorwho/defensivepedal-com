@@ -2,7 +2,7 @@
 
 The 4 ranked cities in Bulgaria average 32.3 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Plovdiv ranks highest (230th of 300, score 39.6) and Burgas lowest (274th, score 22.0). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Bulgaria ranked by cycling risk
 
@@ -10,7 +10,7 @@ Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defe
 | --- | --- | --- | --- | --- | --- |
 | 230 | Plovdiv | 39.6 | 156–256 | 20.8% | Tier 3 (higher assessed risk) |
 | 245 | Varna | 35.9 | 227–254 | 11.8% | Tier 3 (higher assessed risk) |
-| 253 | Sofia | 31.8 | 250–260 | 12.9% | Tier 3 (higher assessed risk) |
+| 253 | [Sofia](https://defensivepedal.tech/pedalability-index/bulgaria/sofia/) | 31.8 | 250–260 | 12.9% | Tier 3 (higher assessed risk) |
 | 274 | Burgas | 22.0 | 258–286 | 21.1% | Tier 3 (higher assessed risk) |
 
 The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.

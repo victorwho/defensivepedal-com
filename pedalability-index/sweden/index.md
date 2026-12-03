@@ -2,16 +2,16 @@
 
 The 5 ranked cities in Sweden average 69.9 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Stockholm ranks highest (1st of 300, score 98.9) and Linköping lowest (167th, score 52.9). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Sweden ranked by cycling risk
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Stockholm | 98.9 | 1–8 | 2.2% | Tier 1 (lower assessed risk) |
+| 1 | [Stockholm](https://defensivepedal.tech/pedalability-index/sweden/stockholm/) | 98.9 | 1–8 | 2.2% | Tier 1 (lower assessed risk) |
 | 43 | Malmö | 79.1 | 15–65 | 9.9% | Tier 1 (lower assessed risk) |
 | 100 | Uppsala | 63.0 | 23–161 | 15.0% | Tier 1 (lower assessed risk) |
-| 153 | Gothenburg | 55.5 | 125–189 | 12.0% | Tier 2 (middle) |
+| 153 | [Gothenburg](https://defensivepedal.tech/pedalability-index/sweden/gothenburg/) | 55.5 | 125–189 | 12.0% | Tier 2 (middle) |
 | 167 | Linköping | 52.9 | 138–208 | 16.0% | Tier 2 (middle) |
 
 The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.

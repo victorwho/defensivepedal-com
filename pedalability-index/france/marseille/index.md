@@ -1,0 +1,135 @@
+# Is it safe to cycle in Marseille?
+
+Marseille sits in the lower third of Europe for cycling risk, by our measure. It ranks **222nd of 300 cities** in the Pedalability Index 2026, with a score of 42.3 out of 100 (higher means lower assessed risk), and 24th of 25 French cities. About 12% of its street length is rated High risk, against 6% in Paris.
+
+Marseille and Valencia have almost the same share of High-risk street length, 11.8% and 12.0%, yet Valencia ranks 47th and Marseille 222nd. The gap is in reaching daily life on connected calm streets: Valencia is 14th, Marseille 235th.
+
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## Key numbers for Marseille
+
+| Rank among 300 European cities | 222nd |
+| --- | --- |
+| Likely rank range (90% of 2,000 re-runs) | 207th–233rd |
+| Index score (0–100) | 42.3 |
+| Likely score range | 34.5–49.8 |
+| Tier | Tier 3 (higher assessed risk) |
+| Share of street length rated High risk | 11.8% |
+| Street network scored | 2,252 km |
+| Population | 898,652 |
+
+The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
+
+## How does Marseille compare with other French cities?
+
+| City | Rank of 300 | Score | Street length rated High risk |
+| --- | --- | --- | --- |
+| Paris | 13 | 93.7 | 6.0% |
+| Lyon | 26 | 85.7 | 10.9% |
+| Montpellier | 31 | 83.6 | 7.0% |
+| Toulouse | 33 | 83.0 | 6.1% |
+| Strasbourg | 38 | 81.3 | 10.6% |
+| Bordeaux | 128 | 58.8 | 10.1% |
+| Toulon | 177 | 51.8 | 6.8% |
+| Saint-Étienne | 192 | 49.0 | 7.6% |
+| Nice | 212 | 45.4 | 16.0% |
+| **Marseille** | **222** | **42.3** | **11.8%** |
+| Dijon | 252 | 32.1 | 20.7% |
+
+Every rank comes with a likely range. We re-ran the whole ranking 2,000 times under different assumptions, and Marseille landed anywhere from 207th to 233rd. That range overlaps with Nice, Saint-Étienne, Chemnitz, Gliwice and Leicester, so read that group as a close cluster rather than a strict order.
+
+Marseille's score is below the 300-city average of 54.9. Its nearest neighbours in the ranking are Chemnitz (220th), Radom (221st), Prato (223rd) and Gliwice (224th). London is 199th.
+
+## Why does Marseille rank where it does?
+
+Each city in the index gets three scores: how risky its streets are (40% of the total), how risky a typical journey is (30%), and how much of daily life people can reach on connected calm streets (30%). Marseille is low on all three, and lowest on the third.
+
+Its streets rank 177th in Europe and 23rd of the 25 French cities. Yet six French cities, Nice and Dijon among them, have a larger share of street length rated High risk.
+
+Typical journeys come 226th, and only three French cities do worse. We plan 210 everyday trips across each city and score the streets those routes use.
+
+Access is the weak point, at 235th in Europe and last in France. The next-lowest French city, Le Havre, is 205th. Paris is 6th and Lyon 10th.
+
+Valencia, a city of similar size, has about the same High-risk share (12.0%) and ranks 47th. The difference is in typical journeys, where Valencia is 36th, and access, where it is 14th.
+
+## Which streets in Marseille carry the most risk?
+
+We ranked 144 named main roads in Marseille. Here we name only the highest-risk ones with little or no separated cycle track, meaning a track is mapped along less than a quarter of their length. Boulevard Michelet is the highest-risk of them, followed by Avenue du Prado, Avenue des Olives, Avenue des Chartreux, Avenue des Peintres Roux, Avenue des Poilus, Avenue Jean-Paul Sartre and Avenue de la Croix Rouge. Road tunnels are left out.
+
+Of the 20 highest-risk main roads, 7 have a cycle track along a quarter or more of their length, so they are not on that list.
+
+At the lower-risk end are main roads such as Rue Saint-Jean du Désert, Rue Peyssonnel, Avenue André Zénatti, Rue du Commandant Rolland and Boulevard de la Pomme.
+
+These ratings describe how each street is built: its speed limit, traffic, number of lanes, heavy vehicles, and whether the bike lane is a separated track or a line of paint. If you ride in Marseille and think we've rated a street wrong, write to contact@defensivepedal.com. Corrections go back into the map.
+
+## Is the score checked against real crashes?
+
+Yes, and France is part of the test. We checked the score against official crash records from five countries: Germany, Switzerland, Belgium, France and Spain. The records cover 2,034 cyclist counting sites, about 4 billion cyclist journeys and 1,169 serious or fatal injuries. On the roads the score rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best. The study is public: [Severity Without Frequency](https://doi.org/10.5281/zenodo.23051502).
+
+## I'm new to cycling. Where do I start in Marseille?
+
+Start with the route. Marseille's calm streets don't join up well, so a quiet route may cover part of your trip and then run out at a main road.
+
+Look at where your trip meets the roads named above, and find a way that crosses them rather than following them. Ride it once at a quiet time, then try it on a workday. There's more in [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+[Read the guide: How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+## What this score doesn't tell you
+
+The score predicts how badly a crash ends (injury severity), not whether a crash happens.
+
+It was checked against official crash records from major European cities in five countries. That check found the score's signal along streets and not at junctions, where much urban cycling harm happens.
+
+The figures are associations, not causes. Nothing yet shows that changing one rider's route changes their outcome.
+
+A city's score is an average over its whole street network. Risk changes street by street.
+
+## Questions about cycling in Marseille
+
+### Is Marseille safer to cycle than Nice?
+
+The two are too close to separate on this measure, because their likely rank ranges overlap. Marseille ranks 222nd of 300 with a score of 42.3 (likely 207th–233rd), and Nice ranks 212th with 45.4 (likely 197th–219th). Higher score = lower assessed risk.
+
+### What does Marseille's score of 42.3 mean?
+
+It places Marseille 222nd of the 300 European cities in the Pedalability Index 2026. The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities, not an absence of safety, and no score means a city is free of risk.
+
+### Does the score say how likely a crash is in Marseille?
+
+No. The score predicts how badly a crash ends, not whether one happens. It also has no signal at junctions, where much urban cycling harm happens.
+
+### Is Marseille safer to cycle in than Nice?
+
+By our measure, Nice ranks a little higher, 212th against Marseille's 222nd, and their likely ranges overlap, so treat them as close. Nice has more street length rated High risk (16.0% against 11.8%), but Marseille does worse on typical journeys and access.
+
+### What is the best French city for cycling?
+
+On our index, Paris (13th), then Lyon (26th), Montpellier (31st), Toulouse (33rd) and Grenoble (35th). Marseille is 24th of the 25 French cities.
+
+### Why does Marseille rank so far below Paris?
+
+Paris is 13th, and the biggest gap is in access: Paris is 6th for reaching daily life on calm streets, Marseille 235th. Paris also does better on typical journeys (33rd against 226th) and on its streets (17th against 177th).
+
+## Sources
+
+- Pedalability Index 2026, city data file (CC BY 4.0): defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, likely rank ranges from 2,000 re-runs: defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, 'Three questions, one rank': defensivepedal.tech/pedalability-index/
+
+- Defensive Pedal street risk model, Marseille main roads ranked by length-weighted risk, with separated cycle tracks from OpenStreetMap, computed December 2026 (method: defensivepedal.tech/methodology)
+
+- How Defensive Pedal scores street risk: defensivepedal.tech/methodology
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (abstract; stated limitations; §3.8 on junctions)
+
+Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalability-index/data/eu300_city_index.csv) (CSV, CC BY 4.0). Full ranking: [Pedalability Index 2026](https://defensivepedal.tech/pedalability-index/).
+
+Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=marseille).
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
+
+Source: https://defensivepedal.tech/pedalability-index/france/marseille/

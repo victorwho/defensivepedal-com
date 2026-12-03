@@ -2,13 +2,13 @@
 
 The 3 ranked cities in Austria average 68.1 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Vienna ranks highest (59th of 300, score 74.6) and Linz lowest (127th, score 59.0). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Austria ranked by cycling risk
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
-| 59 | Vienna | 74.6 | 42–88 | 18.1% | Tier 1 (lower assessed risk) |
+| 59 | [Vienna](https://defensivepedal.tech/pedalability-index/austria/vienna/) | 74.6 | 42–88 | 18.1% | Tier 1 (lower assessed risk) |
 | 73 | Graz | 70.6 | 65–89 | 13.9% | Tier 1 (lower assessed risk) |
 | 127 | Linz | 59.0 | 101–175 | 23.1% | Tier 2 (middle) |
 

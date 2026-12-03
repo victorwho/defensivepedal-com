@@ -2,7 +2,7 @@
 
 The 25 ranked cities in Italy average 41.3 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Bologna ranks highest (45th of 300, score 78.8) and Catania lowest (282nd, score 17.5). The average is a simple mean of the ranked cities, not weighted by population.
 
-Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Italy ranked by cycling risk
 
@@ -14,20 +14,20 @@ Updated 27 November 2026 · Victor Rotariu · [How the score works](https://defe
 | 150 | Florence | 56.4 | 114–172 | 11.0% | Tier 2 (middle) |
 | 160 | Modena | 54.3 | 75–219 | 18.6% | Tier 2 (middle) |
 | 175 | Bergamo | 51.9 | 140–191 | 10.2% | Tier 2 (middle) |
-| 178 | Turin | 51.8 | 39–223 | 20.1% | Tier 2 (middle) |
+| 178 | [Turin](https://defensivepedal.tech/pedalability-index/italy/turin/) | 51.8 | 39–223 | 20.1% | Tier 2 (middle) |
 | 180 | Parma | 51.6 | 81–218 | 20.2% | Tier 2 (middle) |
 | 195 | Verona | 48.4 | 139–214 | 14.6% | Tier 2 (middle) |
 | 196 | Pescara | 48.4 | 155–209 | 14.3% | Tier 2 (middle) |
 | 211 | Brescia | 45.5 | 123–237 | 15.2% | Tier 3 (higher assessed risk) |
 | 223 | Prato | 42.2 | 147–250 | 17.8% | Tier 3 (higher assessed risk) |
-| 227 | Genoa | 40.1 | 196–252 | 9.4% | Tier 3 (higher assessed risk) |
-| 242 | Milan | 36.8 | 218–251 | 16.3% | Tier 3 (higher assessed risk) |
+| 227 | [Genoa](https://defensivepedal.tech/pedalability-index/italy/genoa/) | 40.1 | 196–252 | 9.4% | Tier 3 (higher assessed risk) |
+| 242 | [Milan](https://defensivepedal.tech/pedalability-index/italy/milan/) | 36.8 | 218–251 | 16.3% | Tier 3 (higher assessed risk) |
 | 244 | Padua | 36.5 | 234–252 | 16.1% | Tier 3 (higher assessed risk) |
 | 251 | Trieste | 32.4 | 248–258 | 14.9% | Tier 3 (higher assessed risk) |
-| 255 | Rome | 31.2 | 243–266 | 14.8% | Tier 3 (higher assessed risk) |
+| 255 | [Rome](https://defensivepedal.tech/pedalability-index/italy/rome/) | 31.2 | 243–266 | 14.8% | Tier 3 (higher assessed risk) |
 | 260 | Cagliari | 29.5 | 245–271 | 21.5% | Tier 3 (higher assessed risk) |
-| 263 | Naples | 28.4 | 232–275 | 11.8% | Tier 3 (higher assessed risk) |
-| 264 | Palermo | 28.3 | 258–270 | 15.5% | Tier 3 (higher assessed risk) |
+| 263 | [Naples](https://defensivepedal.tech/pedalability-index/italy/naples/) | 28.4 | 232–275 | 11.8% | Tier 3 (higher assessed risk) |
+| 264 | [Palermo](https://defensivepedal.tech/pedalability-index/italy/palermo/) | 28.3 | 258–270 | 15.5% | Tier 3 (higher assessed risk) |
 | 265 | Messina | 26.8 | 221–280 | 9.3% | Tier 3 (higher assessed risk) |
 | 269 | Taranto | 25.5 | 264–272 | 14.6% | Tier 3 (higher assessed risk) |
 | 273 | Reggio Calabria | 23.1 | 245–286 | 14.9% | Tier 3 (higher assessed risk) |

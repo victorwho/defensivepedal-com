@@ -1,0 +1,124 @@
+# Is it safe to cycle in Berlin?
+
+Berlin rates lower-risk than most of Europe for cycling, by our measure. It ranks **64th of 300 cities** in the Pedalability Index 2026, with a score of 72.4 out of 100 (higher means lower assessed risk). Among 49 German cities it is 11th. About 8.7% of its street length is rated High risk.
+
+Berlin's streets rank 44th of 300 cities. A typical journey across the city ranks 119th.
+
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## Key numbers for Berlin
+
+| Rank among 300 European cities | 64th |
+| --- | --- |
+| Likely rank range (90% of 2,000 re-runs) | 50th–83rd |
+| Index score (0–100) | 72.4 |
+| Likely score range | 67.5–78.7 |
+| Tier | Tier 1 (lower assessed risk) |
+| Share of street length rated High risk | 8.7% |
+| Street network scored | 8,764 km |
+| Population | 3,235,142 |
+
+The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
+
+## How does Berlin compare with other German cities?
+
+| City | Rank of 300 | Score | Street length rated High risk |
+| --- | --- | --- | --- |
+| Hanover | 21 | 89.0 | 5.3% |
+| Munich | 23 | 88.0 | 4.6% |
+| Bremen | 25 | 86.6 | 5.9% |
+| Münster | 44 | 79.1 | 6.6% |
+| **Berlin** | **64** | **72.4** | **8.7%** |
+| Düsseldorf | 72 | 70.7 | 8.9% |
+| Cologne | 88 | 67.1 | 11.5% |
+| Hamburg | 106 | 62.2 | 10.2% |
+| Leipzig | 120 | 60.1 | 8.7% |
+| Frankfurt | 142 | 57.6 | 14.3% |
+| Stuttgart | 163 | 53.8 | 10.8% |
+| Dresden | 171 | 52.2 | 9.7% |
+
+We re-ran the whole ranking 2,000 times under different assumptions, and Berlin landed anywhere from 50th to 83rd. That range overlaps with Freiburg, Duisburg, Mannheim, Bonn and Augsburg, so read that group as a close cluster rather than a strict order. Hanover and Munich are clear of it; their worst likely ranks are 32nd and 36th.
+
+Hamburg sits below the group. Its best likely rank, 84th, is one place past Berlin's worst, so Berlin comes out ahead under almost every assumption.
+
+Across Europe, Berlin's neighbours in the ranking include Nancy (63rd) and Bonn (66th), and Vienna is 59th. [Paris](https://defensivepedal.tech/pedalability-index/france/paris/) is 13th and [London](https://defensivepedal.tech/pedalability-index/united-kingdom/london/) 199th. The average score across all 300 cities is 54.9.
+
+## Why does Berlin rank where it does?
+
+Berlin's three scores run from 44th to 119th in Europe. The index scores how risky a city's streets are (40% of the total), how risky a typical journey is (30%), and how much of daily life people can reach on connected calm streets (30%).
+
+Streets are Berlin's strongest measure. Among German cities they rank 11th.
+
+Typical journeys are the weakest. We plan 210 everyday trips across each city and score the streets those routes use. Eleven German cities do better here, Hanover (27th) and Munich (49th) among them.
+
+Access to daily life on connected calm streets comes 89th, 21st among German cities. Hamburg, the next-largest German city in the index, ranks lower on both: 200th for journeys and 125th for access.
+
+## Is the score checked against real crashes?
+
+Yes, and Germany is part of the test. We tested the score against official crash records from five countries: Germany, Switzerland, Belgium, France and Spain. The records cover 2,034 cyclist counting sites, about 4 billion cyclist journeys and 1,169 serious or fatal injuries. On the roads the score rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best. The study is public: [Severity Without Frequency](https://doi.org/10.5281/zenodo.23051502).
+
+## I'm new to cycling. Where do I start in Berlin?
+
+Start with the route. A typical journey in Berlin rates worse than the city's streets as a whole, so the streets your trip uses matter more than the city's average. Plan your route rather than taking the most direct one by default.
+
+Ride it once at a quiet time, then try it on a workday. There's more in [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+If you ride in Berlin and think we've rated a street wrong, write to contact@defensivepedal.com. Corrections go back into the map.
+
+[Read the guide: How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+## What this score doesn't tell you
+
+The score predicts how badly a crash ends (injury severity), not whether a crash happens.
+
+It was checked against official crash records from major European cities in five countries. That check found the score's signal along streets and not at junctions, where much urban cycling harm happens.
+
+The figures are associations, not causes. Nothing yet shows that changing one rider's route changes their outcome.
+
+A city's score is an average over its whole street network. Risk changes street by street.
+
+## Questions about cycling in Berlin
+
+### Is Berlin safer to cycle than Bonn?
+
+The two are too close to separate on this measure, because their likely rank ranges overlap. Berlin ranks 64th of 300 with a score of 72.4 (likely 50th–83rd), and Bonn ranks 66th with 71.9 (likely 49th–102nd). Higher score = lower assessed risk.
+
+### What does Berlin's score of 72.4 mean?
+
+It places Berlin 64th of the 300 European cities in the Pedalability Index 2026. The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities, not an absence of safety, and no score means a city is free of risk.
+
+### Does the score say how likely a crash is in Berlin?
+
+No. The score predicts how badly a crash ends, not whether one happens. It also has no signal at junctions, where much urban cycling harm happens.
+
+### Is Berlin safer to cycle in than Hamburg?
+
+By our measure, yes. Berlin ranks 64th of 300 and Hamburg 106th. The biggest gap is in typical journeys, where Berlin is 119th and Hamburg 200th.
+
+### What is the best German city for cycling?
+
+On our index, Hanover (21st), then Munich (23rd), Bremen (25th), Braunschweig (27th) and Lübeck (28th). Berlin is 11th of the 49 German cities.
+
+### Why does Berlin rank below Paris?
+
+Paris is 13th, and the biggest gap is in typical journeys: Paris is 33rd, Berlin 119th. Paris also does better on access to daily life on calm streets (6th against 89th) and on its streets (17th against 44th).
+
+## Sources
+
+- Pedalability Index 2026, city data file (CC BY 4.0): defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, likely rank ranges from 2,000 re-runs: defensivepedal.tech/pedalability-index/
+
+- Pedalability Index 2026, 'Three questions, one rank': defensivepedal.tech/pedalability-index/
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (abstract; stated limitations; §3.8 on junctions)
+
+Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalability-index/data/eu300_city_index.csv) (CSV, CC BY 4.0). Full ranking: [Pedalability Index 2026](https://defensivepedal.tech/pedalability-index/).
+
+Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=berlin).
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
+
+Source: https://defensivepedal.tech/pedalability-index/germany/berlin/
