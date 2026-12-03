@@ -4,7 +4,7 @@ Bristol sits in the middle of Europe for cycling risk, by our measure. It ranks 
 
 In Bristol the streets are better than the network. They come second among UK cities and 99th in Europe, but for reaching daily life on connected calm streets Bristol is 212th.
 
-Updated 29 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Key numbers for Bristol
 
@@ -55,7 +55,7 @@ Access is the weak point, at 212th. That's still mid-table for the UK, where Lon
 
 ## Which streets in Bristol carry the most risk?
 
-We ranked 91 named main streets in Bristol. Callington Road rates riskiest, followed by Easton Way, Brunel Way, Severn Road, Hartcliffe Way, the Portway and Newfoundland Way. Saint Philips Causeway, Hengrove Way, Hotwell Road, Bath Road, Whiteladies Road and Westbury Road are also in the top 20. Bristol's city boundary reaches out to Avonmouth and the Severn estuary, so some of these roads are a long way from the centre.
+We ranked 91 named main streets in Bristol. Eleven of the 20 highest-risk have a cycle track or shared path beside them for a quarter or more of their length. The roads below are the highest-risk ones with little or none: Newfoundland Way, Bridgwater Road, Airport Road, Passage Road, Falcondale Road, Westbury Road, Bath Road and Whiteladies Road. Newfoundland Way rates highest-risk of them. Bristol's city boundary reaches out to Avonmouth and the Severn estuary, so some of these roads are a long way from the centre.
 
 At the lower-risk end are main streets such as Saint Peters Rise, Westbury Lane, Wick Road, Stockwood Lane and Coombe Lane. Similar names can sit at opposite ends. Westbury Road is among the 20 highest-risk main streets in Bristol, while Westbury Lane is second from the bottom of the list.
 

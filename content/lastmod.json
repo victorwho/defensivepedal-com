@@ -30,13 +30,13 @@
   "published": "2026-11-28"
  },
  "/fr/pedalability-index/france/lyon/": {
-  "hash": "448561bde06a3809",
-  "modified": "2026-11-28",
+  "hash": "9264f40038c22d1b",
+  "modified": "2026-12-03",
   "published": "2026-11-28"
  },
  "/fr/pedalability-index/france/paris/": {
-  "hash": "536e863ebb2591e6",
-  "modified": "2026-11-28",
+  "hash": "cc36a0591e5ae190",
+  "modified": "2026-12-03",
   "published": "2026-11-28"
  },
  "/guides/": {
@@ -150,8 +150,8 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/france/lyon/": {
-  "hash": "e7eb8308d2f304fb",
-  "modified": "2026-11-28",
+  "hash": "de30ce9cbed5cc17",
+  "modified": "2026-12-03",
   "published": "2026-11-27"
  },
  "/pedalability-index/france/marseille/": {
@@ -160,8 +160,8 @@
   "published": "2026-12-03"
  },
  "/pedalability-index/france/paris/": {
-  "hash": "d81740ab034422a1",
-  "modified": "2026-11-28",
+  "hash": "03aa5ad9c894b2ff",
+  "modified": "2026-12-03",
   "published": "2026-11-27"
  },
  "/pedalability-index/germany/": {
@@ -380,13 +380,13 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/romania/brasov/": {
-  "hash": "aa9351a9bdbbb1a1",
-  "modified": "2026-11-29",
+  "hash": "03705a9fe5dec503",
+  "modified": "2026-12-03",
   "published": "2026-11-29"
  },
  "/pedalability-index/romania/bucharest/": {
-  "hash": "8ba4a36ebae8488d",
-  "modified": "2026-11-29",
+  "hash": "7ecc98ea50ec0af8",
+  "modified": "2026-12-03",
   "published": "2026-11-29"
  },
  "/pedalability-index/slovakia/": {
@@ -475,8 +475,8 @@
   "published": "2026-12-03"
  },
  "/pedalability-index/united-kingdom/bristol/": {
-  "hash": "12b6f85615b6c8b0",
-  "modified": "2026-11-29",
+  "hash": "685ff6c032c3b3d2",
+  "modified": "2026-12-03",
   "published": "2026-11-29"
  },
  "/pedalability-index/united-kingdom/glasgow/": {
@@ -490,8 +490,8 @@
   "published": "2026-12-03"
  },
  "/pedalability-index/united-kingdom/london/": {
-  "hash": "4975274faa18ee67",
-  "modified": "2026-11-29",
+  "hash": "c3689391d092cc66",
+  "modified": "2026-12-03",
   "published": "2026-11-29"
  },
  "/pedalability-index/united-kingdom/manchester/": {

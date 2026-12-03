@@ -4,7 +4,7 @@ Brașov is one of the higher-risk cities in Europe for cycling, by our measure. 
 
 About 18% of Brașov's street length is rated High risk, less than in Bucharest, Sibiu or Timișoara. The riskiest streets are the roads into town and the ring road, and for a typical trip across town Brașov ranks 280th of 300.
 
-Updated 29 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Key numbers for Brașov
 
@@ -80,7 +80,7 @@ Put together, Brașov has calmer streets close to home, and far fewer once you c
 
 We ranked the 56 main streets that run for more than 900 metres inside the city boundary. The riskiest are the roads into town and the ring around it. Strada Hărmanului rates riskiest of all, followed by Calea București. Bulevardul Griviței and Calea Feldioarei are both in the top seven, and Centura Brașov, the ring road, is in the top 20. They are long roads, too: Calea Feldioarei runs for more than 10 km inside the city and Calea București for 9 km.
 
-Closer to the centre, Bulevardul 15 Noiembrie is the third highest-risk main street in Brașov and Bulevardul Eroilor is 11th.
+Closer to the centre, Bulevardul 15 Noiembrie is among the three highest-risk main streets in Brașov.
 
 At the lower-risk end are Strada Bucegi, Strada Bârsei, Strada Ioan V. Socec and Strada De Mijloc. Strada Bucegi is the lowest-risk of the 56.
 

@@ -4,7 +4,7 @@ Lyon is one of Europe's lower-risk cities for cycling, by our measure. It ranks 
 
 Lyon is a city of good islands. It ranks 10th in Europe for how many residents can reach daily life on calm streets, but 75th for a typical trip across town, because crossing between those islands still means using the big roads.
 
-Updated 28 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Key numbers for Lyon
 
@@ -50,13 +50,11 @@ Put together, Lyon is calm where you live and harder when you cross town. Strasb
 
 ## Which streets in Lyon carry the most risk?
 
-The riskiest main roads run along and across the rivers. Six of the 20 highest-risk are quais beside the Rhône, among them Quai Claude Bernard, Quai Jean Moulin and Quai du Docteur Gailleton. Most of the rest are big avenues and cours east of the Rhône: Avenue Tony Garnier in Gerland, which rates riskiest of all, Avenue Berthelot, Cours Gambetta, Rue Garibaldi and Cours Albert Thomas.
+Several of Lyon's highest-risk main roads now have a separated cycle track along part or most of their length. The roads below are the highest-risk ones with little or no separated track, meaning one mapped along less than a quarter of their length: Cours Gambetta, Quai Raoul Carrié, Rue Joannès Carret, Quai Joseph Gillet, Rue Commandant Charcot, Rue de Saint-Cyr, Montée de Choulans and Avenue Sidoine Apollinaire. Cours Gambetta rates highest-risk of them.
 
-The bridges rate as high-risk too. Of the 16 named bridges over the Rhône and Saône, 13 rate as riskier than three in four of the city's main streets, and the Pont de Lattre de Tassigny, Pont Robert Schuman, Pont Gallieni and Pont Pasteur are among the highest-risk roads in Lyon. That's where the gaps in the network are. Many neighbourhoods are calm, but getting from one to the next often means a quai or a bridge.
+Speed limits differ between the two ends of the list. Lyon has made 30 km/h the limit on almost all of its streets, keeping 50 km/h (70 in a few places) only on certain roads. Cours Gambetta is mapped above 30 km/h along its whole length. Every lower-risk street named below is mapped at 30 km/h or less.
 
-Speed explains much of the pattern. Lyon has made 30 km/h the limit on almost all of its streets, keeping 50 km/h (70 in a few places) only on certain roads. The quais, avenues and bridges named above are mapped above 30 km/h for most of their length. Every lower-risk street named below is mapped at 30 km/h or less.
-
-At the lower-risk end are main streets such as Rue Bataille, Cours Charlemagne, Avenue Général Frère and Cours Lafayette. Cours Lafayette shows how sudden the change can be: the street rates among the lowest-risk in Lyon, while the Pont Lafayette at its western end rates as riskier than three in four main streets.
+At the lower-risk end are main streets such as Rue Bataille, Cours Charlemagne, Avenue Général Frère and Cours Lafayette.
 
 These ratings describe how each street is built: its speed limit, traffic, number of lanes, heavy vehicles, and whether the bike lane is a separated track or a line of paint. If you ride in Lyon and think we've rated a street wrong, write to contact@defensivepedal.com. Corrections go back into the map.
 
@@ -124,7 +122,7 @@ Yes, by a wide margin. Bordeaux ranks 128th and Marseille 222nd.
 
 - How Defensive Pedal scores street risk: defensivepedal.tech/methodology
 
-- Defensive Pedal street risk model, Lyon main streets and bridges ranked by length-weighted risk, computed November 2026 (method: defensivepedal.tech/methodology)
+- Defensive Pedal street risk model, Lyon main roads ranked by length-weighted risk and checked for separated cycle tracks in OpenStreetMap, computed December 2026 (method: defensivepedal.tech/methodology)
 
 - Métropole de Lyon, Agence des Mobilités, 'La Ville à 30 km/h': mobilites.grandlyon.com/ville30 (checked 28 November 2026)
 

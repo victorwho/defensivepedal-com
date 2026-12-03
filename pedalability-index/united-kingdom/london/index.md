@@ -2,9 +2,9 @@
 
 London is riskier to cycle than most large European cities, by our measure. Greater London ranks **199th of 300 European cities** in the Pedalability Index 2026, with a score of 48.2 out of 100 (higher means lower assessed risk). About 16% of its street length is rated High risk, against 6% in Paris.
 
-London's riskiest roads for cycling are long ones. The Western Avenue and the North Circular run for about 60 km between them inside Greater London, and both rank among the ten highest-risk of more than 1,400 main roads.
+Of London's 25 highest-risk main roads, at least 12 have a cycle track or shared path along most of their length. Hendon Way, about 7 km long and among the 15 highest-risk, has none mapped.
 
-Updated 29 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Key numbers for London
 
@@ -59,9 +59,9 @@ Access is the weak point, at 221st. Fewer Londoners can get to shops, schools an
 
 ## Which streets in London carry the most risk?
 
-We ranked 1,409 named main roads. The riskiest are the big arterials and trunk roads, mostly in outer London. The single highest-risk is the Watford By-pass, followed by the Greenford Flyover and the Western Avenue (A40). Also in the top 20 are the North Circular Road (A406), the Staples Corner Flyover, Barnet Way, Watford Way and Hendon Way (A41) and the Great North Way. Closer in, the Westway, the Blackwall Tunnel Northern Approach and Aspen Way make the same list.
+We ranked 1,409 named main roads. The riskiest are the big arterials and trunk roads, mostly in outer London, and many of them have a cycle track or shared path beside the carriageway: of the 25 highest-risk, at least 12 have one mapped along most of their length.
 
-These aren't short stretches. The Western Avenue runs for about 32 km inside Greater London and the North Circular for about 28 km, and both rank in the top ten.
+The roads below are the highest-risk ones with little or no separated track, meaning one mapped along less than a quarter of their length: Ellesmere Road, Pinkham Way, Hendon Way, Aspen Way, Brockley Hill and Lyttelton Road. Hendon Way is the longest of them, at about 7 km.
 
 At the lower-risk end are main roads such as Grosvenor Road in Pimlico, Anson Road and Grove Park Road. Burtons Road rates lowest of all.
 
@@ -77,7 +77,7 @@ London's score comes from the same model, built from the same street features. T
 
 Pick the route before the bike. London's risk is concentrated on its big through roads, and its calm streets don't always join up, so a calm way to work can take some finding.
 
-Look for a way that crosses the arterials rather than following them, and keep off roads like the North Circular and the Western Avenue until you feel at ease. Ride the route once on a weekend before you try it on a workday. Our guide on [starting to cycle to work when traffic scares you](https://defensivepedal.tech/guides/start-cycling-to-work/) goes through it step by step.
+Look for a way that crosses the arterials rather than following them, and where a big road has a separated track, use it. Keep off roads like Hendon Way until you feel at ease. Ride the route once on a weekend before you try it on a workday. Our guide on [starting to cycle to work when traffic scares you](https://defensivepedal.tech/guides/start-cycling-to-work/) goes through it step by step.
 
 [Read the guide: How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
 

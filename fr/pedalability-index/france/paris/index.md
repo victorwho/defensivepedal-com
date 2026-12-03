@@ -2,9 +2,9 @@
 
 D’après notre indice, Paris est l’une des grandes villes européennes les moins risquées à vélo. Elle est **13e sur 300** au Pedalability Index 2026, avec un score de 93,7 sur 100 (plus le score est élevé, plus le risque évalué est faible). Environ 6 % de ses rues (en longueur) sont classées à risque élevé, contre 16 % à Londres.
 
-À Paris, les grands axes les plus risqués ne sont pas au centre : ils forment une ceinture. Presque tous les boulevards des Maréchaux, juste à l’intérieur du périphérique, comptent parmi les rues les plus risquées de la ville selon notre modèle.
+Sur les 30 grands axes parisiens les plus risqués, 23 sont aujourd’hui longés par une piste cyclable séparée sur la majeure partie de leur longueur. Parmi ceux qui n’en ont pas ou presque pas : le boulevard Suchet, le boulevard Saint-Germain et l’avenue d’Iéna.
 
-Mis à jour le 28 novembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 3 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Chiffres clés pour Paris
 
@@ -46,9 +46,9 @@ Pour les trajets types, Paris est 33e. Nous calculons 210 trajets du quotidien d
 
 ## Quelles rues de Paris sont les plus risquées à vélo ?
 
-Les grands axes les plus risqués ne sont pas au centre. Ils forment une ceinture. Presque tous les boulevards des Maréchaux, qui font le tour de la ville juste à l’intérieur du périphérique, comptent parmi les rues les plus risquées de Paris selon notre modèle : boulevards Macdonald, Poniatowski, Masséna, Jourdan, Lefebvre, Davout, Mortier, Brune, Soult et Kellermann. La rue la plus risquée de toutes est l’avenue des Champs-Élysées.
+La plupart des grands axes parisiens les plus risqués sont aujourd’hui longés par une piste cyclable séparée. Sur les 30 axes les plus risqués, 23 en ont une sur la majeure partie de leur longueur : c’est sur la piste, et non sur la chaussée, que l’on roule.
 
-Ce sont pour l’essentiel les axes que Paris a laissés hors de la limitation à 30 km/h. Quand la plus grande partie de la ville est passée à 30 en août 2021, les Maréchaux, les Champs-Élysées et une courte liste d’autres axes sont restés à 50 km/h, dont le cours de Vincennes et une partie du boulevard Malesherbes, du boulevard Diderot et de la voie Georges-Pompidou. Toutes ces rues figurent parmi nos 20 grands axes les plus risqués.
+Les axes ci-dessous sont les plus risqués parmi ceux qui n’ont pas ou presque pas de piste séparée, c’est-à-dire une piste cartographiée sur moins d’un quart de leur longueur : le boulevard Suchet, le boulevard Saint-Germain, l’avenue d’Iéna, le boulevard du Montparnasse, l’avenue Foch, l’avenue de Ségur, l’avenue Marceau et l’avenue Bosquet. Le boulevard Suchet est le plus risqué d’entre eux : les photos de rue montrent plusieurs voies de circulation et une bande cyclable peinte.
 
 À l’autre bout de l’échelle, on trouve des axes où la vitesse est plus basse et le trafic moins dense, comme la rue d’Alésia, l’avenue Georges-Mandel, l’avenue de Saint-Mandé ou le boulevard de Grenelle.
 
@@ -81,7 +81,7 @@ Baisser la vitesse a plus compté pour le score que construire des pistes. C’e
 
 Choisissez l’itinéraire avant le vélo. Paris est 6e en Europe pour la part des lieux du quotidien accessibles par des rues calmes et reliées entre elles : un chemin plus tranquille existe généralement, il reste à le trouver.
 
-Évitez les Maréchaux et les grandes places tant que vous ne vous sentez pas à l’aise. Faites d’abord votre trajet un week-end, puis refaites-le un jour de semaine.
+Sur les grands boulevards, empruntez la piste cyclable séparée quand il y en a une. Gardez les axes cités plus haut et les grandes places pour plus tard, quand vous serez à l’aise. Faites d’abord votre trajet un week-end, puis refaites-le un jour de semaine.
 
 [Lire le guide : Comment se mettre au vélotaf quand la circulation fait peur ?](https://defensivepedal.tech/fr/guides/commencer-le-velotaf/)
 

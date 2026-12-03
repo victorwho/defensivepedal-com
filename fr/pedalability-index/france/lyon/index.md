@@ -4,7 +4,7 @@ Selon notre mesure, Lyon est l’une des villes d’Europe où le vélo est le m
 
 Lyon est un archipel de quartiers calmes : 10e en Europe pour la part d’habitants qui rejoignent leur quotidien par des rues apaisées, mais 75e pour un trajet type à travers la ville, car passer d’une île à l’autre oblige encore à emprunter les grands axes.
 
-Mis à jour le 28 novembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 3 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Chiffres clés pour Lyon
 
@@ -50,13 +50,11 @@ En résumé, Lyon est calme près de chez soi et plus difficile dès qu’on tra
 
 ## Quelles rues de Lyon sont les plus risquées à vélo ?
 
-Les grands axes les plus risqués longent et traversent les fleuves. Six des 20 axes les plus risqués sont des quais du Rhône, dont le quai Claude-Bernard, le quai Jean-Moulin et le quai du Docteur-Gailleton. La plupart des autres sont de grandes avenues et de grands cours à l’est du Rhône : l’avenue Tony-Garnier à Gerland, la plus risquée de toutes, l’avenue Berthelot, le cours Gambetta, la rue Garibaldi et le cours Albert-Thomas.
+Plusieurs des grands axes lyonnais les plus risqués sont aujourd’hui longés par une piste cyclable séparée sur une partie ou la majeure partie de leur longueur. Les axes ci-dessous sont les plus risqués parmi ceux qui n’ont pas ou presque pas de piste séparée, c’est-à-dire une piste cartographiée sur moins d’un quart de leur longueur : le cours Gambetta, le quai Raoul-Carrié, la rue Joannès-Carret, le quai Joseph-Gillet, la rue Commandant-Charcot, la rue de Saint-Cyr, la montée de Choulans et l’avenue Sidoine-Apollinaire. Le cours Gambetta est le plus risqué d’entre eux.
 
-Les ponts sont eux aussi classés parmi les axes à risque. Sur les 16 ponts du Rhône et de la Saône étudiés, 13 sont notés plus risqués que trois grands axes lyonnais sur quatre, et les ponts De-Lattre-de-Tassigny, Robert-Schuman, Gallieni et Pasteur comptent parmi les axes les plus risqués de la ville. C’est là que se trouvent les ruptures de continuité du réseau : beaucoup de quartiers sont calmes, mais passer de l’un à l’autre oblige souvent à prendre un quai ou un pont.
+Les limitations de vitesse diffèrent aux deux bouts du classement. Lyon a fait du 30 km/h la limite sur la quasi-totalité de ses rues et ne garde le 50 km/h (exceptionnellement le 70) que sur certains axes. Le cours Gambetta figure dans les données avec une limite supérieure à 30 km/h sur toute sa longueur. Toutes les rues les moins risquées citées ci-dessous y sont limitées à 30 km/h ou moins.
 
-La vitesse pèse lourd dans ces notes. Lyon a fait du 30 km/h la limite sur la quasi-totalité de ses rues et ne garde le 50 km/h (exceptionnellement le 70) que sur certains axes. Les quais, avenues et ponts cités plus haut figurent dans les données avec une limite supérieure à 30 km/h sur la majeure partie de leur longueur. Toutes les rues les moins risquées citées ci-dessous y sont limitées à 30 km/h ou moins.
-
-À l’autre bout du classement, on trouve des axes comme la rue Bataille, le cours Charlemagne, l’avenue du Général-Frère et le cours Lafayette. Le cours Lafayette montre à quel point le changement peut être brusque : il compte parmi les axes les moins risqués de Lyon, alors que le pont Lafayette, à son extrémité ouest, est noté plus risqué que trois grands axes sur quatre.
+À l’autre bout du classement, on trouve des axes comme la rue Bataille, le cours Charlemagne, l’avenue du Général-Frère et le cours Lafayette.
 
 Ces notes décrivent l’aménagement de chaque rue : sa limitation de vitesse, son trafic, son nombre de voies, la part de poids lourds et le fait que la voie cyclable soit une piste séparée ou une simple bande peinte. Si vous roulez à Lyon et pensez qu’une rue est notée à tort, écrivez-nous à contact@defensivepedal.com. Les corrections sont intégrées à la carte.
 
@@ -124,7 +122,7 @@ Oui, et de loin. Bordeaux est 128e et Marseille 222e.
 
 - Comment Defensive Pedal évalue le risque d’une rue : defensivepedal.tech/methodology
 
-- Modèle de risque Defensive Pedal : classement des grands axes et ponts de Lyon par risque pondéré par la longueur, calculé en novembre 2026 (méthode : defensivepedal.tech/methodology)
+- Modèle de risque Defensive Pedal : classement des grands axes de Lyon par risque pondéré par la longueur, avec vérification des pistes cyclables séparées dans OpenStreetMap, calculé en décembre 2026 (méthode : defensivepedal.tech/methodology)
 
 - Métropole de Lyon, Agence des Mobilités, « La Ville à 30 km/h » : mobilites.grandlyon.com/ville30 (consulté le 28 novembre 2026)
 

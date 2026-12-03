@@ -2,9 +2,9 @@
 
 Bucharest is one of the higher-risk cities in Europe to cycle in, by our measure. It ranks **286th of 300** in the Pedalability Index 2026, with a score of 14.6 out of 100 (higher means lower assessed risk). About 23% of its street length is rated High risk, against 6% in Paris. Lower-risk streets exist, so the route matters.
 
-Bucharest's three highest-risk main streets are central boulevards: Regina Elisabeta, Magheru and Lascăr Catargiu. Not one of the 20 highest-risk is mapped at 30 km/h or less for more than 5% of its length; 8 of the 10 lowest-risk are, for more than half of theirs.
+Bucharest's two highest-risk main streets are central boulevards: Regina Elisabeta and Magheru. Not one of the 20 highest-risk is mapped at 30 km/h or less for more than 5% of its length; 8 of the 10 lowest-risk are, for more than half of theirs.
 
-Updated 29 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Key numbers for Bucharest
 
@@ -76,9 +76,9 @@ Typical journeys are the weak point, at 289th; only 11 cities in the index do wo
 
 ## Which streets in Bucharest carry the most risk?
 
-We ranked the 248 named main streets inside the city by risk. The three highest-risk are central boulevards: Bulevardul Regina Elisabeta, Bulevardul General Gheorghe Magheru and Bulevardul Lascăr Catargiu. Bulevardul Nicolae Bălcescu, on the same central stretch, is 13th.
+We ranked the 248 named main streets inside the city by risk. The two highest-risk are central boulevards: Bulevardul Regina Elisabeta and Bulevardul General Gheorghe Magheru. Bulevardul Nicolae Bălcescu, on the same central stretch, is 13th.
 
-Most of the rest of the top 20 are the big boulevards and șosele that carry traffic across the city: Șoseaua București-Ploiești, Bulevardul Decebal, Șoseaua Kiseleff, Bulevardul Aviatorilor, Bulevardul Dimitrie Cantemir, Șoseaua Mihai Bravu, Bulevardul Unirii and Șoseaua Ștefan cel Mare.
+Most of the rest of the top 20 are the big boulevards and șosele that carry traffic across the city: Bulevardul Decebal, Bulevardul Aviatorilor, Bulevardul Dimitrie Cantemir, Șoseaua Mihai Bravu, Bulevardul Unirii and Șoseaua Ștefan cel Mare. Four of the 20 have a separated cycle track along most of their length, and one more along about a quarter; they aren't listed here.
 
 At the lower-risk end are streets such as Strada Oituz, Strada Dantelei, Drumul Valea Largă, Bulevardul Primăverii, Aleea Mizil and Strada Maior Ion Coravu.
 

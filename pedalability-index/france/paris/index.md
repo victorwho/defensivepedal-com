@@ -2,9 +2,9 @@
 
 Paris is one of the lowest-risk large cities in Europe to cycle in, by our measure. It ranks **13th of 300 European cities** in the Pedalability Index 2026, with a score of 93.7 out of 100 (higher means lower assessed risk). About 6% of its street length is rated High risk, against 16% in London.
 
-Paris's riskiest main roads aren't in the centre: they form a ring. Almost all of the Boulevards des Maréchaux, the ring road just inside the Périphérique, scores among the highest-risk streets in the city.
+Of Paris's 30 highest-risk main roads, 23 now have a separated cycle track along most of their length. The highest-risk ones that still have little or none include Boulevard Suchet, Boulevard Saint-Germain and Avenue d'Iéna.
 
-Updated 28 November 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Key numbers for Paris
 
@@ -46,9 +46,9 @@ Typical journeys come 33rd. We plan 210 everyday trips across each city and scor
 
 ## Which streets in Paris carry the most risk?
 
-The riskiest main roads aren't in the centre. They form a ring. Almost all of the Boulevards des Maréchaux, the road that circles the city just inside the Périphérique, scores among the highest-risk streets in Paris: Boulevards Macdonald, Poniatowski, Masséna, Jourdan, Lefebvre, Davout, Mortier, Brune, Soult and Kellermann. The single highest risk score belongs to the Avenue des Champs-Élysées.
+Most of Paris's highest-risk main roads now have a separated cycle track beside the carriageway. Of the 30 highest-risk, 23 have one mapped along most of their length, so the track, not the road, is where you'd ride.
 
-These are largely the roads Paris left out of its 30 km/h limit. When most of the city moved to 30 in August 2021, the Maréchaux, the Champs-Élysées and a short list of other axes kept 50 km/h, among them the Cours de Vincennes and parts of Boulevard Malesherbes, Boulevard Diderot and the Voie Georges Pompidou. All of those streets are in our 20 highest-risk main streets.
+The roads below are the highest-risk ones with little or no separated track, meaning one mapped along less than a quarter of their length: Boulevard Suchet, Boulevard Saint-Germain, Avenue d'Iéna, Boulevard du Montparnasse, Avenue Foch, Avenue de Ségur, Avenue Marceau and Avenue Bosquet. Boulevard Suchet rates highest-risk of them: street photos show several traffic lanes and a painted cycle lane.
 
 At the calm end are main streets with lower speeds and less traffic, such as Rue d'Alésia, Avenue Georges Mandel, Avenue de Saint-Mandé and Boulevard de Grenelle.
 
@@ -81,7 +81,7 @@ Lowering speeds did more for the score than building lanes. That matches the cra
 
 Pick the route before the bike. Paris is 6th in Europe for how much of daily life you can reach on connected calm streets, so a calmer way to where you're going usually exists. The work is finding it.
 
-Stay off the Maréchaux and the big squares until you feel at ease. Ride your route once on a weekend, then try it on a workday.
+On the big boulevards, use the separated cycle track where there is one. Leave the roads named above and the big squares until you feel at ease. Ride your route once on a weekend, then try it on a workday.
 
 [Read the guide: How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
 

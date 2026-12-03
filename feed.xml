@@ -10,6 +10,22 @@
 
     <!-- build:feed -->
     <item>
+      <title>Est-ce dangereux de faire du vélo à Lyon ?</title>
+      <link>https://defensivepedal.tech/fr/pedalability-index/france/lyon/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/pedalability-index/france/lyon/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Selon notre mesure, Lyon est l’une des villes d’Europe où le vélo est le moins risqué : 26e sur 300 au Pedalability Index 2026, deuxième en France après Paris, avec 85,7 sur 100 (plus le score est élevé, plus le risque évalué est faible). Environ 11 % du linéaire de ses rues est classé à risque élevé, contre 6 % à Paris.</description>
+    </item>
+
+    <item>
+      <title>Est-ce dangereux de faire du vélo à Paris ?</title>
+      <link>https://defensivepedal.tech/fr/pedalability-index/france/paris/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/pedalability-index/france/paris/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>D’après notre indice, Paris est l’une des grandes villes européennes les moins risquées à vélo. Elle est 13e sur 300 au Pedalability Index 2026, avec un score de 93,7 sur 100 (plus le score est élevé, plus le risque évalué est faible). Environ 6 % de ses rues (en longueur) sont classées à risque élevé, contre 16 % à Londres.</description>
+    </item>
+
+    <item>
       <title>Is it safe to cycle in Austria?</title>
       <link>https://defensivepedal.tech/pedalability-index/austria/</link>
       <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/austria/#2026-12-03</guid>
@@ -122,11 +138,27 @@
     </item>
 
     <item>
+      <title>Is it safe to cycle in Lyon?</title>
+      <link>https://defensivepedal.tech/pedalability-index/france/lyon/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/france/lyon/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Lyon is one of Europe's lower-risk cities for cycling, by our measure. It ranks 26th of 300 in the Pedalability Index 2026, with a score of 85.7 out of 100 (higher means lower assessed risk), second in France after Paris. About 11% of its street length is rated High risk, almost twice Paris's 6%.</description>
+    </item>
+
+    <item>
       <title>Is it safe to cycle in Marseille?</title>
       <link>https://defensivepedal.tech/pedalability-index/france/marseille/</link>
       <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/france/marseille/#2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <description>Marseille sits in the lower third of Europe for cycling risk, by our measure. It ranks 222nd of 300 cities in the Pedalability Index 2026, with a score of 42.3 out of 100 (higher means lower assessed risk), and 24th of 25 French cities. About 12% of its street length is rated High risk, against 6% in Paris.</description>
+    </item>
+
+    <item>
+      <title>Is it safe to cycle in Paris?</title>
+      <link>https://defensivepedal.tech/pedalability-index/france/paris/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/france/paris/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Paris is one of the lowest-risk large cities in Europe to cycle in, by our measure. It ranks 13th of 300 European cities in the Pedalability Index 2026, with a score of 93.7 out of 100 (higher means lower assessed risk). About 6% of its street length is rated High risk, against 16% in London.</description>
     </item>
 
     <item>
@@ -375,38 +407,6 @@
       <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/poland/#2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <description>The 19 ranked cities in Poland average 53.6 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Białystok ranks highest (91st of 300, score 66.5) and Sosnowiec lowest (226th, score 41.5). The average is a simple mean of the ranked cities, not weighted by population.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Kraków?</title>
-      <link>https://defensivepedal.tech/pedalability-index/poland/krakow/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/poland/krakow/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Kraków sits in the middle of Europe for cycling risk, by our measure. It ranks 156th of 300 cities in the Pedalability Index 2026, scoring 54.9 out of 100 (higher means lower assessed risk), the same as the average of all 300. It is 10th of 19 Polish cities, and about 10% of its street length is rated High risk.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Łódź?</title>
-      <link>https://defensivepedal.tech/pedalability-index/poland/lodz/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/poland/lodz/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Łódź sits a little above the European middle for cycling risk, by our measure. It ranks 118th of 300 cities in the Pedalability Index 2026, with a score of 60.6 out of 100 (higher means lower assessed risk). It is 5th of 19 Polish cities, and about 9% of its street length is rated High risk, against 12% in Warsaw.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Warsaw?</title>
-      <link>https://defensivepedal.tech/pedalability-index/poland/warsaw/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/poland/warsaw/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Warsaw ranks a little better than the middle of Europe for cycling risk, by our measure. It ranks 131st of 300 cities in the Pedalability Index 2026, with a score of 58.7 out of 100 (higher means lower assessed risk). It is 6th of 19 Polish cities. About 12% of its street length is rated High risk.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Wrocław?</title>
-      <link>https://defensivepedal.tech/pedalability-index/poland/wroclaw/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/poland/wroclaw/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Wrocław sits in the better third of Europe's cities for cycling risk, by our measure. It ranks 93rd of 300 cities in the Pedalability Index 2026, with a score of 65.5 out of 100 (higher means lower assessed risk). Of 19 Polish cities, it comes 2nd. About 12% of its street length is rated High risk.</description>
     </item>
 
     <!-- /build:feed -->
