@@ -60,7 +60,7 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/": {
-  "hash": "3f62d141d67e0323",
+  "hash": "95004f61cf1fe801",
   "modified": "2026-12-03",
   "published": "2026-11-24"
  },
@@ -255,9 +255,14 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/italy/": {
-  "hash": "64fc780fd69e1418",
+  "hash": "688e1853ae16ec6c",
   "modified": "2026-12-03",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/italy/bari/": {
+  "hash": "02b2d671a1da913c",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/pedalability-index/italy/genoa/": {
   "hash": "a4791d0e8ee64a47",

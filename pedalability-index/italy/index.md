@@ -31,7 +31,7 @@ Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defen
 | 265 | Messina | 26.8 | 221–280 | 9.3% | Tier 3 (higher assessed risk) |
 | 269 | Taranto | 25.5 | 264–272 | 14.6% | Tier 3 (higher assessed risk) |
 | 273 | Reggio Calabria | 23.1 | 245–286 | 14.9% | Tier 3 (higher assessed risk) |
-| 279 | Bari | 19.6 | 272–285 | 20.3% | Tier 3 (higher assessed risk) |
+| 279 | [Bari](https://defensivepedal.tech/pedalability-index/italy/bari/) | 19.6 | 272–285 | 20.3% | Tier 3 (higher assessed risk) |
 | 282 | Catania | 17.5 | 266–290 | 16.1% | Tier 3 (higher assessed risk) |
 
 The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.

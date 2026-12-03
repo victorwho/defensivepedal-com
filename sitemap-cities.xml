@@ -252,6 +252,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/italy/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/pedalability-index/italy/bari/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/italy/bari/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/italy/bari/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/pedalability-index/italy/genoa/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/italy/genoa/" />

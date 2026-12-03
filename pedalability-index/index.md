@@ -551,7 +551,7 @@ Interval = 90% rank range over the same re-runs.
 | 276 | 🇬🇧 Maidstone | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 21.3 | 13.8–29.7 | 262–284 | 3 |
 | 277 | 🇷🇴 Sibiu | [Romania](https://defensivepedal.tech/pedalability-index/romania/) | 20.7 | 16.6–24.5 | 273–279 | 3 |
 | 278 | 🇬🇧 Bournemouth | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 20.4 | 14.1–26.2 | 271–281 | 3 |
-| 279 | 🇮🇹 Bari | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 19.6 | 13.3–26.0 | 272–285 | 3 |
+| 279 | 🇮🇹 [Bari](https://defensivepedal.tech/pedalability-index/italy/bari/) | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 19.6 | 13.3–26.0 | 272–285 | 3 |
 | 280 | 🇵🇹 Braga | [Portugal](https://defensivepedal.tech/pedalability-index/portugal/) | 19.2 | 13.5–24.3 | 274–283 | 3 |
 | 281 | 🇷🇴 Timisoara | [Romania](https://defensivepedal.tech/pedalability-index/romania/) | 18.9 | 14.0–23.6 | 275–282 | 3 |
 | 282 | 🇮🇹 Catania | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 17.5 | 9.2–27.9 | 266–290 | 3 |

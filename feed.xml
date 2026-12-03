@@ -298,6 +298,14 @@
     </item>
 
     <item>
+      <title>Is it safe to cycle in Bari?</title>
+      <link>https://defensivepedal.tech/pedalability-index/italy/bari/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/italy/bari/#2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Bari ranks among the riskier cities in Europe for cycling, by our measure. It is 279th of 300 cities in the Pedalability Index 2026, with a score of 19.6 out of 100 (higher means lower assessed risk). Of the 25 Italian cities, it is 24th. About 20% of its street length is rated High risk, against 15% in Rome.</description>
+    </item>
+
+    <item>
       <title>Is it safe to cycle in Genoa?</title>
       <link>https://defensivepedal.tech/pedalability-index/italy/genoa/</link>
       <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/italy/genoa/#2026-12-03</guid>
@@ -399,14 +407,6 @@
       <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/norway/oslo/#2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <description>Oslo is in the lower-risk quarter of European cities for cycling, by our measure. It ranks 74th of 300 cities in the Pedalability Index 2026, with a score of 70.6 out of 100 (higher means lower assessed risk). It is 2nd of 4 Norwegian cities, but has the lowest share of street length rated High risk, about 4.4%.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Poland?</title>
-      <link>https://defensivepedal.tech/pedalability-index/poland/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/poland/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>The 19 ranked cities in Poland average 53.6 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Białystok ranks highest (91st of 300, score 66.5) and Sosnowiec lowest (226th, score 41.5). The average is a simple mean of the ranked cities, not weighted by population.</description>
     </item>
 
     <!-- /build:feed -->
