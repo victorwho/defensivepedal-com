@@ -30,6 +30,7 @@ const cityUrl = (c) => `${countryUrl(c)}${pathSlug(c)}/`;
 const FORMAT = {
   en: { locale: 'en-GB', ord: ordinal, pc: (x) => `${x}%` },
   fr: { locale: 'fr-FR', ord: (n) => (n === 1 ? '1er' : `${n}e`), pc: (x) => `${x}\u00a0%` },
+  ro: { locale: 'ro-RO', ord: (n) => String(n), pc: (x) => `${x}%` }, // Romanian templates say "locul {rank_ord}"
 };
 const fmt = (lang) => {
   const f = FORMAT[lang];
@@ -268,9 +269,10 @@ export function plan(texts, cityDrafts = []) {
     const visibleFaq = [...faq, ...draftFaq];
     const schemaFaq = [...visibleFaq, ...(ext?.questions || []).filter(([q]) => !visibleFaq.some(([q2]) => q2 === q))];
     const own = (p) => p && localized(p.key, lang);
-    const colon = en ? ':' : '\u00a0:';
-    const startLinks = [guide && `<a href="${own(guide).url}">${esc(t.start_guide)}${colon} ${esc(own(guide).title)}</a>`,
-      research && `<a href="${own(research).url}">${esc(t.start_research)}${colon} ${esc(own(research).title)}</a>`].filter(Boolean);
+    const colon = lang === 'fr' ? '\u00a0:' : ':';
+    // A page with no translation falls back to the English one; say so after its title.
+    const startLink = (label, p) => `<a href="${own(p).url}">${esc(label)}${colon} ${esc(own(p).title)}</a>${own(p).lang === lang ? '' : esc(t.other_language || '')}`;
+    const startLinks = [guide && startLink(t.start_guide, guide), research && startLink(t.start_research, research)].filter(Boolean);
     const startSection = ext?.replaces('start');
     const extSections = (ext?.sections || []).map((sec) => [sec.html, ...sec.blocks,
       ...(sec === startSection && startLinks.length ? [`<p>${startLinks.join(' · ')}</p>`] : [])].join('\n'));

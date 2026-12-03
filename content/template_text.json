@@ -12,6 +12,108 @@
   },
   "i18n": {
     "_note": "Wording for translated pages, keyed by language (ro, de, fr, es), overlaid on the English strings above. A translated draft is built only when its language has an entry here with shell, sections and page. Each entry needs a native speaker's review.",
+    "ro": {
+      "direction": "Scor mai mare înseamnă risc evaluat mai mic.",
+      "city_names": {
+        "bucharest": "București",
+        "brasov": "Brașov"
+      },
+      "countries": {
+        "RO": "România"
+      },
+      "shell": {
+        "app_button": "Instalează aplicația",
+        "home": "Acasă",
+        "methodology": "Metodologie",
+        "privacy": "Confidențialitate",
+        "terms": "Termeni",
+        "feed": "Noutăți (RSS)"
+      },
+      "limits": {
+        "heading": "Ce nu spune acest scor",
+        "paragraphs": [
+          "Scorul arată cât de grav se poate termina un accident (gravitatea rănilor), nu dacă se produce unul.",
+          "A fost verificat pe evidențele oficiale de accidente din orașe mari din cinci țări europene. Verificarea a găsit semnal de-a lungul străzilor, nu și în intersecții, unde au loc multe dintre rănirile bicicliștilor în orașe.",
+          "Sunt asocieri, nu cauze. Deocamdată nimic nu arată că, schimbându-și traseul, un biciclist își schimbă propriul risc.",
+          "Scorul unui oraș este o medie pe toată rețeaua lui de străzi. Riscul diferă de la o stradă la alta."
+        ]
+      },
+      "scale_note": "Indexul merge de la 0 la 100, pe o scală fixă. Scor mai mare înseamnă risc evaluat mai mic. Un scor de 0,0 înseamnă ultimul loc dintre cele 300 de orașe, iar 100 primul; niciunul nu este un nivel absolut de risc.",
+      "tiers": {
+        "1": "Nivelul 1 (risc evaluat mai mic)",
+        "2": "Nivelul 2 (mediu)",
+        "3": "Nivelul 3 (risc evaluat mai mare)"
+      },
+      "city": {
+        "description": "{city} ocupă locul {rank_ord} din 300 de orașe europene în Pedalability Index 2026, cu un scor de {score} din 100. Circa {hr}% din lungimea străzilor are risc ridicat pentru bicicliști.",
+        "numbers_heading": "Cifre-cheie pentru {city}",
+        "rows": {
+          "rank": "Locul între 300 de orașe europene",
+          "range": "Interval probabil al locului (90% din 2.000 de recalculări)",
+          "score": "Scorul în index (0–100)",
+          "score_range": "Interval probabil al scorului",
+          "tier": "Nivel",
+          "hr": "Ponderea lungimii străzilor cu risc ridicat",
+          "street_km": "Rețea de străzi evaluată",
+          "population": "Populație"
+        },
+        "table_heads": [
+          "Locul din 300",
+          "Oraș",
+          "Scor",
+          "Interval probabil al locului",
+          "Lungimea străzilor cu risc ridicat",
+          "Nivel"
+        ],
+        "peers_heading": "{city} față de orașe asemănătoare",
+        "peers_intro": "Fiecare oraș apare cu locul din 300, scorul și ponderea lungimii străzilor cu risc ridicat.",
+        "start_heading": "Dacă abia începi să mergi cu bicicleta în {city}",
+        "start": "Începe cu traseul, nu cu bicicleta. Un traseu pe străzi mai liniștite e de obicei doar puțin mai lung: încearcă-l întâi într-un weekend, apoi într-o zi de lucru.",
+        "start_guide": "Citește ghidul",
+        "start_research": "Vezi datele",
+        "other_language": " (în engleză)",
+        "faq_heading": "Întrebări despre mersul cu bicicleta în {city}",
+        "faq_peer_q": "E mai puțin riscant să mergi cu bicicleta în {city} decât în {peer}?",
+        "faq_peer_lower": "După această măsură, {city} are un risc mai mic decât {peer}. {city} e pe locul {rank_ord} din 300, cu scorul {score}, iar {peer} pe locul {peer_rank_ord}, cu {peer_score}. Scor mai mare înseamnă risc evaluat mai mic. Circa {hr}% din lungimea străzilor are risc ridicat în {city}, față de {peer_hr}% în {peer}.",
+        "faq_peer_higher": "După această măsură, {city} are un risc mai mare decât {peer}. {city} e pe locul {rank_ord} din 300, cu scorul {score}, iar {peer} pe locul {peer_rank_ord}, cu {peer_score}. Scor mai mare înseamnă risc evaluat mai mic. Circa {hr}% din lungimea străzilor are risc ridicat în {city}, față de {peer_hr}% în {peer}.",
+        "faq_peer_tie": "Cele două orașe sunt prea apropiate ca să fie departajate după această măsură, pentru că intervalele lor probabile se suprapun. {city} e pe locul {rank_ord} din 300, cu scorul {score} (probabil între locurile {lo_ord} și {hi_ord}), iar {peer} pe locul {peer_rank_ord}, cu {peer_score} (probabil între locurile {peer_lo_ord} și {peer_hi_ord}). Scor mai mare înseamnă risc evaluat mai mic.",
+        "faq_score_q": "Ce înseamnă scorul de {score} al orașului {city}?",
+        "faq_score_a": "{city} este pe locul {rank_ord} dintre cele 300 de orașe europene din Pedalability Index 2026. Indexul merge de la 0 la 100, pe o scală fixă. Scor mai mare înseamnă risc evaluat mai mic. Un scor de 0,0 înseamnă ultimul loc dintre cele 300 de orașe, nu lipsa oricărei siguranțe, și niciun scor nu înseamnă că un oraș e lipsit de risc.",
+        "faq_crash_q": "Spune scorul cât de probabil este un accident în {city}?",
+        "faq_crash_a": "Nu. Scorul arată cât de grav se poate termina un accident, nu dacă se produce unul. Nu arată niciun semnal în intersecții, unde au loc multe dintre rănirile bicicliștilor în orașe.",
+        "updated": "Actualizat pe {date} · Victor Rotariu · <a href=\"/ro/methodology\">Cum se calculează scorul</a>",
+        "source": "Date: <a href=\"/pedalability-index/data/eu300_city_index.csv\">fișierul cu orașele din Pedalability Index 2026</a> (CSV, CC BY 4.0). Clasamentul complet: <a href=\"/pedalability-index/\">Pedalability Index 2026</a> (în engleză).",
+        "app": "Defensive Pedal este o aplicație de navigație pentru bicicliști care ocolește străzile cu risc ridicat. <a href=\"https://smartlinkg.vercel.app/get?utm_source=web&amp;utm_content={slug}\">Instalează aplicația</a>.",
+        "patterns": {
+          "owned": "nu spune acest scor|întrebări frecvente|^întrebări înrudite$|^surse$",
+          "faq": "întrebări frecvente",
+          "peers": "se compară",
+          "start": "de unde încep"
+        }
+      },
+      "sections": {
+        "guides": {
+          "nav": "Ghiduri",
+          "h1": "Ghiduri: cum începi să mergi cu bicicleta într-un oraș european",
+          "intro": "O întrebare pe pagină, cu răspunsul la început."
+        },
+        "research": {
+          "nav": "Cercetare",
+          "h1": "Cercetare: ce face o stradă riscantă pentru bicicliști",
+          "intro": "O întrebare pe pagină, cu răspunsul la început și cu sursa publicată."
+        },
+        "apps": {
+          "nav": "Aplicații",
+          "h1": "Aplicații: cum alegi un planificator de trasee pentru bicicletă",
+          "intro": "O întrebare pe pagină, cu răspunsul la început."
+        }
+      },
+      "page": {
+        "updated": "Actualizat pe {date} · Victor Rotariu · <a href=\"/ro/methodology\">Cum se calculează scorul</a>",
+        "related_heading": "Întrebări înrudite",
+        "sources_heading": "Surse"
+      }
+    },
     "fr": {
       "direction": "Plus le score est élevé, plus le risque évalué est faible.",
       "shell": {

@@ -380,12 +380,12 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/romania/brasov/": {
-  "hash": "03705a9fe5dec503",
+  "hash": "c4dc2cdc4d0e4713",
   "modified": "2026-12-03",
   "published": "2026-11-29"
  },
  "/pedalability-index/romania/bucharest/": {
-  "hash": "7ecc98ea50ec0af8",
+  "hash": "ca51f8deffd08e64",
   "modified": "2026-12-03",
   "published": "2026-11-29"
  },
@@ -523,6 +523,16 @@
   "hash": "b9d4fe5a5531a006",
   "modified": "2026-11-28",
   "published": "2026-10-12"
+ },
+ "/ro/pedalability-index/romania/brasov/": {
+  "hash": "bbd96aa6e88ce618",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
+ "/ro/pedalability-index/romania/bucharest/": {
+  "hash": "56c9bb2a98c34095",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
  },
  "/ro/privacy": {
   "hash": "5e1d7236b2e06c9c",

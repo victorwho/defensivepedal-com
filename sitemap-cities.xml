@@ -393,12 +393,14 @@
     <loc>https://defensivepedal.tech/pedalability-index/romania/brasov/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/romania/brasov/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/pedalability-index/romania/brasov/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/romania/brasov/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/pedalability-index/romania/bucharest/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/romania/bucharest/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/pedalability-index/romania/bucharest/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/romania/bucharest/" />
   </url>
   <url>
@@ -538,5 +540,19 @@
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/united-kingdom/sheffield/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/united-kingdom/sheffield/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/ro/pedalability-index/romania/brasov/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/romania/brasov/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/pedalability-index/romania/brasov/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/romania/brasov/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/ro/pedalability-index/romania/bucharest/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/romania/bucharest/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/pedalability-index/romania/bucharest/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/romania/bucharest/" />
   </url>
 </urlset>
