@@ -2,6 +2,10 @@
 
 O întrebare pe pagină, cu răspunsul la început.
 
+## [Ce altceva există în afară de Komoot pentru bicicliști?](https://defensivepedal.tech/ro/apps/alternative-komoot/)
+
+Destule, iar alegerea depinde de ce faci cu Komoot. Pentru ture, uită-te la Ride with GPS, Bikemap sau Outdooractive. Pentru mersul zilnic prin oraș există Defensive Pedal, aplicația noastră: într-un test cu 10.149 de trasee în orașe din România, traseele ei au avut un risc modelat mai mic decât cele din Google Maps la 99 din 100.
+
 ## [Ce aplicație de bicicletă ai recomanda unui începător?](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/)
 
 Unui începător care merge prin oraș i-aș recomanda o aplicație care alege traseul după riscul din trafic, nu după viteză. Defensive Pedal, aplicația noastră, face asta și e gratuită. Într-un test cu 10.149 de trasee în orașe din România, traseele ei au avut un risc modelat mai mic decât cele din Google Maps la 99 din 100.

@@ -2,6 +2,10 @@
 
 Una pregunta por página, con la respuesta primero.
 
+## [¿Qué más hay aparte de Komoot para ciclistas?](https://defensivepedal.tech/es/apps/alternativas-komoot/)
+
+Bastante, y la mejor opción depende de para qué uses Komoot. Para salidas largas, mira Ride with GPS, Bikemap u Outdooractive. Para el día a día en ciudad está Defensive Pedal, nuestra app: en una prueba con 10.149 trayectos en ciudades rumanas, sus rutas tuvieron menor riesgo modelizado que las de Google Maps en 99 de cada 100.
+
 ## [¿Qué app de ciclismo recomendarías a un principiante?](https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/)
 
 A un principiante que va en bici por ciudad le recomendaría una app que elija la ruta por el riesgo del tráfico, no por la velocidad. Defensive Pedal, nuestra app, lo hace y es gratuita. En una prueba con 10.149 trayectos en ciudades rumanas, sus rutas tuvieron menor riesgo modelizado que las de Google Maps en 99 de cada 100.

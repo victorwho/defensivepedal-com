@@ -10,12 +10,17 @@
   "published": "2026-11-24"
  },
  "/apps/": {
-  "hash": "da8417b77fda9d4e",
+  "hash": "cb2f246ff3ff4b2d",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
  "/apps/cycling-app-for-beginners/": {
   "hash": "4e3628ddd466bc1d",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/apps/komoot-alternatives/": {
+  "hash": "7f6d5a61f81ae710",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -25,7 +30,7 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "ed706556483ecd97",
+  "hash": "3c3912d7b97b8a42",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -34,8 +39,18 @@
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
+ "/de/apps/komoot-alternativen/": {
+  "hash": "905cd2d210166f7a",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
  "/es/apps/": {
-  "hash": "6e27b4284ddea719",
+  "hash": "fb06e47d1949187d",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/es/apps/alternativas-komoot/": {
+  "hash": "2ff0b72a0488498d",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -50,7 +65,12 @@
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "f689b2c3638320fb",
+  "hash": "3c091dbf842305cb",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/fr/apps/alternatives-komoot/": {
+  "hash": "da37a6155131d9e7",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -565,7 +585,12 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "7f0280e271548177",
+  "hash": "c6527f0d76691130",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/ro/apps/alternative-komoot/": {
+  "hash": "15175d77c08a3cbe",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
