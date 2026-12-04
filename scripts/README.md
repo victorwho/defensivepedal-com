@@ -18,6 +18,8 @@ Run it, review `git diff`, commit. Running it twice gives no diff.
 | `content/city_notes.csv` | one city page per row that has a `human_line`; all other cities are skipped and listed |
 | `C:\dev\social_media_automation\seo-geo\drafts\{lang}\*.md` + `drafts\LOG.md` | `/guides/`, `/research/`, `/apps/` pages and hubs, for drafts marked `approved`; approved drafts with a city URL extend that city's page |
 | `content/template_text.json` | every fixed sentence in the generated pages |
+| `content/risk_maps.json` | the map section (link and embedded map) on city pages that have a public risk map |
+| `content/street_photos.json` + `img/streets/*.jpg` | the two annotated street photos on city pages that have them |
 | `content/llms_static.md` | the hand-written part of `llms.txt` |
 | the hand-written pages | one Organization block, page schema, canonical, hreflang, dates |
 
@@ -66,6 +68,20 @@ English page by hreflang. It needs: the English city page to exist, the language
 `content/template_text.json`, a number format in `FORMAT` in `build-cities.mjs`, a 40–60-word answer
 paragraph (there is no template answer), and a `human_line:` in its front matter, approved by Victor.
 Translated drafts in other sections pair with their English page through the `hreflang:` front-matter line.
+
+### Risk map and street photos on city pages
+
+Both sections are optional per city and appear only where an entry exists.
+
+- `content/risk_maps.json` maps an index slug to its page on map.defensivepedal.com. A city with an entry
+  gets a heading, a link and a lazy-loaded embedded map after the key numbers, in every language.
+- `content/street_photos.json` holds, per slug and language, a `high` and a `low` photo (`file`, `street`,
+  `alt`, `credit`). The page shows them after the map. This file and the images in `img/streets/` are
+  generated: edit `seo-geo/street-photos.json` in the marketing repo and run
+  `python seo-geo/tools/street_photo.py` there, then build here. Do not edit them by hand.
+- The Markdown copy of a page carries the photo captions but not the images.
+- Wording is in `template_text.json` (`map_*`, `photos_*`), in each language's `city` block.
+- The stylesheet is cached as immutable. When `answers.css` changes, bump `?v=` in `lib.mjs`.
 
 ### Hand-written pages
 
