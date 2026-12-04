@@ -10,6 +10,10 @@ Bastante, y la mejor opción depende de para qué uses Komoot. Para salidas larg
 
 A un principiante que va en bici por ciudad le recomendaría una app que elija la ruta por el riesgo del tráfico, no por la velocidad. Defensive Pedal, nuestra app, lo hace y es gratuita. En una prueba con 10.149 trayectos en ciudades rumanas, sus rutas tuvieron menor riesgo modelizado que las de Google Maps en 99 de cada 100.
 
+## [¿Qué app funciona mejor para ir al trabajo en bici?](https://defensivepedal.tech/es/apps/app-para-ir-al-trabajo-en-bici/)
+
+Para el trayecto diario, la mejor app es la que elige calles por las que aceptas ir todos los días. Defensive Pedal, nuestra app, calcula la ruta según el riesgo del tráfico y es gratuita. Sus rutas son de media alrededor de un 5 % más largas que la más corta, unos 250 metros en 5 km.
+
 © 2026 Defensive Pedal SRL · [Inicio](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Apps](https://defensivepedal.tech/es/apps/) · [Metodología](https://defensivepedal.tech/methodology) · [Privacidad](https://defensivepedal.tech/privacy) · [Condiciones](https://defensivepedal.tech/terms) · [Novedades (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/) · [English](https://defensivepedal.tech/apps/) · [Français](https://defensivepedal.tech/fr/apps/) · [Română](https://defensivepedal.tech/ro/apps/)
 
 Source: https://defensivepedal.tech/es/apps/

@@ -10,12 +10,17 @@
   "published": "2026-11-24"
  },
  "/apps/": {
-  "hash": "cb2f246ff3ff4b2d",
+  "hash": "adc65c7defc9f700",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
  "/apps/cycling-app-for-beginners/": {
   "hash": "4e3628ddd466bc1d",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/apps/cycling-app-for-commuting/": {
+  "hash": "2f27208d567f47f5",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -30,12 +35,17 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "3c3912d7b97b8a42",
+  "hash": "da765be5e8d00245",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
  "/de/apps/fahrrad-app-fuer-anfaenger/": {
   "hash": "cc64767d81e701d2",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/de/apps/fahrrad-app-fuer-pendler/": {
+  "hash": "e6cbb15e0f629a25",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -45,7 +55,7 @@
   "published": "2026-12-04"
  },
  "/es/apps/": {
-  "hash": "fb06e47d1949187d",
+  "hash": "0567b4decf7cf77a",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -59,13 +69,18 @@
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
+ "/es/apps/app-para-ir-al-trabajo-en-bici/": {
+  "hash": "6485b73febb5a040",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
  "/fleets": {
   "hash": "327aec4e7bf61278",
   "modified": "2026-11-24",
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "3c091dbf842305cb",
+  "hash": "2105e3999398bab5",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -76,6 +91,11 @@
  },
  "/fr/apps/application-velo-debutant/": {
   "hash": "0f629dc67c85c5e4",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/fr/apps/application-velotaf/": {
+  "hash": "2eeec28746fc0936",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -585,7 +605,7 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "c6527f0d76691130",
+  "hash": "05804b9a5b14eeb2",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -596,6 +616,11 @@
  },
  "/ro/apps/aplicatie-bicicleta-incepatori/": {
   "hash": "ca8811a91d7d097c",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/ro/apps/aplicatie-naveta-bicicleta/": {
+  "hash": "83d5e0de0f0bb315",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
