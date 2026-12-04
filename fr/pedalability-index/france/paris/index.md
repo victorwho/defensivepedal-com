@@ -24,6 +24,14 @@ L’indice va de 0 à 100 sur une échelle fixe. Plus le score est élevé, plus
 
 Chaque rue de Paris, colorée selon son niveau de risque. Sélectionnez une rue pour voir le détail. [Ouvrir la carte en plein écran (en anglais).](https://map.defensivepedal.com/paris/)
 
+## Deux rues de Paris, et ce que l’évaluation retient
+
+L’un des grands axes les plus risqués de Paris et l’un des moins risqués. Les étiquettes indiquent ce qui augmente ou réduit le risque évalué de chaque rue.
+
+Boulevard Suchet. Photo: Ville de Paris / Immergis, 2025 · Panoramax · Licence Ouverte 2.0
+
+Rue d'Alésia. Photo: Ville de Paris / Immergis, 2024 · Panoramax · Licence Ouverte 2.0
+
 ## Comment Paris se situe-t-elle par rapport aux autres villes cyclables ?
 
 | Ville | Rang sur 300 | Score | Part des rues à risque élevé (en longueur) |

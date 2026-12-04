@@ -4,7 +4,7 @@ Lyon is one of Europe's lower-risk cities for cycling, by our measure. It ranks 
 
 Lyon is a city of good islands. It ranks 10th in Europe for how many residents can reach daily life on calm streets, but 75th for a typical trip across town, because crossing between those islands still means using the big roads.
 
-Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Key numbers for Lyon
 
@@ -19,6 +19,14 @@ Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defen
 | Population | 527,759 |
 
 The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
+
+## Two streets in Lyon, and what the rating picks up
+
+One of the highest-risk main roads in Lyon and one of the lowest-risk main streets. The labels name what raises or lowers each street's rating.
+
+Cours Gambetta. Photo: IGN, 2026 · Panoramax · Licence Ouverte 2.0
+
+Cours Vitton. Photo: IGN, 2026 · Panoramax · Licence Ouverte 2.0
 
 ## How does Lyon compare with other French cities?
 

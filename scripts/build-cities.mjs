@@ -11,6 +11,8 @@ import { markdown, plainText } from './build-pages.mjs';
 const NOTES = 'content/city_notes.csv';
 // Public interactive risk maps (map.defensivepedal.com), keyed by the index slug. A city with no entry gets no map.
 const MAPS = 'content/risk_maps.json';
+// Annotated street photos (img/streets/), keyed by slug then language. Written by the marketing repo's street_photo.py.
+const PHOTOS = 'content/street_photos.json';
 const NOTES_HEADER = 'slug,human_line,arterials,calm_areas,peers\n';
 const OG_IMAGE = `${SITE}/pedalability-index/social-card.png`;
 // Columns Victor has not yet defined; never shown or labelled.
@@ -184,6 +186,7 @@ export function plan(texts, cityDrafts = []) {
   if (!exists(NOTES)) write(NOTES, NOTES_HEADER);
   const notes = new Map(parseCsv(read(NOTES)).map((n) => [n.slug, n]));
   const maps = exists(MAPS) ? JSON.parse(read(MAPS)) : {};
+  const photos = exists(PHOTOS) ? JSON.parse(read(PHOTOS)) : {};
   for (const slug of notes.keys()) if (!bySlug.has(slug)) throw new Error(`city_notes.csv: unknown slug "${slug}"`);
 
   const built = cities.filter((c) => notes.get(c.slug)?.human_line);
@@ -301,6 +304,17 @@ ${ext.sources.map((x) => `        <li>${esc(x).replace(DOI, '<a href="https://do
       <p>${esc(fill(t.map_intro, v))} <a href="${esc(mapUrl)}" target="_blank" rel="noopener">${esc(t.map_link)}</a></p>
       <iframe class="risk-map" src="${esc(mapUrl)}" title="${esc(fill(t.map_heading, v))}" loading="lazy" referrerpolicy="no-referrer"></iframe>
 ` : '';
+    const shots = photos[c.slug]?.[lang];
+    const figure = (p) => `      <figure class="street-photo">
+        <img src="${esc(p.file)}" alt="${esc(p.alt)}" width="1600" height="1090" loading="lazy" decoding="async" />
+        <figcaption>${esc(p.street)}. ${esc(p.credit)}</figcaption>
+      </figure>`;
+    const photosHtml = shots ? `
+      <h2>${esc(fill(t.photos_heading, v))}</h2>
+      <p>${esc(fill(t.photos_intro, v))}</p>
+${figure(shots.high)}
+${figure(shots.low)}
+` : '';
     const body = `      <nav class="answer-crumbs" aria-label="Breadcrumb"><a href="/pedalability-index/">Pedalability Index</a> › <a href="${countryUrl(c)}">${esc(countryName)}</a> › ${esc(cityName)}</nav>
       <h1>${esc(h1)}</h1>
 ${indent(answerHtml)}
@@ -314,7 +328,7 @@ ${rows.map(([k, val]) => `          <tr><th scope="row">${esc(k)}</th><td>${esc(
         </tbody>
       </table>
       <p>${esc(local.scale_note)}</p>
-${mapHtml}
+${mapHtml}${photosHtml}
 ${extHtml}${optional(t.calm_heading, note.calm_areas)}${optional(t.arterials_heading, note.arterials)}${peersHtml}${startHtml}${limitsHtml(local)}
 
 ${faqHtml(fill(t.faq_heading, v), visibleFaq)}

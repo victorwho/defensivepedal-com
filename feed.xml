@@ -5,10 +5,26 @@
     <link>https://defensivepedal.tech/</link>
     <description>What changed on defensivepedal.tech and in the Defensive Pedal cycling navigation app: new figures, new pages, new platforms.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://defensivepedal.tech/feed.xml" rel="self" type="application/rss+xml" />
 
     <!-- build:feed -->
+    <item>
+      <title>Est-ce dangereux de faire du vélo à Lyon ?</title>
+      <link>https://defensivepedal.tech/fr/pedalability-index/france/lyon/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/pedalability-index/france/lyon/#2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Selon notre mesure, Lyon est l’une des villes d’Europe où le vélo est le moins risqué : 26e sur 300 au Pedalability Index 2026, deuxième en France après Paris, avec 85,7 sur 100 (plus le score est élevé, plus le risque évalué est faible). Environ 11 % du linéaire de ses rues est classé à risque élevé, contre 6 % à Paris.</description>
+    </item>
+
+    <item>
+      <title>Is it safe to cycle in Lyon?</title>
+      <link>https://defensivepedal.tech/pedalability-index/france/lyon/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/france/lyon/#2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Lyon is one of Europe's lower-risk cities for cycling, by our measure. It ranks 26th of 300 in the Pedalability Index 2026, with a score of 85.7 out of 100 (higher means lower assessed risk), second in France after Paris. About 11% of its street length is rated High risk, almost twice Paris's 6%.</description>
+    </item>
+
     <item>
       <title>Guides : se mettre au vélo dans une ville européenne</title>
       <link>https://defensivepedal.tech/fr/guides/</link>
@@ -23,14 +39,6 @@
       <guid isPermaLink="false">https://defensivepedal.tech/fr/guides/commencer-le-velotaf/#2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <description>Commencez par l’itinéraire, pas par le vélo. La circulation freine la plupart des candidats au vélo : pour une personne qui pédale, environ six aimeraient s’y mettre. Un trajet par des rues calmes n’est en général qu’un peu plus long (environ 5 % de plus que le plus court, en moyenne, avec Defensive Pedal). Testez-le un week-end avant de vous lancer.</description>
-    </item>
-
-    <item>
-      <title>Est-ce dangereux de faire du vélo à Lyon ?</title>
-      <link>https://defensivepedal.tech/fr/pedalability-index/france/lyon/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/fr/pedalability-index/france/lyon/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Selon notre mesure, Lyon est l’une des villes d’Europe où le vélo est le moins risqué : 26e sur 300 au Pedalability Index 2026, deuxième en France après Paris, avec 85,7 sur 100 (plus le score est élevé, plus le risque évalué est faible). Environ 11 % du linéaire de ses rues est classé à risque élevé, contre 6 % à Paris.</description>
     </item>
 
     <item>
@@ -191,14 +199,6 @@
       <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/france/#2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <description>The 25 ranked cities in France average 64.5 out of 100 in the Pedalability Index 2026, against 54.9 across all 300 European cities. Higher score = lower assessed risk. Paris ranks highest (13th of 300, score 93.7) and Dijon lowest (252nd, score 32.1). The average is a simple mean of the ranked cities, not weighted by population.</description>
-    </item>
-
-    <item>
-      <title>Is it safe to cycle in Lyon?</title>
-      <link>https://defensivepedal.tech/pedalability-index/france/lyon/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/pedalability-index/france/lyon/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Lyon is one of Europe's lower-risk cities for cycling, by our measure. It ranks 26th of 300 in the Pedalability Index 2026, with a score of 85.7 out of 100 (higher means lower assessed risk), second in France after Paris. About 11% of its street length is rated High risk, almost twice Paris's 6%.</description>
     </item>
 
     <item>

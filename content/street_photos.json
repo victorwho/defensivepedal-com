@@ -1,0 +1,62 @@
+{
+ "paris": {
+  "en": {
+   "high": {
+    "file": "/img/streets/paris-high.jpg",
+    "street": "Boulevard Suchet",
+    "alt": "Boulevard Suchet in Paris: several lanes of traffic and a painted cycle lane, with labels showing what raises and lowers its risk rating.",
+    "credit": "Photo: Ville de Paris / Immergis, 2025 · Panoramax · Licence Ouverte 2.0"
+   },
+   "low": {
+    "file": "/img/streets/paris-low.jpg",
+    "street": "Rue d'Alésia",
+    "alt": "Rue d'Alésia in Paris: one traffic lane with a 30 marking on the road, with labels showing what raises and lowers its risk rating.",
+    "credit": "Photo: Ville de Paris / Immergis, 2024 · Panoramax · Licence Ouverte 2.0"
+   }
+  },
+  "fr": {
+   "high": {
+    "file": "/img/streets/paris-high-fr.jpg",
+    "street": "Boulevard Suchet",
+    "alt": "Le boulevard Suchet à Paris : plusieurs voies de circulation et une bande cyclable peinte, avec les éléments qui augmentent ou réduisent son risque évalué.",
+    "credit": "Photo: Ville de Paris / Immergis, 2025 · Panoramax · Licence Ouverte 2.0"
+   },
+   "low": {
+    "file": "/img/streets/paris-low-fr.jpg",
+    "street": "Rue d'Alésia",
+    "alt": "La rue d’Alésia à Paris : une seule voie de circulation et un marquage 30 au sol, avec les éléments qui augmentent ou réduisent son risque évalué.",
+    "credit": "Photo: Ville de Paris / Immergis, 2024 · Panoramax · Licence Ouverte 2.0"
+   }
+  }
+ },
+ "lyon": {
+  "en": {
+   "high": {
+    "file": "/img/streets/lyon-high.jpg",
+    "street": "Cours Gambetta",
+    "alt": "Cours Gambetta in Lyon: several lanes of one-way traffic, with labels showing what raises and lowers its risk rating.",
+    "credit": "Photo: IGN, 2026 · Panoramax · Licence Ouverte 2.0"
+   },
+   "low": {
+    "file": "/img/streets/lyon-low.jpg",
+    "street": "Cours Vitton",
+    "alt": "Cours Vitton in Lyon: a cycle lane separated from two traffic lanes by a raised kerb, with labels showing what raises and lowers its risk rating.",
+    "credit": "Photo: IGN, 2026 · Panoramax · Licence Ouverte 2.0"
+   }
+  },
+  "fr": {
+   "high": {
+    "file": "/img/streets/lyon-high-fr.jpg",
+    "street": "Cours Gambetta",
+    "alt": "Le cours Gambetta à Lyon : plusieurs voies de circulation à sens unique, avec les éléments qui augmentent ou réduisent son risque évalué.",
+    "credit": "Photo: IGN, 2026 · Panoramax · Licence Ouverte 2.0"
+   },
+   "low": {
+    "file": "/img/streets/lyon-low-fr.jpg",
+    "street": "Cours Vitton",
+    "alt": "Le cours Vitton à Lyon : une piste cyclable séparée de deux voies de circulation par une bordure, avec les éléments qui augmentent ou réduisent son risque évalué.",
+    "credit": "Photo: IGN, 2026 · Panoramax · Licence Ouverte 2.0"
+   }
+  }
+ }
+}

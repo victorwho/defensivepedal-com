@@ -24,6 +24,14 @@ The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed ris
 
 Every street in Paris, coloured by its risk rating. Select a street to see its details. [Open the full map.](https://map.defensivepedal.com/paris/)
 
+## Two streets in Paris, and what the rating picks up
+
+One of the highest-risk main roads in Paris and one of the lowest-risk main streets. The labels name what raises or lowers each street's rating.
+
+Boulevard Suchet. Photo: Ville de Paris / Immergis, 2025 · Panoramax · Licence Ouverte 2.0
+
+Rue d'Alésia. Photo: Ville de Paris / Immergis, 2024 · Panoramax · Licence Ouverte 2.0
+
 ## How does Paris compare with other cycling cities?
 
 | City | Rank of 300 | Score | Street length rated High risk |

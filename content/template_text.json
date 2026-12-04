@@ -50,6 +50,8 @@
         "map_heading": "Harta riscului din {city}, stradă cu stradă",
         "map_intro": "Fiecare stradă din {city}, colorată după nivelul de risc. Alege o stradă ca să vezi detaliile.",
         "map_link": "Deschide harta completă (în engleză).",
+        "photos_heading": "Două străzi din {city} și ce reține evaluarea",
+        "photos_intro": "Una dintre străzile principale cu cel mai mare risc din {city} și una dintre cele cu cel mai mic risc. Etichetele arată ce crește sau scade riscul evaluat al fiecărei străzi.",
         "rows": {
           "rank": "Locul între 300 de orașe europene",
           "range": "Interval probabil al locului (90% din 2.000 de recalculări)",
@@ -148,6 +150,8 @@
         "map_heading": "La carte des risques de {city}, rue par rue",
         "map_intro": "Chaque rue de {city}, colorée selon son niveau de risque. Sélectionnez une rue pour voir le détail.",
         "map_link": "Ouvrir la carte en plein écran (en anglais).",
+        "photos_heading": "Deux rues de {city}, et ce que l’évaluation retient",
+        "photos_intro": "L’un des grands axes les plus risqués de {city} et l’un des moins risqués. Les étiquettes indiquent ce qui augmente ou réduit le risque évalué de chaque rue.",
         "rows": {
           "rank": "Rang parmi 300 villes européennes",
           "range": "Fourchette de rang probable (90 % de 2 000 recalculs)",
@@ -239,6 +243,8 @@
     "map_heading": "The street-by-street risk map of {city}",
     "map_intro": "Every street in {city}, coloured by its risk rating. Select a street to see its details.",
     "map_link": "Open the full map.",
+    "photos_heading": "Two streets in {city}, and what the rating picks up",
+    "photos_intro": "One of the highest-risk main roads in {city} and one of the lowest-risk main streets. The labels name what raises or lowers each street's rating.",
     "rows": {
       "rank": "Rank among 300 European cities",
       "range": "Likely rank range (90% of 2,000 re-runs)",

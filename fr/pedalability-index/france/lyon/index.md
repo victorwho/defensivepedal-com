@@ -4,7 +4,7 @@ Selon notre mesure, Lyon est l’une des villes d’Europe où le vélo est le m
 
 Lyon est un archipel de quartiers calmes : 10e en Europe pour la part d’habitants qui rejoignent leur quotidien par des rues apaisées, mais 75e pour un trajet type à travers la ville, car passer d’une île à l’autre oblige encore à emprunter les grands axes.
 
-Mis à jour le 3 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 4 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Chiffres clés pour Lyon
 
@@ -19,6 +19,14 @@ Mis à jour le 3 décembre 2026 · Victor Rotariu · [Comment le score est calcu
 | Population | 527 759 |
 
 L’indice va de 0 à 100 sur une échelle fixe. Plus le score est élevé, plus le risque évalué est faible. Un score de 0,0 correspond à la ville la moins bien classée des 300, et 100 à la mieux classée ; aucun des deux n’est un niveau de risque absolu.
+
+## Deux rues de Lyon, et ce que l’évaluation retient
+
+L’un des grands axes les plus risqués de Lyon et l’un des moins risqués. Les étiquettes indiquent ce qui augmente ou réduit le risque évalué de chaque rue.
+
+Cours Gambetta. Photo: IGN, 2026 · Panoramax · Licence Ouverte 2.0
+
+Cours Vitton. Photo: IGN, 2026 · Panoramax · Licence Ouverte 2.0
 
 ## Comment Lyon se compare-t-elle aux autres villes françaises ?
 
