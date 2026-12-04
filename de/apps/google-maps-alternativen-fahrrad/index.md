@@ -1,0 +1,91 @@
+# Was gibt es außer Google Maps noch fürs Pendeln mit dem Fahrrad?
+
+In einem Test mit 10.149 Fahrten in rumänischen Städten wählte Defensive Pedal, unsere App, bei 99 von 100 Fahrten Routen mit geringerem modelliertem Risiko als die Fahrradrouten von Google Maps. Google Maps ist auf die schnellste Route ausgelegt, wir planen nach dem Verkehrsrisiko. Weitere Optionen: Geovelo, Bike Citizens, Naviki und Cyclers.
+
+Aktualisiert am 4. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+
+## Wofür sind die Fahrradrouten von Google Maps gebaut?
+
+Für die schnellste Fahrradroute. Das ist auf dem Weg zur Arbeit ein berechtigter Wunsch, und Google Maps hat noch einen Vorteil: Die meisten Menschen haben die App schon auf dem Handy.
+
+Die Geschwindigkeit ist das, worauf es optimiert. Eine Route, die nach Tempo gewählt ist, kann über große, stark befahrene Straßen führen, wo eine etwas längere ruhigere Straßen nutzen würde.
+
+## Welche anderen Apps kann ein Pendler ausprobieren?
+
+| App | Wofür sie gebaut ist |
+| --- | --- |
+| Geovelo | Fahrradrouten in der Stadt, mit einem „gesicherten“, ausgewogenen oder direkten Profil |
+| Bike Citizens | Routenplaner, Navigation und Tracking fürs Radfahren in der Stadt und auf dem Land |
+| Naviki | Routenplanung und Navigation für Alltag und Freizeit, Mountainbike, Rennrad und E-Bike |
+| Cyclers | Fahrradrouten, die sich nach deinen Vorlieben richten |
+| Defensive Pedal | Die Route mit dem geringsten Risiko durch die Stadt; jede Straße ist nach Risiko bewertet |
+
+Die Zeilen zu Geovelo, Bike Citizens, Naviki und Cyclers stammen von deren eigenen Websites, abgerufen am 4. Dezember 2026. Wir haben sie nicht getestet, weder gegen Google Maps noch gegeneinander. Defensive Pedal bewertet jede Straße anhand von über 100 Faktoren, darunter Verkehrsmenge und Geschwindigkeit.
+
+## Was hat der direkte Vergleich gezeigt?
+
+Auf 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten hatten unsere Routen bei 99 von 100 ein geringeres modelliertes Risiko als die Fahrradrouten von Google Maps, im Schnitt ein 2,1-mal geringeres.
+
+Google Maps ist darauf ausgelegt, die schnellste Route zu finden. Der Vergleich zeigt also, wofür jede App gedacht ist.
+
+## Wird der Risiko-Score an echten Straßen überprüft?
+
+Ja, in einer eigenen Studie. Wir haben den Score mit amtlichen Unfalldaten aus fünf europäischen Ländern abgeglichen. Auf den Straßen, die unser Score am schlechtesten bewertet, wurden Radfahrende pro Fahrt etwa doppelt so häufig schwer verletzt wie auf den Straßen, die er am besten bewertet.
+
+## Was kostet die Route mit geringerem Risiko?
+
+Ein wenig Strecke. Die Routen von Defensive Pedal sind im Schnitt etwa 5 % länger als die kürzeste. Auf einem Arbeitsweg von 5 km sind das rund 250 Meter, bei 15 km/h etwa eine Minute.
+
+## Wie vergleiche ich die beiden Apps auf meinem Arbeitsweg?
+
+Plane deinen üblichen Weg in Google Maps und in einer zweiten App und sieh dir an, wo sich die Routen trennen. Wenn du in einer der 13 Städte mit öffentlicher Risikokarte fährst, etwa Berlin, München oder Wien, öffne [die Karte Straße für Straße](https://map.defensivepedal.com/) im Browser und sieh nach, wie diese Straßen bewertet sind.
+
+Fahr die andere Route dann einmal an einem Wochenende, wenn weniger Verkehr ist. Unser Leitfaden zum [Einstieg ins Pendeln mit dem Rad](https://defensivepedal.tech/guides/start-cycling-to-work/) (auf Englisch) geht die ersten Fahrten Schritt für Schritt durch.
+
+## Was diese Seite nicht sagt
+
+- Wir entwickeln Defensive Pedal. Lies die Seite also als Sicht des Herstellers.
+
+- Der Routing-Test ist der einzige Test, den wir gegen eine andere App gemacht haben. Er hat Defensive Pedal nur mit den Fahrradrouten von Google Maps verglichen, auf 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten. Das waren keine echten Arbeitswege, und für andere Länder oder die anderen Apps auf dieser Seite haben wir keine Ergebnisse.
+
+- Der Test vergleicht ein modelliertes Risiko. Er zählt nicht, was Menschen auf diesen Routen passiert ist.
+
+- Unser Risiko-Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert. An Kreuzungen zeigt er kein Signal.
+
+- Es handelt sich um Zusammenhänge, nicht um Ursachen. Bisher zeigt nichts, dass eine andere Route für eine einzelne Person etwas am Ausgang ändert.
+
+## Häufige Fragen
+
+**Reicht Google Maps zum Pendeln mit dem Rad?** Es gibt dir die schnellste Fahrradroute, denn dafür ist es gebaut. Wenn dein Arbeitsweg über große, schnelle Straßen führt, vergleiche ihn mit einer Route, die nach Risiko gewählt ist.
+
+**Muss ich Google Maps aufgeben?** Nein. Behalte es für alles andere und plane die Fahrt in einer zweiten App.
+
+**Welche App passt zum Pendeln, über die Route hinaus?** Siehe [Welche App eignet sich am besten für Fahrradpendler?](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-pendler/) zu E-Bikes, Offline-Nutzung und heißen Tagen.
+
+Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kostenlos für [iPhone und Android](https://smartlinkg.vercel.app/get).
+
+## Verwandte Fragen
+
+- [Welche App eignet sich am besten für Fahrradpendler?](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-pendler/)
+
+- [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Quellen
+
+- Routing-Test von Defensive Pedal: 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten (defensivepedal.tech)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (Validierung in fünf Ländern; §3.8 zu Kreuzungen)
+
+- Beschreibung und Methodik der App Defensive Pedal, defensivepedal.tech (geprüft am 4. Dezember 2026)
+
+- Risikokarten von Defensive Pedal, map.defensivepedal.com
+
+- Die Website der jeweiligen App: geovelo.app, bikecitizens.net, naviki.org, cyclers.app (geprüft am 4. Dezember 2026)
+
+- Beschreibung der Fahrradrouten von Google Maps, wie sie auf defensivepedal.tech steht
+
+© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/google-maps-alternatives-cycling/) · [Español](https://defensivepedal.tech/es/apps/alternativas-google-maps-bici/) · [Français](https://defensivepedal.tech/fr/apps/alternatives-google-maps-velo/) · [Română](https://defensivepedal.tech/ro/apps/alternative-google-maps-bicicleta/)
+
+Source: https://defensivepedal.tech/de/apps/google-maps-alternativen-fahrrad/

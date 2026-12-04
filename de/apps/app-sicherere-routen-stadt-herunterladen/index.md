@@ -1,0 +1,89 @@
+# Wo kann ich etwas Gutes für sicherere Routen durch die Stadt herunterladen?
+
+Defensive Pedal, unsere App, ist kostenlos im App Store und bei Google Play und plant die Route nach dem Verkehrsrisiko. Wir haben ihren Score mit amtlichen Unfalldaten aus 5 europäischen Ländern abgeglichen: Auf den am schlechtesten bewerteten Straßen wurden Radfahrende pro Fahrt etwa doppelt so häufig schwer verletzt wie auf den am besten bewerteten.
+
+Aktualisiert am 4. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+
+## Wo bekomme ich sie, und was kostet sie?
+
+Such im App Store oder bei Google Play nach Defensive Pedal, oder nimm den Link am Ende dieser Seite. Die grundlegende Routenplanung ist kostenlos.
+
+Es gibt kostenpflichtige Extras: E-Bike-Routing, Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt. Für eine Route mit geringerem Risiko brauchst du keines davon.
+
+Die App funktioniert in 31 europäischen Ländern: in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island.
+
+## Was heißt „sicherer“ bei einer Route hier?
+
+Ein geringeres modelliertes Risiko. Defensive Pedal bewertet jede Straße mit über 100 Faktoren, darunter Verkehrsmenge und Tempo, Straßentyp, Radinfrastruktur, Oberfläche und Kreuzungen. Die App zeigt drei Stufen: geringeres, übliches und hohes Risiko. Unsere Seite dazu, [wie der Score funktioniert](https://defensivepedal.tech/methodology) (auf Englisch), erklärt das Modell.
+
+Deine Frage sagt „sicherer“, und wir verwenden das Wort nur für das, was wir gemessen haben. Auf den Straßen, die der Score am schlechtesten bewertet, wurden Radfahrende in den amtlichen Daten aus fünf europäischen Ländern pro Fahrt etwa doppelt so häufig schwer verletzt wie auf den Straßen, die er am besten bewertet. Dieser Unterschied ist alles, was „sicherer“ auf dieser Seite ehrlich bedeuten kann.
+
+Der Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert.
+
+## Was hat der Routing-Test gezeigt?
+
+In einem Test mit 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten hatten die Routen von Defensive Pedal bei 99 von 100 Fahrten ein geringeres modelliertes Risiko als die Fahrradrouten von Google Maps, im Schnitt ein 2,1-mal geringeres.
+
+Der Test vergleicht modelliertes Risiko, keine Verletzten. Google Maps ist darauf ausgelegt, die schnellste Route zu finden. Der Vergleich zeigt also, wofür jede App gedacht ist.
+
+## Wie viel länger ist eine Route mit geringerem Risiko?
+
+Ein wenig. Die Routen von Defensive Pedal sind im Schnitt etwa 5 % länger als die kürzeste. Auf einer Strecke von 5 km sind das rund 250 Meter, bei 15 km/h etwa eine Minute.
+
+Die 5 % sind ein Durchschnitt. Dein eigener Weg kann länger oder kürzer ausfallen.
+
+## Was kann keine App für dich tun?
+
+Eine Straße ohne Risiko machen. Die App wählt unter den Straßen, die es gibt. Sie zu ändern ist Aufgabe der Infrastruktur.
+
+Der Score zeigt außerdem kein Signal an Kreuzungen. Sein Zusammenhang mit schweren Verletzungen gilt entlang der Straßen, nicht dort, wo sie sich treffen. Achte an großen Kreuzungen also voll auf den Verkehr, egal was die Route sagt.
+
+Und sie ersetzt nicht deine Aufmerksamkeit: Sieh dir die Route an, bevor du sie fährst. Unsere Seite für [Anfänger](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/) hilft bei der Wahl einer ersten App.
+
+## Kann ich mir die Straßen ansehen, bevor ich etwas installiere?
+
+Ja, in 13 Städten. Die Risikokarten Straße für Straße lassen sich kostenlos im Browser öffnen, unter [map.defensivepedal.com](https://map.defensivepedal.com/): Amsterdam, Barcelona, Berlin, Brașov, Bukarest, Budapest, Kopenhagen, London, Lyon, Mailand, München, Paris und Wien.
+
+Such dir eine Strecke, die du schon fährst. Anderswo planst du sie in der App und siehst, über welche Straßen sie führt.
+
+## Was diese Seite nicht sagt
+
+- Wir entwickeln Defensive Pedal. Lies die Seite also als Sicht des Herstellers. Plane dieselbe Strecke in zwei Apps und vergleiche, welche Straßen sie wählen.
+
+- Der Routing-Test lief in rumänischen Städten und vergleicht ein modelliertes Risiko. Getestet haben wir nur gegen Google Maps.
+
+- Unser Risiko-Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert. An Kreuzungen zeigt er kein Signal.
+
+- Es handelt sich um Zusammenhänge, nicht um Ursachen. Bisher zeigt nichts, dass eine andere Route für eine einzelne Person etwas am Ausgang ändert.
+
+## Häufige Fragen
+
+**Heißt eine Route mit geringerem Risiko, dass mir nichts passieren kann?** Nein. Es heißt, dass ihre Straßen in unserem Modell ein geringeres Risiko haben. Verkehr, Kreuzungen und deine eigene Fahrweise zählen weiterhin.
+
+**Mit welcher App sollte man als Anfänger starten?** Siehe [Welche Fahrrad-App würdest du einem Anfänger empfehlen?](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/)
+
+Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kostenlos für [iPhone und Android](https://smartlinkg.vercel.app/get).
+
+## Verwandte Fragen
+
+- [Welche Fahrrad-App würdest du einem Anfänger empfehlen?](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Quellen
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (Validierung in fünf Ländern; §3.8 zu Kreuzungen)
+
+- Routing-Test von Defensive Pedal: 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten (defensivepedal.tech)
+
+- Beschreibung der App Defensive Pedal, defensivepedal.tech (geprüft am 4. Dezember 2026)
+
+- How the score works, defensivepedal.tech/methodology (auf Englisch)
+
+- Öffentliche Risikokarten von Defensive Pedal, map.defensivepedal.com
+
+- Beschreibung der Fahrradrouten von Google Maps, wie sie auf defensivepedal.tech steht
+
+© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/download-app-lower-risk-city-routes/) · [Español](https://defensivepedal.tech/es/apps/descargar-app-rutas-mas-seguras-ciudad/) · [Français](https://defensivepedal.tech/fr/apps/telecharger-application-itineraires-plus-surs-ville/) · [Română](https://defensivepedal.tech/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/)
+
+Source: https://defensivepedal.tech/de/apps/app-sicherere-routen-stadt-herunterladen/

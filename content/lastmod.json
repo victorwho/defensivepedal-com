@@ -10,7 +10,12 @@
   "published": "2026-11-24"
  },
  "/apps/": {
-  "hash": "adc65c7defc9f700",
+  "hash": "43b9f4e928da385c",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/apps/bike-map-for-stressful-traffic/": {
+  "hash": "c5cf08d640f8dc1b",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -24,8 +29,33 @@
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
+ "/apps/download-app-lower-risk-city-routes/": {
+  "hash": "7036569d50ae865f",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/apps/google-maps-alternatives-cycling/": {
+  "hash": "38f158fee3db93bc",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
  "/apps/komoot-alternatives/": {
   "hash": "7f6d5a61f81ae710",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/apps/where-to-find-bike-commuting-app/": {
+  "hash": "3d60bebd4bb3c416",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/apps/where-to-find-bike-route-app/": {
+  "hash": "f11e6332d75c5a19",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/apps/where-to-find-bike-routing-app/": {
+  "hash": "577b208d170b1a88",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -35,7 +65,12 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "da765be5e8d00245",
+  "hash": "63548874fc586348",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/de/apps/app-sicherere-routen-stadt-herunterladen/": {
+  "hash": "c3ca9ebd9d6f11b0",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -49,13 +84,43 @@
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
+ "/de/apps/fahrradkarte-stress-im-verkehr/": {
+  "hash": "c0ea63e9afa97aa2",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/de/apps/google-maps-alternativen-fahrrad/": {
+  "hash": "69282c2f0791902f",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
  "/de/apps/komoot-alternativen/": {
   "hash": "905cd2d210166f7a",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
+ "/de/apps/wo-finde-ich-app-fahrradpendeln/": {
+  "hash": "6a4d99edd67df15f",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/de/apps/wo-finde-ich-fahrrad-routing-app/": {
+  "hash": "210fdd9ac528f427",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/de/apps/wo-finde-ich-fahrradrouten-app/": {
+  "hash": "ab6b5f26ad9b14a5",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
  "/es/apps/": {
-  "hash": "0567b4decf7cf77a",
+  "hash": "d037274575192ad7",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/es/apps/alternativas-google-maps-bici/": {
+  "hash": "e537c6019af920ec",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -74,13 +139,43 @@
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
+ "/es/apps/descargar-app-rutas-mas-seguras-ciudad/": {
+  "hash": "e66f22870c843bd3",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/es/apps/donde-encontrar-app-calculo-rutas-bici/": {
+  "hash": "638455f14adb5461",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/es/apps/donde-encontrar-app-ir-al-trabajo-bici/": {
+  "hash": "7db8464bead676f4",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/es/apps/donde-encontrar-app-rutas-bici/": {
+  "hash": "a8d1ac96e30399c3",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/es/apps/mapa-bici-estres-trafico/": {
+  "hash": "324fa616f384c676",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
  "/fleets": {
   "hash": "327aec4e7bf61278",
   "modified": "2026-11-24",
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "2105e3999398bab5",
+  "hash": "96b4fded9169d6b4",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/fr/apps/alternatives-google-maps-velo/": {
+  "hash": "83afff2ea6875bc4",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -96,6 +191,31 @@
  },
  "/fr/apps/application-velotaf/": {
   "hash": "2eeec28746fc0936",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/fr/apps/carte-velo-stress-circulation/": {
+  "hash": "a1a6f8ed62fd120d",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/fr/apps/ou-trouver-application-calcul-itineraire-velo/": {
+  "hash": "ac39c66503f7848e",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/fr/apps/ou-trouver-application-itineraires-velo/": {
+  "hash": "6976b2062cd8ba46",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/fr/apps/ou-trouver-application-velotaf/": {
+  "hash": "99555293216fbd4a",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/fr/apps/telecharger-application-itineraires-plus-surs-ville/": {
+  "hash": "e6324150dde99fa6",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -605,7 +725,12 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "05804b9a5b14eeb2",
+  "hash": "162244b5485251ff",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/ro/apps/alternative-google-maps-bicicleta/": {
+  "hash": "bd204ff2c6da9bef",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
@@ -621,6 +746,31 @@
  },
  "/ro/apps/aplicatie-naveta-bicicleta/": {
   "hash": "83d5e0de0f0bb315",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/": {
+  "hash": "37170e89c4bd2d54",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/ro/apps/harta-bicicleta-trafic-stresant/": {
+  "hash": "9ce12271723dbdbc",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/ro/apps/unde-gasesc-aplicatie-naveta-bicicleta/": {
+  "hash": "a62b91760c80b38a",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/ro/apps/unde-gasesc-aplicatie-rutare-bicicleta/": {
+  "hash": "d0d3e0c539a6c768",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
+ "/ro/apps/unde-gasesc-aplicatie-trasee-bicicleta/": {
+  "hash": "44705110fb3f625b",
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },

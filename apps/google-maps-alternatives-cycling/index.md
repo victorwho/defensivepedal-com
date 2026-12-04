@@ -1,0 +1,91 @@
+# What else is there besides Google Maps for commuting by bike?
+
+In a test of 10,149 trips in Romanian cities, Defensive Pedal, which we make, chose routes with lower modelled risk than Google Maps' cycling directions on 99 of 100. Google Maps is built for the quickest route, while we route by traffic risk. Geovelo, Bike Citizens, Naviki and Cyclers are other options.
+
+Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## What are Google Maps' bike directions built for?
+
+The quickest bike route. That is a fair thing to want on the way to work, and Google Maps has another advantage: it is the app most people already have on their phone.
+
+Speed is what it optimises for. A route chosen for speed can follow big, busy roads where a slightly longer one would use quieter streets.
+
+## Which other apps could a commuter try?
+
+| App | What it is built for |
+| --- | --- |
+| Geovelo | City bike routes, with a choice of "secured", balanced or direct profiles |
+| Bike Citizens | A route planner, navigation and tracking for cycling in town and country |
+| Naviki | Route planning and navigation for everyday and leisure cycling, mountain bikes, road bikes and e-bikes |
+| Cyclers | Bike routes tailored to your own preferences |
+| Defensive Pedal | The lowest-risk route across a city, with every street rated for risk |
+
+The lines on Geovelo, Bike Citizens, Naviki and Cyclers come from their own websites, checked on 4 December 2026. We haven't tested them, against Google Maps or against each other. Defensive Pedal rates every street using more than 100 factors, among them traffic volume and speed.
+
+## What did the head-to-head test show?
+
+Across 10,149 trips between random points in Romanian cities, our routes carried lower modelled risk than Google Maps' cycling directions on 99 of 100, and 2.1 times lower on average.
+
+Google Maps is built to find the quickest route, so the comparison shows what each app is designed to do.
+
+## Is the risk score checked against real streets?
+
+Yes, in a separate study. We compared the score with official crash records from five European countries. On the roads it rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best.
+
+## What does the lower-risk route cost?
+
+A little distance. Defensive Pedal's routes average about 5% longer than the shortest. On a 5 km commute that is roughly 250 metres, or about a minute at 15 km/h.
+
+## How do I compare the two apps on my own commute?
+
+Plan your usual trip in Google Maps and in a second app, and look at where the routes part. If you ride in one of the 13 cities with a public risk map, such as London, Paris or Bucharest, open [the street-by-street map](https://map.defensivepedal.com/) in a browser and see how those streets are rated.
+
+Then ride the alternative once on a weekend, when the roads are quieter. Our guide on [starting to cycle to work](https://defensivepedal.tech/guides/start-cycling-to-work/) goes through the first rides step by step.
+
+## What this doesn't tell you
+
+- We make Defensive Pedal, so read this as the maker's view.
+
+- The routing test is the only test we have run against another app. It compared Defensive Pedal with Google Maps' cycling directions only, on 10,149 trips between random points in Romanian cities. Those were not real commutes, and we have no results for other countries or for the other apps on this page.
+
+- The test compares modelled risk. It does not count what happened to anyone riding those routes.
+
+- Our risk score predicts how badly a crash ends, not whether one happens. It shows no signal at junctions.
+
+- These are associations, not causes. Nothing yet shows that rerouting one rider changes that rider's own outcome.
+
+## Frequently asked questions
+
+**Is Google Maps fine for commuting by bike?** It will give you the quickest bike route, because that is what it's built for. If your commute follows big, fast roads, compare it with a route chosen by risk.
+
+**Do I have to stop using Google Maps?** No. Keep it for everything else and plan the ride in a second app.
+
+**Which app suits a daily commute, beyond the route?** See [Which app works best for bike commuters?](https://defensivepedal.tech/apps/cycling-app-for-commuting/) for e-bikes, offline use and hot days.
+
+Defensive Pedal plans bike routes that steer around high-risk streets. Free on [iPhone and Android](https://smartlinkg.vercel.app/get).
+
+## Related questions
+
+- [Which app works best for bike commuters?](https://defensivepedal.tech/apps/cycling-app-for-commuting/)
+
+- [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Sources
+
+- Defensive Pedal routing test: 10,149 trips between random points in Romanian cities (defensivepedal.tech)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries; §3.8 on junctions)
+
+- Defensive Pedal app description and methodology, defensivepedal.tech (checked 4 December 2026)
+
+- Defensive Pedal risk maps, map.defensivepedal.com
+
+- Each app's own website: geovelo.app, bikecitizens.net, naviki.org, cyclers.app (checked 4 December 2026)
+
+- Defensive Pedal's description of Google Maps cycling directions, as used across defensivepedal.tech
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Apps](https://defensivepedal.tech/apps/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/google-maps-alternativen-fahrrad/) · [Español](https://defensivepedal.tech/es/apps/alternativas-google-maps-bici/) · [Français](https://defensivepedal.tech/fr/apps/alternatives-google-maps-velo/) · [Română](https://defensivepedal.tech/ro/apps/alternative-google-maps-bicicleta/)
+
+Source: https://defensivepedal.tech/apps/google-maps-alternatives-cycling/
