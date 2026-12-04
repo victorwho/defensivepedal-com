@@ -4,7 +4,7 @@ Wrocław sits in the better third of Europe's cities for cycling risk, by our me
 
 Wrocław's streets rank fifth in Poland and 147th in Europe, yet no Polish city does better at reaching daily life on connected calm streets.
 
-Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Key numbers for Wrocław
 
@@ -129,6 +129,6 @@ Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalabili
 
 Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=wroclaw).
 
-© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Apps](https://defensivepedal.tech/apps/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
 
 Source: https://defensivepedal.tech/pedalability-index/poland/wroclaw/

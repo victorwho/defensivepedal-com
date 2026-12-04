@@ -4,7 +4,7 @@ Bari ranks among the riskier cities in Europe for cycling, by our measure. It is
 
 Bari sits in Europe's bottom 40 on all three of our measures: 276th for its streets, 264th for typical journeys and 288th for reaching daily life on calm streets.
 
-Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Key numbers for Bari
 
@@ -132,6 +132,6 @@ Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalabili
 
 Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=bari).
 
-© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Apps](https://defensivepedal.tech/apps/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
 
 Source: https://defensivepedal.tech/pedalability-index/italy/bari/

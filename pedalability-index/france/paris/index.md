@@ -4,7 +4,7 @@ Paris is one of the lowest-risk large cities in Europe to cycle in, by our measu
 
 Of Paris's 30 highest-risk main roads, 23 now have a separated cycle track along most of their length. The highest-risk ones that still have little or none include Boulevard Suchet, Boulevard Saint-Germain and Avenue d'Iéna.
 
-Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Key numbers for Paris
 
@@ -159,6 +159,6 @@ Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalabili
 
 Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=paris).
 
-© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml) · [Français](https://defensivepedal.tech/fr/pedalability-index/france/paris/)
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Apps](https://defensivepedal.tech/apps/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml) · [Français](https://defensivepedal.tech/fr/pedalability-index/france/paris/)
 
 Source: https://defensivepedal.tech/pedalability-index/france/paris/

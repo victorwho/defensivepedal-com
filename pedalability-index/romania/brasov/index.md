@@ -4,7 +4,7 @@ Brașov is one of the higher-risk cities in Europe for cycling, by our measure. 
 
 About 18% of Brașov's street length is rated High risk, less than in Bucharest, Sibiu or Timișoara. The riskiest streets are the roads into town and the ring road, and for a typical trip across town Brașov ranks 280th of 300.
 
-Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Key numbers for Brașov
 
@@ -168,6 +168,6 @@ Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalabili
 
 Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=brasov).
 
-© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml) · [Română](https://defensivepedal.tech/ro/pedalability-index/romania/brasov/)
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Apps](https://defensivepedal.tech/apps/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml) · [Română](https://defensivepedal.tech/ro/pedalability-index/romania/brasov/)
 
 Source: https://defensivepedal.tech/pedalability-index/romania/brasov/

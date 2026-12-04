@@ -4,7 +4,7 @@ Bucharest is one of the higher-risk cities in Europe to cycle in, by our measure
 
 Bucharest's two highest-risk main streets are central boulevards: Regina Elisabeta and Magheru. Not one of the 20 highest-risk is mapped at 30 km/h or less for more than 5% of its length; 8 of the 10 lowest-risk are, for more than half of theirs.
 
-Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Key numbers for Bucharest
 
@@ -172,6 +172,6 @@ Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalabili
 
 Defensive Pedal is a cycling navigation app that routes around higher-risk streets. [Get the app](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=bucharest).
 
-© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml) · [Română](https://defensivepedal.tech/ro/pedalability-index/romania/bucharest/)
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Apps](https://defensivepedal.tech/apps/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml) · [Română](https://defensivepedal.tech/ro/pedalability-index/romania/bucharest/)
 
 Source: https://defensivepedal.tech/pedalability-index/romania/bucharest/

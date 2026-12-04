@@ -144,6 +144,6 @@ Données : [fichier des villes du Pedalability Index 2026](https://defensiveped
 
 Defensive Pedal est une application de navigation à vélo qui contourne les rues les plus risquées. [Télécharger l’application](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=lyon).
 
-© 2026 Defensive Pedal SRL · [Accueil](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/fr/guides/) · [Méthodologie](https://defensivepedal.tech/methodology) · [Confidentialité](https://defensivepedal.tech/privacy) · [Conditions d’utilisation](https://defensivepedal.tech/terms) · [Actualités (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/pedalability-index/france/lyon/)
+© 2026 Defensive Pedal SRL · [Accueil](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/fr/guides/) · [Applications](https://defensivepedal.tech/fr/apps/) · [Méthodologie](https://defensivepedal.tech/methodology) · [Confidentialité](https://defensivepedal.tech/privacy) · [Conditions d’utilisation](https://defensivepedal.tech/terms) · [Actualités (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/pedalability-index/france/lyon/)
 
 Source: https://defensivepedal.tech/fr/pedalability-index/france/lyon/

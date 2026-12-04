@@ -2,7 +2,7 @@
 
 Tallinn is the only city in Estonia ranked in the Pedalability Index 2026. It ranks 123rd of 300 European cities, with a score of 59.8 out of 100 (likely rank 69th–157th). Higher score = lower assessed risk. About 10.8% of its street length rates High risk for cyclists, against 12.6% on average across the 300 cities.
 
-Updated 3 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Cities in Estonia ranked by cycling risk
 
@@ -34,6 +34,6 @@ No. The score compares cities with each other. It predicts how badly a crash end
 
 Data: [Pedalability Index 2026 city file](https://defensivepedal.tech/pedalability-index/data/eu300_city_index.csv) (CSV, CC BY 4.0). Full ranking: [Pedalability Index 2026](https://defensivepedal.tech/pedalability-index/).
 
-© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Apps](https://defensivepedal.tech/apps/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml)
 
 Source: https://defensivepedal.tech/pedalability-index/estonia/

@@ -110,10 +110,15 @@ const MONTHS = {
   en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
   ro: ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'],
   fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
+  de: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
+  es: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
 };
 export function humanDate(iso, lang = 'en') {
   const [y, m, d] = iso.split('-').map(Number);
-  return `${lang === 'fr' && d === 1 ? '1er' : d} ${(MONTHS[lang] || MONTHS.en)[m - 1]} ${y}`;
+  const month = (MONTHS[lang] || MONTHS.en)[m - 1];
+  if (lang === 'de') return `${d}. ${month} ${y}`;
+  if (lang === 'es') return `${d} de ${month} de ${y}`;
+  return `${lang === 'fr' && d === 1 ? '1er' : d} ${month} ${y}`;
 }
 
 export const wordCount = (text) => text.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;

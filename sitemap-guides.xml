@@ -2,31 +2,131 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://defensivepedal.tech/apps/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/apps/cycling-app-for-beginners/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/cycling-app-for-beginners/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-debutant/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-beginners/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/de/apps/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/cycling-app-for-beginners/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-debutant/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-beginners/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/es/apps/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/cycling-app-for-beginners/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-debutant/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-beginners/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/fr/apps/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/fr/apps/application-velo-debutant/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/cycling-app-for-beginners/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-debutant/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-beginners/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/fr/guides/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/guides/commencer-le-velotaf/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/start-cycling-to-work/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/commencer-le-velotaf/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/start-cycling-to-work/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/guides/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/guides/start-cycling-to-work/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/start-cycling-to-work/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/commencer-le-velotaf/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/start-cycling-to-work/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/ro/apps/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/cycling-app-for-beginners/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-debutant/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-beginners/" />
   </url>
 </urlset>

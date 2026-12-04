@@ -1,0 +1,91 @@
+# Ce aplicație de bicicletă ai recomanda unui începător?
+
+Unui începător care merge prin oraș i-aș recomanda o aplicație care alege traseul după riscul din trafic, nu după viteză. Defensive Pedal, aplicația noastră, face asta și e gratuită. Într-un test cu 10.149 de trasee în orașe din România, traseele ei au avut un risc modelat mai mic decât cele din Google Maps la 99 din 100.
+
+Actualizat pe 4 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+
+## De ce are nevoie un începător de la o aplicație de bicicletă?
+
+De un traseu pe care chiar are curaj să meargă. Pentru fiecare om care merge regulat cu bicicleta, cam șase ar vrea și nu o fac, iar pe cei mai mulți îi oprește traficul.
+
+Așa că prima treabă a aplicației e să te țină departe de drumurile mari și rapide. Recordurile de viteză, planurile de antrenament și clasamentele pot veni mai târziu, dacă le vrei vreodată.
+
+## Ce aplicație e făcută pentru ce?
+
+| Aplicație | Pentru ce e făcută |
+| --- | --- |
+| Google Maps | Cel mai rapid traseu cu bicicleta |
+| Komoot | Planificarea turelor cu bicicleta, pe jos sau la alergare, cu recomandări de la comunitate |
+| Strava | Înregistrarea activităților și împărtășirea lor cu alți oameni |
+| Geovelo | Trasee urbane cu bicicleta, cu profil „securizat”, echilibrat sau direct |
+| Defensive Pedal | Traseul cu cel mai mic risc prin oraș, cu fiecare stradă evaluată după risc |
+
+Descrierile pentru Komoot, Strava și Geovelo vin de pe site-urile lor, verificate la 4 decembrie 2026. Sunt aplicații bune, care răspund la alte întrebări. Dacă vrei să-ți înregistrezi turele, Strava se potrivește mai bine decât a noastră. Dacă vrei o tură de duminică pe dealuri, uită-te la Komoot.
+
+## De ce să pui riscul traseului pe primul loc?
+
+Pentru că strada pe care mergi contează. Am verificat scorul nostru de risc cu date oficiale despre accidente din cinci țări europene. Pe drumurile pe care le evaluează cel mai prost, bicicliștii au fost răniți grav de aproximativ două ori mai des pe călătorie decât pe drumurile pe care le evaluează cel mai bine.
+
+Drumurile mari, rapide și aglomerate, care îl sperie pe un începător, sunt și cele pe care datele le evaluează cel mai prost.
+
+## Cu cât e mai lung un traseu cu risc mai mic?
+
+Cu puțin. Traseele Defensive Pedal sunt în medie cu aproximativ 5% mai lungi decât cel mai scurt drum, adică în jur de 250 de metri la 5 km.
+
+În testul din România, aceste trasee au avut în medie un risc modelat de 2,1 ori mai mic decât indicațiile pentru bicicletă din Google Maps. Google Maps e făcut să găsească traseul cel mai rapid, deci comparația arată pentru ce a fost gândită fiecare aplicație.
+
+## E gratuită și unde funcționează?
+
+Rutarea e gratuită pe iPhone și Android. Există opțiuni plătite, cum ar fi navigarea offline și rutarea pentru biciclete electrice, dar nu ai nevoie de ele ca să începi.
+
+Aplicația funcționează în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda.
+
+## Cum o folosesc la prima tură?
+
+Plănuiește traseul acasă și uită-te pe ce străzi te duce. Apoi parcurge-l într-un weekend, când drumurile sunt mai liniștite și nu te așteaptă nimeni. Ghidul nostru despre [cum începi să mergi cu bicicleta la serviciu](https://defensivepedal.tech/guides/start-cycling-to-work/) (în engleză) ia lucrurile pas cu pas.
+
+## Ce nu îți spune această pagină
+
+- Noi facem Defensive Pedal, deci aceasta e recomandarea celui care a făcut aplicația. Plănuiește același drum în două aplicații și compară străzile pe care le aleg.
+
+- Testul de rutare a fost făcut în orașe din România și compară riscul modelat. Am testat doar față de Google Maps, nu și față de celelalte aplicații din tabel.
+
+- Scorul nostru de risc prezice cât de grav se termină un accident, nu dacă el are loc.
+
+- Scorul nu arată niciun semnal la intersecții, așa că fii foarte atent la cele mari.
+
+- Sunt asocieri, nu cauze. Nimic nu arată deocamdată că schimbarea traseului schimbă ce i se întâmplă unui anumit biciclist.
+
+## Întrebări frecvente
+
+**E Google Maps suficient pentru un începător?** Te duce la destinație pe cel mai rapid traseu cu bicicleta, pentru că pentru asta e făcut. Dacă drumurile aglomerate te îngrijorează, compară traseul lui cu unul ales după risc înainte să pleci.
+
+**Trebuie să plătesc pentru o aplicație de bicicletă?** Nu. Rutarea în Defensive Pedal e gratuită, iar Google Maps e și el gratuit.
+
+**Ce aplicație folosesc ca să-mi înregistrez turele?** Una făcută pentru asta, cum e Strava. Poți înregistra tura într-o aplicație și urma traseul din alta.
+
+## Întrebări înrudite
+
+- [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+- [Este periculos să mergi cu bicicleta în București?](https://defensivepedal.tech/ro/pedalability-index/romania/bucharest/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Surse
+
+- Testul de rutare Defensive Pedal: 10.149 de trasee între puncte aleatorii din orașe din România (defensivepedal.tech)
+
+- Estimarea Defensive Pedal privind aproape-bicicliștii, publicată pe defensivepedal.tech
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validare în cinci țări; §3.8 despre intersecții)
+
+- Descrierea aplicației Defensive Pedal, defensivepedal.tech (verificat la 4 decembrie 2026)
+
+- Site-ul fiecărei aplicații: komoot.com, strava.com, geovelo.app (verificat la 4 decembrie 2026)
+
+- Descrierea indicațiilor pentru bicicletă din Google Maps, așa cum apare pe defensivepedal.tech
+
+© 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/) · [English](https://defensivepedal.tech/apps/cycling-app-for-beginners/) · [Español](https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/) · [Français](https://defensivepedal.tech/fr/apps/application-velo-debutant/)
+
+Source: https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/

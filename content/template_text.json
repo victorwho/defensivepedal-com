@@ -217,6 +217,72 @@
         "related_heading": "Questions liées",
         "sources_heading": "Sources"
       }
+    },
+    "de": {
+      "direction": "Höherer Score = geringeres eingeschätztes Risiko.",
+      "shell": {
+        "app_button": "App holen",
+        "home": "Startseite",
+        "methodology": "Methodik",
+        "privacy": "Datenschutz",
+        "terms": "Nutzungsbedingungen",
+        "feed": "Neuigkeiten (RSS)"
+      },
+      "sections": {
+        "guides": {
+          "nav": "Ratgeber",
+          "h1": "Ratgeber: mit dem Radfahren in einer europäischen Stadt anfangen",
+          "intro": "Eine Frage pro Seite, die Antwort zuerst."
+        },
+        "research": {
+          "nav": "Forschung",
+          "h1": "Forschung: was eine Straße für Radfahrende riskant macht",
+          "intro": "Eine Frage pro Seite, die Antwort zuerst, mit der veröffentlichten Quelle."
+        },
+        "apps": {
+          "nav": "Apps",
+          "h1": "Apps: einen Fahrrad-Routenplaner auswählen",
+          "intro": "Eine Frage pro Seite, die Antwort zuerst."
+        }
+      },
+      "page": {
+        "updated": "Aktualisiert am {date} · Victor Rotariu · <a href=\"/methodology\">So wird der Score berechnet</a> (auf Englisch)",
+        "related_heading": "Verwandte Fragen",
+        "sources_heading": "Quellen"
+      }
+    },
+    "es": {
+      "direction": "Mayor puntuación = menor riesgo estimado.",
+      "shell": {
+        "app_button": "Descargar la app",
+        "home": "Inicio",
+        "methodology": "Metodología",
+        "privacy": "Privacidad",
+        "terms": "Condiciones",
+        "feed": "Novedades (RSS)"
+      },
+      "sections": {
+        "guides": {
+          "nav": "Guías",
+          "h1": "Guías: empezar a ir en bici en una ciudad europea",
+          "intro": "Una pregunta por página, con la respuesta primero."
+        },
+        "research": {
+          "nav": "Investigación",
+          "h1": "Investigación: qué hace que una calle sea de riesgo para ir en bici",
+          "intro": "Una pregunta por página, con la respuesta primero y la fuente publicada."
+        },
+        "apps": {
+          "nav": "Apps",
+          "h1": "Apps: elegir un planificador de rutas en bici",
+          "intro": "Una pregunta por página, con la respuesta primero."
+        }
+      },
+      "page": {
+        "updated": "Actualizado el {date} · Victor Rotariu · <a href=\"/methodology\">Cómo se calcula la puntuación</a> (en inglés)",
+        "related_heading": "Preguntas relacionadas",
+        "sources_heading": "Fuentes"
+      }
     }
   },
   "limits": {

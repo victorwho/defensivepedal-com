@@ -166,7 +166,7 @@ export function plan(texts) {
     // The build owns the date line, the related block and the sources list.
     const kept = [];
     const owned = [t.related_heading, t.sources_heading, 'Related questions', 'Sources'].map((h) => h.toLowerCase());
-    const dateLine = /^<p><em>(Updated|Mis à jour|Actualizat)\b/;
+    const dateLine = /^<p><em>(Updated|Mis à jour|Actualizat|Actualizado|Aktualisiert)\b/;
     let skipping = false;
     for (const block of page.blocks.slice(1)) {
       const heading = block.match(/^<h2>(.*)<\/h2>$/);

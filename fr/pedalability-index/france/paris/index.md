@@ -4,7 +4,7 @@ D’après notre indice, Paris est l’une des grandes villes européennes les m
 
 Sur les 30 grands axes parisiens les plus risqués, 23 sont aujourd’hui longés par une piste cyclable séparée sur la majeure partie de leur longueur. Parmi ceux qui n’en ont pas ou presque pas : le boulevard Suchet, le boulevard Saint-Germain et l’avenue d’Iéna.
 
-Mis à jour le 3 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 4 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Chiffres clés pour Paris
 
@@ -159,6 +159,6 @@ Données : [fichier des villes du Pedalability Index 2026](https://defensiveped
 
 Defensive Pedal est une application de navigation à vélo qui contourne les rues les plus risquées. [Télécharger l’application](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=paris).
 
-© 2026 Defensive Pedal SRL · [Accueil](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/fr/guides/) · [Méthodologie](https://defensivepedal.tech/methodology) · [Confidentialité](https://defensivepedal.tech/privacy) · [Conditions d’utilisation](https://defensivepedal.tech/terms) · [Actualités (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/pedalability-index/france/paris/)
+© 2026 Defensive Pedal SRL · [Accueil](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/fr/guides/) · [Applications](https://defensivepedal.tech/fr/apps/) · [Méthodologie](https://defensivepedal.tech/methodology) · [Confidentialité](https://defensivepedal.tech/privacy) · [Conditions d’utilisation](https://defensivepedal.tech/terms) · [Actualités (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/pedalability-index/france/paris/)
 
 Source: https://defensivepedal.tech/fr/pedalability-index/france/paris/

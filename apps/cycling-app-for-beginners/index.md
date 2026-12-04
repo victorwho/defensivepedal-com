@@ -1,0 +1,91 @@
+# What cycling app would you recommend to a beginner?
+
+For a beginner riding in a city, I'd recommend an app that chooses the route by traffic risk rather than speed. Defensive Pedal, which we make, does that and is free. In a test of 10,149 trips in Romanian cities, its routes carried lower modelled risk than Google Maps' cycling directions on 99 of 100.
+
+Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## What does a beginner need from a cycling app?
+
+A route you're willing to ride. For every person who cycles regularly, about six more would like to, and traffic is what stops most of them.
+
+So the first job of the app is to keep you off the big, fast roads. Speed records, training plans and leaderboards can come later, if you ever want them.
+
+## Which app is built for what?
+
+| App | What it is built for |
+| --- | --- |
+| Google Maps | The quickest bike route |
+| Komoot | Planning rides, hikes and runs as outings, with community recommendations |
+| Strava | Recording your activities and sharing them with other people |
+| Geovelo | City bike routes, with a choice of "secured", balanced or direct profiles |
+| Defensive Pedal | The lowest-risk route across a city, with every street rated for risk |
+
+The lines on Komoot, Strava and Geovelo come from their own websites, checked on 4 December 2026. These are good apps that answer different questions. If you want to log your rides, Strava fits better than ours. If you want a Sunday tour in the hills, look at Komoot.
+
+## Why put route risk first?
+
+Because the street you ride on matters. We checked our risk score against official crash records from five European countries. On the roads it rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best.
+
+The big, fast, busy roads that feel worst to a beginner are the ones the data rates worst too.
+
+## How much longer is a lower-risk route?
+
+A little. Defensive Pedal's routes average about 5% longer than the shortest, which is roughly 250 metres on a 5 km trip.
+
+In the Romanian test, those routes carried 2.1 times lower modelled risk on average than Google Maps' cycling directions. Google Maps is built to find the quickest route, so the comparison shows what each app is designed to do.
+
+## Is it free, and where does it work?
+
+Routing is free on iPhone and Android. Paid extras exist, such as offline navigation and e-bike routing, and you don't need them to start.
+
+The app works in 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland.
+
+## How should I use it on my first ride?
+
+Plan the route at home and look at which streets it picks. Then ride it on a weekend, when the roads are quieter and nobody is waiting for you. Our guide on [starting to cycle to work](https://defensivepedal.tech/guides/start-cycling-to-work/) goes through this step by step.
+
+## What this doesn't tell you
+
+- We make Defensive Pedal, so this is the maker's recommendation. Plan the same trip in two apps and compare the streets they choose.
+
+- The routing test ran in Romanian cities and compares modelled risk. We tested against Google Maps only, not the other apps in the table.
+
+- Our risk score predicts how badly a crash ends, not whether one happens.
+
+- It shows no signal at junctions, so give the big ones your full attention.
+
+- These are associations, not causes. Nothing yet shows that rerouting one rider changes that rider's own outcome.
+
+## Frequently asked questions
+
+**Is Google Maps good enough for a beginner?** It will get you there by the quickest bike route, because that is what it's built for. If busy roads worry you, compare its route with a risk-based one before you ride.
+
+**Do I need to pay for a cycling app?** No. Routing in Defensive Pedal is free, and Google Maps is free too.
+
+**Which app should I use to track my rides?** One built for tracking, such as Strava. You can record a ride in one app and follow a route from another.
+
+## Related questions
+
+- [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
+
+- [Pedalability Index: Cycling Risk](https://defensivepedal.tech/pedalability-index/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Sources
+
+- Defensive Pedal routing test: 10,149 trips between random points in Romanian cities (defensivepedal.tech)
+
+- Defensive Pedal near-cyclist estimate, as published on defensivepedal.tech
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries; §3.8 on junctions)
+
+- Defensive Pedal app description, defensivepedal.tech (checked 4 December 2026)
+
+- Each app's own website: komoot.com, strava.com, geovelo.app (checked 4 December 2026)
+
+- Defensive Pedal's description of Google Maps cycling directions, as used across defensivepedal.tech
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Apps](https://defensivepedal.tech/apps/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/) · [Español](https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/) · [Français](https://defensivepedal.tech/fr/apps/application-velo-debutant/) · [Română](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/)
+
+Source: https://defensivepedal.tech/apps/cycling-app-for-beginners/
