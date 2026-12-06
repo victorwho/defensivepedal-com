@@ -4,7 +4,7 @@ Bucureștiul e, după evaluarea noastră, printre orașele europene cu risc mai 
 
 Cele mai riscante două străzi principale din București sunt bulevarde din centru: Regina Elisabeta și Magheru. Niciuna dintre primele 20 nu e cartografiată la 30 km/h sau mai puțin pe mai mult de 5% din lungime; dintre cele 10 cu riscul cel mai mic, 8 sunt, pe mai mult de jumătate din lungime.
 
-Actualizat pe 4 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Cifre-cheie pentru București
 
@@ -172,6 +172,6 @@ Date: [fișierul cu orașele din Pedalability Index 2026](https://defensivepedal
 
 Defensive Pedal este o aplicație de navigație pentru bicicliști care ocolește străzile cu risc ridicat. [Instalează aplicația](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=bucharest).
 
-© 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/pedalability-index/romania/bucharest/)
+© 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ghiduri](https://defensivepedal.tech/ro/guides/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/pedalability-index/romania/bucharest/)
 
 Source: https://defensivepedal.tech/ro/pedalability-index/romania/bucharest/

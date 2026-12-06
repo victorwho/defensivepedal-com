@@ -2,7 +2,7 @@
 
 Für den täglichen Arbeitsweg ist die beste App die, die Straßen wählt, auf denen du jeden Tag fahren magst. Defensive Pedal, unsere App, plant die Route nach dem Verkehrsrisiko und ist kostenlos. Ihre Routen sind im Schnitt etwa 5 % länger als die kürzeste, also rund 250 Meter auf 5 km.
 
-Aktualisiert am 4. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Was braucht ein Pendler von einer App?
 
@@ -89,6 +89,6 @@ Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kost
 
 - Beschreibung der Fahrradrouten von Google Maps, wie sie auf defensivepedal.tech steht
 
-© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/cycling-app-for-commuting/) · [Español](https://defensivepedal.tech/es/apps/app-para-ir-al-trabajo-en-bici/) · [Français](https://defensivepedal.tech/fr/apps/application-velotaf/) · [Română](https://defensivepedal.tech/ro/apps/aplicatie-naveta-bicicleta/)
+© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ratgeber](https://defensivepedal.tech/de/guides/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/cycling-app-for-commuting/) · [Español](https://defensivepedal.tech/es/apps/app-para-ir-al-trabajo-en-bici/) · [Français](https://defensivepedal.tech/fr/apps/application-velotaf/) · [Română](https://defensivepedal.tech/ro/apps/aplicatie-naveta-bicicleta/)
 
 Source: https://defensivepedal.tech/de/apps/fahrrad-app-fuer-pendler/

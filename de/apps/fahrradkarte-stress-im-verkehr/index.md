@@ -2,7 +2,7 @@
 
 Wenn dich der Verkehr stresst, wähle eine Karte, die jede Straße nach Risiko bewertet. Defensive Pedal, unsere App, veröffentlicht Risikokarten Straße für Straße für 13 europäische Städte, kostenlos im Browser, darunter Berlin, München, Wien, London und Paris. Außerhalb dieser Städte bewertet die kostenlose App die Straßen in 31 europäischen Ländern und führt dich über die weniger riskanten.
 
-Aktualisiert am 4. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Ist es normal, sich auf dem Rad vom Verkehr gestresst zu fühlen?
 
@@ -88,6 +88,6 @@ Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kost
 
 - Beschreibung der Fahrradrouten von Google Maps, wie sie auf defensivepedal.tech steht
 
-© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/) · [Español](https://defensivepedal.tech/es/apps/mapa-bici-estres-trafico/) · [Français](https://defensivepedal.tech/fr/apps/carte-velo-stress-circulation/) · [Română](https://defensivepedal.tech/ro/apps/harta-bicicleta-trafic-stresant/)
+© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ratgeber](https://defensivepedal.tech/de/guides/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/) · [Español](https://defensivepedal.tech/es/apps/mapa-bici-estres-trafico/) · [Français](https://defensivepedal.tech/fr/apps/carte-velo-stress-circulation/) · [Română](https://defensivepedal.tech/ro/apps/harta-bicicleta-trafic-stresant/)
 
 Source: https://defensivepedal.tech/de/apps/fahrradkarte-stress-im-verkehr/

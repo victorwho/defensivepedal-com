@@ -2,7 +2,7 @@
 
 Într-un test cu 10.149 de trasee în orașe din România, Defensive Pedal, aplicația noastră, a ales trasee cu risc modelat mai mic decât indicațiile pentru bicicletă din Google Maps la 99 din 100. Google Maps e făcut să găsească traseul cel mai rapid, noi alegem după riscul din trafic. Alte variante: Geovelo, Bike Citizens, Naviki și Cyclers.
 
-Actualizat pe 4 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Pentru ce sunt făcute indicațiile pentru bicicletă din Google Maps?
 
@@ -86,6 +86,6 @@ Defensive Pedal plănuiește trasee cu bicicleta care ocolesc străzile cu risc 
 
 - Descrierea indicațiilor pentru bicicletă din Google Maps, așa cum apare pe defensivepedal.tech
 
-© 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/google-maps-alternativen-fahrrad/) · [English](https://defensivepedal.tech/apps/google-maps-alternatives-cycling/) · [Español](https://defensivepedal.tech/es/apps/alternativas-google-maps-bici/) · [Français](https://defensivepedal.tech/fr/apps/alternatives-google-maps-velo/)
+© 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ghiduri](https://defensivepedal.tech/ro/guides/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/google-maps-alternativen-fahrrad/) · [English](https://defensivepedal.tech/apps/google-maps-alternatives-cycling/) · [Español](https://defensivepedal.tech/es/apps/alternativas-google-maps-bici/) · [Français](https://defensivepedal.tech/fr/apps/alternatives-google-maps-velo/)
 
 Source: https://defensivepedal.tech/ro/apps/alternative-google-maps-bicicleta/

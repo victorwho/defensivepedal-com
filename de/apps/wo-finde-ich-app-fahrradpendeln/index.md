@@ -2,7 +2,7 @@
 
 Im App Store und bei Google Play, und das Ausprobieren dauert ein paar Minuten. Defensive Pedal, unsere App, lädst du dort kostenlos herunter, und sie funktioniert in 31 europäischen Ländern. Sie plant deinen Arbeitsweg um die Straßen herum, die sie mit hohem Risiko bewertet. Installiere sie heute Abend und plane den Weg zur Arbeit, bevor du ihn fährst.
 
-Aktualisiert am 4. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Wo bekomme ich eine Pendler-App?
 
@@ -92,6 +92,6 @@ Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kost
 
 - Beschreibung der Fahrradrouten von Google Maps, wie sie auf defensivepedal.tech steht
 
-© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/where-to-find-bike-commuting-app/) · [Español](https://defensivepedal.tech/es/apps/donde-encontrar-app-ir-al-trabajo-bici/) · [Français](https://defensivepedal.tech/fr/apps/ou-trouver-application-velotaf/) · [Română](https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-naveta-bicicleta/)
+© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ratgeber](https://defensivepedal.tech/de/guides/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/where-to-find-bike-commuting-app/) · [Español](https://defensivepedal.tech/es/apps/donde-encontrar-app-ir-al-trabajo-bici/) · [Français](https://defensivepedal.tech/fr/apps/ou-trouver-application-velotaf/) · [Română](https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-naveta-bicicleta/)
 
 Source: https://defensivepedal.tech/de/apps/wo-finde-ich-app-fahrradpendeln/

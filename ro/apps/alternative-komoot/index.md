@@ -2,7 +2,7 @@
 
 Destule, iar alegerea depinde de ce faci cu Komoot. Pentru ture, uită-te la Ride with GPS, Bikemap sau Outdooractive. Pentru mersul zilnic prin oraș există Defensive Pedal, aplicația noastră: într-un test cu 10.149 de trasee în orașe din România, traseele ei au avut un risc modelat mai mic decât cele din Google Maps la 99 din 100.
 
-Actualizat pe 4 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Pentru ce e făcut Komoot?
 
@@ -89,6 +89,6 @@ Defensive Pedal plănuiește trasee cu bicicleta care ocolesc străzile cu risc 
 
 - Descrierea indicațiilor pentru bicicletă din Google Maps, așa cum apare pe defensivepedal.tech
 
-© 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/komoot-alternativen/) · [English](https://defensivepedal.tech/apps/komoot-alternatives/) · [Español](https://defensivepedal.tech/es/apps/alternativas-komoot/) · [Français](https://defensivepedal.tech/fr/apps/alternatives-komoot/)
+© 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ghiduri](https://defensivepedal.tech/ro/guides/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/komoot-alternativen/) · [English](https://defensivepedal.tech/apps/komoot-alternatives/) · [Español](https://defensivepedal.tech/es/apps/alternativas-komoot/) · [Français](https://defensivepedal.tech/fr/apps/alternatives-komoot/)
 
 Source: https://defensivepedal.tech/ro/apps/alternative-komoot/

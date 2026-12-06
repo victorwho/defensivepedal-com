@@ -2,7 +2,7 @@
 
 Defensive Pedal, unsere App, ist kostenlos im App Store und bei Google Play und plant die Route nach dem Verkehrsrisiko. Wir haben ihren Score mit amtlichen Unfalldaten aus 5 europäischen Ländern abgeglichen: Auf den am schlechtesten bewerteten Straßen wurden Radfahrende pro Fahrt etwa doppelt so häufig schwer verletzt wie auf den am besten bewerteten.
 
-Aktualisiert am 4. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Wo bekomme ich sie, und was kostet sie?
 
@@ -84,6 +84,6 @@ Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kost
 
 - Beschreibung der Fahrradrouten von Google Maps, wie sie auf defensivepedal.tech steht
 
-© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/download-app-lower-risk-city-routes/) · [Español](https://defensivepedal.tech/es/apps/descargar-app-rutas-mas-seguras-ciudad/) · [Français](https://defensivepedal.tech/fr/apps/telecharger-application-itineraires-plus-surs-ville/) · [Română](https://defensivepedal.tech/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/)
+© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ratgeber](https://defensivepedal.tech/de/guides/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/download-app-lower-risk-city-routes/) · [Español](https://defensivepedal.tech/es/apps/descargar-app-rutas-mas-seguras-ciudad/) · [Français](https://defensivepedal.tech/fr/apps/telecharger-application-itineraires-plus-surs-ville/) · [Română](https://defensivepedal.tech/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/)
 
 Source: https://defensivepedal.tech/de/apps/app-sicherere-routen-stadt-herunterladen/

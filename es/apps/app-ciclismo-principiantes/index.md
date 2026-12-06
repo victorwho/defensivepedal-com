@@ -2,7 +2,7 @@
 
 A un principiante que va en bici por ciudad le recomendaría una app que elija la ruta por el riesgo del tráfico, no por la velocidad. Defensive Pedal, nuestra app, lo hace y es gratuita. En una prueba con 10.149 trayectos en ciudades rumanas, sus rutas tuvieron menor riesgo modelizado que las de Google Maps en 99 de cada 100.
 
-Actualizado el 4 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Qué necesita un principiante de una app de ciclismo?
 
@@ -86,6 +86,6 @@ Planifica la ruta en casa y mira por qué calles pasa. Después recórrela un fi
 
 - Descripción de las rutas en bici de Google Maps, tal como figura en defensivepedal.tech
 
-© 2026 Defensive Pedal SRL · [Inicio](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Apps](https://defensivepedal.tech/es/apps/) · [Metodología](https://defensivepedal.tech/methodology) · [Privacidad](https://defensivepedal.tech/privacy) · [Condiciones](https://defensivepedal.tech/terms) · [Novedades (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/) · [English](https://defensivepedal.tech/apps/cycling-app-for-beginners/) · [Français](https://defensivepedal.tech/fr/apps/application-velo-debutant/) · [Română](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/)
+© 2026 Defensive Pedal SRL · [Inicio](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guías](https://defensivepedal.tech/es/guides/) · [Apps](https://defensivepedal.tech/es/apps/) · [Metodología](https://defensivepedal.tech/methodology) · [Privacidad](https://defensivepedal.tech/privacy) · [Condiciones](https://defensivepedal.tech/terms) · [Novedades (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/) · [English](https://defensivepedal.tech/apps/cycling-app-for-beginners/) · [Français](https://defensivepedal.tech/fr/apps/application-velo-debutant/) · [Română](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/)
 
 Source: https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/

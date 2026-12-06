@@ -2,7 +2,7 @@
 
 Dacă te stresează traficul, alege o hartă care evaluează fiecare stradă după risc. Defensive Pedal, aplicația noastră, publică hărți de risc stradă cu stradă pentru 13 orașe europene, gratuite în browser, printre care București, Brașov, Londra și Paris. În afara lor, aplicația gratuită evaluează străzile în 31 de țări europene și te duce pe cele cu risc mai mic.
 
-Actualizat pe 4 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## E normal să te stresezi în trafic pe bicicletă?
 
@@ -90,6 +90,6 @@ Defensive Pedal plănuiește trasee cu bicicleta care ocolesc străzile cu risc 
 
 - Descrierea indicațiilor pentru bicicletă din Google Maps, așa cum apare pe defensivepedal.tech
 
-© 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/fahrradkarte-stress-im-verkehr/) · [English](https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/) · [Español](https://defensivepedal.tech/es/apps/mapa-bici-estres-trafico/) · [Français](https://defensivepedal.tech/fr/apps/carte-velo-stress-circulation/)
+© 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ghiduri](https://defensivepedal.tech/ro/guides/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/fahrradkarte-stress-im-verkehr/) · [English](https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/) · [Español](https://defensivepedal.tech/es/apps/mapa-bici-estres-trafico/) · [Français](https://defensivepedal.tech/fr/apps/carte-velo-stress-circulation/)
 
 Source: https://defensivepedal.tech/ro/apps/harta-bicicleta-trafic-stresant/

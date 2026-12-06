@@ -6,6 +6,10 @@ Une question par page, et la réponse d’abord.
 
 Commencez par l’itinéraire, pas par le vélo. La circulation freine la plupart des candidats au vélo : pour une personne qui pédale, environ six aimeraient s’y mettre. Un trajet par des rues calmes n’est en général qu’un peu plus long (environ 5 % de plus que le plus court, en moyenne, avec Defensive Pedal). Testez-le un week-end avant de vous lancer.
 
-© 2026 Defensive Pedal SRL · [Accueil](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/fr/guides/) · [Applications](https://defensivepedal.tech/fr/apps/) · [Méthodologie](https://defensivepedal.tech/methodology) · [Confidentialité](https://defensivepedal.tech/privacy) · [Conditions d’utilisation](https://defensivepedal.tech/terms) · [Actualités (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/guides/)
+## [Comment rouler à vélo en sécurité ?](https://defensivepedal.tech/fr/guides/comment-rouler-a-velo-en-securite/)
+
+Personne ne peut vous promettre un trajet sans risque, mais vous pouvez le réduire, et la rue choisie compte le plus. Dans les données officielles d'accidents de 5 pays européens, les cyclistes étaient environ deux fois plus souvent gravement blessés par trajet sur les routes que notre score note le plus mal que sur celles qu'il note le mieux.
+
+© 2026 Defensive Pedal SRL · [Accueil](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/fr/guides/) · [Applications](https://defensivepedal.tech/fr/apps/) · [Méthodologie](https://defensivepedal.tech/methodology) · [Confidentialité](https://defensivepedal.tech/privacy) · [Conditions d’utilisation](https://defensivepedal.tech/terms) · [Actualités (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/guides/) · [English](https://defensivepedal.tech/guides/) · [Español](https://defensivepedal.tech/es/guides/) · [Română](https://defensivepedal.tech/ro/guides/)
 
 Source: https://defensivepedal.tech/fr/guides/

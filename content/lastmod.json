@@ -65,104 +65,124 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "63548874fc586348",
-  "modified": "2026-12-04",
+  "hash": "1c5c228bf749962f",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/de/apps/app-sicherere-routen-stadt-herunterladen/": {
-  "hash": "c3ca9ebd9d6f11b0",
-  "modified": "2026-12-04",
+  "hash": "c91c4af18ca7e225",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/de/apps/fahrrad-app-fuer-anfaenger/": {
-  "hash": "cc64767d81e701d2",
-  "modified": "2026-12-04",
+  "hash": "64c46dd31c4f28a2",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/de/apps/fahrrad-app-fuer-pendler/": {
-  "hash": "e6cbb15e0f629a25",
-  "modified": "2026-12-04",
+  "hash": "1a49d4dced510cad",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/de/apps/fahrradkarte-stress-im-verkehr/": {
-  "hash": "c0ea63e9afa97aa2",
-  "modified": "2026-12-04",
+  "hash": "18503b067979ff05",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/de/apps/google-maps-alternativen-fahrrad/": {
-  "hash": "69282c2f0791902f",
-  "modified": "2026-12-04",
+  "hash": "71fb6b2df1194dc3",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/de/apps/komoot-alternativen/": {
-  "hash": "905cd2d210166f7a",
-  "modified": "2026-12-04",
+  "hash": "8bfd88b07f66398e",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/de/apps/wo-finde-ich-app-fahrradpendeln/": {
-  "hash": "6a4d99edd67df15f",
-  "modified": "2026-12-04",
+  "hash": "30dae60087294e80",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/de/apps/wo-finde-ich-fahrrad-routing-app/": {
-  "hash": "210fdd9ac528f427",
-  "modified": "2026-12-04",
+  "hash": "ee530d15cbffb2e8",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/de/apps/wo-finde-ich-fahrradrouten-app/": {
-  "hash": "ab6b5f26ad9b14a5",
-  "modified": "2026-12-04",
+  "hash": "b79ad0a7cb626cc6",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
+ "/de/guides/": {
+  "hash": "453ebff19dc05799",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/de/guides/wie-fahre-ich-sicher-fahrrad/": {
+  "hash": "edef2f3e2e84ca4a",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/es/apps/": {
-  "hash": "d037274575192ad7",
-  "modified": "2026-12-04",
+  "hash": "c2d7077de408f750",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/es/apps/alternativas-google-maps-bici/": {
-  "hash": "e537c6019af920ec",
-  "modified": "2026-12-04",
+  "hash": "053b88074581ff86",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/es/apps/alternativas-komoot/": {
-  "hash": "2ff0b72a0488498d",
-  "modified": "2026-12-04",
+  "hash": "f68a76c58f93fa92",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/es/apps/app-ciclismo-principiantes/": {
-  "hash": "d5db710b5b59dde7",
-  "modified": "2026-12-04",
+  "hash": "ae93b30d77514320",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/es/apps/app-para-ir-al-trabajo-en-bici/": {
-  "hash": "6485b73febb5a040",
-  "modified": "2026-12-04",
+  "hash": "2f09d781c152bbdc",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/es/apps/descargar-app-rutas-mas-seguras-ciudad/": {
-  "hash": "e66f22870c843bd3",
-  "modified": "2026-12-04",
+  "hash": "f886e9e97bea4ce2",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/es/apps/donde-encontrar-app-calculo-rutas-bici/": {
-  "hash": "638455f14adb5461",
-  "modified": "2026-12-04",
+  "hash": "aaa65f29957e3152",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/es/apps/donde-encontrar-app-ir-al-trabajo-bici/": {
-  "hash": "7db8464bead676f4",
-  "modified": "2026-12-04",
+  "hash": "2ce9422b8c5508ac",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/es/apps/donde-encontrar-app-rutas-bici/": {
-  "hash": "a8d1ac96e30399c3",
-  "modified": "2026-12-04",
+  "hash": "bb31892eacab2568",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/es/apps/mapa-bici-estres-trafico/": {
-  "hash": "324fa616f384c676",
-  "modified": "2026-12-04",
+  "hash": "14acf36eeedec20c",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
+ },
+ "/es/guides/": {
+  "hash": "671c7a80daf7c3f8",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/es/guides/como-ir-en-bici-con-seguridad/": {
+  "hash": "47265365e197ff48",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/fleets": {
   "hash": "327aec4e7bf61278",
@@ -220,14 +240,19 @@
   "published": "2026-12-04"
  },
  "/fr/guides/": {
-  "hash": "2ba2859c596e0179",
-  "modified": "2026-12-04",
+  "hash": "35c2f4050a1c4e4b",
+  "modified": "2026-12-06",
   "published": "2026-11-28"
  },
  "/fr/guides/commencer-le-velotaf/": {
   "hash": "fef74020de75ba55",
   "modified": "2026-12-04",
   "published": "2026-11-28"
+ },
+ "/fr/guides/comment-rouler-a-velo-en-securite/": {
+  "hash": "040a06dd8f35ba72",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/fr/pedalability-index/france/lyon/": {
   "hash": "7bc56cd2b0a44301",
@@ -240,9 +265,14 @@
   "published": "2026-11-28"
  },
  "/guides/": {
-  "hash": "83f66b928e3c1c60",
-  "modified": "2026-12-04",
+  "hash": "4ea28de25d9f4d4a",
+  "modified": "2026-12-06",
   "published": "2026-11-27"
+ },
+ "/guides/how-to-cycle-safely/": {
+  "hash": "f9fb41843554737f",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/guides/start-cycling-to-work/": {
   "hash": "5b083c11ed06834a",
@@ -720,59 +750,69 @@
   "published": "2026-11-24"
  },
  "/ro/": {
-  "hash": "e623be2bb9fb2fe0",
-  "modified": "2026-12-04",
+  "hash": "36be5c76e5eac448",
+  "modified": "2026-12-06",
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "162244b5485251ff",
-  "modified": "2026-12-04",
+  "hash": "97dee05ede99e90a",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/ro/apps/alternative-google-maps-bicicleta/": {
-  "hash": "bd204ff2c6da9bef",
-  "modified": "2026-12-04",
+  "hash": "1ce0b6eceb5a3f02",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/ro/apps/alternative-komoot/": {
-  "hash": "15175d77c08a3cbe",
-  "modified": "2026-12-04",
+  "hash": "569812e8ddf32ec8",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/ro/apps/aplicatie-bicicleta-incepatori/": {
-  "hash": "ca8811a91d7d097c",
-  "modified": "2026-12-04",
+  "hash": "e0a84b26c0ad6788",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/ro/apps/aplicatie-naveta-bicicleta/": {
-  "hash": "83d5e0de0f0bb315",
-  "modified": "2026-12-04",
+  "hash": "f1ed20fcd20ac6b1",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/": {
-  "hash": "37170e89c4bd2d54",
-  "modified": "2026-12-04",
+  "hash": "19e504abebd341e0",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/ro/apps/harta-bicicleta-trafic-stresant/": {
-  "hash": "9ce12271723dbdbc",
-  "modified": "2026-12-04",
+  "hash": "e499c35c65acb0c8",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/ro/apps/unde-gasesc-aplicatie-naveta-bicicleta/": {
-  "hash": "a62b91760c80b38a",
-  "modified": "2026-12-04",
+  "hash": "1cc6c4fd2437aa57",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/ro/apps/unde-gasesc-aplicatie-rutare-bicicleta/": {
-  "hash": "d0d3e0c539a6c768",
-  "modified": "2026-12-04",
+  "hash": "44536d04662a6492",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/ro/apps/unde-gasesc-aplicatie-trasee-bicicleta/": {
-  "hash": "44705110fb3f625b",
-  "modified": "2026-12-04",
+  "hash": "0f34a3ffbc4c721a",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
+ },
+ "/ro/guides/": {
+  "hash": "41c3a01fb2974913",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/ro/guides/cum-pedalez-in-siguranta/": {
+  "hash": "921f18737372ef0b",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/ro/methodology": {
   "hash": "b9d4fe5a5531a006",
@@ -780,13 +820,13 @@
   "published": "2026-10-12"
  },
  "/ro/pedalability-index/romania/brasov/": {
-  "hash": "0cb43569e282a586",
-  "modified": "2026-12-04",
+  "hash": "f4d329faff7992a9",
+  "modified": "2026-12-06",
   "published": "2026-12-03"
  },
  "/ro/pedalability-index/romania/bucharest/": {
-  "hash": "e637d8d12f88f9d5",
-  "modified": "2026-12-04",
+  "hash": "f94ad7e22f8ed5a2",
+  "modified": "2026-12-06",
   "published": "2026-12-03"
  },
  "/ro/privacy": {

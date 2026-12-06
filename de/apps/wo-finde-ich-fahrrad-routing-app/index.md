@@ -2,7 +2,7 @@
 
 Defensive Pedal, unsere App, bewertet jede Straße nach ihrem Risiko, anhand von mehr als 100 Faktoren, und berechnet dann die Route mit dem geringsten Risiko. Du kannst sie heute im App Store oder bei Google Play laden. Die grundlegende Routenplanung ist kostenlos und funktioniert in 31 europäischen Ländern.
 
-Aktualisiert am 4. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Was bedeutet „Routing“ in einer Fahrrad-App?
 
@@ -99,6 +99,6 @@ Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kost
 
 - Beschreibung der Fahrradrouten von Google Maps, wie sie auf defensivepedal.tech steht
 
-© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/where-to-find-bike-routing-app/) · [Español](https://defensivepedal.tech/es/apps/donde-encontrar-app-calculo-rutas-bici/) · [Français](https://defensivepedal.tech/fr/apps/ou-trouver-application-calcul-itineraire-velo/) · [Română](https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-rutare-bicicleta/)
+© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ratgeber](https://defensivepedal.tech/de/guides/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/where-to-find-bike-routing-app/) · [Español](https://defensivepedal.tech/es/apps/donde-encontrar-app-calculo-rutas-bici/) · [Français](https://defensivepedal.tech/fr/apps/ou-trouver-application-calcul-itineraire-velo/) · [Română](https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-rutare-bicicleta/)
 
 Source: https://defensivepedal.tech/de/apps/wo-finde-ich-fahrrad-routing-app/

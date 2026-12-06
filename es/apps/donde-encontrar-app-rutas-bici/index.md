@@ -2,7 +2,7 @@
 
 Las apps de rutas en bici están en App Store y Google Play. Lo difícil es elegir, porque «ruta» puede ser una salida o un trayecto para llegar a algún sitio. Defensive Pedal, nuestra app, está hecha para lo segundo: valora cada calle según su riesgo con más de 100 factores y funciona en 31 países europeos.
 
-Actualizado el 4 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Dónde se encuentran las apps de rutas en bici?
 
@@ -98,6 +98,6 @@ Defensive Pedal calcula rutas en bici que evitan las calles de riesgo alto. Grat
 
 - Descripción de las rutas en bici de Google Maps, tal como figura en defensivepedal.tech
 
-© 2026 Defensive Pedal SRL · [Inicio](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Apps](https://defensivepedal.tech/es/apps/) · [Metodología](https://defensivepedal.tech/methodology) · [Privacidad](https://defensivepedal.tech/privacy) · [Condiciones](https://defensivepedal.tech/terms) · [Novedades (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/wo-finde-ich-fahrradrouten-app/) · [English](https://defensivepedal.tech/apps/where-to-find-bike-route-app/) · [Français](https://defensivepedal.tech/fr/apps/ou-trouver-application-itineraires-velo/) · [Română](https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-trasee-bicicleta/)
+© 2026 Defensive Pedal SRL · [Inicio](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guías](https://defensivepedal.tech/es/guides/) · [Apps](https://defensivepedal.tech/es/apps/) · [Metodología](https://defensivepedal.tech/methodology) · [Privacidad](https://defensivepedal.tech/privacy) · [Condiciones](https://defensivepedal.tech/terms) · [Novedades (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/wo-finde-ich-fahrradrouten-app/) · [English](https://defensivepedal.tech/apps/where-to-find-bike-route-app/) · [Français](https://defensivepedal.tech/fr/apps/ou-trouver-application-itineraires-velo/) · [Română](https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-trasee-bicicleta/)
 
 Source: https://defensivepedal.tech/es/apps/donde-encontrar-app-rutas-bici/

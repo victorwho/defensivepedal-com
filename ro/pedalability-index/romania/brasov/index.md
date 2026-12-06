@@ -4,7 +4,7 @@ Brașovul se numără printre orașele europene cu risc mai mare pentru bicicli�
 
 Circa 18% din lungimea străzilor Brașovului are risc ridicat, mai puțin decât în București, Sibiu sau Timișoara. Cele mai riscante sunt drumurile de intrare și centura, iar la un traseu obișnuit prin oraș Brașovul e pe locul 280 din 300.
 
-Actualizat pe 4 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Cifre-cheie pentru Brașov
 
@@ -168,6 +168,6 @@ Date: [fișierul cu orașele din Pedalability Index 2026](https://defensivepedal
 
 Defensive Pedal este o aplicație de navigație pentru bicicliști care ocolește străzile cu risc ridicat. [Instalează aplicația](https://smartlinkg.vercel.app/get?utm_source=web&utm_content=brasov).
 
-© 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/pedalability-index/romania/brasov/)
+© 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ghiduri](https://defensivepedal.tech/ro/guides/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/pedalability-index/romania/brasov/)
 
 Source: https://defensivepedal.tech/ro/pedalability-index/romania/brasov/
