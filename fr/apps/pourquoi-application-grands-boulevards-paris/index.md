@@ -40,7 +40,7 @@ Oui, dans une étude distincte qui inclut la France. Nous avons confronté le sc
 
 - Le test d'itinéraires a porté sur des villes roumaines, pas sur Paris, et face à Google Maps seulement.
 
-- La note utilise un modèle du trafic de chaque rue. Nous n'affirmons rien sur le trafic en temps réel ni sur l'heure de la journée.
+- La note utilise un modèle du trafic de chaque rue. Ce modèle ne tient pas compte de l'heure de la journée : la note d'une rue est la même à toute heure. Nous n'affirmons rien sur le trafic en temps réel.
 
 - Notre score de risque prédit la gravité d'un accident, pas sa survenue. Il ne montre aucun signal aux carrefours.
 

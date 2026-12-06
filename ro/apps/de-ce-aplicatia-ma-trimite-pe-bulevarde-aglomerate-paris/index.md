@@ -40,7 +40,7 @@ Da, într-un studiu separat, care a inclus Franța. Am comparat scorul cu date o
 
 - Testul de rutare a fost făcut în orașe din România, nu în Paris, și doar față de Google Maps.
 
-- Evaluarea folosește un model al traficului pe fiecare stradă. Nu spunem nimic despre traficul în timp real sau despre ora din zi.
+- Evaluarea folosește un model al traficului pe fiecare stradă. Modelul nu ține cont de ora din zi, așa că evaluarea unei străzi e aceeași la orice oră. Nu spunem nimic despre traficul în timp real.
 
 - Scorul nostru de risc prezice cât de grav se termină un accident, nu dacă el are loc. Nu arată niciun semnal la intersecții.
 

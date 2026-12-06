@@ -8,7 +8,7 @@ Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defen
 
 What annoys most riders at rush hour is the motor traffic they share the street with. Your working day sets the hour you ride, and no route changes it.
 
-What a route can change is which streets you are on. Two streets a block apart can feel very different from the saddle: one carries the main flow of traffic, the other runs beside it with far fewer cars.
+What a route can change is which streets you are on. Two streets a block apart can feel very different from the saddle: one carries the main flow of traffic, the other runs beside it with far fewer cars. Our traffic model does not take the time of day into account: a street's rating, and so the route the app plans, is the same at rush hour as at night. The app changes which streets you ride, not how busy they are at that hour.
 
 ## How does the app choose the streets?
 
@@ -40,7 +40,7 @@ Yes, against official crash records from five European countries. On the roads o
 
 - We make Defensive Pedal, so read this as the maker's view. Plan the same trip in two apps and compare the streets they choose.
 
-- This page makes no claim about live traffic. It describes how the app rates streets, not how it handles the time of day.
+- A street's rating is the same at any hour: our traffic model does not take the time of day into account. This page makes no claim about live traffic.
 
 - The routing test ran in Romanian cities and compares modelled risk. We tested against Google Maps only.
 

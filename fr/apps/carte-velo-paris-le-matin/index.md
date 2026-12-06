@@ -28,7 +28,7 @@ Le score ne montre aucun signal aux carrefours : la carte ne dit pas quelle trav
 
 ## La carte montre-t-elle Paris tel qu’il est le matin ?
 
-Nous ne pouvons pas le dire. Les notes décrivent l’aménagement de chaque rue, de la limitation de vitesse à la présence d’une piste séparée ou d’une simple bande peinte. Une partie de la note vient d’un modèle du trafic que supporte chaque rue. Nous n’avons pas vérifié comment ce modèle tient compte de l’heure, donc nous n’affirmons rien sur le matin.
+Non. Les notes décrivent l’aménagement de chaque rue, de la limitation de vitesse à la présence d’une piste séparée ou d’une simple bande peinte. Une partie de la note vient d’un modèle du trafic que supporte chaque rue. Ce modèle ne tient pas compte de l’heure de la journée : la note d’une rue est donc la même le matin que la nuit. La carte vous aide à changer les rues que vous empruntez, pas leur affluence à cette heure-là.
 
 ## Quand l’application vous sert-elle mieux que la carte ?
 
@@ -40,7 +40,7 @@ Le prix, c’est la distance. Nos itinéraires sont en moyenne environ 5 % plus 
 
 - Nous développons Defensive Pedal et ses cartes : c’est l’avis de leur éditeur.
 
-- Cette page n’affirme rien sur le matin. Elle décrit comment la carte évalue les rues, pas comment elle tient compte de l’heure.
+- La note d’une rue est la même à toute heure : notre modèle de trafic ne tient pas compte de l’heure de la journée. Cette page n’affirme rien sur le trafic en temps réel.
 
 - Le test d’itinéraires a été mené dans des villes roumaines et compare un risque modélisé. Nous n’avons testé que face à Google Maps.
 

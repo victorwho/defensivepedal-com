@@ -22,7 +22,7 @@ Our risk score shows no signal at junctions, so it can't tell you which crossing
 
 The same as on a long one. It rates every street for risk using more than 100 factors, including a model of how much traffic each street carries, then guides you turn by turn along the lower-risk route. It also tells you why that route rates lower-risk.
 
-You choose how cautious the route is: how far you will detour for a calmer street, from the lowest-risk route to a balance with speed. You also tell the app once whether you ride an e-bike, want to avoid hills or want the direct route, and every route follows those settings, the short ones included. E-bike routing is a paid extra.
+You choose how cautious the route is: how far you will detour for a calmer street, from the lowest-risk route to a balance with speed. You also tell the app once whether you ride an e-bike, want to avoid hills or want the direct route, and every route follows those settings, the short ones included. Choosing the direct route reduces the weight the route gives to risk. E-bike routing is a paid extra.
 
 Core routing is free on iPhone and Android. The app works in 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland.
 

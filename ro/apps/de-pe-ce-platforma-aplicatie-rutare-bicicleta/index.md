@@ -8,7 +8,7 @@ Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](
 
 Aceeași aplicație: Defensive Pedal, din App Store pe iPhone și din Google Play pe Android. E o aplicație de navigație pas cu pas.
 
-Alegi cât de prudent e traseul, de la cel cu cel mai mic risc până la un echilibru cu viteza, și poți schimba oricând. Îi spui o dată dacă mergi cu o bicicletă electrică, dacă vrei să eviți pantele sau dacă vrei drumul direct, iar fiecare traseu ține cont de asta. Rutarea pentru e-bike e o opțiune plătită. Aplicația explică de ce un traseu are risc mai mic, iar bicicliștii pot raporta un pericol, cum ar fi o groapă sau cioburi pe bandă, cu o atingere.
+Alegi cât de prudent e traseul, de la cel cu cel mai mic risc până la un echilibru cu viteza, și poți schimba oricând. Îi spui o dată dacă mergi cu o bicicletă electrică, dacă vrei să eviți pantele sau dacă vrei drumul direct, iar fiecare traseu ține cont de asta. Alegerea drumului direct reduce ponderea pe care traseul o dă riscului. Rutarea pentru e-bike e o opțiune plătită. Aplicația explică de ce un traseu are risc mai mic, iar bicicliștii pot raporta un pericol, cum ar fi o groapă sau cioburi pe bandă, cu o atingere.
 
 Tot ce scrie pe această pagină descrie aplicația în ansamblu. Nu enumerăm nicio diferență între versiunea de iPhone și cea de Android.
 

@@ -20,7 +20,7 @@ Nu cu mult. În testul nostru de rutare, cu 10.149 de trasee între puncte aleat
 
 Da. Tu stabilești cât de prudent e traseul: cât de mult ocolești pentru o stradă mai liniștită, de la traseul cu cel mai mic risc până la un echilibru cu viteza. Poți schimba asta oricând.
 
-Dacă preferi să păstrezi drumul direct, îi spui o dată aplicației că vrei traseul direct, iar fiecare traseu urmează setarea.
+Dacă preferi să păstrezi drumul direct, îi spui o dată aplicației că vrei traseul direct, iar fiecare traseu urmează setarea. Alegerea traseului direct reduce ponderea pe care traseul o dă riscului.
 
 ## Un traseu mai lung înseamnă și risc mai mic?
 

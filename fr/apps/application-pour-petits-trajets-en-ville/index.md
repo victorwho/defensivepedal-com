@@ -22,7 +22,7 @@ Notre score de risque ne montre aucun signal aux carrefours : il ne dit pas quel
 
 La même chose que sur un long. Il évalue chaque rue à partir de plus de 100 facteurs, dont un modèle du trafic que porte chaque rue, puis vous guide pas à pas le long de l'itinéraire le moins risqué. Il vous explique aussi pourquoi cet itinéraire est jugé moins risqué.
 
-Vous choisissez le degré de prudence : le détour que vous acceptez pour une rue plus calme, de l'itinéraire le moins risqué à un équilibre avec la vitesse. Vous indiquez aussi une fois pour toutes si vous roulez en vélo électrique, si vous voulez éviter les côtes ou si vous préférez le trajet direct, et chaque itinéraire suit ces réglages, les plus courts compris. Les itinéraires pour vélo électrique sont une option payante.
+Vous choisissez le degré de prudence : le détour que vous acceptez pour une rue plus calme, de l'itinéraire le moins risqué à un équilibre avec la vitesse. Vous indiquez aussi une fois pour toutes si vous roulez en vélo électrique, si vous voulez éviter les côtes ou si vous préférez le trajet direct, et chaque itinéraire suit ces réglages, les plus courts compris. Choisir le trajet direct réduit le poids que l'itinéraire accorde au risque. Les itinéraires pour vélo électrique sont une option payante.
 
 Le calcul d'itinéraire de base est gratuit sur iPhone et Android. L'application fonctionne dans 31 pays européens : tous les États membres de l'UE, ainsi que le Royaume-Uni, la Suisse, la Norvège et l'Islande.
 

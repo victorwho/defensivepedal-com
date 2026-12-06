@@ -28,7 +28,7 @@ An Kreuzungen zeigt der Score kein Signal, die Karte sagt dir also nicht, welche
 
 ## Zeigt die Karte, wie Paris am Morgen ist?
 
-Das können wir nicht sagen. Die Bewertungen beschreiben, wie jede Straße gebaut ist, vom Tempolimit und der Zahl der Fahrstreifen bis dazu, ob der Radweg baulich getrennt oder nur aufgemalt ist. Ein Teil der Bewertung stammt aus einem Modell dafür, wie viel Verkehr jede Straße trägt. Wie dieses Modell mit der Tageszeit umgeht, haben wir nicht bestätigt. Deshalb treffen wir keine Aussage über den Morgen.
+Nein. Die Bewertungen beschreiben, wie jede Straße gebaut ist, vom Tempolimit und der Zahl der Fahrstreifen bis dazu, ob der Radweg baulich getrennt oder nur aufgemalt ist. Ein Teil der Bewertung stammt aus einem Modell dafür, wie viel Verkehr jede Straße trägt. Dieses Modell berücksichtigt die Tageszeit nicht, die Bewertung einer Straße ist also morgens dieselbe wie nachts. Die Karte hilft dir zu ändern, über welche Straßen du fährst, nicht, wie voll sie zu dieser Stunde sind.
 
 ## Wann hilft dir die App mehr als die Karte?
 
@@ -40,7 +40,7 @@ Der Preis ist die Strecke. Unsere Routen sind im Schnitt etwa 5 % länger als di
 
 - Wir entwickeln Defensive Pedal und seine Karten. Das hier ist also die Sicht des Herstellers.
 
-- Diese Seite trifft keine Aussage über den Morgen. Sie beschreibt, wie die Karte Straßen bewertet, nicht, wie sie mit der Tageszeit umgeht.
+- Die Bewertung einer Straße ist zu jeder Uhrzeit dieselbe: Unser Verkehrsmodell berücksichtigt die Tageszeit nicht. Diese Seite trifft keine Aussage über den Verkehr in Echtzeit.
 
 - Der Routing-Test lief in rumänischen Städten und vergleicht ein modelliertes Risiko. Getestet haben wir nur gegen Google Maps.
 

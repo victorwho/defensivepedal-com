@@ -14,7 +14,7 @@ Rătăcirea agravează lucrurile. Fiecare viraj greșit te poate scoate pe un dr
 
 Defensive Pedal funcționează în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda. Rutarea e aceeași în fiecare. Evaluează fiecare stradă după peste 100 de factori, precum volumul și viteza traficului, tipul drumului, infrastructura pentru biciclete și suprafața, și arată trei niveluri: risc mai mic, obișnuit sau ridicat.
 
-Îți alegi preferințele o singură dată: cât ești dispus să ocolești pentru o stradă mai liniștită și dacă mergi pe bicicletă electrică, vrei să eviți dealurile sau vrei drumul direct. Fiecare traseu le respectă, de la o țară la alta. Rutarea pentru bicicleta electrică e o opțiune plătită.
+Îți alegi preferințele o singură dată: cât ești dispus să ocolești pentru o stradă mai liniștită și dacă mergi pe bicicletă electrică, vrei să eviți dealurile sau vrei drumul direct. Fiecare traseu le respectă, de la o țară la alta. Alegerea drumului direct reduce ponderea pe care traseul o dă riscului. Rutarea pentru bicicleta electrică e o opțiune plătită.
 
 Acoperirea e cea mai bună în marile orașe europene. Cât de detaliate sunt evaluările depinde de datele OpenStreetMap locale, care se îmbunătățesc pe măsură ce bicicliștii raportează pericole cu o atingere.
 

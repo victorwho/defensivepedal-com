@@ -40,7 +40,7 @@ Sí, en un estudio aparte que incluyó Francia. Comparamos la puntuación con da
 
 - La prueba de rutas se hizo en ciudades rumanas, no en París, y solo frente a Google Maps.
 
-- La valoración usa un modelo del tráfico de cada calle. No afirmamos nada sobre el tráfico en tiempo real ni sobre la hora del día.
+- La valoración usa un modelo del tráfico de cada calle. Ese modelo no tiene en cuenta la hora del día, así que la valoración de una calle es la misma a cualquier hora. No afirmamos nada sobre el tráfico en tiempo real.
 
 - Nuestra puntuación de riesgo predice la gravedad de un siniestro, no si llega a ocurrir. No muestra ninguna señal en los cruces.
 

@@ -28,7 +28,7 @@ La puntuación no muestra ninguna señal en los cruces, así que el mapa no te d
 
 ## ¿Muestra el mapa cómo está París por la mañana?
 
-No podemos decirlo. Las valoraciones describen cómo está construida cada calle, desde el límite de velocidad hasta si el carril bici está separado o es solo una línea pintada. Parte de la valoración viene de un modelo de cuánto tráfico lleva cada calle. No hemos confirmado cómo tiene en cuenta ese modelo la hora del día, así que no afirmamos nada sobre las mañanas.
+No. Las valoraciones describen cómo está construida cada calle, desde el límite de velocidad hasta si el carril bici está separado o es solo una línea pintada. Parte de la valoración viene de un modelo de cuánto tráfico lleva cada calle. Ese modelo no tiene en cuenta la hora del día, así que la valoración de una calle es la misma por la mañana que de noche. El mapa te ayuda a cambiar por qué calles vas, no cuánto tráfico llevan a esa hora.
 
 ## ¿Cuándo te sirve más la app que el mapa?
 
@@ -40,7 +40,7 @@ El coste es la distancia. Nuestras rutas son de media alrededor de un 5 % más l
 
 - Nosotros hacemos Defensive Pedal y sus mapas, así que esta es la opinión de su creador.
 
-- Esta página no afirma nada sobre las mañanas. Describe cómo valora el mapa las calles, no cómo tiene en cuenta la hora del día.
+- La valoración de una calle es la misma a cualquier hora: nuestro modelo de tráfico no tiene en cuenta la hora del día. Esta página no afirma nada sobre el tráfico en tiempo real.
 
 - La prueba de rutas se hizo en ciudades rumanas y compara un riesgo modelizado. Solo la hicimos frente a Google Maps.
 

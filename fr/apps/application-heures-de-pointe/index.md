@@ -8,7 +8,7 @@ Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calcu
 
 Ce qui agace la plupart des cyclistes aux heures de pointe, c'est la circulation avec laquelle ils partagent la rue. Vos horaires de travail fixent l'heure à laquelle vous roulez, et aucun itinéraire ne la change.
 
-Un itinéraire peut changer les rues que vous empruntez. Deux rues proches l'une de l'autre peuvent donner des sensations très différentes en selle : l'une porte le flux principal de voitures, l'autre la longe avec beaucoup moins de trafic.
+Un itinéraire peut changer les rues que vous empruntez. Deux rues proches l'une de l'autre peuvent donner des sensations très différentes en selle : l'une porte le flux principal de voitures, l'autre la longe avec beaucoup moins de trafic. Notre modèle de trafic ne tient pas compte de l'heure de la journée : la note d'une rue est la même aux heures de pointe que la nuit, et l'itinéraire que calcule l'application aussi. L'application change les rues que vous empruntez, pas leur affluence à cette heure-là.
 
 ## Comment l'application choisit-elle les rues ?
 
@@ -40,7 +40,7 @@ Oui, aux données officielles d'accidents de cinq pays européens. Sur les route
 
 - Nous développons Defensive Pedal : lisez donc cette page comme l'avis de son éditeur. Préparez le même trajet dans deux applications et comparez les rues qu'elles choisissent.
 
-- Cette page n'affirme rien sur le trafic en temps réel. Elle décrit comment l'application évalue les rues, pas comment elle tient compte de l'heure.
+- La note d'une rue est la même à toute heure : notre modèle de trafic ne tient pas compte de l'heure de la journée. Cette page n'affirme rien sur le trafic en temps réel.
 
 - Le test d'itinéraires a été mené dans des villes roumaines et compare un risque modélisé. Nous n'avons testé que face à Google Maps.
 

@@ -8,7 +8,7 @@ Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechn
 
 Was die meisten Radfahrenden im Berufsverkehr nervt, ist der Autoverkehr, mit dem sie die Straße teilen. Dein Arbeitstag bestimmt, wann du fährst, und keine Route ändert das.
 
-Eine Route kann ändern, über welche Straßen du fährst. Zwei Straßen nah beieinander können sich im Sattel sehr unterschiedlich anfühlen: Die eine trägt den Hauptstrom der Autos, die andere läuft daneben her, mit viel weniger Verkehr.
+Eine Route kann ändern, über welche Straßen du fährst. Zwei Straßen nah beieinander können sich im Sattel sehr unterschiedlich anfühlen: Die eine trägt den Hauptstrom der Autos, die andere läuft daneben her, mit viel weniger Verkehr. Unser Verkehrsmodell berücksichtigt die Tageszeit nicht: Die Bewertung einer Straße ist im Berufsverkehr dieselbe wie nachts, und damit auch die Route, die die App plant. Die App ändert, über welche Straßen du fährst, nicht, wie voll sie zu dieser Stunde sind.
 
 ## Wie wählt die App die Straßen?
 
@@ -40,7 +40,7 @@ Ja, mit amtlichen Unfalldaten aus fünf europäischen Ländern. Auf den Straßen
 
 - Wir entwickeln Defensive Pedal. Lies die Seite also als Sicht des Herstellers. Plane dieselbe Strecke in zwei Apps und vergleiche, welche Straßen sie wählen.
 
-- Diese Seite trifft keine Aussage über den Verkehr in Echtzeit. Sie beschreibt, wie die App Straßen bewertet, nicht, wie sie mit der Tageszeit umgeht.
+- Die Bewertung einer Straße ist zu jeder Uhrzeit dieselbe: Unser Verkehrsmodell berücksichtigt die Tageszeit nicht. Diese Seite trifft keine Aussage über den Verkehr in Echtzeit.
 
 - Der Routing-Test lief in rumänischen Städten und vergleicht ein modelliertes Risiko. Getestet haben wir nur gegen Google Maps.
 

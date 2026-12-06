@@ -20,7 +20,7 @@ In diesem Test hatten unsere Routen bei 99 von 100 Fahrten ein geringeres modell
 
 Ja. Du legst fest, wie vorsichtig deine Route ist: wie weit du für eine ruhigere Straße ausweichst, von der Route mit dem geringsten Risiko bis zu einem Ausgleich mit der Geschwindigkeit. Du kannst das jederzeit ändern.
 
-Willst du lieber beim direkten Weg bleiben, sagst du der App einmal, dass du die direkte Route willst, und jede Route folgt dieser Einstellung.
+Willst du lieber beim direkten Weg bleiben, sagst du der App einmal, dass du die direkte Route willst, und jede Route folgt dieser Einstellung. Wählst du die direkte Route, gibt sie dem Risiko weniger Gewicht.
 
 ## Hat eine längere Route automatisch ein geringeres Risiko?
 

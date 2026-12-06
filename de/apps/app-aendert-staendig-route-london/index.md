@@ -6,7 +6,7 @@ Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechn
 
 ## Was können wir dir nicht sagen?
 
-Wir wissen nicht, welche App du nutzt oder warum sie deine Route ändert, und wir raten nicht. Nur ihr Hersteller kann erklären, wie sie plant. Diese Seite kann dir auch nicht sagen, wie sich irgendeine App, unsere eingeschlossen, verhält, sobald du fährst. Sie hilft dir bei dem Teil vor der Abfahrt.
+Wir wissen nicht, welche App du nutzt oder warum sie deine Route ändert, und wir raten nicht. Nur ihr Hersteller kann erklären, wie sie plant. Auch Defensive Pedal kann die Route während der Fahrt ändern; wann das geschieht, beschreibt diese Seite nicht. Sie hilft dir bei dem Teil vor der Abfahrt.
 
 ## Was kann ich vor der Fahrt tun?
 
@@ -26,7 +26,7 @@ Nach dieser Fahrt kennst du die Route. Wenn es dir auch schwerfällt, einer Rout
 
 Auf der Bewertung der Straßen und auf deinen Einstellungen. Jede Straße wird nach mehr als 100 Faktoren bewertet, darunter ein Modell des Verkehrs, den sie trägt, der Straßentyp, die Radinfrastruktur und die Kreuzungen, und landet auf einer von drei Stufen: geringeres, übliches oder hohes Risiko. Die App erklärt, warum eine Route ein geringeres Risiko hat, und genau das brauchst du für Schritt 2.
 
-Du wählst, wie weit du für eine ruhigere Straße einen Umweg fährst, und kannst das jederzeit ändern. Außerdem sagst du der App einmal, ob du ein E-Bike fährst, Steigungen meiden oder den direkten Weg willst. E-Bike-Routing ist ein kostenpflichtiges Extra.
+Du wählst, wie weit du für eine ruhigere Straße einen Umweg fährst, und kannst das jederzeit ändern. Außerdem sagst du der App einmal, ob du ein E-Bike fährst, Steigungen meiden oder den direkten Weg willst. Wählst du den direkten Weg, gibt die Route dem Risiko weniger Gewicht. E-Bike-Routing ist ein kostenpflichtiges Extra.
 
 ## Und in London?
 
@@ -48,7 +48,7 @@ Ja, getrennt davon, mit amtlichen Unfalldaten aus fünf Ländern: Deutschland, S
 
 - Wir entwickeln Defensive Pedal. Lies die Seite also als Sicht des Herstellers.
 
-- Diese Seite kann dir nicht sagen, wie sich irgendeine App, unsere eingeschlossen, verhält, sobald du fährst.
+- Defensive Pedal kann die Route während der Fahrt ändern. Wann das geschieht, beschreibt diese Seite nicht.
 
 - Der Score wurde nicht mit Unfalldaten aus dem Vereinigten Königreich abgeglichen.
 

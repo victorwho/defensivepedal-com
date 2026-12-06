@@ -42,7 +42,7 @@ Ja, in einer eigenen Studie, die Frankreich einschließt. Wir haben den Score mi
 
 - Der Routing-Test lief in rumänischen Städten, nicht in Paris, und nur gegen Google Maps.
 
-- Die Bewertung nutzt ein Modell des Verkehrs auf jeder Straße. Über Verkehr in Echtzeit oder die Tageszeit sagen wir nichts.
+- Die Bewertung nutzt ein Modell des Verkehrs auf jeder Straße. Dieses Modell berücksichtigt die Tageszeit nicht, die Bewertung einer Straße ist also zu jeder Uhrzeit dieselbe. Über Verkehr in Echtzeit sagen wir nichts.
 
 - Unser Risiko-Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert. An Kreuzungen zeigt er kein Signal.
 

@@ -22,7 +22,7 @@ Scorul nostru de risc nu arată niciun semnal la intersecții, deci nu-ți poate
 
 Același lucru ca pe unul lung. Evaluează fiecare stradă după peste 100 de factori, inclusiv un model al traficului pe care îl duce fiecare stradă, apoi te ghidează pas cu pas pe traseul cu risc mai mic. Îți spune și de ce traseul are un risc mai mic.
 
-Tu alegi cât de prudent e traseul: cât de mult ocolești pentru o stradă mai liniștită, de la traseul cu cel mai mic risc până la un echilibru cu viteza. Îi spui aplicației o singură dată dacă mergi cu bicicletă electrică, dacă vrei să eviți dealurile sau dacă vrei drumul direct, iar fiecare traseu urmează aceste setări, inclusiv cele scurte. Rutarea pentru bicicletă electrică e o opțiune plătită.
+Tu alegi cât de prudent e traseul: cât de mult ocolești pentru o stradă mai liniștită, de la traseul cu cel mai mic risc până la un echilibru cu viteza. Îi spui aplicației o singură dată dacă mergi cu bicicletă electrică, dacă vrei să eviți dealurile sau dacă vrei drumul direct, iar fiecare traseu urmează aceste setări, inclusiv cele scurte. Alegerea drumului direct reduce ponderea pe care traseul o dă riscului. Rutarea pentru bicicletă electrică e o opțiune plătită.
 
 Rutarea de bază e gratuită pe iPhone și Android. Aplicația funcționează în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda.
 

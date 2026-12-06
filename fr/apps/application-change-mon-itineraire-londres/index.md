@@ -6,7 +6,7 @@ Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calcu
 
 ## Que ne pouvons-nous pas vous dire ?
 
-Nous ne savons pas quelle application vous utilisez ni pourquoi elle change votre itinéraire, et nous ne devinerons pas. Seul son éditeur peut expliquer comment elle calcule. Cette page ne peut pas non plus vous dire comment une application, la nôtre comprise, se comporte une fois que vous roulez. Elle peut vous aider avant le départ.
+Nous ne savons pas quelle application vous utilisez ni pourquoi elle change votre itinéraire, et nous ne devinerons pas. Seul son éditeur peut expliquer comment elle calcule. Defensive Pedal peut lui aussi modifier l'itinéraire en cours de trajet ; cette page ne décrit pas quand cela se produit. Elle peut vous aider avant le départ.
 
 ## Que puis-je faire avant de partir ?
 
@@ -26,7 +26,7 @@ Si vous avez aussi du mal à suivre un itinéraire, voyez notre page pour ceux q
 
 Sur l'évaluation des rues et sur vos réglages. Chaque rue est évaluée selon plus de 100 facteurs, dont un modèle du trafic qu'elle porte, le type de voie, les aménagements cyclables et les intersections, et se voit attribuer l'un de trois niveaux : risque plus faible, habituel ou élevé. L'application explique pourquoi un itinéraire est jugé moins risqué, ce dont l'étape 2 a besoin.
 
-Vous choisissez jusqu'où vous acceptez de faire un détour pour une rue plus calme, et pouvez le changer à tout moment. Vous lui indiquez aussi une fois si vous roulez en vélo électrique, si vous voulez éviter les côtes ou prendre le trajet direct. Les itinéraires pour vélo électrique sont une option payante.
+Vous choisissez jusqu'où vous acceptez de faire un détour pour une rue plus calme, et pouvez le changer à tout moment. Vous lui indiquez aussi une fois si vous roulez en vélo électrique, si vous voulez éviter les côtes ou prendre le trajet direct. Choisir le trajet direct réduit le poids que l'itinéraire accorde au risque. Les itinéraires pour vélo électrique sont une option payante.
 
 ## Et à Londres ?
 
@@ -48,7 +48,7 @@ Oui, séparément, avec les données officielles de cinq pays : Allemagne, Suiss
 
 - Nous développons Defensive Pedal : lisez donc cette page comme l'avis de son éditeur.
 
-- Cette page ne peut pas vous dire comment une application, la nôtre comprise, se comporte une fois que vous roulez.
+- Defensive Pedal peut modifier l'itinéraire en cours de trajet. Cette page ne décrit pas quand cela se produit.
 
 - Le score n'a pas été confronté aux données d'accidents du Royaume-Uni.
 

@@ -8,7 +8,7 @@ Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la 
 
 La misma app: Defensive Pedal, en la App Store para iPhone y en Google Play para Android. Es una app de navegación giro a giro.
 
-Eliges cuánta prudencia lleva tu ruta, desde la de menor riesgo hasta un equilibrio con la rapidez, y puedes cambiarlo cuando quieras. Le dices una vez si vas en bici eléctrica, si quieres evitar cuestas o si prefieres la ruta directa, y cada ruta sigue esos ajustes. Las rutas para bici eléctrica son un extra de pago. La app explica por qué una ruta tiene menor riesgo, y los ciclistas pueden avisar de un peligro, como un bache o cristales en el carril, con un toque.
+Eliges cuánta prudencia lleva tu ruta, desde la de menor riesgo hasta un equilibrio con la rapidez, y puedes cambiarlo cuando quieras. Le dices una vez si vas en bici eléctrica, si quieres evitar cuestas o si prefieres la ruta directa, y cada ruta sigue esos ajustes. Elegir la ruta directa reduce el peso que la ruta da al riesgo. Las rutas para bici eléctrica son un extra de pago. La app explica por qué una ruta tiene menor riesgo, y los ciclistas pueden avisar de un peligro, como un bache o cristales en el carril, con un toque.
 
 Todo lo que cuenta esta página describe la app en su conjunto. No señalamos ninguna diferencia entre la versión de iPhone y la de Android.
 

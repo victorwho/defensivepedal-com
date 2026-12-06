@@ -20,7 +20,7 @@ Dans ce test, nos itinéraires présentaient un risque modélisé plus faible qu
 
 Oui. Vous réglez jusqu'où vous êtes prêt à faire un détour pour une rue plus calme, de l'itinéraire le moins risqué à un équilibre avec la vitesse. Vous pouvez le modifier à tout moment.
 
-Si vous préférez le chemin direct, indiquez-le une fois à l'application : chaque itinéraire suivra ce réglage.
+Si vous préférez le chemin direct, indiquez-le une fois à l'application : chaque itinéraire suivra ce réglage. Choisir le chemin direct réduit le poids que l'itinéraire accorde au risque.
 
 ## Un itinéraire plus long est-il forcément moins risqué ?
 

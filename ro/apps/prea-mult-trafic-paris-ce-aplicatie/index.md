@@ -44,7 +44,7 @@ Separat, Franța e una din cele cinci țări europene ale căror date oficiale d
 
 - Noi facem Defensive Pedal și hărțile lui, deci aceasta e părerea celui care le-a făcut.
 
-- „Trafic” înseamnă aici cât trafic are de obicei o stradă, așa cum îl estimează modelul nostru. Nu spunem nimic despre traficul în timp real, aglomerație sau ora din zi.
+- „Trafic” înseamnă aici cât trafic are de obicei o stradă, așa cum îl estimează modelul nostru. Evaluarea unei străzi e aceeași la orice oră: modelul nostru de trafic nu ține cont de ora din zi. Nu spunem nimic despre traficul în timp real sau aglomerație.
 
 - Testul de rutare a fost făcut în orașe din România și compară riscul modelat. Am testat doar față de Google Maps.
 

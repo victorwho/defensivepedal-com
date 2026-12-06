@@ -44,7 +44,7 @@ Davon getrennt ist Frankreich eines der fünf europäischen Länder, mit deren a
 
 - Wir entwickeln Defensive Pedal und seine Karten. Das hier ist also die Sicht des Herstellers.
 
-- „Verkehr“ heißt hier, wie viel Verkehr eine Straße üblicherweise trägt, so wie unser Modell es schätzt. Über Verkehr in Echtzeit, Staus oder die Tageszeit sagen wir nichts.
+- „Verkehr“ heißt hier, wie viel Verkehr eine Straße üblicherweise trägt, so wie unser Modell es schätzt. Die Bewertung einer Straße ist zu jeder Uhrzeit dieselbe: Unser Verkehrsmodell berücksichtigt die Tageszeit nicht. Über Verkehr in Echtzeit oder Staus sagen wir nichts.
 
 - Der Routing-Test lief in rumänischen Städten und vergleicht ein modelliertes Risiko. Getestet haben wir nur gegen Google Maps.
 

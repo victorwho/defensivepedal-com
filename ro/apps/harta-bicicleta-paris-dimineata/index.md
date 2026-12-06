@@ -28,7 +28,7 @@ Scorul nu arată niciun semnal la intersecții, deci harta nu-ți spune care tra
 
 ## Arată harta cum e Parisul dimineața?
 
-Nu putem spune. Evaluările descriu cum e construită fiecare stradă, de la limita de viteză și numărul de benzi până la faptul că pista e separată sau doar o linie de vopsea. O parte din evaluare vine dintr-un model al traficului pe care îl duce fiecare stradă. Nu am confirmat cum ține cont acest model de ora din zi, deci nu afirmăm nimic despre dimineți.
+Nu. Evaluările descriu cum e construită fiecare stradă, de la limita de viteză și numărul de benzi până la faptul că pista e separată sau doar o linie de vopsea. O parte din evaluare vine dintr-un model al traficului pe care îl duce fiecare stradă. Acest model nu ține cont de ora din zi, așa că evaluarea unei străzi e aceeași dimineața ca noaptea. Harta te ajută să schimbi străzile pe care mergi, nu cât de aglomerate sunt la ora aceea.
 
 ## Când te ajută aplicația mai mult decât harta?
 
@@ -40,7 +40,7 @@ Costul e distanța. Traseele noastre sunt în medie cu aproximativ 5% mai lungi 
 
 - Noi facem Defensive Pedal și hărțile lui, deci aceasta e părerea celui care le-a făcut.
 
-- Pagina nu afirmă nimic despre dimineți. Descrie cum evaluează harta străzile, nu cum ține cont de ora din zi.
+- Evaluarea unei străzi e aceeași la orice oră: modelul nostru de trafic nu ține cont de ora din zi. Pagina nu afirmă nimic despre traficul în timp real.
 
 - Testul de rutare a fost făcut în orașe din România și compară riscul modelat. Am testat doar față de Google Maps.
 

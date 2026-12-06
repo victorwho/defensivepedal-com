@@ -26,7 +26,7 @@ We haven't published anything on how the app looks or sounds, so we won't descri
 
 - It is a turn-by-turn navigation app.
 
-- You tell it once whether you ride an e-bike, want to avoid hills or want the direct route, and every route follows those settings. E-bike routing is a paid extra.
+- You tell it once whether you ride an e-bike, want to avoid hills or want the direct route, and every route follows those settings. Choosing the direct route reduces the weight the route gives to risk. E-bike routing is a paid extra.
 
 - It explains why a route rates lower-risk, which helps with step 2 of the test above.
 

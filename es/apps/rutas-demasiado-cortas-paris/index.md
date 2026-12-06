@@ -20,7 +20,7 @@ En esa prueba, nuestras rutas tuvieron menor riesgo modelizado que las rutas en 
 
 Sí. Tú decides cuánto te desvías por una calle más tranquila, desde la ruta de menor riesgo hasta un equilibrio con la velocidad. Puedes cambiarlo cuando quieras.
 
-Si prefieres el camino directo, se lo dices una vez a la app y todas las rutas siguen ese ajuste.
+Si prefieres el camino directo, se lo dices una vez a la app y todas las rutas siguen ese ajuste. Elegir el camino directo reduce el peso que la ruta da al riesgo.
 
 ## ¿Una ruta más larga tiene por fuerza menos riesgo?
 

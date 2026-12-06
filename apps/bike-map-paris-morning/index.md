@@ -28,7 +28,7 @@ The score shows no signal at junctions, so the map can't tell you which crossing
 
 ## Does the map show what Paris is like in the morning?
 
-We can't say. The ratings describe how each street is built, from its speed limit and number of lanes to whether the bike lane is a separated track or a line of paint. Part of the rating comes from a model of how much traffic each street carries. We have not confirmed how that model handles the time of day, so we make no claim about mornings.
+No. The ratings describe how each street is built, from its speed limit and number of lanes to whether the bike lane is a separated track or a line of paint. Part of the rating comes from a model of how much traffic each street carries. That model does not take the time of day into account, so a street's rating is the same in the morning as at night. What the map helps you change is which streets you are on, not how busy they are at that hour.
 
 ## When does the app serve you better than the map?
 
@@ -40,7 +40,7 @@ The cost is distance. Our routes average about 5% longer than the shortest: roug
 
 - We make Defensive Pedal and its maps, so read this as the maker's view.
 
-- This page makes no claim about mornings. It describes how the map rates streets, not how it handles the time of day.
+- A street's rating is the same at any hour: our traffic model does not take the time of day into account. This page makes no claim about live traffic.
 
 - The routing test ran in Romanian cities and compares modelled risk. We tested against Google Maps only.
 

@@ -44,7 +44,7 @@ Aparte, Francia es uno de los cinco países europeos con cuyos datos oficiales d
 
 - Nosotros hacemos Defensive Pedal y sus mapas, así que esta es la opinión de su creador.
 
-- Aquí «tráfico» significa cuánto tráfico lleva normalmente una calle, según lo estima nuestro modelo. No decimos nada sobre el tráfico en tiempo real, los atascos ni la hora del día.
+- Aquí «tráfico» significa cuánto tráfico lleva normalmente una calle, según lo estima nuestro modelo. La valoración de una calle es la misma a cualquier hora: nuestro modelo de tráfico no tiene en cuenta la hora del día. No decimos nada sobre el tráfico en tiempo real ni los atascos.
 
 - La prueba de rutas se hizo en ciudades rumanas y compara un riesgo modelizado. Solo la hicimos frente a Google Maps.
 

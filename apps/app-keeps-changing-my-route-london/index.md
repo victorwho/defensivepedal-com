@@ -6,7 +6,7 @@ Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defen
 
 ## What can't we tell you?
 
-We don't know which app you use or why it changes your route, so we won't guess. Only its maker can explain how it plans. This page also cannot tell you how any app, ours included, behaves once you are riding. It can help with the part before you set off.
+We don't know which app you use or why it changes your route, so we won't guess. Only its maker can explain how it plans. Defensive Pedal can change the route during a ride too; this page does not describe when it does. It can help with the part before you set off.
 
 ## What can I do before the ride?
 
@@ -26,7 +26,7 @@ After that ride, the route is one you know. If you also find routes hard to foll
 
 Street ratings and your settings. Every street is rated for risk on more than 100 factors, among them a model of how much traffic it carries, road type, cycling infrastructure and intersections, and lands at one of three levels: lower, typical or high risk. The app explains why a route rates lower-risk, which is what step 2 needs.
 
-You choose how far you will detour for a calmer street, and can change it at any time. You also tell the app once whether you ride an e-bike, want to avoid hills or want the direct route. E-bike routing is a paid extra.
+You choose how far you will detour for a calmer street, and can change it at any time. You also tell the app once whether you ride an e-bike, want to avoid hills or want the direct route. Choosing the direct route reduces the weight the route gives to risk. E-bike routing is a paid extra.
 
 ## What about London?
 
@@ -48,7 +48,7 @@ Yes, separately, with official records from five countries: Germany, Switzerland
 
 - We make Defensive Pedal, so read this as the maker's view.
 
-- This page cannot tell you how any app, ours included, behaves once you are riding.
+- Defensive Pedal can change the route during a ride. This page does not describe when it does.
 
 - The score has not been checked against crash records in the UK.
 

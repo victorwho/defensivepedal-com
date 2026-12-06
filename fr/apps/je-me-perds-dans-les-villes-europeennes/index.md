@@ -14,7 +14,7 @@ Se perdre aggrave les choses. Chaque mauvais virage peut vous amener sur une rou
 
 Defensive Pedal fonctionne dans 31 pays européens : tous les États membres de l'UE, ainsi que le Royaume-Uni, la Suisse, la Norvège et l'Islande. Le calcul d'itinéraire est le même dans chacun. Il évalue chaque rue d'après plus de 100 facteurs, comme le volume et la vitesse du trafic, le type de route, les aménagements cyclables et le revêtement, et affiche trois niveaux : risque plus faible, habituel ou élevé.
 
-Vous réglez vos préférences une seule fois : jusqu'où vous êtes prêt à vous détourner pour une rue plus calme, et si vous roulez en vélo électrique, voulez éviter les côtes ou préférez le trajet direct. Chaque itinéraire les respecte, d'un pays à l'autre. Les itinéraires pour vélo électrique sont une option payante.
+Vous réglez vos préférences une seule fois : jusqu'où vous êtes prêt à vous détourner pour une rue plus calme, et si vous roulez en vélo électrique, voulez éviter les côtes ou préférez le trajet direct. Chaque itinéraire les respecte, d'un pays à l'autre. Choisir le trajet direct réduit le poids que l'itinéraire accorde au risque. Les itinéraires pour vélo électrique sont une option payante.
 
 La couverture est la meilleure dans les grandes villes européennes. Le détail des notes dépend des données OpenStreetMap locales, qui s'améliorent à mesure que les cyclistes signalent des dangers d'un simple geste.
 

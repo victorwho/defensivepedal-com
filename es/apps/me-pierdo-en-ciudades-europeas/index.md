@@ -14,7 +14,7 @@ Perderse lo empeora. Cada giro equivocado puede llevarte a una vía que nunca ha
 
 Defensive Pedal funciona en 31 países europeos: todos los Estados miembros de la UE, además del Reino Unido, Suiza, Noruega e Islandia. El cálculo de rutas es el mismo en todos. Valora cada calle según más de 100 factores, como el volumen y la velocidad del tráfico, el tipo de vía, la infraestructura ciclista y el firme, y muestra tres niveles: riesgo menor, habitual o alto.
 
-Eliges tus preferencias una sola vez: cuánto estás dispuesto a desviarte por una calle más tranquila, y si vas en bici eléctrica, quieres evitar cuestas o prefieres la ruta directa. Cada ruta las sigue, de un país a otro. Las rutas para bici eléctrica son un extra de pago.
+Eliges tus preferencias una sola vez: cuánto estás dispuesto a desviarte por una calle más tranquila, y si vas en bici eléctrica, quieres evitar cuestas o prefieres la ruta directa. Cada ruta las sigue, de un país a otro. Elegir la ruta directa reduce el peso que la ruta da al riesgo. Las rutas para bici eléctrica son un extra de pago.
 
 La cobertura es mejor en las grandes ciudades europeas. El detalle de las valoraciones depende de los datos locales de OpenStreetMap, que mejoran a medida que los ciclistas avisan de peligros con un toque.
 

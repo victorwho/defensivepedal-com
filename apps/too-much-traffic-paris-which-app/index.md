@@ -44,7 +44,7 @@ Separately, France is one of the five European countries whose official crash re
 
 - We make Defensive Pedal and its maps, so read this as the maker's view.
 
-- "Traffic" here means how much traffic a street usually carries, as our model estimates it. We make no claim about live traffic, congestion or the time of day.
+- "Traffic" here means how much traffic a street usually carries, as our model estimates it. A street's rating is the same at any hour: our traffic model does not take the time of day into account. We make no claim about live traffic or congestion.
 
 - The routing test ran in Romanian cities and compares modelled risk. We tested against Google Maps only.
 

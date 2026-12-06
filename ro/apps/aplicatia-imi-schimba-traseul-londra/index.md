@@ -6,7 +6,7 @@ Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](
 
 ## Ce nu putem să îți spunem?
 
-Nu știm ce aplicație folosești și nici de ce îți schimbă traseul, așa că nu ghicim. Doar cei care au făcut-o pot explica cum plănuiește. Pagina aceasta nu îți poate spune nici cum se comportă vreo aplicație, inclusiv a noastră, după ce ai pornit la drum. Te poate ajuta cu partea de dinainte de plecare.
+Nu știm ce aplicație folosești și nici de ce îți schimbă traseul, așa că nu ghicim. Doar cei care au făcut-o pot explica cum plănuiește. Și Defensive Pedal poate schimba traseul în timp ce mergi; pagina aceasta nu descrie când face asta. Te poate ajuta cu partea de dinainte de plecare.
 
 ## Ce pot face înainte de drum?
 
@@ -26,7 +26,7 @@ După tura aceea, traseul e unul pe care îl știi. Dacă ți-e greu și să urm
 
 Pe evaluarea străzilor și pe setările tale. Fiecare stradă e evaluată după peste 100 de factori, printre care un model al traficului pe care îl duce, tipul drumului, infrastructura pentru bicicliști și intersecțiile, și primește unul din trei niveluri de risc. Aplicația explică de ce un traseu are un risc mai mic, exact ce îți trebuie la pasul 2.
 
-Alegi cât de mult ești dispus să ocolești pentru o stradă mai liniștită și poți schimba asta oricând. Îi spui și o singură dată dacă mergi cu bicicleta electrică, vrei să eviți dealurile sau vrei drumul direct. Rutarea pentru bicicleta electrică e o opțiune plătită.
+Alegi cât de mult ești dispus să ocolești pentru o stradă mai liniștită și poți schimba asta oricând. Îi spui și o singură dată dacă mergi cu bicicleta electrică, vrei să eviți dealurile sau vrei drumul direct. Alegerea drumului direct reduce ponderea pe care traseul o dă riscului. Rutarea pentru bicicleta electrică e o opțiune plătită.
 
 ## Ce e de știut despre Londra?
 
@@ -48,7 +48,7 @@ Da, separat, cu date oficiale din cinci țări: Germania, Elveția, Belgia, Fran
 
 - Noi facem Defensive Pedal, deci citește pagina ca pe părerea celui care a făcut aplicația.
 
-- Pagina nu îți poate spune cum se comportă vreo aplicație, inclusiv a noastră, după ce ai pornit la drum.
+- Defensive Pedal poate schimba traseul în timp ce mergi. Pagina aceasta nu descrie când face asta.
 
 - Scorul nu a fost verificat cu date despre accidente din Regatul Unit.
 

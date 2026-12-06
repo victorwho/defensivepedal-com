@@ -14,7 +14,7 @@ Wer sich verfährt, hat es noch schwerer. Jede falsche Abbiegung kann dich auf e
 
 Defensive Pedal funktioniert in 31 europäischen Ländern: in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island. Das Routing ist überall dasselbe. Es bewertet jede Straße nach mehr als 100 Faktoren, etwa Verkehrsmenge und Tempo, Straßentyp, Radinfrastruktur und Belag, und zeigt drei Stufen: geringeres, typisches oder hohes Risiko.
 
-Deine Vorlieben legst du einmal fest: wie weit du für eine ruhigere Straße ausweichst und ob du E-Bike fährst, Steigungen meiden willst oder die direkte Route möchtest. Jede Route richtet sich danach, von einem Land zum nächsten. E-Bike-Routing ist ein kostenpflichtiges Extra.
+Deine Vorlieben legst du einmal fest: wie weit du für eine ruhigere Straße ausweichst und ob du E-Bike fährst, Steigungen meiden willst oder die direkte Route möchtest. Jede Route richtet sich danach, von einem Land zum nächsten. Wählst du die direkte Route, gibt sie dem Risiko weniger Gewicht. E-Bike-Routing ist ein kostenpflichtiges Extra.
 
 Am besten ist die Abdeckung in großen europäischen Städten. Wie detailliert die Bewertungen sind, hängt von den lokalen OpenStreetMap-Daten ab, die besser werden, wenn Radfahrende Gefahren mit einem Tippen melden.
 

@@ -8,7 +8,7 @@ Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechn
 
 Dieselbe App: Defensive Pedal, im App Store fürs iPhone und bei Google Play für Android. Es ist eine Navi-App, die dich Abzweigung für Abzweigung führt.
 
-Du wählst, wie vorsichtig deine Route ist, von der Route mit dem geringsten Risiko bis zu einem Ausgleich mit dem Tempo, und kannst das jederzeit ändern. Du sagst der App einmal, ob du ein E-Bike fährst, Steigungen meiden willst oder die direkte Route möchtest, und jede Route hält sich daran. E-Bike-Routing ist ein kostenpflichtiges Extra. Die App erklärt, warum eine Route ein geringeres Risiko hat, und Radfahrende können eine Gefahrenstelle, etwa ein Schlagloch oder Scherben auf dem Radweg, mit einem Tippen melden.
+Du wählst, wie vorsichtig deine Route ist, von der Route mit dem geringsten Risiko bis zu einem Ausgleich mit dem Tempo, und kannst das jederzeit ändern. Du sagst der App einmal, ob du ein E-Bike fährst, Steigungen meiden willst oder die direkte Route möchtest, und jede Route hält sich daran. Wählst du die direkte Route, gibt sie dem Risiko weniger Gewicht. E-Bike-Routing ist ein kostenpflichtiges Extra. Die App erklärt, warum eine Route ein geringeres Risiko hat, und Radfahrende können eine Gefahrenstelle, etwa ein Schlagloch oder Scherben auf dem Radweg, mit einem Tippen melden.
 
 Alles auf dieser Seite beschreibt die App als Ganzes. Wir nennen keinen Unterschied zwischen der iPhone- und der Android-Version.
 

@@ -26,7 +26,7 @@ Nu am publicat nimic despre cum arată sau cum sună aplicația, așa că nu o d
 
 - E o aplicație de navigare pas cu pas.
 
-- Îi spui o singură dată dacă mergi cu bicicleta electrică, vrei să eviți dealurile sau vrei drumul direct, iar fiecare traseu ține cont de aceste setări. Rutarea pentru bicicleta electrică e o opțiune plătită.
+- Îi spui o singură dată dacă mergi cu bicicleta electrică, vrei să eviți dealurile sau vrei drumul direct, iar fiecare traseu ține cont de aceste setări. Alegerea drumului direct reduce ponderea pe care traseul o dă riscului. Rutarea pentru bicicleta electrică e o opțiune plătită.
 
 - Explică de ce un traseu are un risc mai mic, ceea ce te ajută la pasul 2 al testului de mai sus.
 

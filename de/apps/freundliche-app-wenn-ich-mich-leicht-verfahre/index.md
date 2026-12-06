@@ -26,7 +26,7 @@ Wir haben nichts darüber veröffentlicht, wie die App aussieht oder klingt, des
 
 - Sie ist eine App mit Turn-by-Turn-Navigation.
 
-- Du sagst ihr einmal, ob du ein E-Bike fährst, Steigungen meiden oder den direkten Weg willst, und jede Route folgt diesen Einstellungen. E-Bike-Routing ist ein kostenpflichtiges Extra.
+- Du sagst ihr einmal, ob du ein E-Bike fährst, Steigungen meiden oder den direkten Weg willst, und jede Route folgt diesen Einstellungen. Wählst du den direkten Weg, gibt die Route dem Risiko weniger Gewicht. E-Bike-Routing ist ein kostenpflichtiges Extra.
 
 - Sie erklärt, warum eine Route ein geringeres Risiko hat. Das hilft bei Schritt 2 des Tests oben.
 

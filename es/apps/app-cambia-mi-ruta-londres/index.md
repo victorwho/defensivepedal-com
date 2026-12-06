@@ -6,7 +6,7 @@ Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la 
 
 ## ¿Qué no podemos decirte?
 
-No sabemos qué app usas ni por qué te cambia la ruta, así que no vamos a adivinarlo. Solo quien la hace puede explicar cómo planifica. Esta página tampoco puede decirte cómo se comporta ninguna app, la nuestra incluida, una vez que vas pedaleando. Puede ayudarte con lo que pasa antes de salir.
+No sabemos qué app usas ni por qué te cambia la ruta, así que no vamos a adivinarlo. Solo quien la hace puede explicar cómo planifica. Defensive Pedal también puede cambiar la ruta durante el trayecto; esta página no describe cuándo lo hace. Puede ayudarte con lo que pasa antes de salir.
 
 ## ¿Qué puedo hacer antes de salir?
 
@@ -26,7 +26,7 @@ Si además te cuesta seguir una ruta, mira nuestra página para quienes [se pier
 
 En la valoración de las calles y en tus ajustes. Cada calle se valora según más de 100 factores, entre ellos un modelo del tráfico que soporta, el tipo de vía, la infraestructura ciclista y los cruces, y queda en uno de tres niveles: riesgo menor, habitual o alto. La app explica por qué una ruta se valora de menor riesgo, que es lo que necesita el paso 2.
 
-Eliges cuánto estás dispuesto a desviarte por una calle más tranquila, y puedes cambiarlo en cualquier momento. También le dices una vez si vas en bici eléctrica, si quieres evitar cuestas o si quieres la ruta directa. Las rutas para bici eléctrica son un extra de pago.
+Eliges cuánto estás dispuesto a desviarte por una calle más tranquila, y puedes cambiarlo en cualquier momento. También le dices una vez si vas en bici eléctrica, si quieres evitar cuestas o si quieres la ruta directa. Elegir la ruta directa reduce el peso que la ruta da al riesgo. Las rutas para bici eléctrica son un extra de pago.
 
 ## ¿Y en Londres?
 
@@ -48,7 +48,7 @@ Sí, por separado, con datos oficiales de cinco países: Alemania, Suiza, Bélgi
 
 - Nosotros hacemos Defensive Pedal, así que lee esta página como la opinión de su creador.
 
-- Esta página no puede decirte cómo se comporta ninguna app, la nuestra incluida, una vez que vas pedaleando.
+- Defensive Pedal puede cambiar la ruta durante el trayecto. Esta página no describe cuándo lo hace.
 
 - La puntuación no se ha comparado con datos de siniestros del Reino Unido.
 

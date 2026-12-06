@@ -8,7 +8,7 @@ Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defen
 
 The same app: Defensive Pedal, from the App Store on an iPhone and from Google Play on an Android phone. It is a turn-by-turn navigation app.
 
-You choose how cautious your route is, from the lowest-risk route to a balance with speed, and you can change it at any time. You tell it once whether you ride an e-bike, want to avoid hills or want the direct route, and every route follows those settings. E-bike routing is a paid extra. The app explains why a route rates lower-risk, and riders can report a hazard, such as a pothole or glass in a lane, with a tap.
+You choose how cautious your route is, from the lowest-risk route to a balance with speed, and you can change it at any time. You tell it once whether you ride an e-bike, want to avoid hills or want the direct route, and every route follows those settings. Choosing the direct route reduces the weight the route gives to risk. E-bike routing is a paid extra. The app explains why a route rates lower-risk, and riders can report a hazard, such as a pothole or glass in a lane, with a tap.
 
 Everything on this page describes the app as a whole. We don't list any difference between the iPhone and Android versions.
 

@@ -42,7 +42,7 @@ Yes, in a separate study that included France. We compared the score with offici
 
 - The routing test ran in Romanian cities, not in Paris, and against Google Maps only.
 
-- The rating uses a model of how much traffic each street carries. We make no claim about live traffic or the time of day.
+- The rating uses a model of how much traffic each street carries. That model does not take the time of day into account, so a street's rating is the same at any hour. We make no claim about live traffic.
 
 - Our risk score predicts how badly a crash ends, not whether one happens. It shows no signal at junctions.
 

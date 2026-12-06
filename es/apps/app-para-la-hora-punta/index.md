@@ -8,7 +8,7 @@ Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la 
 
 Lo que molesta a la mayoría de los ciclistas en hora punta es el tráfico con el que comparten la calle. Tu jornada de trabajo decide a qué hora pedaleas, y ninguna ruta lo cambia.
 
-Lo que sí puede cambiar una ruta es por qué calles vas. Dos calles cercanas pueden sentirse muy distintas desde el sillín: una lleva el flujo principal de coches y la otra corre a su lado con muchos menos.
+Lo que sí puede cambiar una ruta es por qué calles vas. Dos calles cercanas pueden sentirse muy distintas desde el sillín: una lleva el flujo principal de coches y la otra corre a su lado con muchos menos. Nuestro modelo de tráfico no tiene en cuenta la hora del día: la valoración de una calle es la misma en hora punta que de noche, y también la ruta que planifica la app. La app cambia por qué calles vas, no cuánto tráfico llevan a esa hora.
 
 ## ¿Cómo elige la app las calles?
 
@@ -40,7 +40,7 @@ Sí, con datos oficiales de siniestros de cinco países europeos. En las vías q
 
 - Nosotros hacemos Defensive Pedal, así que lee esta página como la opinión de su creador. Planifica el mismo trayecto en dos apps y compara las calles que eligen.
 
-- Esta página no afirma nada sobre el tráfico en tiempo real. Describe cómo valora la app las calles, no cómo tiene en cuenta la hora del día.
+- La valoración de una calle es la misma a cualquier hora: nuestro modelo de tráfico no tiene en cuenta la hora del día. Esta página no afirma nada sobre el tráfico en tiempo real.
 
 - La prueba de rutas se hizo en ciudades rumanas y compara un riesgo modelizado. Solo la hicimos frente a Google Maps.
 

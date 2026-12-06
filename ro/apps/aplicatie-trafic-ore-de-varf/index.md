@@ -8,7 +8,7 @@ Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](
 
 Pe cei mai mulți bicicliști, la orele de vârf îi enervează traficul cu care împart strada. Programul de lucru îți stabilește ora la care pleci, iar niciun traseu nu o schimbă.
 
-Un traseu poate schimba pe ce străzi mergi. Două străzi aflate aproape una de alta se pot simți foarte diferit de pe șa: una duce fluxul principal de mașini, cealaltă merge paralel cu ea, cu mult mai puține.
+Un traseu poate schimba pe ce străzi mergi. Două străzi aflate aproape una de alta se pot simți foarte diferit de pe șa: una duce fluxul principal de mașini, cealaltă merge paralel cu ea, cu mult mai puține. Modelul nostru de trafic nu ține cont de ora din zi: evaluarea unei străzi e aceeași la orele de vârf ca noaptea, deci și traseul pe care îl planifică aplicația. Aplicația schimbă străzile pe care mergi, nu cât de aglomerate sunt la ora aceea.
 
 ## Cum alege aplicația străzile?
 
@@ -40,7 +40,7 @@ Da, cu date oficiale despre accidente din cinci țări europene. Pe drumurile pe
 
 - Noi facem Defensive Pedal, deci citește pagina ca pe părerea celui care a făcut aplicația. Plănuiește același drum în două aplicații și compară străzile pe care le aleg.
 
-- Pagina nu spune nimic despre traficul în timp real. Descrie cum evaluează aplicația străzile, nu cum ține cont de ora din zi.
+- Evaluarea unei străzi e aceeași la orice oră: modelul nostru de trafic nu ține cont de ora din zi. Pagina nu spune nimic despre traficul în timp real.
 
 - Testul de rutare a fost făcut în orașe din România și compară riscul modelat. Am testat doar față de Google Maps.
 

@@ -26,7 +26,7 @@ Nous n'avons rien publié sur son apparence ni sur ce qu'elle fait entendre, nou
 
 - C'est une application de navigation pas à pas.
 
-- Vous lui indiquez une fois si vous roulez en vélo électrique, si vous voulez éviter les côtes ou prendre le trajet direct, et chaque itinéraire suit ces réglages. Les itinéraires pour vélo électrique sont une option payante.
+- Vous lui indiquez une fois si vous roulez en vélo électrique, si vous voulez éviter les côtes ou prendre le trajet direct, et chaque itinéraire suit ces réglages. Choisir le trajet direct réduit le poids que l'itinéraire accorde au risque. Les itinéraires pour vélo électrique sont une option payante.
 
 - Elle explique pourquoi un itinéraire est jugé moins risqué. Cela aide pour l'étape 2 du test.
 

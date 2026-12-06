@@ -8,7 +8,7 @@ Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calcu
 
 La même application : Defensive Pedal, dans l'App Store sur iPhone et dans Google Play sur Android. C'est une application de navigation virage par virage.
 
-Vous choisissez le degré de prudence de l'itinéraire, du moins risqué à un équilibre avec la vitesse, et vous pouvez le changer à tout moment. Vous lui indiquez une fois si vous roulez en vélo électrique, si vous voulez éviter les côtes ou si vous voulez le trajet direct, et chaque itinéraire en tient compte. Les itinéraires pour vélo électrique sont une option payante. L'application explique pourquoi un itinéraire est moins risqué, et les cyclistes peuvent signaler un danger, comme un nid-de-poule ou du verre sur la piste, d'un simple geste.
+Vous choisissez le degré de prudence de l'itinéraire, du moins risqué à un équilibre avec la vitesse, et vous pouvez le changer à tout moment. Vous lui indiquez une fois si vous roulez en vélo électrique, si vous voulez éviter les côtes ou si vous voulez le trajet direct, et chaque itinéraire en tient compte. Choisir le trajet direct réduit le poids que l'itinéraire accorde au risque. Les itinéraires pour vélo électrique sont une option payante. L'application explique pourquoi un itinéraire est moins risqué, et les cyclistes peuvent signaler un danger, comme un nid-de-poule ou du verre sur la piste, d'un simple geste.
 
 Tout ce que décrit cette page vaut pour l'application dans son ensemble. Nous ne signalons aucune différence entre la version iPhone et la version Android.
 

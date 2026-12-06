@@ -22,7 +22,7 @@ Nuestra puntuación de riesgo no muestra ninguna señal en los cruces, así que 
 
 Lo mismo que en uno largo. Valora cada calle con más de 100 factores, entre ellos un modelo de cuánto tráfico soporta cada calle, y después te guía giro a giro por la ruta de menor riesgo. También te explica por qué esa ruta tiene menor riesgo.
 
-Tú eliges lo prudente que es la ruta: cuánto te desvías por una calle más tranquila, desde la ruta de menor riesgo hasta un equilibrio con la rapidez. Además, le dices a la app una sola vez si vas en bici eléctrica, si quieres evitar cuestas o si prefieres la ruta directa, y cada ruta sigue esos ajustes, también las cortas. Las rutas para bici eléctrica son un extra de pago.
+Tú eliges lo prudente que es la ruta: cuánto te desvías por una calle más tranquila, desde la ruta de menor riesgo hasta un equilibrio con la rapidez. Además, le dices a la app una sola vez si vas en bici eléctrica, si quieres evitar cuestas o si prefieres la ruta directa, y cada ruta sigue esos ajustes, también las cortas. Elegir la ruta directa reduce el peso que la ruta da al riesgo. Las rutas para bici eléctrica son un extra de pago.
 
 El cálculo de rutas básico es gratuito en iPhone y Android. La app funciona en 31 países europeos: todos los Estados miembros de la UE, además del Reino Unido, Suiza, Noruega e Islandia.
 

@@ -14,7 +14,7 @@ Getting lost makes that worse. Every wrong turn is a chance to end up on a road 
 
 Defensive Pedal works in 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland. The routing is the same in each. It rates every street using more than 100 factors, such as traffic volume and speed, road type, cycling infrastructure and surface, and shows three levels: lower, typical and high risk.
 
-You set your preferences once: how far you will detour for a calmer street, and whether you ride an e-bike, want to avoid hills or want the direct route. Every route follows them, from one country to the next. E-bike routing is a paid extra.
+You set your preferences once: how far you will detour for a calmer street, and whether you ride an e-bike, want to avoid hills or want the direct route. Every route follows them, from one country to the next. Choosing the direct route reduces the weight the route gives to risk. E-bike routing is a paid extra.
 
 Coverage is strongest in major European cities. How detailed the ratings are depends on local OpenStreetMap data, which improves as riders report hazards with a tap.
 

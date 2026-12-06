@@ -26,7 +26,7 @@ No hemos publicado nada sobre cómo se ve o cómo suena la app, así que no la d
 
 - Es una app de navegación giro a giro.
 
-- Le dices una vez si vas en bici eléctrica, si quieres evitar cuestas o si quieres la ruta directa, y cada ruta sigue esos ajustes. Las rutas para bici eléctrica son un extra de pago.
+- Le dices una vez si vas en bici eléctrica, si quieres evitar cuestas o si quieres la ruta directa, y cada ruta sigue esos ajustes. Elegir la ruta directa reduce el peso que la ruta da al riesgo. Las rutas para bici eléctrica son un extra de pago.
 
 - Explica por qué una ruta se valora de menor riesgo, lo que ayuda en el paso 2 de la prueba.
 

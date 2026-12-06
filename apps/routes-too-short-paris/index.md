@@ -20,7 +20,7 @@ In that test, our routes carried lower modelled risk than Google Maps' cycling d
 
 Yes. You set how cautious your route is: how far you will detour for a calmer street, from the lowest-risk route to a balance with speed. You can change it at any time.
 
-If you would rather keep the direct way, you can tell the app once that you want the direct route, and every route follows that setting.
+If you would rather keep the direct way, you can tell the app once that you want the direct route, and every route follows that setting. Choosing it reduces the weight the route gives to risk.
 
 ## Does a longer route mean a lower-risk one?
 
