@@ -3,13 +3,23 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://defensivepedal.tech/apps/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/apps/best-bike-navigation-app/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/beste-fahrrad-navi-app/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/best-bike-navigation-app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/mejor-app-navegacion-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/meilleure-application-navigation-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/best-bike-navigation-app/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/</loc>
@@ -120,6 +130,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/telecharger-application-itineraires-plus-surs-ville/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/download-app-lower-risk-city-routes/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/de/apps/beste-fahrrad-navi-app/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/beste-fahrrad-navi-app/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/best-bike-navigation-app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/mejor-app-navegacion-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/meilleure-application-navigation-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/best-bike-navigation-app/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/</loc>
@@ -332,6 +352,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/es/apps/mejor-app-navegacion-bici/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/beste-fahrrad-navi-app/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/best-bike-navigation-app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/mejor-app-navegacion-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/meilleure-application-navigation-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/best-bike-navigation-app/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/es/guides/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/" />
@@ -363,7 +393,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -420,6 +450,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/carte-velo-stress-circulation/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/harta-bicicleta-trafic-stresant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/fr/apps/meilleure-application-navigation-velo/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/beste-fahrrad-navi-app/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/best-bike-navigation-app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/mejor-app-navegacion-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/meilleure-application-navigation-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/best-bike-navigation-app/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/ou-trouver-application-calcul-itineraire-velo/</loc>
@@ -584,6 +624,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velotaf/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-naveta-bicicleta/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-commuting/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/beste-fahrrad-navi-app/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/best-bike-navigation-app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/mejor-app-navegacion-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/meilleure-application-navigation-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/best-bike-navigation-app/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/</loc>

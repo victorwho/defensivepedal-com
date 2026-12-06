@@ -10,9 +10,14 @@
   "published": "2026-11-24"
  },
  "/apps/": {
-  "hash": "43b9f4e928da385c",
-  "modified": "2026-12-04",
+  "hash": "f5e7861c05732bba",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
+ },
+ "/apps/best-bike-navigation-app/": {
+  "hash": "4f84892e8d8ab124",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/apps/bike-map-for-stressful-traffic/": {
   "hash": "c5cf08d640f8dc1b",
@@ -65,7 +70,7 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "1c5c228bf749962f",
+  "hash": "dba6c088e78e377d",
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
@@ -73,6 +78,11 @@
   "hash": "c91c4af18ca7e225",
   "modified": "2026-12-06",
   "published": "2026-12-04"
+ },
+ "/de/apps/beste-fahrrad-navi-app/": {
+  "hash": "a9cd8773c77e15cf",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/de/apps/fahrrad-app-fuer-anfaenger/": {
   "hash": "64c46dd31c4f28a2",
@@ -130,7 +140,7 @@
   "published": "2026-12-06"
  },
  "/es/apps/": {
-  "hash": "c2d7077de408f750",
+  "hash": "842552647276cfc0",
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
@@ -179,6 +189,11 @@
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
+ "/es/apps/mejor-app-navegacion-bici/": {
+  "hash": "5b850e70a4b85bad",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/es/guides/": {
   "hash": "0ebfd3700d8680cd",
   "modified": "2026-12-06",
@@ -200,8 +215,8 @@
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "96b4fded9169d6b4",
-  "modified": "2026-12-04",
+  "hash": "43feba0453ed5e32",
+  "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/fr/apps/alternatives-google-maps-velo/": {
@@ -228,6 +243,11 @@
   "hash": "a1a6f8ed62fd120d",
   "modified": "2026-12-04",
   "published": "2026-12-04"
+ },
+ "/fr/apps/meilleure-application-navigation-velo/": {
+  "hash": "c263ab49cd2c4782",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/fr/apps/ou-trouver-application-calcul-itineraire-velo/": {
   "hash": "ac39c66503f7848e",
@@ -775,7 +795,7 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "97dee05ede99e90a",
+  "hash": "c72702356dc4e017",
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
@@ -798,6 +818,11 @@
   "hash": "f1ed20fcd20ac6b1",
   "modified": "2026-12-06",
   "published": "2026-12-04"
+ },
+ "/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta/": {
+  "hash": "087c4fbde9e66856",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/": {
   "hash": "19e504abebd341e0",

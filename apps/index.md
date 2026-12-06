@@ -2,6 +2,10 @@
 
 One question per page, answered first.
 
+## [What is the best navigation app for cycling?](https://defensivepedal.tech/apps/best-bike-navigation-app/)
+
+There is no single best one: it depends on what you ask the navigation to do. For the quickest way, Google Maps. For crossing a city on lower-risk streets, Defensive Pedal, which we make: in a test of 10,149 trips in Romanian cities, its routes carried 2.1 times lower modelled risk on average than Google Maps'.
+
 ## [Traffic stresses me out. Which bike map should I choose?](https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/)
 
 If traffic stresses you, choose a map that rates every street for risk. Defensive Pedal, which we make, publishes street-by-street risk maps for 13 European cities, free in a browser, including London, Paris, Berlin, Barcelona and Bucharest. Outside those cities, our free app rates streets in 31 European countries and plans routes along the lower-risk ones.

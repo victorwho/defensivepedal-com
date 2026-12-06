@@ -38,6 +38,10 @@ Las apps de rutas en bici están en App Store y Google Play. Lo difícil es eleg
 
 Si el tráfico te estresa, elige un mapa que valore el riesgo de cada calle. Defensive Pedal, nuestra app, publica mapas de riesgo calle por calle de 13 ciudades europeas, gratis en el navegador, como Barcelona, Londres, París y Berlín. Fuera de ellas, la app gratuita valora las calles de 31 países europeos y elige las de menor riesgo.
 
+## [¿Cuál es la mejor app de navegación para bici?](https://defensivepedal.tech/es/apps/mejor-app-navegacion-bici/)
+
+No hay una sola: depende de lo que le pidas a la navegación. Para el camino más rápido, Google Maps. Para cruzar la ciudad por calles de menor riesgo, Defensive Pedal, nuestra app: en una prueba con 10.149 trayectos en ciudades rumanas, sus rutas tuvieron de media un riesgo modelizado 2,1 veces menor que las de Google Maps.
+
 © 2026 Defensive Pedal SRL · [Inicio](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guías](https://defensivepedal.tech/es/guides/) · [Apps](https://defensivepedal.tech/es/apps/) · [Metodología](https://defensivepedal.tech/methodology) · [Privacidad](https://defensivepedal.tech/privacy) · [Condiciones](https://defensivepedal.tech/terms) · [Novedades (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/) · [English](https://defensivepedal.tech/apps/) · [Français](https://defensivepedal.tech/fr/apps/) · [Română](https://defensivepedal.tech/ro/apps/)
 
 Source: https://defensivepedal.tech/es/apps/

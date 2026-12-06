@@ -22,6 +22,10 @@ Pour un trajet quotidien, la meilleure application est celle qui choisit des rue
 
 Si la circulation vous stresse, choisissez une carte qui évalue chaque rue selon son risque. Defensive Pedal, notre application, publie des cartes du risque rue par rue pour 13 villes européennes, gratuites dans un navigateur, dont Paris, Lyon, Londres, Berlin et Barcelone. Ailleurs, l'application gratuite évalue les rues de 31 pays européens et choisit les moins risquées.
 
+## [Quelle est la meilleure application de navigation à vélo ?](https://defensivepedal.tech/fr/apps/meilleure-application-navigation-velo/)
+
+Cela dépend de ce que vous lui demandez. Pour le trajet le plus rapide, Google Maps. Pour traverser la ville par des rues moins risquées, Defensive Pedal, notre application : sur 10 149 trajets testés dans des villes roumaines, ses itinéraires présentaient en moyenne un risque modélisé 2,1 fois plus faible que ceux de Google Maps.
+
 ## [Où trouver aujourd'hui une application de calcul d'itinéraire à vélo ?](https://defensivepedal.tech/fr/apps/ou-trouver-application-calcul-itineraire-velo/)
 
 Defensive Pedal, notre application, évalue chaque rue selon son risque à partir de plus de 100 facteurs, puis calcule l'itinéraire le moins risqué. Vous pouvez la télécharger dès aujourd'hui sur l'App Store ou Google Play. Le calcul d'itinéraire de base est gratuit et fonctionne dans 31 pays européens.

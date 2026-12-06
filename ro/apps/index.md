@@ -18,6 +18,10 @@ Unui începător care merge prin oraș i-aș recomanda o aplicație care alege t
 
 Pentru naveta zilnică, cea mai bună aplicație e cea care alege străzi pe care ești dispus să mergi în fiecare zi. Defensive Pedal, aplicația noastră, alege traseul după riscul din trafic și e gratuită. Traseele ei sunt în medie cu aproximativ 5% mai lungi decât cel mai scurt drum, adică vreo 250 de metri la 5 km.
 
+## [Care e cea mai bună aplicație de navigație pentru bicicletă?](https://defensivepedal.tech/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta/)
+
+Nu există una singură: depinde ce îi ceri navigației. Pentru drumul cel mai rapid, Google Maps. Pentru a traversa orașul pe străzi cu risc mai mic, Defensive Pedal, aplicația noastră: într-un test cu 10.149 de trasee în orașe din România, traseele ei au avut în medie un risc modelat de 2,1 ori mai mic decât cele din Google Maps.
+
 ## [Unde pot descărca ceva bun pentru rute mai sigure prin oraș?](https://defensivepedal.tech/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/)
 
 Defensive Pedal, aplicația noastră, e gratuită în App Store și Google Play și alege traseul după riscul din trafic. Am verificat scorul de risc cu date oficiale despre accidente din 5 țări europene: pe drumurile evaluate cel mai prost, bicicliștii au fost răniți grav pe călătorie de aproximativ două ori mai des decât pe cele evaluate cel mai bine.

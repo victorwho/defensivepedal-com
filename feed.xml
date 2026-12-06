@@ -10,6 +10,22 @@
 
     <!-- build:feed -->
     <item>
+      <title>Apps: choosing a bike route planner</title>
+      <link>https://defensivepedal.tech/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/apps/#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>One question per page, answered first.</description>
+    </item>
+
+    <item>
+      <title>What is the best navigation app for cycling?</title>
+      <link>https://defensivepedal.tech/apps/best-bike-navigation-app/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/apps/best-bike-navigation-app/#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>There is no single best one: it depends on what you ask the navigation to do. For the quickest way, Google Maps. For crossing a city on lower-risk streets, Defensive Pedal, which we make: in a test of 10,149 trips in Romanian cities, its routes carried 2.1 times lower modelled risk on average than Google Maps'.</description>
+    </item>
+
+    <item>
       <title>Apps: einen Fahrrad-Routenplaner auswählen</title>
       <link>https://defensivepedal.tech/de/apps/</link>
       <guid isPermaLink="false">https://defensivepedal.tech/de/apps/#2026-12-06</guid>
@@ -23,6 +39,14 @@
       <guid isPermaLink="false">https://defensivepedal.tech/de/apps/app-sicherere-routen-stadt-herunterladen/#2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
       <description>Defensive Pedal, unsere App, ist kostenlos im App Store und bei Google Play und plant die Route nach dem Verkehrsrisiko. Wir haben ihren Score mit amtlichen Unfalldaten aus 5 europäischen Ländern abgeglichen: Auf den am schlechtesten bewerteten Straßen wurden Radfahrende pro Fahrt etwa doppelt so häufig schwer verletzt wie auf den am besten bewerteten.</description>
+    </item>
+
+    <item>
+      <title>Welche ist die beste Navi-App fürs Fahrrad?</title>
+      <link>https://defensivepedal.tech/de/apps/beste-fahrrad-navi-app/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/beste-fahrrad-navi-app/#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Das hängt davon ab, was die Navigation tun soll. Für den schnellsten Weg Google Maps. Für den Weg durch die Stadt über Straßen mit geringerem Risiko Defensive Pedal, unsere App: In einem Test mit 10.149 Fahrten in rumänischen Städten hatten ihre Routen im Schnitt ein 2,1-mal geringeres modelliertes Risiko als die von Google Maps.</description>
     </item>
 
     <item>
@@ -194,6 +218,14 @@
     </item>
 
     <item>
+      <title>¿Cuál es la mejor app de navegación para bici?</title>
+      <link>https://defensivepedal.tech/es/apps/mejor-app-navegacion-bici/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/mejor-app-navegacion-bici/#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>No hay una sola: depende de lo que le pidas a la navegación. Para el camino más rápido, Google Maps. Para cruzar la ciudad por calles de menor riesgo, Defensive Pedal, nuestra app: en una prueba con 10.149 trayectos en ciudades rumanas, sus rutas tuvieron de media un riesgo modelizado 2,1 veces menor que las de Google Maps.</description>
+    </item>
+
+    <item>
       <title>Guías: empezar a ir en bici en una ciudad europea</title>
       <link>https://defensivepedal.tech/es/guides/</link>
       <guid isPermaLink="false">https://defensivepedal.tech/es/guides/#2026-12-06</guid>
@@ -215,6 +247,22 @@
       <guid isPermaLink="false">https://defensivepedal.tech/es/guides/ruta-en-bici-mas-segura/#2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
       <description>Ninguna ruta es la más segura en sentido absoluto, pero entre dos puntos suele haber una con menor riesgo que las demás. En una prueba con 10.149 trayectos en ciudades rumanas, las rutas elegidas por Defensive Pedal, nuestra app, tuvieron menor riesgo modelizado que las de Google Maps en 99 de cada 100.</description>
+    </item>
+
+    <item>
+      <title>Applications : choisir un calculateur d’itinéraires vélo</title>
+      <link>https://defensivepedal.tech/fr/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/apps/#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Une question par page, et la réponse d’abord.</description>
+    </item>
+
+    <item>
+      <title>Quelle est la meilleure application de navigation à vélo ?</title>
+      <link>https://defensivepedal.tech/fr/apps/meilleure-application-navigation-velo/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/apps/meilleure-application-navigation-velo/#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Cela dépend de ce que vous lui demandez. Pour le trajet le plus rapide, Google Maps. Pour traverser la ville par des rues moins risquées, Defensive Pedal, notre application : sur 10 149 trajets testés dans des villes roumaines, ses itinéraires présentaient en moyenne un risque modélisé 2,1 fois plus faible que ceux de Google Maps.</description>
     </item>
 
     <item>
@@ -306,6 +354,14 @@
     </item>
 
     <item>
+      <title>Care e cea mai bună aplicație de navigație pentru bicicletă?</title>
+      <link>https://defensivepedal.tech/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta/#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Nu există una singură: depinde ce îi ceri navigației. Pentru drumul cel mai rapid, Google Maps. Pentru a traversa orașul pe străzi cu risc mai mic, Defensive Pedal, aplicația noastră: într-un test cu 10.149 de trasee în orașe din România, traseele ei au avut în medie un risc modelat de 2,1 ori mai mic decât cele din Google Maps.</description>
+    </item>
+
+    <item>
       <title>Unde pot descărca ceva bun pentru rute mai sigure prin oraș?</title>
       <link>https://defensivepedal.tech/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/</link>
       <guid isPermaLink="false">https://defensivepedal.tech/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/#2026-12-06</guid>
@@ -351,62 +407,6 @@
       <guid isPermaLink="false">https://defensivepedal.tech/ro/guides/#2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
       <description>O întrebare pe pagină, cu răspunsul la început.</description>
-    </item>
-
-    <item>
-      <title>Care e cea mai sigură rută cu bicicleta?</title>
-      <link>https://defensivepedal.tech/ro/guides/cea-mai-sigura-ruta-cu-bicicleta/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/ro/guides/cea-mai-sigura-ruta-cu-bicicleta/#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Nicio rută nu e cea mai sigură în sens absolut, dar între două puncte există de obicei una cu risc mai mic decât celelalte. Într-un test cu 10.149 de trasee în orașe din România, traseele alese de Defensive Pedal, aplicația noastră, au avut un risc modelat mai mic decât cele din Google Maps la 99 din 100.</description>
-    </item>
-
-    <item>
-      <title>Cum pedalez în siguranță?</title>
-      <link>https://defensivepedal.tech/ro/guides/cum-pedalez-in-siguranta/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/ro/guides/cum-pedalez-in-siguranta/#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Nimeni nu îți poate promite un drum fără risc, dar îl poți reduce, iar cel mai mult contează strada aleasă. În date oficiale despre accidente din 5 țări europene, bicicliștii de pe drumurile evaluate cel mai prost de scorul nostru au fost răniți grav de aproximativ două ori mai des pe călătorie decât pe cele evaluate cel mai bine.</description>
-    </item>
-
-    <item>
-      <title>Este periculos să mergi cu bicicleta în Brașov?</title>
-      <link>https://defensivepedal.tech/ro/pedalability-index/romania/brasov/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/ro/pedalability-index/romania/brasov/#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Brașovul se numără printre orașele europene cu risc mai mare pentru bicicliști, după evaluarea noastră: locul 275 din 300 în Pedalability Index 2026, cu 21,7 puncte din 100 (scor mai mare înseamnă risc evaluat mai mic), al șaselea din cele 20 de orașe românești. Circa 18% din lungimea străzilor are risc ridicat, față de 23% în București.</description>
-    </item>
-
-    <item>
-      <title>Este periculos să mergi cu bicicleta în București?</title>
-      <link>https://defensivepedal.tech/ro/pedalability-index/romania/bucharest/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/ro/pedalability-index/romania/bucharest/#2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Bucureștiul e, după evaluarea noastră, printre orașele europene cu risc mai ridicat pentru bicicliști. Ocupă locul 286 din 300 în Pedalability Index 2026, cu un scor de 14,6 din 100 (scor mai mare înseamnă risc evaluat mai mic). Circa 23% din lungimea străzilor are risc ridicat, față de 6% la Paris. Există și străzi mai puțin riscante, deci traseul contează.</description>
-    </item>
-
-    <item>
-      <title>Apps: choosing a bike route planner</title>
-      <link>https://defensivepedal.tech/apps/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
-      <description>One question per page, answered first.</description>
-    </item>
-
-    <item>
-      <title>Traffic stresses me out. Which bike map should I choose?</title>
-      <link>https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
-      <description>If traffic stresses you, choose a map that rates every street for risk. Defensive Pedal, which we make, publishes street-by-street risk maps for 13 European cities, free in a browser, including London, Paris, Berlin, Barcelona and Bucharest. Outside those cities, our free app rates streets in 31 European countries and plans routes along the lower-risk ones.</description>
-    </item>
-
-    <item>
-      <title>What cycling app would you recommend to a beginner?</title>
-      <link>https://defensivepedal.tech/apps/cycling-app-for-beginners/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/cycling-app-for-beginners/#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For a beginner riding in a city, I'd recommend an app that chooses the route by traffic risk rather than speed. Defensive Pedal, which we make, does that and is free. In a test of 10,149 trips in Romanian cities, its routes carried lower modelled risk than Google Maps' cycling directions on 99 of 100.</description>
     </item>
 
     <!-- /build:feed -->
