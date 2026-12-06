@@ -2,6 +2,10 @@
 
 Eine Frage pro Seite, die Antwort zuerst.
 
+## [Welche ist die sicherste Fahrradroute?](https://defensivepedal.tech/de/guides/sicherste-fahrradroute/)
+
+Keine Route ist im absoluten Sinn die sicherste, aber zwischen zwei Punkten gibt es meist eine mit geringerem Risiko als die anderen. In einem Test mit 10.149 Fahrten in rumänischen Städten hatten die Routen von Defensive Pedal, unserer App, bei 99 von 100 Fahrten ein geringeres modelliertes Risiko als die von Google Maps.
+
 ## [Wie fahre ich sicher Fahrrad?](https://defensivepedal.tech/de/guides/wie-fahre-ich-sicher-fahrrad/)
 
 Niemand kann dir eine Fahrt ohne Risiko versprechen, aber du kannst es senken, und am meisten zählt die Straße, die du wählst. In amtlichen Unfalldaten aus 5 europäischen Ländern wurden Radfahrende auf den Straßen, die unser Score am schlechtesten bewertet, pro Fahrt etwa doppelt so häufig schwer verletzt wie auf den am besten bewerteten.

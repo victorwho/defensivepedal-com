@@ -115,7 +115,12 @@
   "published": "2026-12-04"
  },
  "/de/guides/": {
-  "hash": "453ebff19dc05799",
+  "hash": "7e2604565138f126",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/de/guides/sicherste-fahrradroute/": {
+  "hash": "e0cf63435033f64e",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -175,12 +180,17 @@
   "published": "2026-12-04"
  },
  "/es/guides/": {
-  "hash": "671c7a80daf7c3f8",
+  "hash": "0ebfd3700d8680cd",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
  "/es/guides/como-ir-en-bici-con-seguridad/": {
   "hash": "47265365e197ff48",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/es/guides/ruta-en-bici-mas-segura/": {
+  "hash": "7b14a51bc4fd4c10",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -240,7 +250,7 @@
   "published": "2026-12-04"
  },
  "/fr/guides/": {
-  "hash": "35c2f4050a1c4e4b",
+  "hash": "59581fb9b266ea4d",
   "modified": "2026-12-06",
   "published": "2026-11-28"
  },
@@ -251,6 +261,11 @@
  },
  "/fr/guides/comment-rouler-a-velo-en-securite/": {
   "hash": "040a06dd8f35ba72",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/fr/guides/itineraire-velo-le-plus-sur/": {
+  "hash": "42ada5f6cd656f80",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -265,12 +280,17 @@
   "published": "2026-11-28"
  },
  "/guides/": {
-  "hash": "4ea28de25d9f4d4a",
+  "hash": "c070b5d6fbbd1a69",
   "modified": "2026-12-06",
   "published": "2026-11-27"
  },
  "/guides/how-to-cycle-safely/": {
   "hash": "f9fb41843554737f",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/guides/safest-bike-route/": {
+  "hash": "02e4a3973fe90eb9",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -805,7 +825,12 @@
   "published": "2026-12-04"
  },
  "/ro/guides/": {
-  "hash": "41c3a01fb2974913",
+  "hash": "c947b9e46f1168ba",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/ro/guides/cea-mai-sigura-ruta-cu-bicicleta/": {
+  "hash": "c744ac9696a5f3a9",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },

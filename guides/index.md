@@ -6,6 +6,10 @@ One question per page, answered first.
 
 Nobody can promise you a ride without risk, but you can lower it, and the street you choose matters most. In official crash records from 5 European countries, cyclists on the roads our score rates worst were about twice as likely to be seriously injured per journey as on the roads it rates best.
 
+## [What is the safest bike route?](https://defensivepedal.tech/guides/safest-bike-route/)
+
+No route is the safest in an absolute sense, but between two points one usually carries lower risk than the rest. In a test of 10,149 trips in Romanian cities, the routes chosen by Defensive Pedal, which we make, carried lower modelled risk than Google Maps' cycling directions on 99 of 100.
+
 ## [How do I start cycling to work if traffic scares me?](https://defensivepedal.tech/guides/start-cycling-to-work/)
 
 Start with the route, not the bike. Traffic is what holds most would-be cyclists back: for every person who rides, about six more would like to. A route on quieter streets is usually only a little longer (Defensive Pedal's routes average about 5% more than the shortest), so ride it on a weekend before your first workday.
