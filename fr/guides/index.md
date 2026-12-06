@@ -2,6 +2,10 @@
 
 Une question par page, et la réponse d’abord.
 
+## [Comment aller au travail à vélo en sécurité ?](https://defensivepedal.tech/fr/guides/aller-au-travail-a-velo-en-securite/)
+
+Personne ne peut vous promettre un trajet domicile-travail sans risque, mais le choix des rues le rend moins risqué. Defensive Pedal, notre application, calcule les itinéraires selon le risque des rues ; ils sont en moyenne environ 5 % plus longs que le plus court, à peu près 250 mètres sur 5 km, environ une minute à 15 km/h.
+
 ## [Comment se mettre au vélotaf quand la circulation fait peur ?](https://defensivepedal.tech/fr/guides/commencer-le-velotaf/)
 
 Commencez par l’itinéraire, pas par le vélo. La circulation freine la plupart des candidats au vélo : pour une personne qui pédale, environ six aimeraient s’y mettre. Un trajet par des rues calmes n’est en général qu’un peu plus long (environ 5 % de plus que le plus court, en moyenne, avec Defensive Pedal). Testez-le un week-end avant de vous lancer.

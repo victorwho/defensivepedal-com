@@ -6,6 +6,10 @@ O întrebare pe pagină, cu răspunsul la început.
 
 Nicio rută nu e cea mai sigură în sens absolut, dar între două puncte există de obicei una cu risc mai mic decât celelalte. Într-un test cu 10.149 de trasee în orașe din România, traseele alese de Defensive Pedal, aplicația noastră, au avut un risc modelat mai mic decât cele din Google Maps la 99 din 100.
 
+## [Cum ajung pe bicicletă în siguranță la muncă?](https://defensivepedal.tech/ro/guides/cum-ajung-cu-bicicleta-in-siguranta-la-munca/)
+
+Nimeni nu îți poate promite un drum la muncă fără risc, dar îl poți face cu risc mai mic alegându-i străzile. Defensive Pedal, aplicația noastră, alege traseele după riscul străzilor; ele sunt în medie cu aproximativ 5% mai lungi decât cel mai scurt drum, în jur de 250 de metri la 5 km, aproximativ un minut la 15 km/h.
+
 ## [Cum pedalez în siguranță?](https://defensivepedal.tech/ro/guides/cum-pedalez-in-siguranta/)
 
 Nimeni nu îți poate promite un drum fără risc, dar îl poți reduce, iar cel mai mult contează strada aleasă. În date oficiale despre accidente din 5 țări europene, bicicliștii de pe drumurile evaluate cel mai prost de scorul nostru au fost răniți grav de aproximativ două ori mai des pe călătorie decât pe cele evaluate cel mai bine.

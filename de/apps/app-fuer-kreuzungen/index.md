@@ -1,0 +1,91 @@
+# Kreuzungen verwirren mich. Welche App soll ich wählen?
+
+Beim Radfahren hat keine App, die wir kennen, eine Lösung für Kreuzungen, auch Defensive Pedal nicht, unsere App. Wir haben unseren Risiko-Score an 1.320 Stellen mit Unfalldaten abgeglichen: Sein Zusammenhang mit schweren Verletzungen hielt entlang von Straßen, nicht an Kreuzungen. Eine App kann dir aber die Abbiegung ansagen, bevor du dort ankommst.
+
+Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+
+## Was sagen die Daten über Kreuzungen?
+
+Unser Score bewertet jede Straße nach ihrem Risiko. Im Abgleich mit amtlichen Unfalldaten an 1.320 Stellen hielt sein Zusammenhang mit schweren Verletzungen entlang von Straßen, zwischen einer Kreuzung und der nächsten. An den Kreuzungen selbst zeigte er kein Signal.
+
+Wir können dir also aus unseren eigenen Daten nicht sagen, welche Kreuzung mehr Risiko birgt als eine andere.
+
+## Was fließt an einer Kreuzung in die Bewertung ein?
+
+Einiges. Der Kreuzungstyp, ob es ein Kreisverkehr ist, wie viele Straßen dort zusammentreffen und in welchen Winkeln: All das fließt in die Bewertung ein.
+
+Eine Eingangsgröße ist aber kein Beweis. Erst der Abgleich mit Unfalldaten zeigt, ob die Eingangsgrößen zu dem passen, was Radfahrenden passiert, und an Kreuzungen fand er nichts.
+
+## Kann Navigation überhaupt helfen?
+
+Ja, bei einer Sache: dem Zeitpunkt. Eine Navi-App mit Abbiegehinweisen sagt dir die nächste Abbiegung an, bevor du die Kreuzung erreichst. So triffst du die Entscheidung nicht mitten auf der Kreuzung.
+
+Diese Hilfe kommt von der Navigation selbst, und jede App mit Abbiegehinweisen bietet sie, unsere eingeschlossen. Sie ändert nichts an der Kreuzung. Sie nimmt dir dort eine Entscheidung ab. Wenn du noch eine Navi-App suchst, zeigt unsere Seite zur [besten Navi-App fürs Fahrrad](https://defensivepedal.tech/de/apps/beste-fahrrad-navi-app/), wofür jede gebaut ist.
+
+## Was kann ich selbst tun?
+
+Sieh dir die Route vor der Fahrt an und merk dir, über welche großen Kreuzungen sie führt.
+
+An einer großen Kreuzung kannst du absteigen und mit den Fußgängern hinübergehen. Das steht auch in [unserem Ratgeber zum Radfahren in der Stadt](https://defensivepedal.tech/de/guides/wie-fahre-ich-sicher-fahrrad/).
+
+Wenn dir eine Kreuzung Mühe macht, kannst du sie in der App mit einem Tippen als schwierige Kreuzung melden. Andere Radfahrende sehen dort dann während der Fahrt einen Gefahrenhinweis.
+
+Ratschläge zur Straßenverkehrsordnung oder zur Vorfahrt geben wir hier nicht, weil die Regeln von Land zu Land verschieden sind.
+
+## Wo ist die App stark?
+
+Auf den Straßen zwischen den Kreuzungen. Dort liegen die Belege. In amtlichen Unfalldaten aus fünf europäischen Ländern wurden Radfahrende auf den Straßen, die unser Score am schlechtesten bewertet, pro Fahrt etwa doppelt so häufig schwer verletzt wie auf den Straßen, die er am besten bewertet.
+
+Der Score stützt sich auf mehr als 100 Faktoren, darunter Verkehrsmenge und Tempo, Straßentyp und Radinfrastruktur. Die App wählt damit, über welche Straßen deine Route führt, in 31 europäischen Ländern.
+
+## Wie schneiden ihre Routen im Vergleich mit Google Maps ab?
+
+In einem Test mit 10.149 Fahrten in rumänischen Städten hatten die Routen von Defensive Pedal bei 99 von 100 Fahrten ein geringeres modelliertes Risiko als die Fahrradrouten von Google Maps, im Schnitt ein 2,1-mal geringeres. Google Maps ist darauf ausgelegt, die schnellste Route zu finden. Der Vergleich zeigt also, wofür jede App gedacht ist.
+
+Unsere Routen sind im Schnitt etwa 5 % länger als die kürzeste: rund 250 Meter auf 5 km, bei 15 km/h etwa eine Minute. Der Test vergleicht ein modelliertes Risiko und fügt dem, was wir über Kreuzungen wissen, nichts hinzu.
+
+## Was diese Seite nicht sagt
+
+- Wir entwickeln Defensive Pedal. Lies die Seite also als Sicht des Herstellers.
+
+- Wir haben keine andere App an Kreuzungen getestet. „Keine App, die wir kennen“ heißt genau das.
+
+- Der Routing-Test lief in rumänischen Städten und vergleicht ein modelliertes Risiko. Getestet haben wir nur gegen Google Maps.
+
+- Unser Risiko-Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert. An Kreuzungen zeigt er kein Signal.
+
+- Es handelt sich um Zusammenhänge, nicht um Ursachen. Bisher zeigt nichts, dass eine andere Route für eine einzelne Person etwas am Ausgang ändert.
+
+## Häufige Fragen
+
+**Führt mich Defensive Pedal um Kreuzungen herum?** Das behaupten wir nicht. Die App plant Routen nach der Risikobewertung von Straßen, und die Belege dieser Bewertung gelten entlang von Straßen, nicht an Kreuzungen.
+
+**Kann ich andere vor einer Kreuzung warnen?** Ja. Melde sie mit einem Tippen als schwierige Kreuzung, dann sehen andere Radfahrende den Hinweis während der Fahrt.
+
+Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kostenlos für [iPhone und Android](https://smartlinkg.vercel.app/get).
+
+## Verwandte Fragen
+
+- [Wie fahre ich sicher Fahrrad?](https://defensivepedal.tech/de/guides/wie-fahre-ich-sicher-fahrrad/)
+
+- [Welche ist die beste Navi-App fürs Fahrrad?](https://defensivepedal.tech/de/apps/beste-fahrrad-navi-app/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Quellen
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (§3.8 zu Kreuzungen)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (Validierung in fünf Ländern)
+
+- Routing-Test von Defensive Pedal: 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten (defensivepedal.tech)
+
+- App-Beschreibung von Defensive Pedal, defensivepedal.tech (abgerufen am 6. Dezember 2026)
+
+- Ratgeber von Defensive Pedal, defensivepedal.tech/de/guides/wie-fahre-ich-sicher-fahrrad/
+
+- Beschreibung der Fahrradrouten von Google Maps, wie auf defensivepedal.tech verwendet
+
+© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ratgeber](https://defensivepedal.tech/de/guides/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/app-for-confusing-junctions/) · [Español](https://defensivepedal.tech/es/apps/app-para-los-cruces/) · [Français](https://defensivepedal.tech/fr/apps/application-pour-les-carrefours/) · [Română](https://defensivepedal.tech/ro/apps/aplicatie-pentru-intersectii/)
+
+Source: https://defensivepedal.tech/de/apps/app-fuer-kreuzungen/

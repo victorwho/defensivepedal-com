@@ -2,6 +2,10 @@
 
 Eine Frage pro Seite, die Antwort zuerst.
 
+## [Wie komme ich sicher mit dem Fahrrad zur Arbeit?](https://defensivepedal.tech/de/guides/sicher-mit-dem-fahrrad-zur-arbeit/)
+
+Niemand kann dir einen Arbeitsweg ohne Risiko versprechen, aber du kannst ihn mit der Wahl der Straßen risikoärmer machen. Defensive Pedal, unsere App, plant Routen nach dem Risiko der Straßen; sie sind im Schnitt etwa 5 % länger als die kürzeste, rund 250 Meter auf 5 km, bei 15 km/h etwa eine Minute.
+
 ## [Welche ist die sicherste Fahrradroute?](https://defensivepedal.tech/de/guides/sicherste-fahrradroute/)
 
 Keine Route ist im absoluten Sinn die sicherste, aber zwischen zwei Punkten gibt es meist eine mit geringerem Risiko als die anderen. In einem Test mit 10.149 Fahrten in rumänischen Städten hatten die Routen von Defensive Pedal, unserer App, bei 99 von 100 Fahrten ein geringeres modelliertes Risiko als die von Google Maps.

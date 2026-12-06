@@ -1,0 +1,85 @@
+# Der Berufsverkehr nervt mich: Welche App soll ich wählen?
+
+Wenn du im Berufsverkehr Rad fährst, wähle eine App, die deine Straßen nach Verkehrsrisiko auswählt. Defensive Pedal, unsere App, bewertet jede Straße anhand von mehr als 100 Faktoren und führt dich über die Straßen mit geringerem Risiko. Auf jeden Menschen, der Rad fährt, kommen etwa sechs, die es gern täten, und die meisten hält der Verkehr davon ab.
+
+Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+
+## Welchen Teil des Berufsverkehrs kann eine App ändern?
+
+Was die meisten Radfahrenden im Berufsverkehr nervt, ist der Autoverkehr, mit dem sie die Straße teilen. Dein Arbeitstag bestimmt, wann du fährst, und keine Route ändert das.
+
+Eine Route kann ändern, über welche Straßen du fährst. Zwei Straßen nah beieinander können sich im Sattel sehr unterschiedlich anfühlen: Die eine trägt den Hauptstrom der Autos, die andere läuft daneben her, mit viel weniger Verkehr.
+
+## Wie wählt die App die Straßen?
+
+Sie bewertet jede Straße nach Risiko, anhand von mehr als 100 Faktoren, darunter Verkehrsmenge und Tempo, Straßentyp und Radinfrastruktur. Ein Teil dieser Bewertung stammt aus einem Modell, wie viel Verkehr jede Straße trägt. Dann führt dich die App Abbiegung für Abbiegung die Route mit der geringsten Summe entlang.
+
+Die Straßen mit geringerem Risiko sind meist die mit weniger und langsamerem Verkehr, zu jeder Stunde. Jede Straße landet in einer von drei Stufen: geringeres, typisches oder hohes Risiko. Die App erklärt auch, warum eine Route ein geringeres Risiko hat, damit du siehst, was sie umgangen hat. Die Seite [So funktioniert der Score](https://defensivepedal.tech/methodology) (auf Englisch) listet die Faktoren auf.
+
+## Kann ich festlegen, wie weit ich ausweiche?
+
+Ja. Du legst fest, wie weit du für eine ruhigere Straße einen Umweg fährst, von der Route mit dem geringsten Risiko bis zu einem Ausgleich mit dem Tempo, und du kannst es jederzeit ändern. Bist du an einem Tag spät dran, stell es eher auf Tempo. An den anderen Tagen eher auf Ruhe.
+
+## Was tragen andere Radfahrende bei?
+
+Was eine Bewertung nicht sieht. Radfahrende können eine Gefahrenstelle mit einem Tippen melden, etwa ein Schlagloch, eine schwierige Kreuzung oder Glas auf dem Radstreifen, und andere sehen sie. Die App zeigt während der Fahrt Gefahrenwarnungen an.
+
+An Kreuzungen bleib aufmerksam, egal was die App sagt. Unser Risiko-Score zeigt dort kein Signal.
+
+## Wie viel länger ist eine ruhigere Route?
+
+Wenig. Unsere Routen sind im Schnitt etwa 5 % länger als die kürzeste. Auf 5 km sind das rund 250 Meter, bei 15 km/h etwa eine Minute.
+
+In einem Test mit 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten hatten unsere Routen bei 99 von 100 Fahrten ein geringeres modelliertes Risiko als die Fahrradrouten von Google Maps, im Schnitt ein 2,1-mal geringeres. Google Maps ist darauf ausgelegt, die schnellste Route zu finden. Der Vergleich zeigt also, wofür jede App gedacht ist. Wenn du jeden Tag dieselbe Strecke zur Arbeit fährst, geht unsere Seite dazu, [welche App sich am besten für Fahrradpendler eignet](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-pendler/), auf das Pendeln selbst ein.
+
+## Wurde die Bewertung mit echten Unfällen abgeglichen?
+
+Ja, mit amtlichen Unfalldaten aus fünf europäischen Ländern. Auf den Straßen, die unser Score am schlechtesten bewertet, wurden Radfahrende pro Fahrt etwa doppelt so häufig schwer verletzt wie auf den Straßen, die er am besten bewertet. Dieser Abgleich ist vom Routing-Test oben getrennt.
+
+## Was diese Seite nicht sagt
+
+- Wir entwickeln Defensive Pedal. Lies die Seite also als Sicht des Herstellers. Plane dieselbe Strecke in zwei Apps und vergleiche, welche Straßen sie wählen.
+
+- Diese Seite trifft keine Aussage über den Verkehr in Echtzeit. Sie beschreibt, wie die App Straßen bewertet, nicht, wie sie mit der Tageszeit umgeht.
+
+- Der Routing-Test lief in rumänischen Städten und vergleicht ein modelliertes Risiko. Getestet haben wir nur gegen Google Maps.
+
+- Unser Risiko-Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert. An Kreuzungen zeigt er kein Signal.
+
+- Es handelt sich um Zusammenhänge, nicht um Ursachen. Bisher zeigt nichts, dass eine andere Route für eine einzelne Person etwas am Ausgang ändert.
+
+## Häufige Fragen
+
+**Ist die App kostenlos?** Die grundlegende Routenplanung ist auf iPhone und Android kostenlos, in 31 europäischen Ländern. Kostenpflichtige Extras sind E-Bike-Routing, Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
+
+**Würde mir eine Karte mehr helfen als eine App?** Eine Karte zeigt dir die ganze Stadt, und du wählst die Straßen selbst. Siehe [Der Verkehr stresst mich: Welche Fahrradkarte soll ich wählen?](https://defensivepedal.tech/de/apps/fahrradkarte-stress-im-verkehr/)
+
+Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kostenlos für [iPhone und Android](https://smartlinkg.vercel.app/get).
+
+## Verwandte Fragen
+
+- [Welche App eignet sich am besten für Fahrradpendler?](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-pendler/)
+
+- [Der Verkehr stresst mich: Welche Fahrradkarte soll ich wählen?](https://defensivepedal.tech/de/apps/fahrradkarte-stress-im-verkehr/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Quellen
+
+- Methodik von Defensive Pedal, defensivepedal.tech/methodology (auf Englisch)
+
+- Schätzung von Defensive Pedal zu Fast-Radfahrenden, veröffentlicht auf defensivepedal.tech
+
+- Startseite von Defensive Pedal, defensivepedal.tech (gelesen am 6. Dezember 2026)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (Validierung in fünf Ländern; §3.8 zu Kreuzungen)
+
+- Routing-Test von Defensive Pedal: 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten (defensivepedal.tech)
+
+- Beschreibung der App Defensive Pedal, defensivepedal.tech (geprüft am 6. Dezember 2026)
+
+- Beschreibung der Fahrradrouten von Google Maps, wie sie auf defensivepedal.tech steht
+
+© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ratgeber](https://defensivepedal.tech/de/guides/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/app-for-rush-hour-traffic/) · [Español](https://defensivepedal.tech/es/apps/app-para-la-hora-punta/) · [Français](https://defensivepedal.tech/fr/apps/application-heures-de-pointe/) · [Română](https://defensivepedal.tech/ro/apps/aplicatie-trafic-ore-de-varf/)
+
+Source: https://defensivepedal.tech/de/apps/app-fuer-den-berufsverkehr/

@@ -2,9 +2,17 @@
 
 Una pregunta por página, con la respuesta primero.
 
+## [¿Qué más hay además de Google Maps para la bici?](https://defensivepedal.tech/es/apps/ademas-de-google-maps-para-la-bici/)
+
+Quédate con Google Maps para el camino más rápido y añade una segunda app según el tipo de salida: Komoot para excursiones, Strava para registrar, OsmAnd para mapas sin conexión. Para cruzar una ciudad por calles de menor riesgo está Defensive Pedal, nuestra app: rutas gratuitas, con cada calle valorada según su riesgo, en 31 países europeos.
+
 ## [¿Qué más hay aparte de Google Maps para ir al trabajo en bici?](https://defensivepedal.tech/es/apps/alternativas-google-maps-bici/)
 
 En una prueba con 10.149 trayectos en ciudades rumanas, Defensive Pedal, nuestra app, eligió rutas con menor riesgo modelizado que las rutas en bici de Google Maps en 99 de cada 100. Google Maps está pensado para la ruta más rápida y nosotros elegimos según el riesgo del tráfico. Otras opciones: Geovelo, Bike Citizens, Naviki y Cyclers.
+
+## [¿Qué hay aparte de Komoot para rutas más tranquilas?](https://defensivepedal.tech/es/apps/alternativas-komoot-rutas-mas-tranquilas/)
+
+Si por más tranquila entiendes una calle con menos tráfico y más lento, mira Defensive Pedal, nuestra app. Antes de elegir una app, abre los mapas gratuitos de riesgo calle por calle de 13 ciudades europeas, como Barcelona, Londres y París, y mira qué calles tienen menor riesgo. La app valora las calles de 31 países.
 
 ## [¿Qué más hay aparte de Komoot para ciclistas?](https://defensivepedal.tech/es/apps/alternativas-komoot/)
 
@@ -14,9 +22,37 @@ Bastante, y la mejor opción depende de para qué uses Komoot. Para salidas larg
 
 A un principiante que va en bici por ciudad le recomendaría una app que elija la ruta por el riesgo del tráfico, no por la velocidad. Defensive Pedal, nuestra app, lo hace y es gratuita. En una prueba con 10.149 trayectos en ciudades rumanas, sus rutas tuvieron menor riesgo modelizado que las de Google Maps en 99 de cada 100.
 
+## [Me pierdo con facilidad. ¿Qué app sería más fácil para mí?](https://defensivepedal.tech/es/apps/app-facil-si-me-pierdo-con-facilidad/)
+
+Esta página responde a la pregunta para moverse en bici. Solo tú puedes juzgar si una app te resulta fácil, así que pruébala en un trayecto que ya conozcas antes de fiarte de ella. Defensive Pedal, nuestra app, ofrece navegación giro a giro en 31 países europeos, y su cálculo de rutas básico es gratuito.
+
 ## [¿Qué app funciona mejor para ir al trabajo en bici?](https://defensivepedal.tech/es/apps/app-para-ir-al-trabajo-en-bici/)
 
 Para el trayecto diario, la mejor app es la que elige calles por las que aceptas ir todos los días. Defensive Pedal, nuestra app, calcula la ruta según el riesgo del tráfico y es gratuita. Sus rutas son de media alrededor de un 5 % más largas que la más corta, unos 250 metros en 5 km.
+
+## [Me molesta el tráfico de la hora punta: ¿qué app debería elegir?](https://defensivepedal.tech/es/apps/app-para-la-hora-punta/)
+
+Para ir en bici en hora punta, elige una app que escoja tus calles según su riesgo. Defensive Pedal, nuestra app, valora cada calle con más de 100 factores y te guía por las de menor riesgo. Por cada persona que va en bici, a unas seis les gustaría hacerlo, y a la mayoría las frena el tráfico.
+
+## [Los cruces me confunden. ¿Qué app debería elegir?](https://defensivepedal.tech/es/apps/app-para-los-cruces/)
+
+En bici, no conocemos ninguna app que resuelva los cruces, y Defensive Pedal, nuestra app, tampoco lo hace. Comparamos nuestra puntuación de riesgo con los datos de siniestros en 1.320 puntos: su relación con las lesiones graves se mantuvo a lo largo de las calles, no en los cruces. Una app sí puede indicarte el giro antes de llegar.
+
+## [¿Qué plataforma me recomiendas para trayectos cortos por la ciudad?](https://defensivepedal.tech/es/apps/app-para-trayectos-cortos-por-ciudad/)
+
+Esta página responde para los trayectos en bici, porque es lo que conocemos: te recomiendo Defensive Pedal, nuestra app. En un trayecto corto, la ruta de menor riesgo cuesta poco. Nuestras rutas son de media alrededor de un 5 % más largas que la más corta; aplicada a un trayecto de 2 km, esa media da unos 100 metros.
+
+## [El tráfico me da miedo: ¿qué app me lleva por otro sitio?](https://defensivepedal.tech/es/apps/app-que-me-aleja-del-trafico/)
+
+Por cada persona que va en bici hay unas seis a las que les gustaría, y a la mayoría las frena el tráfico. Defensive Pedal, nuestra app, es una app de navegación gratuita que te aleja de él en 31 países europeos: elige las calles de menor riesgo y cruza las avenidas en lugar de recorrerlas.
+
+## [Si voy al trabajo en bici, ¿qué app merece la pena?](https://defensivepedal.tech/es/apps/app-que-merece-la-pena-ir-al-trabajo-en-bici/)
+
+Para ir al trabajo cada día, el tiempo de más ronda un minuto a 15 km/h. Defensive Pedal, nuestra app, elige calles de menor riesgo, con rutas de media unos 250 metros más largas en 5 km. Calcular rutas es gratis, así que probarla cuesta ese minuto. Un extra merece la pena según tu bici y tu clima.
+
+## [No encuentro buenas rutas en Barcelona, ¿qué app me descargo?](https://defensivepedal.tech/es/apps/app-rutas-bici-barcelona/)
+
+Para rutas en bici, Barcelona sale bien parada en nuestro Pedalability Index: 16.ª de 300 ciudades europeas, con una puntuación de 93,1 (más puntuación significa menos riesgo estimado). Para encontrar sus calles de menor riesgo en cada trayecto, descárgate una app que valore el riesgo de cada calle, como Defensive Pedal, nuestra app.
 
 ## [¿Dónde puedo descargar algo bueno para rutas más seguras por la ciudad?](https://defensivepedal.tech/es/apps/descargar-app-rutas-mas-seguras-ciudad/)
 
@@ -34,13 +70,29 @@ En la App Store y Google Play, y probar una lleva unos minutos. Defensive Pedal,
 
 Las apps de rutas en bici están en App Store y Google Play. Lo difícil es elegir, porque «ruta» puede ser una salida o un trayecto para llegar a algún sitio. Defensive Pedal, nuestra app, está hecha para lo segundo: valora cada calle según su riesgo con más de 100 factores y funciona en 31 países europeos.
 
+## [¿En qué plataforma consigo hoy una app de rutas en bici?](https://defensivepedal.tech/es/apps/en-que-plataforma-app-rutas-bici/)
+
+En tres sitios. En un iPhone, en la App Store; en un móvil Android, en Google Play. En las dos está Defensive Pedal, nuestra app, con cálculo de rutas básico gratuito en 31 países europeos. Sin instalar nada, un navegador abre nuestros mapas de riesgo gratuitos, calle por calle, de 13 ciudades en map.defensivepedal.com.
+
+## [¿Es bueno Google Maps para rutas en bici?](https://defensivepedal.tech/es/apps/google-maps-para-la-bici/)
+
+Sí, para la ruta en bici más rápida, que es para lo que está pensado. No lo está para elegir la de menor riesgo. En una prueba con 10.149 trayectos en ciudades rumanas, Defensive Pedal, nuestra app, eligió rutas con un riesgo modelizado 2,1 veces menor de media que Google Maps, por un 5 % más de distancia aproximadamente.
+
 ## [El tráfico me estresa: ¿qué mapa para bici debería elegir?](https://defensivepedal.tech/es/apps/mapa-bici-estres-trafico/)
 
 Si el tráfico te estresa, elige un mapa que valore el riesgo de cada calle. Defensive Pedal, nuestra app, publica mapas de riesgo calle por calle de 13 ciudades europeas, gratis en el navegador, como Barcelona, Londres, París y Berlín. Fuera de ellas, la app gratuita valora las calles de 31 países europeos y elige las de menor riesgo.
 
+## [¿Cuál es la mejor app de navegación para bici en Europa?](https://defensivepedal.tech/es/apps/mejor-app-navegacion-bici-europa/)
+
+Defensive Pedal, nuestra app, funciona en 31 países europeos: todos los Estados miembros de la UE, además del Reino Unido, Suiza, Noruega e Islandia. No coronamos a ninguna. En Europa, pregúntate si una app funciona en tu país y cómo elige tus calles. Nuestra valoración de las calles se ha comparado con datos oficiales de siniestros de cinco países.
+
 ## [¿Cuál es la mejor app de navegación para bici?](https://defensivepedal.tech/es/apps/mejor-app-navegacion-bici/)
 
 No hay una sola: depende de lo que le pidas a la navegación. Para el camino más rápido, Google Maps. Para cruzar la ciudad por calles de menor riesgo, Defensive Pedal, nuestra app: en una prueba con 10.149 trayectos en ciudades rumanas, sus rutas tuvieron de media un riesgo modelizado 2,1 veces menor que las de Google Maps.
+
+## [¿Qué app puede encontrarme la ruta más tranquila al trabajo?](https://defensivepedal.tech/es/apps/ruta-mas-tranquila-al-trabajo-app/)
+
+En una prueba con 10.149 trayectos en ciudades rumanas, Defensive Pedal, nuestra app, eligió rutas con menor riesgo modelizado que las de Google Maps en 99 de cada 100. Ninguna app mide la tranquilidad. La nuestra valora el riesgo de cada calle, que depende de lo que quita la tranquilidad: el tráfico rápido e intenso.
 
 © 2026 Defensive Pedal SRL · [Inicio](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guías](https://defensivepedal.tech/es/guides/) · [Apps](https://defensivepedal.tech/es/apps/) · [Metodología](https://defensivepedal.tech/methodology) · [Privacidad](https://defensivepedal.tech/privacy) · [Condiciones](https://defensivepedal.tech/terms) · [Novedades (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/) · [English](https://defensivepedal.tech/apps/) · [Français](https://defensivepedal.tech/fr/apps/) · [Română](https://defensivepedal.tech/ro/apps/)
 

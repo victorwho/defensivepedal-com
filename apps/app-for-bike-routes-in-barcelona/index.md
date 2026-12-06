@@ -1,0 +1,96 @@
+# I can't find good routes in Barcelona. Which app should I get?
+
+For bike routes, Barcelona ranks well in our Pedalability Index: 16th of 300 European cities, with a score of 93.1 (higher score means lower assessed risk). To find its lower-risk streets one trip at a time, get an app that rates every street for risk, such as Defensive Pedal, which we make.
+
+Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## Where does Barcelona stand?
+
+It is 16th of 300 cities in the Pedalability Index 2026 and first of the 35 Spanish cities in it. The average score for all 300 is 54.9. Its strongest result is access: it ranks 7th in Europe for reaching daily life on connected calm streets. The full figures are on the [Barcelona city page](https://defensivepedal.tech/pedalability-index/spain/barcelona/).
+
+## Why are good routes hard to find in a city that ranks well?
+
+Because risk changes from one street to the next. A city's rank sums up all its streets, and your trip uses only a few of them. In Barcelona, about 8.1% of the street length is rated High risk.
+
+Of the 141 named main roads we ranked there, the highest-risk with little or no separated cycle track is Avinguda de la República Argentina. Next come Travessera de Dalt, Avinguda de la Mare de Déu de Montserrat, Ronda del General Mitre and Carrer de Floridablanca. Of the 20 highest-risk main roads, 15 have a cycle track along a quarter or more of their length, so we leave them off the list: our rating there describes the car carriageway.
+
+## Can I see it on a map first?
+
+Yes. Barcelona is one of 13 cities with a free public risk map, at [map.defensivepedal.com/barcelona](https://map.defensivepedal.com/barcelona/). It shows every street at one of three levels: lower, typical or high risk, rated on more than 100 factors.
+
+Look for a way that crosses the high-risk roads instead of following them. The score shows no signal at junctions, so the map can't tell you which crossing is easier. Our page on [choosing a bike map when traffic stresses you](https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/) explains how to read it.
+
+## What does the app do with those ratings?
+
+Defensive Pedal is a turn-by-turn navigation app. It plans bike routes along lower-rated streets. You choose how far you will detour for a calmer street, from the lowest-risk route to a balance with speed, and you can change it at any time.
+
+The cost is distance. Our routes average about 5% longer than the shortest: roughly 250 metres on 5 km, about a minute at 15 km/h. Routing is free on iPhone and Android.
+
+Other city apps are built for other jobs:
+
+| App | What it is built for |
+| --- | --- |
+| Google Maps | The quickest bike route |
+| Geovelo | City bike routes, with a choice of "secured", balanced or direct profiles |
+| Bike Citizens | A route planner, navigation and tracking for cycling in town and country |
+| Cyclers | Bike routes tailored to your own preferences |
+
+These lines come from each app's own website, checked on 4 December 2026. We have not checked how well any of them covers Barcelona, and we don't rank them.
+
+## Was the routing tested in Barcelona?
+
+No. Our routing test ran on 10,149 trips between random points in Romanian cities. There, Defensive Pedal's routes carried lower modelled risk than Google Maps' cycling directions on 99 of 100 trips, and 2.1 times lower on average. Google Maps is built to find the quickest route. We have not run that test in Barcelona.
+
+## Has the score been checked against crash records in Spain?
+
+Yes. Spain is one of the five European countries whose official crash records we tested the score against. On the roads it rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best. That result is for the five countries together, not for Barcelona alone.
+
+## What this doesn't tell you
+
+- We make Defensive Pedal and its maps, so read this as the maker's view.
+
+- The routing test ran in Romanian cities and compares modelled risk. We tested against Google Maps only.
+
+- Our risk score predicts how badly a crash ends, not whether one happens. It shows no signal at junctions.
+
+- These are associations, not causes. Nothing yet shows that rerouting one rider changes that rider's own outcome.
+
+## Frequently asked questions
+
+**Is the Barcelona risk map free?** Yes. It opens in a browser at no cost.
+
+**I'm new to cycling. Where do I start?** See [What cycling app would you recommend to a beginner?](https://defensivepedal.tech/apps/cycling-app-for-beginners/)
+
+Defensive Pedal plans bike routes that steer around high-risk streets. Free on [iPhone and Android](https://smartlinkg.vercel.app/get).
+
+## Related questions
+
+- [Is it safe to cycle in Barcelona?](https://defensivepedal.tech/pedalability-index/spain/barcelona/)
+
+- [Traffic stresses me out. Which bike map should I choose?](https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/)
+
+- [What cycling app would you recommend to a beginner?](https://defensivepedal.tech/apps/cycling-app-for-beginners/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Sources
+
+- Pedalability Index 2026, city data file (CC BY 4.0): defensivepedal.tech/pedalability-index/
+
+- Defensive Pedal street risk model, Barcelona main roads ranked by length-weighted risk and checked for separated cycle tracks in OpenStreetMap, computed December 2026 (method: defensivepedal.tech/methodology)
+
+- Defensive Pedal public risk maps, map.defensivepedal.com/barcelona/; methodology, defensivepedal.tech/methodology
+
+- Defensive Pedal home page, defensivepedal.tech (checked 6 December 2026)
+
+- Defensive Pedal routing test: 10,149 trips between random points in Romanian cities (defensivepedal.tech)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries; §3.8 on junctions)
+
+- Defensive Pedal app description, defensivepedal.tech (checked 4 December 2026)
+
+- Each app's own website: geovelo.app, bikecitizens.net, cyclers.app (checked 4 December 2026); Defensive Pedal's description of Google Maps cycling directions, as used across defensivepedal.tech
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Apps](https://defensivepedal.tech/apps/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/app-fahrradrouten-barcelona/) · [Español](https://defensivepedal.tech/es/apps/app-rutas-bici-barcelona/) · [Français](https://defensivepedal.tech/fr/apps/application-itineraires-velo-barcelone/) · [Română](https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-barcelona/)
+
+Source: https://defensivepedal.tech/apps/app-for-bike-routes-in-barcelona/

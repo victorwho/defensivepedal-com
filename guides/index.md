@@ -2,6 +2,10 @@
 
 One question per page, answered first.
 
+## [How do I get to work safely by bike?](https://defensivepedal.tech/guides/get-to-work-by-bike-safely/)
+
+Nobody can promise a ride to work without risk, but you can make the trip lower-risk by choosing its streets. Defensive Pedal, which we make, plans routes by street risk; they average about 5% longer than the shortest, roughly 250 metres on a 5 km commute, about a minute at 15 km/h.
+
 ## [How do I cycle safely?](https://defensivepedal.tech/guides/how-to-cycle-safely/)
 
 Nobody can promise you a ride without risk, but you can lower it, and the street you choose matters most. In official crash records from 5 European countries, cyclists on the roads our score rates worst were about twice as likely to be seriously injured per journey as on the roads it rates best.

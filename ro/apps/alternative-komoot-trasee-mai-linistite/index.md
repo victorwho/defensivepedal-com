@@ -1,0 +1,97 @@
+# Ce există în afară de Komoot pentru trasee mai liniștite?
+
+Dacă prin mai liniștit înțelegi străzi cu trafic mai puțin și mai lent, uită-te la Defensive Pedal, aplicația noastră. Înainte să alegi o aplicație, deschide hărțile gratuite de risc stradă cu stradă pentru 13 orașe europene, printre care București, Brașov și Londra, și vezi ce străzi au risc mai mic. Aplicația evaluează străzile în 31 de țări.
+
+Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+
+## Ce poate însemna „mai liniștită” pentru o stradă?
+
+De obicei trafic mai puțin, trafic mai lent sau un drum mai mic, cu mai puține benzi.
+
+Modelul nostru evaluează riscul, iar riscul se sprijină pe aceleași lucruri. Volumul și viteza traficului sunt printre cei peste 100 de factori, alături de tipul drumului și infrastructura pentru biciclete, iar modelul estimează cât trafic duce fiecare stradă. Nu măsoară zgomotul și nici cât de liniștită ți se pare o tură.
+
+Poți verifica evaluările pe [map.defensivepedal.com](https://map.defensivepedal.com/), unde fiecare stradă din cele 13 orașe apare cu risc mai mic, obișnuit sau ridicat. Pagina noastră despre [harta de bicicletă când te stresează traficul](https://defensivepedal.tech/ro/apps/harta-bicicleta-trafic-stresant/) explică cum o citești.
+
+## Ce aplicații te ghidează prin oraș?
+
+| Aplicație | Pentru ce e făcută |
+| --- | --- |
+| Google Maps | Cel mai rapid traseu cu bicicleta |
+| Geovelo | Trasee urbane cu bicicleta, cu profil „securizat”, echilibrat sau direct |
+| Bike Citizens | Planificator de trasee, navigare și înregistrare pentru mersul cu bicicleta în oraș și în afara lui |
+| Naviki | Planificare și navigare pentru mersul zilnic și de agrement |
+| Defensive Pedal | Traseul cu cel mai mic risc prin oraș, cu fiecare stradă evaluată după risc |
+
+Rândurile despre celelalte aplicații vin de pe site-urile lor, verificate la 4 decembrie 2026. Nu le-am testat una față de alta.
+
+## Cum alege Defensive Pedal străzile mai liniștite?
+
+Adună riscul fiecărei străzi de pe traseele posibile și te ghidează pas cu pas pe cel cu totalul cel mai mic.
+
+Tu alegi cât ești dispus să ocolești pentru o stradă mai liniștită. Setarea merge de la traseul cu cel mai mic risc până la un echilibru cu viteza și o poți schimba oricând. Aplicația îți explică și de ce un traseu are risc mai mic.
+
+## Cu cât e mai lung un traseu mai liniștit?
+
+Puțin. Traseele noastre sunt în medie cu aproximativ 5% mai lungi decât cel mai scurt drum. La 5 km înseamnă în jur de 250 de metri, adică aproximativ un minut la 15 km/h.
+
+Într-un test cu 10.149 de trasee între puncte aleatorii în orașe din România, aceste trasee au avut un risc modelat mai mic decât indicațiile pentru bicicletă din Google Maps la 99 din 100, și de 2,1 ori mai mic în medie. Google Maps e făcut să găsească traseul cel mai rapid, deci comparația arată pentru ce a fost gândită fiecare aplicație.
+
+## A fost verificată evaluarea cu răniri reale?
+
+Da, separat de testul de rutare. Am comparat scorul nostru de risc cu date oficiale despre accidente din cinci țări europene. Pe drumurile pe care le evaluează cel mai prost, bicicliștii au fost răniți grav de aproximativ două ori mai des pe călătorie decât pe drumurile pe care le evaluează cel mai bine.
+
+Legătura se vede de-a lungul străzilor. La intersecții verificarea nu a arătat niciun semnal, deci evaluarea nu-ți spune care traversare e mai ușoară.
+
+## Când rămâne Komoot alegerea potrivită?
+
+Când tura e o ieșire. Komoot e făcut să transforme o tură cu bicicleta, o drumeție sau o alergare într-o ieșire, cu recomandări de la comunitate și cu un planificator de trasee. Pagina noastră despre [ce altceva există în afară de Komoot](https://defensivepedal.tech/ro/apps/alternative-komoot/) enumeră alte planificatoare de ture. Defensive Pedal e gândită pentru drumul de zi cu zi prin oraș.
+
+## Ce nu îți spune această pagină
+
+- Noi facem Defensive Pedal, deci citește pagina ca pe părerea celui care a făcut aplicația. Plănuiește același drum în două aplicații și compară străzile pe care le aleg.
+
+- Testul de rutare s-a făcut în orașe din România și compară riscul modelat. Am testat doar față de Google Maps, nu și față de Komoot.
+
+- Noi evaluăm riscul. Nu măsurăm zgomotul și nici cât de liniștită pare o stradă.
+
+- Scorul nostru de risc prezice cât de grav se termină un accident, nu dacă el are loc. Nu arată niciun semnal la intersecții.
+
+- Sunt asocieri, nu cauze. Nimic nu arată deocamdată că schimbarea traseului schimbă ce i se întâmplă unui anumit biciclist.
+
+## Întrebări frecvente
+
+**Există o cale gratuită să găsesc străzi mai liniștite?** Da: hărțile de risc pentru cele 13 orașe se deschid gratuit în browser. Rutarea în Defensive Pedal e gratuită pe iPhone și Android.
+
+**Pot avea un traseu mai liniștit care să nu fie mult mai lung?** Tu decizi. Alege cât ocolești pentru o stradă mai liniștită, oriunde între traseul cu cel mai mic risc și un echilibru cu viteza.
+
+Defensive Pedal plănuiește trasee cu bicicleta care ocolesc străzile cu risc ridicat. Gratuit pe [iPhone și Android](https://smartlinkg.vercel.app/get).
+
+## Întrebări înrudite
+
+- [Mă stresează traficul, ce hartă de bicicletă ar trebui să aleg?](https://defensivepedal.tech/ro/apps/harta-bicicleta-trafic-stresant/)
+
+- [Ce altceva există în afară de Komoot pentru bicicliști?](https://defensivepedal.tech/ro/apps/alternative-komoot/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Surse
+
+- Hărțile publice de risc Defensive Pedal, map.defensivepedal.com
+
+- Metodologia Defensive Pedal, defensivepedal.tech/ro/methodology
+
+- Pagina principală Defensive Pedal, defensivepedal.tech (verificată la 6 decembrie 2026)
+
+- Testul de rutare Defensive Pedal: 10.149 de trasee între puncte aleatorii în orașe din România (defensivepedal.tech)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validare în cinci țări; §3.8 despre intersecții)
+
+- Descrierea aplicației Defensive Pedal, defensivepedal.tech (verificată la 4 decembrie 2026)
+
+- Site-ul fiecărei aplicații: komoot.com, geovelo.app, bikecitizens.net, naviki.org (verificate la 4 decembrie 2026)
+
+- Descrierea indicațiilor pentru bicicletă din Google Maps folosită pe defensivepedal.tech
+
+© 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ghiduri](https://defensivepedal.tech/ro/guides/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/komoot-alternativen-ruhigere-routen/) · [English](https://defensivepedal.tech/apps/komoot-alternatives-quieter-routes/) · [Español](https://defensivepedal.tech/es/apps/alternativas-komoot-rutas-mas-tranquilas/) · [Français](https://defensivepedal.tech/fr/apps/alternatives-komoot-itineraires-plus-calmes/)
+
+Source: https://defensivepedal.tech/ro/apps/alternative-komoot-trasee-mai-linistite/
