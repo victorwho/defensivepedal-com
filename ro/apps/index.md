@@ -6,6 +6,10 @@ O întrebare pe pagină, cu răspunsul la început.
 
 Într-un test cu 10.149 de trasee în orașe din România, Defensive Pedal, aplicația noastră, a ales trasee cu risc modelat mai mic decât indicațiile pentru bicicletă din Google Maps la 99 din 100. Google Maps e făcut să găsească traseul cel mai rapid, noi alegem după riscul din trafic. Alte variante: Geovelo, Bike Citizens, Naviki și Cyclers.
 
+## [Ce mai există în afară de Komoot pentru ture în Londra?](https://defensivepedal.tech/ro/apps/alternative-komoot-londra/)
+
+Aproximativ 16% din lungimea străzilor Londrei are nivelul Risc ridicat în evaluarea noastră, așa că răspunsul depinde de tură. Pentru o ieșire, planificatoare precum Ride with GPS, Bikemap sau Outdooractive fac ce face Komoot. Pentru un drum prin oraș există Defensive Pedal, aplicația noastră, care plănuiește trasee ce ocolesc străzile cu risc ridicat.
+
 ## [Ce există în afară de Komoot pentru trasee mai liniștite?](https://defensivepedal.tech/ro/apps/alternative-komoot-trasee-mai-linistite/)
 
 Dacă prin mai liniștit înțelegi străzi cu trafic mai puțin și mai lent, uită-te la Defensive Pedal, aplicația noastră. Înainte să alegi o aplicație, deschide hărțile gratuite de risc stradă cu stradă pentru 13 orașe europene, printre care București, Brașov și Londra, și vezi ce străzi au risc mai mic. Aplicația evaluează străzile în 31 de țări.
@@ -14,9 +18,25 @@ Dacă prin mai liniștit înțelegi străzi cu trafic mai puțin și mai lent, u
 
 Destule, iar alegerea depinde de ce faci cu Komoot. Pentru ture, uită-te la Ride with GPS, Bikemap sau Outdooractive. Pentru mersul zilnic prin oraș există Defensive Pedal, aplicația noastră: într-un test cu 10.149 de trasee în orașe din România, traseele ei au avut un risc modelat mai mic decât cele din Google Maps la 99 din 100.
 
+## [Ce mai pot folosi în afară de Waze prin Paris?](https://defensivepedal.tech/ro/apps/alternative-waze-bicicleta-paris/)
+
+Pagina aceasta răspunde la întrebare pentru drumurile prin Paris cu bicicleta, un oraș în care aproximativ 6% din lungimea străzilor are nivelul Risc ridicat în indicele nostru; dacă mergi cu mașina, nu e pentru tine. Pe bicicletă, încearcă o aplicație de ciclism: Geovelo, Google Maps, Bike Citizens, Cyclers sau Defensive Pedal, aplicația noastră.
+
+## [Îmi schimbă mereu traseul în Londra, ce aplicație încerc?](https://defensivepedal.tech/ro/apps/aplicatia-imi-schimba-traseul-londra/)
+
+Pagina aceasta răspunde la întrebare pentru mersul cu bicicleta prin Londra. Nu știm de ce îți schimbă aplicația traseul, dar un traseu verificat acasă e mai ușor de urmat. Defensive Pedal, aplicația noastră, merită încercată: evaluează fiecare stradă după peste 100 de factori și explică de ce un traseu are un risc mai mic.
+
 ## [Ce aplicație de bicicletă ai recomanda unui începător?](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/)
 
 Unui începător care merge prin oraș i-aș recomanda o aplicație care alege traseul după riscul din trafic, nu după viteză. Defensive Pedal, aplicația noastră, face asta și e gratuită. Într-un test cu 10.149 de trasee în orașe din România, traseele ei au avut un risc modelat mai mic decât cele din Google Maps la 99 din 100.
+
+## [Ce aplicație mi se potrivește pentru drumuri pe bicicletă în Spania?](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-spania/)
+
+Pedalability Index cuprinde 35 de orașe spaniole, cu diferențe mari: Barcelona e pe locul 16 din 300 de orașe europene, Madridul pe 139. Dacă mergi cu bicicleta zilnic într-un oraș spaniol, alege o aplicație care evaluează fiecare stradă după risc și te duce pe cele mai bine evaluate. Defensive Pedal, aplicația noastră, face asta, iar rutarea e gratuită.
+
+## [Pentru un turist în Spania, ce aplicație de bicicletă merge?](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-turist-spania/)
+
+În Madrid, aproximativ 12,6% din lungimea străzilor e evaluată cu risc ridicat după măsurătoarea noastră; în Málaga, 5,6%. Un turist nu știe care sunt acele străzi, așa că alege o aplicație care evaluează fiecare stradă și ocolește străzile cu risc mai mare. Defensive Pedal, aplicația noastră, face asta în 31 de țări europene, inclusiv Spania, cu rutare gratuită.
 
 ## [Mă sperie traficul, ce aplicație mă trimite altundeva?](https://defensivepedal.tech/ro/apps/aplicatie-care-ma-trimite-departe-de-trafic/)
 
@@ -46,6 +66,14 @@ Pentru mersul cu bicicleta la orele de vârf, alege o aplicație care îți sele
 
 Pentru trasee cu bicicleta, Barcelona stă bine în Pedalability Index: locul 16 din 300 de orașe europene, cu scorul 93,1 (scor mai mare înseamnă risc estimat mai mic). Ca să-i găsești străzile cu risc mai mic la fiecare drum, ia o aplicație care evaluează fiecare stradă după risc, cum e Defensive Pedal, aplicația noastră.
 
+## [Ce aplicație mi-ai recomanda pentru o tură prin Spania?](https://defensivepedal.tech/ro/apps/aplicatie-tura-bicicleta-spania/)
+
+Pentru o tură de mai multe zile, un planificator de ture ca Komoot, Ride with GPS, Bikemap sau Outdooractive se potrivește mai bine decât Defensive Pedal, aplicația noastră pentru mersul zilnic prin oraș. Ea ajută în zilele în care intri într-un oraș, îl traversezi sau ieși din el: evaluează fiecare stradă după risc, iar indexul are 35 de orașe spaniole.
+
+## [Mi se descarcă rapid telefonul în Londra, ce folosești?](https://defensivepedal.tech/ro/apps/baterie-telefon-navigatie-bicicleta/)
+
+Răspuns pentru navigarea cu bicicleta: orice aplicație de navigație pas cu pas folosește GPS-ul și ecranul, deci toate consumă bateria. Defensive Pedal, aplicația noastră, funcționează în 31 de țări europene, inclusiv Regatul Unit, iar consumul ei e comparabil cu al altor aplicații GPS. Peste vreo două ore de drum, ajută o baterie externă sau un încărcător pe ghidon.
+
 ## [Care e cea mai bună aplicație de navigație pentru bicicletă din Europa?](https://defensivepedal.tech/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta-europa/)
 
 Defensive Pedal, aplicația noastră, funcționează în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda. Nu alegem un câștigător. În Europa, întreabă dacă o aplicație merge în țara ta și cum îți alege străzile. A noastră evaluează fiecare stradă după risc, o evaluare verificată cu date oficiale de accidente din cinci țări.
@@ -58,6 +86,10 @@ Nu există una singură: depinde ce îi ceri navigației. Pentru drumul cel mai 
 
 Într-un test cu 10.149 de trasee în orașe din România, Defensive Pedal, aplicația noastră, a ales trasee cu risc modelat mai mic decât indicațiile pentru bicicletă din Google Maps la 99 din 100. Nicio aplicație nu măsoară calmul. A noastră evaluează riscul fiecărei străzi, iar riscul ține de ce face o stradă să pară calmă: traficul rapid și intens.
 
+## [De ce-mi tot trimite aplicația prin bulevarde aglomerate în Paris?](https://defensivepedal.tech/ro/apps/de-ce-aplicatia-ma-trimite-pe-bulevarde-aglomerate-paris/)
+
+Pe bicicletă în Paris, probabil pentru că aplicația ta caută cel mai rapid traseu, care trece adesea pe drumuri mari și directe. Nu orice bulevard e o problemă: 23 din cele 30 de drumuri principale cu cel mai mare risc din Paris au pistă separată pe mare parte din lungime. Defensive Pedal, aplicația noastră, alege după risc.
+
 ## [De pe ce platformă iau azi o aplicație de rutare pe bicicletă?](https://defensivepedal.tech/ro/apps/de-pe-ce-platforma-aplicatie-rutare-bicicleta/)
 
 Din trei locuri. Pe iPhone, din App Store; pe un telefon Android, din Google Play. În ambele găsești Defensive Pedal, aplicația noastră, cu rutare de bază gratuită în 31 de țări europene. Fără să instalezi nimic, un browser deschide hărțile noastre gratuite de risc, stradă cu stradă, pentru 13 orașe, la map.defensivepedal.com.
@@ -66,13 +98,33 @@ Din trei locuri. Pe iPhone, din App Store; pe un telefon Android, din Google Pla
 
 Defensive Pedal, aplicația noastră, e gratuită în App Store și Google Play și alege traseul după riscul din trafic. Am verificat scorul de risc cu date oficiale despre accidente din 5 țări europene: pe drumurile evaluate cel mai prost, bicicliștii au fost răniți grav pe călătorie de aproximativ două ori mai des decât pe cele evaluate cel mai bine.
 
+## [Îmi dă mereu drumuri prea scurte în Paris, ce folosesc?](https://defensivepedal.tech/ro/apps/drumuri-prea-scurte-paris/)
+
+Răspunsul e pentru mersul pe bicicletă. Cel mai scurt drum prin Paris tinde să urmeze drumurile mari și directe; Defensive Pedal, aplicația noastră, alege traseul după risc. Traseele ei sunt în medie cu aproximativ 5% mai lungi decât cel mai scurt drum, în jur de 250 de metri la 5 km, iar tu alegi cât ocolește.
+
 ## [E bun Google Maps pentru trasee cu bicicleta?](https://defensivepedal.tech/ro/apps/google-maps-pentru-bicicleta/)
 
 Da, pentru cel mai rapid traseu, pe care Google Maps e făcut să-l găsească. Nu e făcut să aleagă traseul cu risc minim. Într-un test cu 10.149 de trasee în orașe din România, Defensive Pedal, aplicația noastră, a ales trasee cu risc modelat de 2,1 ori mai mic în medie decât Google Maps, pentru circa 5% mai multă distanță.
 
+## [Ce hartă de bicicletă merge mai bine în Londra?](https://defensivepedal.tech/ro/apps/harta-bicicleta-londra/)
+
+Londra Mare are 20.299 km de străzi, așa că cea mai bună hartă de bicicletă depinde de ce vrei să afli despre ele. O hartă obișnuită de bicicletă arată unde sunt pistele și benzile. O hartă de risc evaluează fiecare stradă. Defensive Pedal, aplicația noastră, publică gratuit una pentru Londra, cu fiecare stradă la unul din trei niveluri de risc.
+
+## [Care hartă mă ajută mai bine prin Paris dimineața?](https://defensivepedal.tech/ro/apps/harta-bicicleta-paris-dimineata/)
+
+Pentru mersul cu bicicleta prin Paris, harta care te ajută cel mai mult e una care evaluează fiecare stradă după risc. Defensive Pedal, aplicația noastră, publică una pentru Paris, gratuită în browser. Aproximativ 6% din lungimea străzilor din Paris e evaluată cu risc ridicat, iar harta arată unde se află.
+
 ## [Mă stresează traficul, ce hartă de bicicletă ar trebui să aleg?](https://defensivepedal.tech/ro/apps/harta-bicicleta-trafic-stresant/)
 
 Dacă te stresează traficul, alege o hartă care evaluează fiecare stradă după risc. Defensive Pedal, aplicația noastră, publică hărți de risc stradă cu stradă pentru 13 orașe europene, gratuite în browser, printre care București, Brașov, Londra și Paris. În afara lor, aplicația gratuită evaluează străzile în 31 de țări europene și te duce pe cele cu risc mai mic.
+
+## [Pe ce hartă văd trasee mai calme prin Londra?](https://defensivepedal.tech/ro/apps/harta-trasee-mai-calme-londra/)
+
+Pe harta gratuită de risc a Londrei de la map.defensivepedal.com/london, făcută de Defensive Pedal, aplicația noastră. Harta evaluează fiecare stradă la unul din trei niveluri de risc, iar aproximativ 16% din lungimea străzilor Londrei e evaluată cu risc ridicat. Harta arată străzi, nu trasee gata făcute: găsești un drum mai calm printre ele sau lași aplicația să-l plănuiască.
+
+## [Mă rătăcesc des prin orașele din Europa, ce folosesc?](https://defensivepedal.tech/ro/apps/ma-ratacesc-prin-orasele-din-europa/)
+
+Pagina aceasta răspunde la întrebare pentru drumurile făcute cu bicicleta. Înainte să pleci, vezi dacă orașul în care mergi e unul din cele 13 orașe europene cu hartă publică de risc, gratuită, apoi lasă o singură aplicație să te ghideze la fel peste tot. Defensive Pedal, aplicația noastră, evaluează fiecare stradă după risc în 31 de țări europene.
 
 ## [Ce mai există pe lângă Google Maps pentru bicicletă?](https://defensivepedal.tech/ro/apps/pe-langa-google-maps-pentru-bicicleta/)
 
@@ -81,6 +133,10 @@ Păstrează Google Maps pentru drumul cel mai rapid și adaugă o a doua aplica�
 ## [Ce platformă îmi recomanzi pentru drumuri scurte prin oraș?](https://defensivepedal.tech/ro/apps/platforma-pentru-drumuri-scurte-prin-oras/)
 
 Pagina aceasta răspunde pentru drumurile cu bicicleta, pentru că despre ele știm: îți recomand Defensive Pedal, aplicația noastră. Pe un drum scurt, traseul cu risc mai mic te costă puțin. Traseele noastre sunt în medie cu aproximativ 5% mai lungi decât cel mai scurt drum, iar aplicată la 2 km, media aceasta înseamnă în jur de 100 de metri.
+
+## [Îmi arată prea mult trafic prin Paris, ce aplicație folosesc?](https://defensivepedal.tech/ro/apps/prea-mult-trafic-paris-ce-aplicatie/)
+
+Dacă mergi cu bicicleta prin Paris, majoritatea străzilor nu sunt problema: modelul nostru evaluează cu risc ridicat aproximativ 6% din lungimea străzilor din oraș. Deci de obicei există un traseu cu mai puțin trafic. Ca să-l găsești, treci la o aplicație care alege drumul după riscul străzilor, cum e Defensive Pedal, aplicația noastră.
 
 ## [Unde găsesc azi o aplicație bună pentru naveta cu bicicleta?](https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-naveta-bicicleta/)
 
@@ -93,6 +149,10 @@ Defensive Pedal, aplicația noastră, evaluează fiecare stradă după risc folo
 ## [Unde găsesc azi o aplicație bună de trasee pe bicicletă?](https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-trasee-bicicleta/)
 
 Aplicațiile de trasee pe bicicletă le găsești în App Store și în Google Play. Partea grea e alegerea, pentru că „traseu” poate însemna o ieșire de plăcere sau un drum până undeva. Defensive Pedal, aplicația noastră, e făcută pentru al doilea: evaluează fiecare stradă după risc, pe baza a peste 100 de factori, în 31 de țări europene.
+
+## [Unde plătesc azi pentru o aplicație de rutare în Europa?](https://defensivepedal.tech/ro/apps/unde-platesc-aplicatie-rutare/)
+
+Dacă e vorba de o aplicație de rutare pe bicicletă, pentru a noastră nu plătești nimic. Defensive Pedal, aplicația noastră, oferă rutare gratuită, fără limită de drumuri, în 31 de țări europene. Nu ai nevoie de card de plată ca s-o instalezi din App Store sau Google Play și îți faci un cont gratuit când o deschizi prima dată.
 
 © 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ghiduri](https://defensivepedal.tech/ro/guides/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/) · [English](https://defensivepedal.tech/apps/) · [Español](https://defensivepedal.tech/es/apps/) · [Français](https://defensivepedal.tech/fr/apps/)
 

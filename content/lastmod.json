@@ -10,12 +10,17 @@
   "published": "2026-11-24"
  },
  "/apps/": {
-  "hash": "fc6c919c3ce84b76",
+  "hash": "1508afe21a8a8e80",
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
  "/apps/app-for-bike-routes-in-barcelona/": {
   "hash": "94d1138b999501f6",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/apps/app-for-bike-tour-in-spain/": {
+  "hash": "863509b92e21c61c",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -31,6 +36,16 @@
  },
  "/apps/app-for-short-city-trips/": {
   "hash": "d605eae55f686797",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/apps/app-if-i-get-lost-in-european-cities/": {
+  "hash": "a23f10af6edc2d7b",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/apps/app-keeps-changing-my-route-london/": {
+  "hash": "b05d5590267edde4",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -64,6 +79,16 @@
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
+ "/apps/bike-map-london/": {
+  "hash": "6aa25984cb18bf62",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/apps/bike-map-paris-morning/": {
+  "hash": "fd9d6959b0d4ba5d",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/apps/calmest-route-to-work-app/": {
   "hash": "818df73c7068f468",
   "modified": "2026-12-06",
@@ -78,6 +103,16 @@
   "hash": "2f27208d567f47f5",
   "modified": "2026-12-04",
   "published": "2026-12-04"
+ },
+ "/apps/cycling-app-for-spain/": {
+  "hash": "604924367defbcb6",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/apps/cycling-app-for-tourists-in-spain/": {
+  "hash": "ef03ee9a77a06912",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/apps/download-app-lower-risk-city-routes/": {
   "hash": "7036569d50ae865f",
@@ -99,6 +134,11 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/apps/komoot-alternatives-london/": {
+  "hash": "e71d65bc27e59b1a",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/apps/komoot-alternatives-quieter-routes/": {
   "hash": "ec7f1981e68eff5a",
   "modified": "2026-12-06",
@@ -108,6 +148,31 @@
   "hash": "7f6d5a61f81ae710",
   "modified": "2026-12-04",
   "published": "2026-12-04"
+ },
+ "/apps/map-of-calmer-routes-london/": {
+  "hash": "b2096bbe8f3bfffa",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/apps/phone-battery-bike-navigation/": {
+  "hash": "e6ab064214a4b970",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/apps/routes-too-short-paris/": {
+  "hash": "b17b06a2c620c41f",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/apps/too-much-traffic-paris-which-app/": {
+  "hash": "bba4c1cb954ffb0a",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/apps/waze-alternatives-cycling-paris/": {
+  "hash": "c3c539ca4241d617",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/apps/where-to-find-bike-commuting-app/": {
   "hash": "3d60bebd4bb3c416",
@@ -124,8 +189,18 @@
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
+ "/apps/where-to-pay-for-routing-app/": {
+  "hash": "84ca58dd4c34d019",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/apps/which-platform-bike-routing-app/": {
   "hash": "0725527f6ebfb55f",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/apps/why-app-sends-me-down-busy-boulevards-paris/": {
+  "hash": "9d75b5370441ae49",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -135,9 +210,14 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "838600e1ca543d14",
+  "hash": "f9f098cce5032612",
   "modified": "2026-12-06",
   "published": "2026-12-04"
+ },
+ "/de/apps/app-aendert-staendig-route-london/": {
+  "hash": "a46e24bb5491755a",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/de/apps/app-die-mich-vom-verkehr-wegfuehrt/": {
   "hash": "c0cc32b5e0cca93c",
@@ -166,6 +246,11 @@
  },
  "/de/apps/app-lohnt-sich-fahrradpendler/": {
   "hash": "d7507221a307f7ec",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/de/apps/app-radtour-spanien/": {
+  "hash": "9f99ff5fb366143c",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -199,6 +284,26 @@
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
+ "/de/apps/fahrrad-app-spanien/": {
+  "hash": "cedb88ed257eef6d",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/de/apps/fahrrad-app-touristen-spanien/": {
+  "hash": "bae67733eb44d442",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/de/apps/fahrradkarte-london/": {
+  "hash": "1f40a73d0b69f69a",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/de/apps/fahrradkarte-paris-am-morgen/": {
+  "hash": "2efd9184e489f4c4",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/de/apps/fahrradkarte-stress-im-verkehr/": {
   "hash": "18503b067979ff05",
   "modified": "2026-12-06",
@@ -219,6 +324,26 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/de/apps/handy-akku-fahrrad-navigation/": {
+  "hash": "5e82b816448e9eaf",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/de/apps/ich-verirre-mich-in-europaeischen-staedten/": {
+  "hash": "c5ff60bbe1bf0c5a",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/de/apps/karte-ruhigere-routen-london/": {
+  "hash": "f2ebdfff2bd75205",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/de/apps/komoot-alternativen-london/": {
+  "hash": "d961bdb340d374bc",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/de/apps/komoot-alternativen-ruhigere-routen/": {
   "hash": "fc1e08eb84a8a080",
   "modified": "2026-12-06",
@@ -234,8 +359,28 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/de/apps/routen-zu-kurz-paris/": {
+  "hash": "c2d6253e20235af9",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/de/apps/ruhigste-route-zur-arbeit-app/": {
   "hash": "dd69cdad0c79bd59",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/de/apps/warum-app-ueber-volle-boulevards-paris/": {
+  "hash": "81a506af069522a8",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/de/apps/waze-alternativen-fahrrad-paris/": {
+  "hash": "b9e4a8439a0ebef0",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/de/apps/wo-bezahle-ich-routing-app/": {
+  "hash": "6b753f49aefe4ffd",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -253,6 +398,11 @@
   "hash": "b79ad0a7cb626cc6",
   "modified": "2026-12-06",
   "published": "2026-12-04"
+ },
+ "/de/apps/zu-viel-verkehr-paris-welche-app/": {
+  "hash": "6e1156ec243c7704",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/de/guides/": {
   "hash": "68101165a0dbfa0f",
@@ -275,7 +425,7 @@
   "published": "2026-12-06"
  },
  "/es/apps/": {
-  "hash": "dc7ab933b3cc6beb",
+  "hash": "164501b082cca5e3",
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
@@ -289,6 +439,11 @@
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
+ "/es/apps/alternativas-komoot-londres/": {
+  "hash": "c747539d3536c8aa",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/es/apps/alternativas-komoot-rutas-mas-tranquilas/": {
   "hash": "0f5a24716d8be195",
   "modified": "2026-12-06",
@@ -298,6 +453,26 @@
   "hash": "f68a76c58f93fa92",
   "modified": "2026-12-06",
   "published": "2026-12-04"
+ },
+ "/es/apps/alternativas-waze-bici-paris/": {
+  "hash": "6c29271c96f36e9f",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/es/apps/app-bici-espana/": {
+  "hash": "1b33a4445fc2f300",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/es/apps/app-bici-turista-espana/": {
+  "hash": "502ea2c97acd5124",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/es/apps/app-cambia-mi-ruta-londres/": {
+  "hash": "2afd18171fecc3d4",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/es/apps/app-ciclismo-principiantes/": {
   "hash": "ae93b30d77514320",
@@ -339,8 +514,23 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/es/apps/app-ruta-cicloturismo-espana/": {
+  "hash": "f67e06e6e5f5e192",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/es/apps/app-rutas-bici-barcelona/": {
   "hash": "c29736720bca0ddd",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/es/apps/bateria-movil-navegacion-bici/": {
+  "hash": "b714c604d81c7fdc",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/es/apps/demasiado-trafico-paris-que-app/": {
+  "hash": "4da057090f0d0943",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -364,6 +554,11 @@
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
+ "/es/apps/donde-pago-app-rutas/": {
+  "hash": "9a1d35cf078eeb19",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/es/apps/en-que-plataforma-app-rutas-bici/": {
   "hash": "0a2d9a286e4daaff",
   "modified": "2026-12-06",
@@ -379,6 +574,26 @@
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
+ "/es/apps/mapa-bici-londres/": {
+  "hash": "f98d96599086e2ba",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/es/apps/mapa-bici-paris-por-la-manana/": {
+  "hash": "e96507cba14d3477",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/es/apps/mapa-rutas-mas-tranquilas-londres/": {
+  "hash": "62465fac55983369",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/es/apps/me-pierdo-en-ciudades-europeas/": {
+  "hash": "57943a0108b5b066",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/es/apps/mejor-app-navegacion-bici-europa/": {
   "hash": "6bcc53fb4f5ccb4a",
   "modified": "2026-12-06",
@@ -389,8 +604,18 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/es/apps/por-que-app-bulevares-con-trafico-paris/": {
+  "hash": "e6c15078331a3cda",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/es/apps/ruta-mas-tranquila-al-trabajo-app/": {
   "hash": "773edf506e67f1d9",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/es/apps/rutas-demasiado-cortas-paris/": {
+  "hash": "31b7170f2465e47a",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -420,7 +645,7 @@
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "b064d4126c6169d7",
+  "hash": "34e4e9fec7f042e7",
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
@@ -434,10 +659,25 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/fr/apps/alternatives-komoot-londres/": {
+  "hash": "1d38da1a9313a1bf",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/fr/apps/alternatives-komoot/": {
   "hash": "da37a6155131d9e7",
   "modified": "2026-12-04",
   "published": "2026-12-04"
+ },
+ "/fr/apps/alternatives-waze-velo-paris/": {
+  "hash": "05f65cbd0a7fe8ce",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/fr/apps/application-change-mon-itineraire-londres/": {
+  "hash": "50fb270149a3658c",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/fr/apps/application-heures-de-pointe/": {
   "hash": "267487414bf98485",
@@ -479,10 +719,45 @@
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
+ "/fr/apps/application-velo-espagne/": {
+  "hash": "5a926eafbce1da04",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/fr/apps/application-velo-touriste-espagne/": {
+  "hash": "15260fd5b101a460",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/fr/apps/application-velotaf/": {
   "hash": "2eeec28746fc0936",
   "modified": "2026-12-04",
   "published": "2026-12-04"
+ },
+ "/fr/apps/application-voyage-velo-espagne/": {
+  "hash": "4c08cada7e99fda1",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/fr/apps/batterie-telephone-navigation-velo/": {
+  "hash": "ebe862cb07ebcec6",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/fr/apps/carte-itineraires-plus-calmes-londres/": {
+  "hash": "453cbbcb36aadefd",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/fr/apps/carte-velo-londres/": {
+  "hash": "0361cc67afd7d061",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/fr/apps/carte-velo-paris-le-matin/": {
+  "hash": "3d4c2394a49f41ef",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/fr/apps/carte-velo-stress-circulation/": {
   "hash": "a1a6f8ed62fd120d",
@@ -504,6 +779,16 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/fr/apps/itineraires-trop-courts-paris/": {
+  "hash": "2c2cca09af23ba19",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/fr/apps/je-me-perds-dans-les-villes-europeennes/": {
+  "hash": "caf7eb6d4db411c8",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/fr/apps/meilleure-application-navigation-velo-europe/": {
   "hash": "5c1a2600c7b3bc85",
   "modified": "2026-12-06",
@@ -511,6 +796,11 @@
  },
  "/fr/apps/meilleure-application-navigation-velo/": {
   "hash": "c263ab49cd2c4782",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/fr/apps/ou-payer-application-itineraire/": {
+  "hash": "3829823188fff0c7",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -529,6 +819,11 @@
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
+ "/fr/apps/pourquoi-application-grands-boulevards-paris/": {
+  "hash": "4ff5a6d9514560ce",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/fr/apps/sur-quelle-plateforme-application-itineraire-velo/": {
   "hash": "945efc15dc0e8777",
   "modified": "2026-12-06",
@@ -538,6 +833,11 @@
   "hash": "e6324150dde99fa6",
   "modified": "2026-12-04",
   "published": "2026-12-04"
+ },
+ "/fr/apps/trop-de-circulation-paris-quelle-application/": {
+  "hash": "8bc4b4e48e982a25",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/fr/guides/": {
   "hash": "874d386cfda6410b",
@@ -1075,7 +1375,7 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "60246078de9235af",
+  "hash": "6dcaac3f5591c1a0",
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
@@ -1083,6 +1383,11 @@
   "hash": "1ce0b6eceb5a3f02",
   "modified": "2026-12-06",
   "published": "2026-12-04"
+ },
+ "/ro/apps/alternative-komoot-londra/": {
+  "hash": "1dc5f08b0fb7cfa9",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/ro/apps/alternative-komoot-trasee-mai-linistite/": {
   "hash": "37d6880bc91bb4cf",
@@ -1094,10 +1399,30 @@
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
+ "/ro/apps/alternative-waze-bicicleta-paris/": {
+  "hash": "11cf49be9cab34ff",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/ro/apps/aplicatia-imi-schimba-traseul-londra/": {
+  "hash": "001d8a829ffa42e5",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/ro/apps/aplicatie-bicicleta-incepatori/": {
   "hash": "e0a84b26c0ad6788",
   "modified": "2026-12-06",
   "published": "2026-12-04"
+ },
+ "/ro/apps/aplicatie-bicicleta-spania/": {
+  "hash": "16c538fce6d26d63",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/ro/apps/aplicatie-bicicleta-turist-spania/": {
+  "hash": "c1712c5eb0c785e9",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/ro/apps/aplicatie-care-ma-trimite-departe-de-trafic/": {
   "hash": "bfd4e44d93945d78",
@@ -1134,6 +1459,16 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/ro/apps/aplicatie-tura-bicicleta-spania/": {
+  "hash": "0e28e536cffd26d9",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/ro/apps/baterie-telefon-navigatie-bicicleta/": {
+  "hash": "f6e581efb4311116",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta-europa/": {
   "hash": "6e220795f358a64e",
   "modified": "2026-12-06",
@@ -1149,6 +1484,11 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/ro/apps/de-ce-aplicatia-ma-trimite-pe-bulevarde-aglomerate-paris/": {
+  "hash": "5c0a4d55498d0a88",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/ro/apps/de-pe-ce-platforma-aplicatie-rutare-bicicleta/": {
   "hash": "8f288db4c0f48974",
   "modified": "2026-12-06",
@@ -1159,8 +1499,23 @@
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
+ "/ro/apps/drumuri-prea-scurte-paris/": {
+  "hash": "3a02f00254a3aad2",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/ro/apps/google-maps-pentru-bicicleta/": {
   "hash": "7f04ec540685b1bd",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/ro/apps/harta-bicicleta-londra/": {
+  "hash": "cf775754c6c16d92",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/ro/apps/harta-bicicleta-paris-dimineata/": {
+  "hash": "bf3d9629daa13ae4",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -1169,6 +1524,16 @@
   "modified": "2026-12-06",
   "published": "2026-12-04"
  },
+ "/ro/apps/harta-trasee-mai-calme-londra/": {
+  "hash": "5b8152bdc1fb2041",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/ro/apps/ma-ratacesc-prin-orasele-din-europa/": {
+  "hash": "2beaedec8a74ce56",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "/ro/apps/pe-langa-google-maps-pentru-bicicleta/": {
   "hash": "91680fb2d045d641",
   "modified": "2026-12-06",
@@ -1176,6 +1541,11 @@
  },
  "/ro/apps/platforma-pentru-drumuri-scurte-prin-oras/": {
   "hash": "9080c3def81bfcaa",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
+ "/ro/apps/prea-mult-trafic-paris-ce-aplicatie/": {
+  "hash": "47f3d81f077c7804",
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
@@ -1193,6 +1563,11 @@
   "hash": "0f34a3ffbc4c721a",
   "modified": "2026-12-06",
   "published": "2026-12-04"
+ },
+ "/ro/apps/unde-platesc-aplicatie-rutare/": {
+  "hash": "0969738e46592b58",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
  },
  "/ro/guides/": {
   "hash": "c73a4d4c7bd1d7c6",

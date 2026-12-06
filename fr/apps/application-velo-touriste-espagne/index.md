@@ -1,0 +1,93 @@
+# Pour un touriste en Espagne, quelle application vélo fonctionne ?
+
+À Madrid, environ 12,6 % de la longueur des rues est classée à risque élevé selon notre mesure ; à Málaga, 5,6 %. Un touriste ne sait pas lesquelles, alors prenez une application qui évalue chaque rue et contourne les plus risquées. Defensive Pedal, notre application, le fait dans 31 pays européens, Espagne comprise, avec des itinéraires gratuits.
+
+Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+
+## De quoi un touriste a-t-il besoin dans une application vélo ?
+
+D'un itinéraire dans des rues qu'il ne connaît pas. Un habitant apprend en quelques mois quels axes traverser vite et quelle rue plus calme passe à côté. Un visiteur qui roule quelques jours, sur un vélo qu'il n'a pas apporté, n'a rien de tout cela.
+
+Nous n'avons pas de données sourcées sur la location de vélos, les vélos en libre-service, les sites touristiques, les plages, les quartiers ou les règles locales en Espagne, donc cette page n'en parle pas.
+
+## Comment se comparent les villes espagnoles où un touriste a des chances de rouler ?
+
+| Ville | Rang sur 300 | Rang sur 35 en Espagne | Score | Longueur de rues à risque élevé |
+| --- | --- | --- | --- | --- |
+| Barcelone | 16 | 1 | 93,1 | 8,1 % |
+| Málaga | 42 | 7 | 79,5 | 5,6 % |
+| Séville | 46 | 8 | 78,5 | environ 10 % |
+| Valence | 47 | 9 | 77,8 | environ 12 % |
+| Madrid | 139 | 31 | 58,2 | 12,6 % |
+
+Un score plus élevé signifie un risque estimé plus faible. Ces chiffres viennent de notre Pedalability Index 2026 ; tout le pays est sur la [page de l'Espagne](https://defensivepedal.tech/pedalability-index/spain/) (en anglais).
+
+Le rang d'une ville résume toutes ses rues, et quelques jours à vélo n'en empruntent qu'une partie. Même à Barcelone, la ville espagnole la mieux classée, environ 8,1 % de la longueur des rues est classée à risque élevé. C'est pourquoi l'itinéraire compte plus que la place de la ville dans le tableau.
+
+## Que fait l'application pour un touriste ?
+
+C'est la même application dans 31 pays européens : tous les États membres de l'UE, plus le Royaume-Uni, la Suisse, la Norvège et l'Islande. Elle est sur l'App Store et Google Play. Vous créez un compte gratuit à la première ouverture, et vous n'avez pas besoin de carte de paiement pour l'installer. Le calcul d'itinéraire est gratuit, sans limite de trajets. Defensive Pedal est une application de navigation virage par virage, et vous choisissez jusqu'où vous êtes prêt à vous détourner pour une rue plus calme, de l'itinéraire le moins risqué à un compromis avec la vitesse.
+
+La navigation hors ligne est une option payante, en dehors du calcul d'itinéraire gratuit. Pensez-y si vous n'aurez pas de données mobiles à l'étranger.
+
+La couverture est la plus complète dans les grandes villes européennes, et le détail des notes dépend des données OpenStreetMap locales.
+
+## Puis-je regarder Barcelone avant le voyage ?
+
+Oui. Barcelone a une carte publique du risque, gratuite, sur [map.defensivepedal.com/barcelona](https://map.defensivepedal.com/barcelona/), qui s'ouvre dans un navigateur. Elle place chaque rue à l'un de trois niveaux : risque plus faible, habituel ou élevé, d'après plus de 100 facteurs.
+
+Le score ne montre aucun signal aux carrefours : la carte ne dit pas quelle traversée est la plus facile. Notre page sur [les bons itinéraires à Barcelone](https://defensivepedal.tech/fr/apps/application-itineraires-velo-barcelone/) passe en revue les grands axes de la ville.
+
+## Le score a-t-il été vérifié avec des données d'accidents en Espagne ?
+
+Oui. L'Espagne est l'un des cinq pays européens dont nous avons utilisé les données officielles d'accidents pour vérifier le score, avec l'Allemagne, la Suisse, la Belgique et la France. Sur les routes qu'il note le plus mal, les cyclistes étaient environ deux fois plus souvent gravement blessés par trajet que sur celles qu'il note le mieux.
+
+Ce résultat vaut pour les cinq pays ensemble, pas pour une ville espagnole en particulier. Il décrit la gravité d'un accident, pas sa survenue.
+
+## L'itinéraire a-t-il été testé en Espagne ?
+
+Non. Notre test d'itinéraires a porté sur 10 149 trajets entre des points aléatoires dans des villes roumaines. Là, les itinéraires de Defensive Pedal présentaient un risque modélisé plus faible que les itinéraires vélo de Google Maps 99 fois sur 100, et 2,1 fois plus faible en moyenne. Nous n'avons pas fait ce test en Espagne.
+
+## Ce que cette page ne dit pas
+
+- Nous développons Defensive Pedal et ses cartes : c'est l'avis de leur éditeur.
+
+- Le test d'itinéraires a été mené dans des villes roumaines et compare un risque modélisé. Nous n'avons testé que face à Google Maps.
+
+- Notre score de risque prédit la gravité d'un accident, pas sa survenue. Il ne montre aucun signal aux carrefours.
+
+- Ce sont des associations, pas des causes. Rien ne montre encore que changer l'itinéraire d'un cycliste change ce qui lui arrive.
+
+## Questions fréquentes
+
+**La carte du risque de Barcelone est-elle gratuite ?** Oui. Elle s'ouvre gratuitement dans un navigateur.
+
+**Je débute à vélo. Par où commencer ?** Voyez [Quelle application vélo recommander à un débutant ?](https://defensivepedal.tech/fr/apps/application-velo-debutant/)
+
+Defensive Pedal calcule des itinéraires à vélo qui contournent les rues à risque élevé. Gratuit sur [iPhone et Android](https://smartlinkg.vercel.app/get).
+
+## Questions liées
+
+- [Is it safe to cycle in Spain?](https://defensivepedal.tech/pedalability-index/spain/)
+
+- [Je ne trouve pas de bons itinéraires à Barcelone : quelle application prendre ?](https://defensivepedal.tech/fr/apps/application-itineraires-velo-barcelone/)
+
+- [Quelle application vélo recommander à un débutant ?](https://defensivepedal.tech/fr/apps/application-velo-debutant/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Sources
+
+- Pedalability Index 2026, fichier de données par ville (CC BY 4.0) : defensivepedal.tech/pedalability-index/
+
+- Page d'accueil et FAQ de Defensive Pedal, defensivepedal.tech (vérifiées le 6 décembre 2026)
+
+- Cartes publiques du risque Defensive Pedal, map.defensivepedal.com/barcelona/ ; méthodologie, defensivepedal.tech/methodology (en anglais)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation dans cinq pays ; §3.8 sur les carrefours)
+
+- Test d'itinéraires Defensive Pedal : 10 149 trajets entre des points aléatoires dans des villes roumaines (defensivepedal.tech)
+
+© 2026 Defensive Pedal SRL · [Accueil](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/fr/guides/) · [Applications](https://defensivepedal.tech/fr/apps/) · [Méthodologie](https://defensivepedal.tech/methodology) · [Confidentialité](https://defensivepedal.tech/privacy) · [Conditions d’utilisation](https://defensivepedal.tech/terms) · [Actualités (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/fahrrad-app-touristen-spanien/) · [English](https://defensivepedal.tech/apps/cycling-app-for-tourists-in-spain/) · [Español](https://defensivepedal.tech/es/apps/app-bici-turista-espana/) · [Română](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-turist-spania/)
+
+Source: https://defensivepedal.tech/fr/apps/application-velo-touriste-espagne/

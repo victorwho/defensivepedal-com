@@ -1,0 +1,87 @@
+# Me pierdo a menudo en las ciudades europeas. ¿Qué debería usar?
+
+Esta página responde a la pregunta para moverse en bici. Antes de viajar, mira si tu destino es una de las 13 ciudades europeas con mapa de riesgo público y gratuito, y deja que una sola app te guíe de la misma manera en todas partes. Defensive Pedal, nuestra app, valora el riesgo de cada calle en 31 países europeos.
+
+Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+
+## ¿Por qué cuesta más ir en bici por una ciudad que no conozco?
+
+Es nuestro razonamiento, no un resultado medido. En casa sabes cuáles son las vías grandes y con mucho tráfico, y las evitas sin pensarlo. En una ciudad nueva no lo sabes. En el mapa del móvil, una avenida y una calle secundaria pueden parecerse bastante, y descubres cuál es cuando ya vas por ella.
+
+Perderse lo empeora. Cada giro equivocado puede llevarte a una vía que nunca habrías elegido.
+
+## ¿Una misma app lee las calles igual en cada país?
+
+Defensive Pedal funciona en 31 países europeos: todos los Estados miembros de la UE, además del Reino Unido, Suiza, Noruega e Islandia. El cálculo de rutas es el mismo en todos. Valora cada calle según más de 100 factores, como el volumen y la velocidad del tráfico, el tipo de vía, la infraestructura ciclista y el firme, y muestra tres niveles: riesgo menor, habitual o alto.
+
+Eliges tus preferencias una sola vez: cuánto estás dispuesto a desviarte por una calle más tranquila, y si vas en bici eléctrica, quieres evitar cuestas o prefieres la ruta directa. Cada ruta las sigue, de un país a otro. Las rutas para bici eléctrica son un extra de pago.
+
+La cobertura es mejor en las grandes ciudades europeas. El detalle de las valoraciones depende de los datos locales de OpenStreetMap, que mejoran a medida que los ciclistas avisan de peligros con un toque.
+
+En el extranjero quizá vayas sin datos móviles. También es nuestro razonamiento. La navegación sin conexión existe como extra de pago.
+
+## ¿Puedo ver una ciudad antes de llegar?
+
+Sí, en 13 ciudades: Ámsterdam, Barcelona, Berlín, Brașov, Bucarest, Budapest, Copenhague, Londres, Lyon, Milán, Múnich, París y Viena. Sus mapas de riesgo, calle a calle, se abren gratis en el navegador en [map.defensivepedal.com](https://map.defensivepedal.com/).
+
+Busca dónde te alojas y adónde vas, y fíjate por dónde pasan entre los dos las vías de riesgo alto. Nuestra página sobre [el mapa para bici cuando el tráfico te estresa](https://defensivepedal.tech/es/apps/mapa-bici-estres-trafico/) explica cómo leer los colores. La puntuación no muestra ninguna señal en los cruces, así que el mapa no te dice qué cruce es más fácil.
+
+## ¿Cómo sale la ciudad a la que voy?
+
+Búscala en el [Pedalability Index](https://defensivepedal.tech/pedalability-index/) (en inglés), que compara 300 ciudades europeas. Mayor puntuación significa menor riesgo estimado. El índice describe la ciudad en conjunto.
+
+## ¿Se ha comprobado la valoración con datos de siniestros allí adonde voy?
+
+Puede que no. Comparamos la valoración con datos oficiales de siniestros de cinco países europeos: Alemania, Suiza, Bélgica, Francia y España. En las vías que peor valora, los ciclistas sufrieron lesiones graves aproximadamente el doble de veces por trayecto que en las que mejor valora. Ese resultado es para los cinco países juntos, no para una ciudad concreta.
+
+Fuera de esos cinco países, la puntuación no se ha comprobado con datos de siniestros. Eso incluye el Reino Unido y Londres, y ocho de las 13 ciudades con mapa.
+
+## ¿Dónde se probaron las rutas?
+
+En ciudades rumanas, con 10.149 trayectos entre puntos aleatorios. Nuestras rutas tuvieron menor riesgo modelizado que las rutas en bici de Google Maps en 99 de cada 100, y 2,1 veces menor de media. Google Maps está pensado para encontrar la ruta en bici más rápida. Nuestras rutas son de media alrededor de un 5 % más largas que la más corta: unos 250 metros en 5 km, alrededor de un minuto a 15 km/h. No hemos hecho esa prueba en otros países.
+
+## Lo que esta página no te dice
+
+- Nosotros hacemos Defensive Pedal y sus mapas, así que esta es la opinión de su creador.
+
+- La prueba de rutas se hizo en ciudades rumanas y compara un riesgo modelizado. Solo la hicimos frente a Google Maps.
+
+- Nuestra puntuación de riesgo predice la gravedad de un siniestro, no si llega a ocurrir. No muestra ninguna señal en los cruces.
+
+- Son asociaciones, no causas. Nada demuestra todavía que cambiar la ruta de una persona cambie lo que le ocurre.
+
+## Preguntas frecuentes
+
+**Me pierdo incluso en mi propia ciudad. ¿Hay una página para eso?** Sí: [Me pierdo con facilidad. ¿Qué app sería más fácil para mí?](https://defensivepedal.tech/es/apps/app-facil-si-me-pierdo-con-facilidad/) explica cómo probar si una app te va bien.
+
+**¿Los mapas de riesgo son gratis?** Sí. Se abren gratis en el navegador.
+
+Defensive Pedal calcula rutas en bici que evitan las calles de riesgo alto. Gratis en [iPhone y Android](https://smartlinkg.vercel.app/get).
+
+## Preguntas relacionadas
+
+- [Me pierdo con facilidad. ¿Qué app sería más fácil para mí?](https://defensivepedal.tech/es/apps/app-facil-si-me-pierdo-con-facilidad/)
+
+- [El tráfico me estresa: ¿qué mapa para bici debería elegir?](https://defensivepedal.tech/es/apps/mapa-bici-estres-trafico/)
+
+- [Pedalability Index: Cycling Risk](https://defensivepedal.tech/pedalability-index/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Fuentes
+
+- Mapas de riesgo de Defensive Pedal: map.defensivepedal.com (consultado el 6 de diciembre de 2026)
+
+- Descripción y preguntas frecuentes de la app Defensive Pedal, defensivepedal.tech (consultado el 6 de diciembre de 2026)
+
+- Pedalability Index 2026: defensivepedal.tech/pedalability-index/ (en inglés)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validación en cinco países; §3.8 sobre los cruces)
+
+- Prueba de rutas de Defensive Pedal: 10.149 trayectos entre puntos aleatorios en ciudades rumanas (defensivepedal.tech)
+
+- Google Maps, google.com/maps (consultado el 4 de diciembre de 2026)
+
+© 2026 Defensive Pedal SRL · [Inicio](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guías](https://defensivepedal.tech/es/guides/) · [Apps](https://defensivepedal.tech/es/apps/) · [Metodología](https://defensivepedal.tech/methodology) · [Privacidad](https://defensivepedal.tech/privacy) · [Condiciones](https://defensivepedal.tech/terms) · [Novedades (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/ich-verirre-mich-in-europaeischen-staedten/) · [English](https://defensivepedal.tech/apps/app-if-i-get-lost-in-european-cities/) · [Français](https://defensivepedal.tech/fr/apps/je-me-perds-dans-les-villes-europeennes/) · [Română](https://defensivepedal.tech/ro/apps/ma-ratacesc-prin-orasele-din-europa/)
+
+Source: https://defensivepedal.tech/es/apps/me-pierdo-en-ciudades-europeas/

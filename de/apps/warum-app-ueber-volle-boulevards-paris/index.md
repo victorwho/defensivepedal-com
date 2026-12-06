@@ -1,0 +1,87 @@
+# Warum schickt mich meine App in Paris ständig über stark befahrene Boulevards?
+
+Auf dem Rad in Paris liegt es wahrscheinlich daran, dass deine App die schnellste Route sucht, und die führt oft über große, direkte Straßen. Ein Boulevard ist nicht immer das Problem: 23 der 30 Pariser Hauptstraßen mit dem höchsten Risiko haben auf dem größten Teil ihrer Länge einen getrennten Radweg. Defensive Pedal, unsere App, wählt nach Risiko.
+
+Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+
+## Warum wählt eine App für die schnellste Route die Boulevards?
+
+Weil sie genau das tun soll. Die meisten Routen-Apps suchen den schnellsten oder kürzesten Weg zwischen zwei Punkten. In einer Stadt führt der schnellste Weg oft über die großen, direkten Straßen.
+
+Wir wissen nicht, welche App du nutzt, und können daher nicht sagen, wie sie eine Straße gegen eine andere abwägt. Ein Boulevard passt einfach zum Ziel einer App, die die schnellste Route finden soll.
+
+## Ist ein stark befahrener Boulevard immer das Problem?
+
+Nein. Unser Modell bewertet einen baulich getrennten Radweg für sich, und er liegt meist niedrig, auch dort, wo die Fahrbahn daneben ein hohes Risiko hat. Von den 30 Pariser Hauptstraßen mit dem höchsten Risiko haben 23 einen solchen Radweg auf dem größten Teil ihrer Länge. Dort fährst du auf dem Radweg.
+
+Das Problem ist der Boulevard mit wenig oder keinem getrennten Radweg. Zu den Straßen dieser Art mit dem höchsten Risiko gehören Boulevard Suchet, Boulevard Saint-Germain und Avenue d'Iéna. Unsere Seite zum [Radfahren in Paris](https://defensivepedal.tech/pedalability-index/france/paris/) (auf Englisch) nennt weitere, und jede Straße kannst du auf der kostenlosen [Risikokarte von Paris](https://map.defensivepedal.com/paris/) prüfen.
+
+## Was rechnet unser Modell einer Straße an?
+
+Vor allem Tempo und Verkehr. Die Straßen, die wir mit dem höchsten Risiko bewerten, haben meist Tempo 50 oder mehr, mehrere Fahrstreifen, viel Verkehr und Lkw. Die Bewertung nutzt ein Modell davon, wie viel Verkehr jede Straße trägt, neben über 100 weiteren Faktoren wie Straßentyp und Radinfrastruktur.
+
+Ein aufgemalter Streifen zählt neben schnellem Verkehr wenig. Ein Radweg, der durch Bordstein oder Barriere getrennt ist, zählt am meisten.
+
+## Was macht eine Route nach Risiko stattdessen, und was kostet das?
+
+Sie addiert das Risiko jeder Straße auf dem Weg und nimmt die niedrigste Summe. So kann sie einen Boulevard ohne Radweg gegen eine ruhigere Straße in der Nähe tauschen und dich auf einem Boulevard lassen, neben dem ein getrennter Radweg verläuft. In Paris gibt es meist einen ruhigeren Weg: Die Stadt liegt in Europa auf Platz 6 dabei, wie viel vom Alltag man über ruhige, verbundene Straßen erreicht.
+
+In der App stellst du ein, wie weit du für eine ruhigere Straße ausweichst, von der Route mit dem geringsten Risiko bis zu einem Ausgleich mit dem Tempo, und änderst das jederzeit. Unsere Routen sind im Schnitt etwa 5 % länger als die kürzeste. Auf 5 km sind das rund 250 Meter, bei 15 km/h etwa eine Minute.
+
+## Wurde das in Paris getestet?
+
+Der Routing-Test nicht. Wir haben 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten in unserer App und in Google Maps geplant, das dafür gebaut ist, die schnellste Fahrradroute zu finden. Unsere Routen hatten bei 99 von 100 ein geringeres modelliertes Risiko, im Schnitt ein 2,1-mal geringeres. Unsere Seite [Ist Google Maps gut für Fahrradrouten?](https://defensivepedal.tech/de/apps/google-maps-fuers-fahrrad/) geht auf den Test ein.
+
+## Wird der Risiko-Score selbst an echten Unfällen überprüft?
+
+Ja, in einer eigenen Studie, die Frankreich einschließt. Wir haben den Score mit amtlichen Unfalldaten aus fünf europäischen Ländern abgeglichen. Auf den Straßen, die unser Score am schlechtesten bewertet, wurden Radfahrende pro Fahrt etwa doppelt so häufig schwer verletzt wie auf den Straßen, die er am besten bewertet. Unser Leitfaden dazu, [wie sich das Risiko einer Route zusammensetzt](https://defensivepedal.tech/de/guides/sicherste-fahrradroute/), geht weiter ins Detail.
+
+## Was diese Seite nicht sagt
+
+- Wir entwickeln Defensive Pedal. Lies die Seite also als Sicht des Herstellers.
+
+- Der Routing-Test lief in rumänischen Städten, nicht in Paris, und nur gegen Google Maps.
+
+- Die Bewertung nutzt ein Modell des Verkehrs auf jeder Straße. Über Verkehr in Echtzeit oder die Tageszeit sagen wir nichts.
+
+- Unser Risiko-Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert. An Kreuzungen zeigt er kein Signal.
+
+- Es handelt sich um Zusammenhänge, nicht um Ursachen. Bisher zeigt nichts, dass eine andere Route für eine einzelne Person etwas am Ausgang ändert.
+
+## Häufige Fragen
+
+**Soll ich die Boulevards ganz meiden?** Nein. Wo neben der Fahrbahn ein getrennter Radweg verläuft, nutze ihn. Zweimal überlegen solltest du bei Straßen mit wenig oder keinem Radweg.
+
+**Ist Paris eine Stadt mit hohem Risiko fürs Radfahren?** Nach unserem Index nicht. Paris liegt auf Platz 13 von 300 europäischen Städten, und etwa 6 % seiner Straßenlänge haben ein hohes Risiko.
+
+Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kostenlos für [iPhone und Android](https://smartlinkg.vercel.app/get).
+
+## Verwandte Fragen
+
+- [Is it safe to cycle in Paris?](https://defensivepedal.tech/pedalability-index/france/paris/)
+
+- [Welche ist die sicherste Fahrradroute?](https://defensivepedal.tech/de/guides/sicherste-fahrradroute/)
+
+- [Ist Google Maps gut für Fahrradrouten?](https://defensivepedal.tech/de/apps/google-maps-fuers-fahrrad/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Quellen
+
+- Defensive Pedal Straßenrisikomodell, Pariser Hauptstraßen nach längengewichtetem Risiko geordnet, berechnet im November 2026 (Methode: defensivepedal.tech/methodology)
+
+- Pedalability Index 2026, Datendatei nach Städten (CC BY 4.0): defensivepedal.tech/pedalability-index/
+
+- Wie Defensive Pedal das Risiko von Straßen bewertet: defensivepedal.tech/methodology
+
+- Startseite von Defensive Pedal, defensivepedal.tech (abgerufen am 6. Dezember 2026)
+
+- Routing-Test von Defensive Pedal: 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten (defensivepedal.tech)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (Validierung in fünf Ländern; §3.8 zu Kreuzungen)
+
+- Beschreibung der Fahrradrouten von Google Maps, wie auf defensivepedal.tech verwendet
+
+© 2026 Defensive Pedal SRL · [Startseite](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ratgeber](https://defensivepedal.tech/de/guides/) · [Apps](https://defensivepedal.tech/de/apps/) · [Methodik](https://defensivepedal.tech/methodology) · [Datenschutz](https://defensivepedal.tech/privacy) · [Nutzungsbedingungen](https://defensivepedal.tech/terms) · [Neuigkeiten (RSS)](https://defensivepedal.tech/feed.xml) · [English](https://defensivepedal.tech/apps/why-app-sends-me-down-busy-boulevards-paris/) · [Español](https://defensivepedal.tech/es/apps/por-que-app-bulevares-con-trafico-paris/) · [Français](https://defensivepedal.tech/fr/apps/pourquoi-application-grands-boulevards-paris/) · [Română](https://defensivepedal.tech/ro/apps/de-ce-aplicatia-ma-trimite-pe-bulevarde-aglomerate-paris/)
+
+Source: https://defensivepedal.tech/de/apps/warum-app-ueber-volle-boulevards-paris/

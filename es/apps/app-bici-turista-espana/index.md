@@ -1,0 +1,93 @@
+# Para un turista en España, ¿qué app de bici funciona?
+
+En Madrid, alrededor del 12,6 % de la longitud de las calles tiene riesgo alto según nuestra medición; en Málaga, 5,6 %. Un turista no sabe cuáles son, así que elige una app que valore cada calle y esquive las de más riesgo. Defensive Pedal, nuestra app, lo hace en 31 países europeos, España incluida, con rutas gratis.
+
+Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+
+## ¿Qué necesita un turista de una app de bici?
+
+Una ruta por calles que no conoce. Quien vive en una ciudad aprende con los meses qué avenidas cruzar rápido y qué calle más tranquila va al lado. Quien está de visita unos días, en una bici que no ha traído, no sabe nada de eso.
+
+No tenemos datos contrastados sobre alquiler de bicis, sistemas de bici compartida, lugares turísticos, playas, barrios ni normas locales en España, así que esta página no habla de ellos.
+
+## ¿Cómo se comparan las ciudades españolas donde es probable que pedalee un turista?
+
+| Ciudad | Puesto de 300 | Puesto de 35 en España | Puntuación | Longitud de calles con riesgo alto |
+| --- | --- | --- | --- | --- |
+| Barcelona | 16 | 1 | 93,1 | 8,1 % |
+| Málaga | 42 | 7 | 79,5 | 5,6 % |
+| Sevilla | 46 | 8 | 78,5 | alrededor del 10 % |
+| Valencia | 47 | 9 | 77,8 | alrededor del 12 % |
+| Madrid | 139 | 31 | 58,2 | 12,6 % |
+
+Más puntuación significa menos riesgo estimado. Las cifras vienen de nuestro Pedalability Index 2026; todo el país está en la [página de España](https://defensivepedal.tech/pedalability-index/spain/) (en inglés).
+
+El puesto de una ciudad resume todas sus calles, y unos días en bici usan solo una parte. Incluso en Barcelona, la ciudad española mejor clasificada, alrededor del 8,1 % de la longitud de las calles tiene riesgo alto. Por eso la ruta importa más que el puesto de la ciudad en la tabla.
+
+## ¿Qué hace la app por un turista?
+
+Es la misma app en 31 países europeos: todos los Estados miembros de la UE, más el Reino Unido, Suiza, Noruega e Islandia. Está en la App Store y en Google Play. Creas una cuenta gratuita la primera vez que la abres, y no necesitas tarjeta de pago para instalarla. El cálculo de rutas es gratis, sin límite de trayectos. Defensive Pedal es una app de navegación giro a giro, y tú eliges cuánto estás dispuesto a desviarte por una calle más tranquila, desde la ruta de menor riesgo hasta un equilibrio con la rapidez.
+
+La navegación sin conexión es un extra de pago, fuera del cálculo de rutas gratuito. Tenlo en cuenta si vas a estar sin datos móviles mientras viajas.
+
+La cobertura es mejor en las grandes ciudades europeas. El detalle de las valoraciones depende de los datos locales de OpenStreetMap.
+
+## ¿Puedo mirar Barcelona antes del viaje?
+
+Sí. Barcelona tiene un mapa de riesgo público y gratuito en [map.defensivepedal.com/barcelona](https://map.defensivepedal.com/barcelona/), que se abre en el navegador. Muestra cada calle en uno de tres niveles: riesgo menor, habitual o alto, según más de 100 factores.
+
+La puntuación no muestra ninguna señal en los cruces, así que el mapa no te dice qué cruce es más fácil. Nuestra página sobre [buenas rutas en Barcelona](https://defensivepedal.tech/es/apps/app-rutas-bici-barcelona/) repasa las vías principales de la ciudad.
+
+## ¿Se ha comprobado la puntuación con datos de siniestros en España?
+
+Sí. España es uno de los cinco países europeos con cuyos datos oficiales de siniestros comprobamos la puntuación, junto con Alemania, Suiza, Bélgica y Francia. En las vías que peor valora, los ciclistas sufrieron lesiones graves aproximadamente el doble de veces por trayecto que en las que mejor valora.
+
+Ese resultado es para los cinco países juntos, no para una ciudad española concreta. Describe la gravedad de un siniestro, no si llega a ocurrir.
+
+## ¿Se probaron las rutas en España?
+
+No. Nuestra prueba de rutas abarcó 10.149 trayectos entre puntos aleatorios en ciudades rumanas. Allí, las rutas de Defensive Pedal tuvieron menor riesgo modelizado que las rutas en bici de Google Maps en 99 de cada 100, y 2,1 veces menor de media. No hemos hecho esa prueba en España.
+
+## Lo que esta página no te dice
+
+- Nosotros hacemos Defensive Pedal y sus mapas, así que esta es la opinión de su creador.
+
+- La prueba de rutas se hizo en ciudades rumanas y compara un riesgo modelizado. Solo la hicimos frente a Google Maps.
+
+- Nuestra puntuación de riesgo predice la gravedad de un siniestro, no si llega a ocurrir. No muestra ninguna señal en los cruces.
+
+- Son asociaciones, no causas. Nada demuestra todavía que cambiar la ruta de una persona cambie lo que le ocurre.
+
+## Preguntas frecuentes
+
+**¿El mapa de riesgo de Barcelona es gratis?** Sí. Se abre gratis en el navegador.
+
+**Estoy empezando con la bici. ¿Por dónde empiezo?** Mira [¿Qué app de ciclismo recomendarías a un principiante?](https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/)
+
+Defensive Pedal calcula rutas en bici que evitan las calles de riesgo alto. Gratis en [iPhone y Android](https://smartlinkg.vercel.app/get).
+
+## Preguntas relacionadas
+
+- [Is it safe to cycle in Spain?](https://defensivepedal.tech/pedalability-index/spain/)
+
+- [No encuentro buenas rutas en Barcelona, ¿qué app me descargo?](https://defensivepedal.tech/es/apps/app-rutas-bici-barcelona/)
+
+- [¿Qué app de ciclismo recomendarías a un principiante?](https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Fuentes
+
+- Pedalability Index 2026, archivo de datos por ciudad (CC BY 4.0): defensivepedal.tech/pedalability-index/
+
+- Página de inicio y preguntas frecuentes de Defensive Pedal, defensivepedal.tech (consultadas el 6 de diciembre de 2026)
+
+- Mapas públicos de riesgo de Defensive Pedal, map.defensivepedal.com/barcelona/; metodología, defensivepedal.tech/methodology (en inglés)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validación en cinco países; §3.8 sobre los cruces)
+
+- Prueba de rutas de Defensive Pedal: 10.149 trayectos entre puntos aleatorios en ciudades rumanas (defensivepedal.tech)
+
+© 2026 Defensive Pedal SRL · [Inicio](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guías](https://defensivepedal.tech/es/guides/) · [Apps](https://defensivepedal.tech/es/apps/) · [Metodología](https://defensivepedal.tech/methodology) · [Privacidad](https://defensivepedal.tech/privacy) · [Condiciones](https://defensivepedal.tech/terms) · [Novedades (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/fahrrad-app-touristen-spanien/) · [English](https://defensivepedal.tech/apps/cycling-app-for-tourists-in-spain/) · [Français](https://defensivepedal.tech/fr/apps/application-velo-touriste-espagne/) · [Română](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-turist-spania/)
+
+Source: https://defensivepedal.tech/es/apps/app-bici-turista-espana/

@@ -1,0 +1,95 @@
+# My app keeps changing my route in London. Which app should I try?
+
+This page answers the question for riding a bike in London. We can't tell why your app changes your route, but a route you have checked at home is easier to hold on to. Defensive Pedal, which we make, is one to try: it rates every street on more than 100 factors and explains why a route rates lower-risk.
+
+Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+
+## What can't we tell you?
+
+We don't know which app you use or why it changes your route, so we won't guess. Only its maker can explain how it plans. This page also cannot tell you how any app, ours included, behaves once you are riding. It can help with the part before you set off.
+
+## What can I do before the ride?
+
+This is our reasoning, not a measured finding: a route you have looked at and agreed with before you leave is easier to hold on to than one you first meet on the handlebars.
+
+- Plan the trip at home.
+
+- See which streets it uses, and why.
+
+- Set your preferences once.
+
+- Ride it once on a quiet day, such as a weekend.
+
+After that ride, the route is one you know. If you also find routes hard to follow, see our page for people who [get lost easily](https://defensivepedal.tech/apps/friendly-app-if-i-get-lost-easily/).
+
+## What are Defensive Pedal's routes based on?
+
+Street ratings and your settings. Every street is rated for risk on more than 100 factors, among them a model of how much traffic it carries, road type, cycling infrastructure and intersections, and lands at one of three levels: lower, typical or high risk. The app explains why a route rates lower-risk, which is what step 2 needs.
+
+You choose how far you will detour for a calmer street, and can change it at any time. You also tell the app once whether you ride an e-bike, want to avoid hills or want the direct route. E-bike routing is a paid extra.
+
+## What about London?
+
+Before you ride a route, you can look at its streets on the free London risk map at [map.defensivepedal.com/london](https://map.defensivepedal.com/london/), which opens in a browser.
+
+Greater London ranks 199th of 300 European cities in the Pedalability Index 2026, with a score of 48.2 (higher score means lower assessed risk). About 16% of its street length is rated High risk. The riskiest roads are mostly big arterials in outer London, and of the 25 highest-risk main roads, at least 12 have a cycle track or shared path along most of their length. The [London city page](https://defensivepedal.tech/pedalability-index/united-kingdom/london/) has the figures.
+
+The score has not been checked against crash records in the United Kingdom.
+
+## How was the routing tested?
+
+On 10,149 trips between random points in Romanian cities. Our routes carried lower modelled risk than Google Maps' cycling directions on 99 of 100 trips, and 2.1 times lower on average. They averaged about 5% longer than the shortest: roughly 250 metres on 5 km, about a minute at 15 km/h.
+
+## Has the risk rating been checked against crash records?
+
+Yes, separately, with official records from five countries: Germany, Switzerland, Belgium, France and Spain. On the roads it rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best.
+
+## What this doesn't tell you
+
+- We make Defensive Pedal, so read this as the maker's view.
+
+- This page cannot tell you how any app, ours included, behaves once you are riding.
+
+- The score has not been checked against crash records in the UK.
+
+- The routing test ran in Romanian cities and compares modelled risk. We tested against Google Maps only.
+
+- Our risk score predicts how badly a crash ends, not whether one happens. It shows no signal at junctions.
+
+- These are associations, not causes. Nothing yet shows that taking a lower-risk route changes a rider's own outcome.
+
+## Frequently asked questions
+
+**Does Defensive Pedal work in London?** Yes. It works in 31 European countries, the United Kingdom among them, and core routing is free on iPhone and Android.
+
+**Is the London risk map free?** Yes. It opens in a browser at no cost.
+
+Defensive Pedal plans bike routes that steer around high-risk streets. Free on [iPhone and Android](https://smartlinkg.vercel.app/get).
+
+## Related questions
+
+- [I get lost easily. Which app would be friendlier?](https://defensivepedal.tech/apps/friendly-app-if-i-get-lost-easily/)
+
+- [Is it safe to cycle in London?](https://defensivepedal.tech/pedalability-index/united-kingdom/london/)
+
+- [How Defensive Pedal scores street risk](https://defensivepedal.tech/methodology)
+
+## Sources
+
+- How the score works, defensivepedal.tech/methodology
+
+- Defensive Pedal home page and FAQ, defensivepedal.tech (checked 6 December 2026)
+
+- Defensive Pedal app description, defensivepedal.tech (checked 6 December 2026)
+
+- Defensive Pedal public risk maps, map.defensivepedal.com/london/
+
+- Pedalability Index 2026, city data file (CC BY 4.0): defensivepedal.tech/pedalability-index/; Defensive Pedal street risk model, Greater London main roads, computed November–December 2026
+
+- Defensive Pedal routing test: 10,149 trips between random points in Romanian cities (defensivepedal.tech)
+
+- Severity Without Frequency, DOI [10.5281/zenodo.23051502](https://doi.org/10.5281/zenodo.23051502) (validation across five countries; §3.8 on junctions)
+
+© 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Apps](https://defensivepedal.tech/apps/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/apps/app-aendert-staendig-route-london/) · [Español](https://defensivepedal.tech/es/apps/app-cambia-mi-ruta-londres/) · [Français](https://defensivepedal.tech/fr/apps/application-change-mon-itineraire-londres/) · [Română](https://defensivepedal.tech/ro/apps/aplicatia-imi-schimba-traseul-londra/)
+
+Source: https://defensivepedal.tech/apps/app-keeps-changing-my-route-london/
