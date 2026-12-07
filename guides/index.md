@@ -1,12 +1,16 @@
 ---
 title: "Guides: starting to cycle in a European city — Defensive Pedal"
-description: "One question per page, answered first. How do I get to work safely by bike? How do I cycle safely? How to find safe bike routes in European cities Comprehensive FAQ on Safe Cycling Navigation in Europe What is the safest bike route? How do I start cycling to work if traffic scares me?"
+description: "One question per page, answered first. Are painted bike lanes safer than no bike lane? How do I get to work safely by bike? How do I cycle safely? How to find safe bike routes in European cities Comprehensive FAQ on Safe Cycling Navigation in Europe What is the safest bike route? How do I start cycl"
 image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
 ---
 
 # Guides: starting to cycle in a European city
 
 One question per page, answered first.
+
+## [Are painted bike lanes safer than no bike lane?](https://defensivepedal.tech/guides/are-painted-bike-lanes-safer/)
+
+Nobody can promise that a painted lane is safer, because the answer depends on the traffic beside it. In the risk model behind Defensive Pedal, the app we make, a painted lane helps on a 30 to 40 km/h street but counts for little beside fast traffic. A track separated by a kerb or barrier gets the most credit.
 
 ## [How do I get to work safely by bike?](https://defensivepedal.tech/guides/get-to-work-by-bike-safely/)
 
@@ -32,10 +36,22 @@ No route is the safest in an absolute sense, but between two points one usually 
 
 Start with the route, not the bike. Traffic is what holds most would-be cyclists back: for every person who rides, about six more would like to. A route on quieter streets is usually only a little longer (Defensive Pedal's routes average about 5% more than the shortest), so ride it on a weekend before your first workday.
 
+## [Which roads are most dangerous for cyclists?](https://defensivepedal.tech/guides/which-roads-are-most-dangerous-for-cyclists/)
+
+Big, fast, busy roads with little or no separated cycle track rate highest-risk in Defensive Pedal's model, which we make. In official crash records from 5 European countries, cyclists on the roads our score rates worst were about twice as likely to be seriously injured per journey as on the roads it rates best.
+
+## [Why can't you measure cycling safety just by counting crashes?](https://defensivepedal.tech/guides/why-counting-crashes-doesnt-measure-cycling-safety/)
+
+A raw crash count confuses a busy street with a risky one and counts minor and serious crashes alike. Measured per journey in official records from 5 European countries, cyclists on the roads rated worst by Defensive Pedal, the app we make, were about twice as likely to be seriously injured as on those it rates best.
+
+## [Why do cycling city rankings disagree?](https://defensivepedal.tech/guides/why-do-cycling-city-rankings-disagree/)
+
+Cycling city rankings disagree because each one measures something different. Some ask residents what they think, some score cycling policy and how many people ride, and the Pedalability Index, from Defensive Pedal, which we make, scores the assessed risk of the streets in 300 European cities. A city can rank well on one and badly on another.
+
 © 2026 Antifragil SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Apps](https://defensivepedal.tech/apps/) · [Methodology](https://defensivepedal.tech/methodology) · [About](https://defensivepedal.tech/about) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/guides/) · [Español](https://defensivepedal.tech/es/guides/) · [Français](https://defensivepedal.tech/fr/guides/) · [Română](https://defensivepedal.tech/ro/guides/)
 
 Source: https://defensivepedal.tech/guides/
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"CollectionPage","@id":"https://defensivepedal.tech/guides/#webpage","url":"https://defensivepedal.tech/guides/","name":"Guides: starting to cycle in a European city","inLanguage":"en","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-07","hasPart":[{"@id":"https://defensivepedal.tech/guides/get-to-work-by-bike-safely/#article"},{"@id":"https://defensivepedal.tech/guides/how-to-cycle-safely/#article"},{"@id":"https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/#article"},{"@id":"https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/#article"},{"@id":"https://defensivepedal.tech/guides/safest-bike-route/#article"},{"@id":"https://defensivepedal.tech/guides/start-cycling-to-work/#article"}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/guides/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://defensivepedal.tech/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://defensivepedal.tech/guides/"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"CollectionPage","@id":"https://defensivepedal.tech/guides/#webpage","url":"https://defensivepedal.tech/guides/","name":"Guides: starting to cycle in a European city","inLanguage":"en","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-07","hasPart":[{"@id":"https://defensivepedal.tech/guides/are-painted-bike-lanes-safer/#article"},{"@id":"https://defensivepedal.tech/guides/get-to-work-by-bike-safely/#article"},{"@id":"https://defensivepedal.tech/guides/how-to-cycle-safely/#article"},{"@id":"https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/#article"},{"@id":"https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/#article"},{"@id":"https://defensivepedal.tech/guides/safest-bike-route/#article"},{"@id":"https://defensivepedal.tech/guides/start-cycling-to-work/#article"},{"@id":"https://defensivepedal.tech/guides/which-roads-are-most-dangerous-for-cyclists/#article"},{"@id":"https://defensivepedal.tech/guides/why-counting-crashes-doesnt-measure-cycling-safety/#article"},{"@id":"https://defensivepedal.tech/guides/why-do-cycling-city-rankings-disagree/#article"}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/guides/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://defensivepedal.tech/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://defensivepedal.tech/guides/"}]}]}
 ```

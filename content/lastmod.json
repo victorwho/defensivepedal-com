@@ -15,7 +15,7 @@
   "published": "2026-12-07"
  },
  "/apps/": {
-  "hash": "77491808d5d51db8",
+  "hash": "6e4c7c5f160aa75b",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -89,6 +89,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/apps/bike-app-shaded-route-hot-days/": {
+  "hash": "65769377916687a4",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/apps/bike-map-for-stressful-traffic/": {
   "hash": "a649f5dd423c8045",
   "modified": "2026-12-04",
@@ -148,6 +153,11 @@
   "hash": "ba52303b26c303dc",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/apps/geovelo-or-defensive-pedal/": {
+  "hash": "93e8e1f8c01e3dd8",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/apps/google-maps-alternatives-cycling/": {
   "hash": "1e8bbdf44611dbaa",
@@ -235,7 +245,7 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "d0f88df70ab1bddc",
+  "hash": "0328675263206c24",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -329,6 +339,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
+ "/de/apps/fahrrad-app-schattige-route-hitze/": {
+  "hash": "3bdb284b56f29d4e",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/de/apps/fahrrad-app-spanien/": {
   "hash": "bf4d48daaef887a5",
   "modified": "2026-12-06",
@@ -358,6 +373,11 @@
   "hash": "2f9aa41dda141fa8",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/de/apps/geovelo-oder-defensive-pedal/": {
+  "hash": "8fe90f30b828c875",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/de/apps/google-maps-alternativen-fahrrad/": {
   "hash": "462c3c61634e0561",
@@ -450,7 +470,7 @@
   "published": "2026-12-06"
  },
  "/de/guides/": {
-  "hash": "a1f090ecb8c632ca",
+  "hash": "fb596fa64bd39a22",
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
@@ -474,13 +494,43 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/de/guides/sind-gemalte-radstreifen-sicherer/": {
+  "hash": "fec76b082936ecf9",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/de/guides/warum-fahrradstadt-rankings-sich-widersprechen/": {
+  "hash": "b1da51ebc739241e",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/de/guides/warum-unfallzahlen-die-sicherheit-beim-radfahren-nicht-messen/": {
+  "hash": "919a1e83b06f06d0",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/de/guides/welche-strassen-sind-fuer-radfahrer-am-gefaehrlichsten/": {
+  "hash": "f0ab7f4d6e5d7d26",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/de/guides/wie-fahre-ich-sicher-fahrrad/": {
   "hash": "ccae7ba510d707be",
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/de/pedalability-index/austria/vienna/": {
+  "hash": "ff3c6d8ac718adce",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/de/pedalability-index/germany/hamburg/": {
+  "hash": "5b5ac450b8bc9c45",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/es/apps/": {
-  "hash": "45d8722696929fbb",
+  "hash": "9b77e0b10e7dd3c3",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -518,6 +568,11 @@
   "hash": "144404e43f4d3857",
   "modified": "2026-12-06",
   "published": "2026-12-06"
+ },
+ "/es/apps/app-bici-ruta-con-sombra-dias-de-calor/": {
+  "hash": "a38df23b167a5a94",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/es/apps/app-bici-turista-espana/": {
   "hash": "d10b938cd8609458",
@@ -639,6 +694,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/es/apps/geovelo-o-defensive-pedal/": {
+  "hash": "6c45ff7ca36efaac",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/es/apps/google-maps-para-la-bici/": {
   "hash": "f7381bef118f3447",
   "modified": "2026-12-06",
@@ -695,7 +755,7 @@
   "published": "2026-12-06"
  },
  "/es/guides/": {
-  "hash": "7e6d70cc3fd34f2f",
+  "hash": "67d6ae945fc811a7",
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
@@ -714,8 +774,23 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/es/guides/por-que-contar-accidentes-no-mide-la-seguridad-en-bici/": {
+  "hash": "29c896549bada9ca",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/es/guides/por-que-no-coinciden-los-rankings-de-ciudades-ciclistas/": {
+  "hash": "913097afb75ba2fb",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/es/guides/preguntas-frecuentes-navegacion-segura-en-bici-en-europa/": {
   "hash": "d8a4567855d2fa5a",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/es/guides/que-calles-son-mas-peligrosas-para-los-ciclistas/": {
+  "hash": "e4ceb7654f2656cb",
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },
@@ -724,13 +799,18 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/es/guides/son-mas-seguros-los-carriles-bici-pintados/": {
+  "hash": "e6ff596d6327e49a",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/fleets": {
   "hash": "b2c3407c88a4759b",
   "modified": "2026-11-24",
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "ac0fdc87407f01c2",
+  "hash": "31cc27b014313964",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -814,6 +894,11 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/fr/apps/application-velo-itineraire-ombrage-canicule/": {
+  "hash": "b40817e2486c1980",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/fr/apps/application-velo-touriste-espagne/": {
   "hash": "6e959ebd7062311a",
   "modified": "2026-12-07",
@@ -873,6 +958,11 @@
   "hash": "ff5d8c1dc7b29686",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/fr/apps/geovelo-ou-defensive-pedal/": {
+  "hash": "18793b25f368a0e4",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/fr/apps/google-maps-pour-le-velo/": {
   "hash": "736124a133a6730c",
@@ -945,7 +1035,7 @@
   "published": "2026-12-06"
  },
  "/fr/guides/": {
-  "hash": "e4ad03c38507d8c1",
+  "hash": "e3cbe4d67b1b1ba8",
   "modified": "2026-12-07",
   "published": "2026-11-28"
  },
@@ -974,6 +1064,26 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/fr/guides/les-bandes-cyclables-peintes-sont-elles-plus-sures/": {
+  "hash": "70ff998c598625a8",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/fr/guides/pourquoi-compter-les-accidents-ne-mesure-pas-la-securite-a-velo/": {
+  "hash": "3ee661622c96df6f",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/fr/guides/pourquoi-les-classements-des-villes-cyclables-ne-sont-pas-d-accord/": {
+  "hash": "33da6a1bd46dbcd5",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/fr/guides/quelles-routes-sont-les-plus-dangereuses-pour-les-cyclistes/": {
+  "hash": "23fae16907a60ee9",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/fr/guides/trouver-des-itineraires-velo-surs-dans-les-villes-europeennes/": {
   "hash": "bd164ad1c8eaf2ef",
   "modified": "2026-12-07",
@@ -990,9 +1100,14 @@
   "published": "2026-11-28"
  },
  "/guides/": {
-  "hash": "eba085b32eb5fc62",
+  "hash": "d3e6858b876a2b4a",
   "modified": "2026-12-07",
   "published": "2026-11-27"
+ },
+ "/guides/are-painted-bike-lanes-safer/": {
+  "hash": "a4870c699d473390",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/guides/get-to-work-by-bike-safely/": {
   "hash": "1695a5d740a7ffd6",
@@ -1024,6 +1139,21 @@
   "modified": "2026-12-07",
   "published": "2026-11-27"
  },
+ "/guides/which-roads-are-most-dangerous-for-cyclists/": {
+  "hash": "e8c5d39b1253a424",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/guides/why-counting-crashes-doesnt-measure-cycling-safety/": {
+  "hash": "4a90d7c7d7586c4e",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/guides/why-do-cycling-city-rankings-disagree/": {
+  "hash": "fd04f96db3cc87ce",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/methodology": {
   "hash": "37da858dfe84e73a",
   "modified": "2026-11-28",
@@ -1045,8 +1175,8 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/austria/vienna/": {
-  "hash": "d6604e723041eecd",
-  "modified": "2026-12-04",
+  "hash": "f784ae32c5ee51d9",
+  "modified": "2026-12-07",
   "published": "2026-12-03"
  },
  "/pedalability-index/belgium/": {
@@ -1180,8 +1310,8 @@
   "published": "2026-12-03"
  },
  "/pedalability-index/germany/hamburg/": {
-  "hash": "1e447cc8d46e24cd",
-  "modified": "2026-12-04",
+  "hash": "3530747b9b423270",
+  "modified": "2026-12-07",
   "published": "2026-12-03"
  },
  "/pedalability-index/germany/munich/": {
@@ -1500,7 +1630,7 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "7ddf7197291cd87f",
+  "hash": "ce731f69272d920f",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -1543,6 +1673,11 @@
   "hash": "36e7364955eb7ca2",
   "modified": "2026-12-06",
   "published": "2026-12-06"
+ },
+ "/ro/apps/aplicatie-bicicleta-traseu-la-umbra-canicula/": {
+  "hash": "965ceb5d4dd62869",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/ro/apps/aplicatie-bicicleta-turist-spania/": {
   "hash": "71ec912645c389f1",
@@ -1649,6 +1784,11 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/ro/apps/geovelo-sau-defensive-pedal/": {
+  "hash": "9cf81ce26f611415",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/ro/apps/google-maps-pentru-bicicleta/": {
   "hash": "5da3102269cd496b",
   "modified": "2026-12-06",
@@ -1715,9 +1855,14 @@
   "published": "2026-12-06"
  },
  "/ro/guides/": {
-  "hash": "e65a960441d650b1",
+  "hash": "1506271bbcc8367a",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/ro/guides/care-sunt-cele-mai-periculoase-drumuri-pentru-biciclisti/": {
+  "hash": "792c82fef8f46c32",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/ro/guides/cea-mai-sigura-ruta-cu-bicicleta/": {
   "hash": "53593fcf4c8372b7",
@@ -1739,8 +1884,23 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/ro/guides/de-ce-difera-clasamentele-oraselor-pentru-biciclete/": {
+  "hash": "3f5498407affc86c",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/ro/guides/de-ce-numararea-accidentelor-nu-masoara-siguranta/": {
+  "hash": "23e969225f20c66e",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/ro/guides/intrebari-frecvente-navigatie-sigura-cu-bicicleta-in-europa/": {
   "hash": "8b04f55f3233d75d",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/ro/guides/sunt-benzile-pictate-pentru-biciclete-mai-sigure/": {
+  "hash": "2971db36df321e75",
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },

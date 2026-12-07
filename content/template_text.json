@@ -223,6 +223,82 @@
     },
     "de": {
       "direction": "Höherer Score = geringeres eingeschätztes Risiko.",
+      "limits": {
+        "heading": "Was dieser Score nicht sagt",
+        "paragraphs": [
+          "Der Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob ein Unfall passiert.",
+          "Er wurde mit amtlichen Unfalldaten großer europäischer Städte in fünf Ländern abgeglichen. Diese Prüfung hat den Zusammenhang entlang von Straßen bestätigt; an Kreuzungen konnte sie ihn nicht bestätigen. Die Art der Kreuzung fließt trotzdem in jede Bewertung ein.",
+          "Das sind Zusammenhänge, keine Ursachen. Noch zeigt nichts, dass eine andere Route für eine einzelne Person deren eigenes Risiko verändert.",
+          "Der Score einer Stadt ist ein Durchschnitt über ihr ganzes Straßennetz. Das Risiko ändert sich von Straße zu Straße."
+        ]
+      },
+      "scale_note": "Der Index reicht auf einer festen Skala von 0 bis 100. Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko. 0,0 steht für die am schlechtesten platzierte der 300 Städte, 100 für die am besten platzierte; keiner der beiden Werte ist ein absolutes Risikoniveau.",
+      "tiers": {
+        "1": "Stufe 1 (geringeres eingeschätztes Risiko)",
+        "2": "Stufe 2 (mittel)",
+        "3": "Stufe 3 (höheres eingeschätztes Risiko)"
+      },
+      "city_names": {
+        "vienna": "Wien",
+        "munich": "München",
+        "cologne": "Köln",
+        "nuremberg": "Nürnberg"
+      },
+      "countries": {
+        "AT": "Österreich",
+        "DE": "Deutschland"
+      },
+      "city": {
+        "description": "{city} liegt im Pedalability Index 2026 auf Platz {rank_ord} von 300 europäischen Städten, mit einem Score von {score} von 100. Etwa {hr} % seiner Straßen (nach Länge) sind für Radfahrende mit hohem Risiko bewertet.",
+        "numbers_heading": "Die wichtigsten Zahlen für {city}",
+        "map_heading": "Die Risikokarte für {city}, Straße für Straße",
+        "map_intro": "Jede Straße in {city}, eingefärbt nach ihrer Risikostufe. Wähle eine Straße, um die Einzelheiten zu sehen.",
+        "map_link": "Karte im Vollbild öffnen (auf Englisch).",
+        "photos_heading": "Zwei Straßen in {city} und was die Bewertung dort sieht",
+        "photos_intro": "Eine der Hauptstraßen in {city} mit dem höchsten Risiko und eine mit dem geringsten. Die Beschriftungen zeigen, was das eingeschätzte Risiko jeder Straße erhöht oder senkt.",
+        "rows": {
+          "rank": "Platz unter 300 europäischen Städten",
+          "range": "Wahrscheinliche Platzspanne (90 % von 2.000 Neuberechnungen)",
+          "score": "Index-Score (0–100)",
+          "score_range": "Wahrscheinliche Score-Spanne",
+          "tier": "Stufe",
+          "hr": "Anteil der Straßen (nach Länge) mit hohem Risiko",
+          "street_km": "Bewertetes Straßennetz",
+          "population": "Einwohner"
+        },
+        "table_heads": [
+          "Platz von 300",
+          "Stadt",
+          "Score",
+          "Wahrscheinliche Platzspanne",
+          "Straßen mit hohem Risiko (nach Länge)",
+          "Stufe"
+        ],
+        "peers_heading": "Wie {city} im Vergleich mit ähnlichen Städten abschneidet",
+        "peers_intro": "Jede Stadt mit ihrem Platz unter 300, ihrem Score und dem Anteil ihrer Straßen (nach Länge), der mit hohem Risiko bewertet ist.",
+        "start_heading": "Mit dem Radfahren in {city} anfangen",
+        "start": "Fang mit der Route an, nicht mit dem Rad. Ein Weg über ruhigere Straßen ist meist nur wenig länger: Probier ihn zuerst am Wochenende und dann an einem Werktag.",
+        "start_guide": "Zum Ratgeber",
+        "start_research": "Zu den Daten",
+        "faq_heading": "Fragen zum Radfahren in {city}",
+        "faq_peer_q": "Ist Radfahren in {city} mit geringerem Risiko verbunden als in {peer}?",
+        "faq_peer_lower": "Nach dieser Messung hat {city} ein geringeres Risiko als {peer}. {city} liegt auf Platz {rank_ord} von 300 mit einem Score von {score}, {peer} auf Platz {peer_rank_ord} mit {peer_score}. Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko. Etwa {hr} % der Straßen (nach Länge) sind in {city} mit hohem Risiko bewertet, in {peer} {peer_hr} %.",
+        "faq_peer_higher": "Nach dieser Messung hat {city} ein höheres Risiko als {peer}. {city} liegt auf Platz {rank_ord} von 300 mit einem Score von {score}, {peer} auf Platz {peer_rank_ord} mit {peer_score}. Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko. Etwa {hr} % der Straßen (nach Länge) sind in {city} mit hohem Risiko bewertet, in {peer} {peer_hr} %.",
+        "faq_peer_tie": "Nach dieser Messung liegen die beiden Städte zu nah beieinander, um sie zu unterscheiden, weil sich ihre wahrscheinlichen Platzspannen überschneiden. {city} liegt auf Platz {rank_ord} von 300 mit einem Score von {score} (wahrscheinlich zwischen Platz {lo_ord} und {hi_ord}), {peer} auf Platz {peer_rank_ord} mit {peer_score} (wahrscheinlich zwischen Platz {peer_lo_ord} und {peer_hi_ord}). Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko.",
+        "faq_score_q": "Was bedeutet der Score von {score} für {city}?",
+        "faq_score_a": "Er bringt {city} auf Platz {rank_ord} der 300 europäischen Städte im Pedalability Index 2026. Der Index reicht auf einer festen Skala von 0 bis 100. Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko. 0,0 steht für die am schlechtesten platzierte der 300 Städte, nicht für fehlende Sicherheit, und kein Score heißt, dass eine Stadt ohne Risiko ist.",
+        "faq_crash_q": "Sagt der Score, wie wahrscheinlich ein Unfall in {city} ist?",
+        "faq_crash_a": "Nein. Der Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob einer passiert. Entlang von Straßen hat die Prüfung an Unfalldaten den Zusammenhang bestätigt; an Kreuzungen konnte sie ihn nicht bestätigen. Die Art der Kreuzung fließt trotzdem in jede Bewertung ein.",
+        "updated": "Aktualisiert am {date} · Victor Rotariu · <a href=\"/methodology\">So wird der Score berechnet</a> (auf Englisch)",
+        "source": "Daten: <a href=\"/pedalability-index/data/eu300_city_index.csv\">Städtedatei des Pedalability Index 2026</a> (CSV, CC BY 4.0). Vollständige Rangliste: <a href=\"/pedalability-index/\">Pedalability Index 2026</a> (auf Englisch).",
+        "app": "Defensive Pedal ist eine Navigations-App fürs Fahrrad, die Straßen mit dem höchsten Risiko umgeht. <a href=\"https://smartlinkg.vercel.app/get?utm_source=web&amp;utm_content={slug}\">App holen</a>.",
+        "patterns": {
+          "owned": "nicht sagt|häufige fragen|^verwandte fragen$|^quellen$",
+          "faq": "häufige fragen",
+          "peers": "vergleich",
+          "start": "wo beginne ich|anfangen"
+        }
+      },
       "shell": {
         "app_button": "App holen",
         "home": "Startseite",

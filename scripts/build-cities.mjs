@@ -35,6 +35,7 @@ const FORMAT = {
   en: { locale: 'en-GB', ord: ordinal, pc: (x) => `${x}%` },
   fr: { locale: 'fr-FR', ord: (n) => (n === 1 ? '1er' : `${n}e`), pc: (x) => `${x}\u00a0%` },
   ro: { locale: 'ro-RO', ord: (n) => String(n), pc: (x) => `${x}%` }, // Romanian templates say "locul {rank_ord}"
+  de: { locale: 'de-DE', ord: (n) => String(n), pc: (x) => `${x} %` }, // German templates say "Platz {rank_ord}"
 };
 const fmt = (lang) => {
   const f = FORMAT[lang];
