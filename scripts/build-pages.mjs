@@ -182,9 +182,10 @@ export function plan(texts) {
       .map((s) => s.replace(/[A-Za-z]:[\\/][^\s,;]*[\\/]/g, ''));
     const faq = [[meta.question, page.summary]];
     kept.forEach((block, i) => {
-      const q = block.match(/^<h2>(.*\?)<\/h2>$/);
+      // A question can be an h2 or, on an FAQ page, an h3. Its answer runs to the next heading of either level.
+      const q = block.match(/^<h[23]>(.*\?)<\/h[23]>$/);
       if (!q) return;
-      const end = kept.findIndex((b, j) => j > i && /^<h2>/.test(b));
+      const end = kept.findIndex((b, j) => j > i && /^<h[23]>/.test(b));
       const text = kept.slice(i + 1, end === -1 ? undefined : end).map(plainText).join(' ').replace(/\s+/g, ' ').trim();
       if (text) faq.push([plainText(q[1]), text]);
     });

@@ -10,8 +10,8 @@
   "published": "2026-11-24"
  },
  "/apps/": {
-  "hash": "1508afe21a8a8e80",
-  "modified": "2026-12-06",
+  "hash": "9794b8608909bb60",
+  "modified": "2026-12-07",
   "published": "2026-12-04"
  },
  "/apps/app-for-bike-routes-in-barcelona/": {
@@ -24,10 +24,20 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/apps/app-for-calmer-bike-routes/": {
+  "hash": "523c15f23b872b24",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/apps/app-for-confusing-junctions/": {
   "hash": "5837b79d44db5619",
   "modified": "2026-12-06",
   "published": "2026-12-06"
+ },
+ "/apps/app-for-quieter-cities-by-bike/": {
+  "hash": "f4c7682c6110bc95",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/apps/app-for-rush-hour-traffic/": {
   "hash": "8fc909eb032ad18a",
@@ -55,7 +65,7 @@
   "published": "2026-12-06"
  },
  "/apps/app-worth-it-for-bike-commuters/": {
-  "hash": "2eb099da4bc6df4e",
+  "hash": "72bb38eb274f4f0e",
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
@@ -95,7 +105,7 @@
   "published": "2026-12-06"
  },
  "/apps/cycling-app-for-beginners/": {
-  "hash": "78a93d73b913f938",
+  "hash": "d9b4d8b532ee8a29",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -114,6 +124,16 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/": {
+  "hash": "a16bba028c0ea6e5",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/apps/defensive-pedal-risk-factors-vs-google-maps/": {
+  "hash": "2689fd25e55cdf3a",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/apps/download-app-lower-risk-city-routes/": {
   "hash": "eaf841160d51d1ee",
   "modified": "2026-12-07",
@@ -125,8 +145,8 @@
   "published": "2026-12-06"
  },
  "/apps/google-maps-alternatives-cycling/": {
-  "hash": "38f158fee3db93bc",
-  "modified": "2026-12-04",
+  "hash": "2a17cc35560244b4",
+  "modified": "2026-12-07",
   "published": "2026-12-04"
  },
  "/apps/google-maps-cycling/": {
@@ -140,8 +160,8 @@
   "published": "2026-12-06"
  },
  "/apps/komoot-alternatives-quieter-routes/": {
-  "hash": "ec7f1981e68eff5a",
-  "modified": "2026-12-06",
+  "hash": "9d5a4ff53488111b",
+  "modified": "2026-12-07",
   "published": "2026-12-06"
  },
  "/apps/komoot-alternatives/": {
@@ -210,8 +230,8 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "f9f098cce5032612",
-  "modified": "2026-12-06",
+  "hash": "fa957ed9ac062216",
+  "modified": "2026-12-07",
   "published": "2026-12-04"
  },
  "/de/apps/app-aendert-staendig-route-london/": {
@@ -244,8 +264,18 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/de/apps/app-fuer-ruhigere-fahrradrouten/": {
+  "hash": "41ca1809279bdb53",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/de/apps/app-fuer-ruhigere-staedte-mit-dem-rad/": {
+  "hash": "9c936175d2e28610",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/de/apps/app-lohnt-sich-fahrradpendler/": {
-  "hash": "11bd6b052906c38e",
+  "hash": "6046360180a85d8d",
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
@@ -274,8 +304,18 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/de/apps/defensive-pedal-100-risikofaktoren-vs-karten-apps/": {
+  "hash": "81ad3ffc6b9d93b2",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/de/apps/defensive-pedal-risikofaktoren-vs-google-maps/": {
+  "hash": "771adb507b057679",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/de/apps/fahrrad-app-fuer-anfaenger/": {
-  "hash": "49fabcde9e45b038",
+  "hash": "0b4d054f5252cb73",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -315,8 +355,8 @@
   "published": "2026-12-06"
  },
  "/de/apps/google-maps-alternativen-fahrrad/": {
-  "hash": "71fb6b2df1194dc3",
-  "modified": "2026-12-06",
+  "hash": "325287ac794ac2d4",
+  "modified": "2026-12-07",
   "published": "2026-12-04"
  },
  "/de/apps/google-maps-fuers-fahrrad/": {
@@ -345,8 +385,8 @@
   "published": "2026-12-06"
  },
  "/de/apps/komoot-alternativen-ruhigere-routen/": {
-  "hash": "fc1e08eb84a8a080",
-  "modified": "2026-12-06",
+  "hash": "3a8ad4bdb1aa27c8",
+  "modified": "2026-12-07",
   "published": "2026-12-06"
  },
  "/de/apps/komoot-alternativen/": {
@@ -405,14 +445,24 @@
   "published": "2026-12-06"
  },
  "/de/guides/": {
-  "hash": "68101165a0dbfa0f",
-  "modified": "2026-12-06",
+  "hash": "da0ba0b3b181bdb3",
+  "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/de/guides/faq-sichere-fahrradnavigation-in-europa/": {
+  "hash": "3b47f2ee7ebcb065",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/de/guides/sicher-mit-dem-fahrrad-zur-arbeit/": {
   "hash": "64e6bdf796511aad",
   "modified": "2026-12-06",
   "published": "2026-12-06"
+ },
+ "/de/guides/sichere-fahrradrouten-in-europaeischen-staedten-finden/": {
+  "hash": "2f368fc93ce4679a",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/de/guides/sicherste-fahrradroute/": {
   "hash": "e0cf63435033f64e",
@@ -425,8 +475,8 @@
   "published": "2026-12-06"
  },
  "/es/apps/": {
-  "hash": "164501b082cca5e3",
-  "modified": "2026-12-06",
+  "hash": "3aa63603fb87e5d1",
+  "modified": "2026-12-07",
   "published": "2026-12-04"
  },
  "/es/apps/ademas-de-google-maps-para-la-bici/": {
@@ -435,8 +485,8 @@
   "published": "2026-12-06"
  },
  "/es/apps/alternativas-google-maps-bici/": {
-  "hash": "053b88074581ff86",
-  "modified": "2026-12-06",
+  "hash": "9eb069c907ac75ff",
+  "modified": "2026-12-07",
   "published": "2026-12-04"
  },
  "/es/apps/alternativas-komoot-londres/": {
@@ -445,8 +495,8 @@
   "published": "2026-12-06"
  },
  "/es/apps/alternativas-komoot-rutas-mas-tranquilas/": {
-  "hash": "0f5a24716d8be195",
-  "modified": "2026-12-06",
+  "hash": "2df5bcfa8ac33b6b",
+  "modified": "2026-12-07",
   "published": "2026-12-06"
  },
  "/es/apps/alternativas-komoot/": {
@@ -475,9 +525,14 @@
   "published": "2026-12-06"
  },
  "/es/apps/app-ciclismo-principiantes/": {
-  "hash": "5d7948e5db719f38",
+  "hash": "0ec6db6d9488f453",
   "modified": "2026-12-07",
   "published": "2026-12-04"
+ },
+ "/es/apps/app-ciudades-mas-tranquilas-en-bici/": {
+  "hash": "38c1350ba6b47918",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/es/apps/app-facil-si-me-pierdo-con-facilidad/": {
   "hash": "1c9734b0c6077e00",
@@ -510,7 +565,7 @@
   "published": "2026-12-06"
  },
  "/es/apps/app-que-merece-la-pena-ir-al-trabajo-en-bici/": {
-  "hash": "bef4940a98993dab",
+  "hash": "48c93fffdd945944",
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
@@ -524,10 +579,25 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/es/apps/app-rutas-bici-mas-tranquilas/": {
+  "hash": "601258c797573295",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/es/apps/bateria-movil-navegacion-bici/": {
   "hash": "b714c604d81c7fdc",
   "modified": "2026-12-06",
   "published": "2026-12-06"
+ },
+ "/es/apps/defensive-pedal-100-factores-de-riesgo-vs-apps-de-mapas/": {
+  "hash": "fae95367ade5de83",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/es/apps/defensive-pedal-factores-de-riesgo-vs-google-maps/": {
+  "hash": "13818a68b769e1ed",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/es/apps/demasiado-trafico-paris-que-app/": {
   "hash": "ba05a5372c4ca758",
@@ -620,8 +690,8 @@
   "published": "2026-12-06"
  },
  "/es/guides/": {
-  "hash": "73f9aa7e7671f1e8",
-  "modified": "2026-12-06",
+  "hash": "0d5f8215fe2f1a2a",
+  "modified": "2026-12-07",
   "published": "2026-12-06"
  },
  "/es/guides/como-ir-en-bici-con-seguridad/": {
@@ -629,10 +699,20 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/es/guides/encontrar-rutas-seguras-en-bici-en-ciudades-europeas/": {
+  "hash": "e9e1784b33983a0b",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/es/guides/ir-al-trabajo-en-bici-con-seguridad/": {
   "hash": "af44d0fa71d38128",
   "modified": "2026-12-06",
   "published": "2026-12-06"
+ },
+ "/es/guides/preguntas-frecuentes-navegacion-segura-en-bici-en-europa/": {
+  "hash": "ffbf68fe069060db",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/es/guides/ruta-en-bici-mas-segura/": {
   "hash": "7b14a51bc4fd4c10",
@@ -645,18 +725,18 @@
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "34e4e9fec7f042e7",
-  "modified": "2026-12-06",
+  "hash": "1bb726d12c440e47",
+  "modified": "2026-12-07",
   "published": "2026-12-04"
  },
  "/fr/apps/alternatives-google-maps-velo/": {
-  "hash": "83afff2ea6875bc4",
-  "modified": "2026-12-04",
+  "hash": "07e9e62dbadf768a",
+  "modified": "2026-12-07",
   "published": "2026-12-04"
  },
  "/fr/apps/alternatives-komoot-itineraires-plus-calmes/": {
-  "hash": "f4b1ebf89fa96eea",
-  "modified": "2026-12-06",
+  "hash": "2b32e791d65b9930",
+  "modified": "2026-12-07",
   "published": "2026-12-06"
  },
  "/fr/apps/alternatives-komoot-londres/": {
@@ -689,6 +769,11 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/fr/apps/application-itineraires-velo-plus-calmes/": {
+  "hash": "550b49f8e2306afc",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/fr/apps/application-pour-les-carrefours/": {
   "hash": "60e3dab141510f48",
   "modified": "2026-12-06",
@@ -705,7 +790,7 @@
   "published": "2026-12-06"
  },
  "/fr/apps/application-qui-vaut-le-coup-velotaf/": {
-  "hash": "2076e4a99ab3fb1f",
+  "hash": "315a931d4e5aabfa",
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
@@ -715,7 +800,7 @@
   "published": "2026-12-06"
  },
  "/fr/apps/application-velo-debutant/": {
-  "hash": "50f2b428258f2987",
+  "hash": "7d71d4ff3186b2cd",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -733,6 +818,11 @@
   "hash": "1984f0d8bc1d3748",
   "modified": "2026-12-07",
   "published": "2026-12-04"
+ },
+ "/fr/apps/application-villes-plus-calmes-a-velo/": {
+  "hash": "b0261055e801a03a",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/fr/apps/application-voyage-velo-espagne/": {
   "hash": "b0302ae78ee17e56",
@@ -763,6 +853,16 @@
   "hash": "a1a6f8ed62fd120d",
   "modified": "2026-12-04",
   "published": "2026-12-04"
+ },
+ "/fr/apps/defensive-pedal-100-facteurs-de-risque-vs-applications-de-cartographie/": {
+  "hash": "1bc764741c71dc29",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/fr/apps/defensive-pedal-facteurs-de-risque-vs-google-maps/": {
+  "hash": "2f82813982889ef3",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/fr/apps/en-plus-de-google-maps-pour-le-velo/": {
   "hash": "5bda0f4e99d53257",
@@ -840,8 +940,8 @@
   "published": "2026-12-06"
  },
  "/fr/guides/": {
-  "hash": "874d386cfda6410b",
-  "modified": "2026-12-06",
+  "hash": "a57a187a25b64eed",
+  "modified": "2026-12-07",
   "published": "2026-11-28"
  },
  "/fr/guides/aller-au-travail-a-velo-en-securite/": {
@@ -859,10 +959,20 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/fr/guides/faq-navigation-velo-sure-en-europe/": {
+  "hash": "74a49ac01915ab6e",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/fr/guides/itineraire-velo-le-plus-sur/": {
   "hash": "42ada5f6cd656f80",
   "modified": "2026-12-06",
   "published": "2026-12-06"
+ },
+ "/fr/guides/trouver-des-itineraires-velo-surs-dans-les-villes-europeennes/": {
+  "hash": "12175c50dd914acc",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/fr/pedalability-index/france/lyon/": {
   "hash": "7bc56cd2b0a44301",
@@ -875,8 +985,8 @@
   "published": "2026-11-28"
  },
  "/guides/": {
-  "hash": "56ac192a3d62ff9f",
-  "modified": "2026-12-06",
+  "hash": "a150038c87681bae",
+  "modified": "2026-12-07",
   "published": "2026-11-27"
  },
  "/guides/get-to-work-by-bike-safely/": {
@@ -888,6 +998,16 @@
   "hash": "f9fb41843554737f",
   "modified": "2026-12-06",
   "published": "2026-12-06"
+ },
+ "/guides/how-to-find-safe-bike-routes-in-european-cities/": {
+  "hash": "f58e2409cfffb91d",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/guides/safe-cycling-navigation-europe-faq/": {
+  "hash": "510daaff04622d05",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/guides/safest-bike-route/": {
   "hash": "02e4a3973fe90eb9",
@@ -1375,13 +1495,13 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "6dcaac3f5591c1a0",
-  "modified": "2026-12-06",
+  "hash": "0beb3e280e96387c",
+  "modified": "2026-12-07",
   "published": "2026-12-04"
  },
  "/ro/apps/alternative-google-maps-bicicleta/": {
-  "hash": "1ce0b6eceb5a3f02",
-  "modified": "2026-12-06",
+  "hash": "799a73aeabb9eea5",
+  "modified": "2026-12-07",
   "published": "2026-12-04"
  },
  "/ro/apps/alternative-komoot-londra/": {
@@ -1390,8 +1510,8 @@
   "published": "2026-12-06"
  },
  "/ro/apps/alternative-komoot-trasee-mai-linistite/": {
-  "hash": "37d6880bc91bb4cf",
-  "modified": "2026-12-06",
+  "hash": "f4f691d1684650dd",
+  "modified": "2026-12-07",
   "published": "2026-12-06"
  },
  "/ro/apps/alternative-komoot/": {
@@ -1410,7 +1530,7 @@
   "published": "2026-12-06"
  },
  "/ro/apps/aplicatie-bicicleta-incepatori/": {
-  "hash": "ead8f09021d24461",
+  "hash": "87bcfff503baaf5f",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -1430,7 +1550,7 @@
   "published": "2026-12-06"
  },
  "/ro/apps/aplicatie-care-merita-navetist-bicicleta/": {
-  "hash": "01fb9ab81c50f12b",
+  "hash": "5fd6f13fc250ca58",
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
@@ -1438,6 +1558,11 @@
   "hash": "886c99d775951528",
   "modified": "2026-12-07",
   "published": "2026-12-04"
+ },
+ "/ro/apps/aplicatie-orase-mai-linistite-bicicleta/": {
+  "hash": "3dc89c2ea4bdeb69",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/ro/apps/aplicatie-pentru-intersectii/": {
   "hash": "d966cf119f6fc24d",
@@ -1458,6 +1583,11 @@
   "hash": "b92e3f51015f65bd",
   "modified": "2026-12-06",
   "published": "2026-12-06"
+ },
+ "/ro/apps/aplicatie-trasee-bicicleta-mai-calme/": {
+  "hash": "2bdde44b0ba0ffbc",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/ro/apps/aplicatie-tura-bicicleta-spania/": {
   "hash": "13291050b0c91658",
@@ -1493,6 +1623,16 @@
   "hash": "c8974082dd293e94",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/ro/apps/defensive-pedal-100-factori-de-risc-vs-aplicatii-de-harti/": {
+  "hash": "15d7729933467399",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
+ "/ro/apps/defensive-pedal-factori-de-risc-vs-google-maps/": {
+  "hash": "60b9efd93771a679",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/": {
   "hash": "7cbdd7774c17a479",
@@ -1570,8 +1710,8 @@
   "published": "2026-12-06"
  },
  "/ro/guides/": {
-  "hash": "c73a4d4c7bd1d7c6",
-  "modified": "2026-12-06",
+  "hash": "9530257150c9e08f",
+  "modified": "2026-12-07",
   "published": "2026-12-06"
  },
  "/ro/guides/cea-mai-sigura-ruta-cu-bicicleta/": {
@@ -1584,10 +1724,20 @@
   "modified": "2026-12-06",
   "published": "2026-12-06"
  },
+ "/ro/guides/cum-gasesti-trasee-sigure-de-bicicleta-in-orasele-europene/": {
+  "hash": "02f88999b5841ad4",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/ro/guides/cum-pedalez-in-siguranta/": {
   "hash": "921f18737372ef0b",
   "modified": "2026-12-06",
   "published": "2026-12-06"
+ },
+ "/ro/guides/intrebari-frecvente-navigatie-sigura-cu-bicicleta-in-europa/": {
+  "hash": "42f2fedebdaa7095",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/ro/methodology": {
   "hash": "b9d4fe5a5531a006",

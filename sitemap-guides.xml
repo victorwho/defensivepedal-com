@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://defensivepedal.tech/apps/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -32,6 +32,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-bike-tour-in-spain/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/apps/app-for-calmer-bike-routes/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-fuer-ruhigere-fahrradrouten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/app-for-calmer-bike-routes/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-rutas-bici-mas-tranquilas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-itineraires-velo-plus-calmes/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-mai-calme/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-calmer-bike-routes/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/apps/app-for-confusing-junctions/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-fuer-kreuzungen/" />
@@ -40,6 +50,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-pour-les-carrefours/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-pentru-intersectii/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-confusing-junctions/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/apps/app-for-quieter-cities-by-bike/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-fuer-ruhigere-staedte-mit-dem-rad/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/app-for-quieter-cities-by-bike/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-ciudades-mas-tranquilas-en-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-villes-plus-calmes-a-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-orase-mai-linistite-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-quieter-cities-by-bike/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/apps/app-for-rush-hour-traffic/</loc>
@@ -212,6 +232,26 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-tourists-in-spain/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/defensive-pedal-100-risikofaktoren-vs-karten-apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/defensive-pedal-100-factores-de-riesgo-vs-apps-de-mapas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/defensive-pedal-100-facteurs-de-risque-vs-applications-de-cartographie/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/defensive-pedal-100-factori-de-risc-vs-aplicatii-de-harti/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/apps/defensive-pedal-risk-factors-vs-google-maps/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/defensive-pedal-risikofaktoren-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/defensive-pedal-risk-factors-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/defensive-pedal-factores-de-riesgo-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/defensive-pedal-facteurs-de-risque-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/defensive-pedal-factori-de-risc-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/defensive-pedal-risk-factors-vs-google-maps/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/apps/download-app-lower-risk-city-routes/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-sicherere-routen-stadt-herunterladen/" />
@@ -233,7 +273,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/apps/google-maps-alternatives-cycling/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/google-maps-alternativen-fahrrad/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/google-maps-alternatives-cycling/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/alternativas-google-maps-bici/" />
@@ -263,7 +303,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/apps/komoot-alternatives-quieter-routes/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/komoot-alternativen-ruhigere-routen/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/komoot-alternatives-quieter-routes/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/alternativas-komoot-rutas-mas-tranquilas/" />
@@ -393,7 +433,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/apps/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -462,6 +502,26 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-short-city-trips/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/de/apps/app-fuer-ruhigere-fahrradrouten/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-fuer-ruhigere-fahrradrouten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/app-for-calmer-bike-routes/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-rutas-bici-mas-tranquilas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-itineraires-velo-plus-calmes/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-mai-calme/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-calmer-bike-routes/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/de/apps/app-fuer-ruhigere-staedte-mit-dem-rad/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-fuer-ruhigere-staedte-mit-dem-rad/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/app-for-quieter-cities-by-bike/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-ciudades-mas-tranquilas-en-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-villes-plus-calmes-a-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-orase-mai-linistite-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-quieter-cities-by-bike/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/de/apps/app-lohnt-sich-fahrradpendler/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-lohnt-sich-fahrradpendler/" />
@@ -520,6 +580,26 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/meilleure-application-navigation-velo/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/best-bike-navigation-app/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/de/apps/defensive-pedal-100-risikofaktoren-vs-karten-apps/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/defensive-pedal-100-risikofaktoren-vs-karten-apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/defensive-pedal-100-factores-de-riesgo-vs-apps-de-mapas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/defensive-pedal-100-facteurs-de-risque-vs-applications-de-cartographie/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/defensive-pedal-100-factori-de-risc-vs-aplicatii-de-harti/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/de/apps/defensive-pedal-risikofaktoren-vs-google-maps/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/defensive-pedal-risikofaktoren-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/defensive-pedal-risk-factors-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/defensive-pedal-factores-de-riesgo-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/defensive-pedal-facteurs-de-risque-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/defensive-pedal-factori-de-risc-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/defensive-pedal-risk-factors-vs-google-maps/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/</loc>
@@ -603,7 +683,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/apps/google-maps-alternativen-fahrrad/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/google-maps-alternativen-fahrrad/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/google-maps-alternatives-cycling/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/alternativas-google-maps-bici/" />
@@ -663,7 +743,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/apps/komoot-alternativen-ruhigere-routen/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/komoot-alternativen-ruhigere-routen/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/komoot-alternatives-quieter-routes/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/alternativas-komoot-rutas-mas-tranquilas/" />
@@ -783,13 +863,23 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/guides/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/de/guides/faq-sichere-fahrradnavigation-in-europa/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/faq-sichere-fahrradnavigation-in-europa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/preguntas-frecuentes-navegacion-segura-en-bici-en-europa/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/faq-navigation-velo-sure-en-europe/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/intrebari-frecvente-navigatie-sigura-cu-bicicleta-in-europa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/guides/sicher-mit-dem-fahrrad-zur-arbeit/</loc>
@@ -800,6 +890,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/aller-au-travail-a-velo-en-securite/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/cum-ajung-cu-bicicleta-in-siguranta-la-munca/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/get-to-work-by-bike-safely/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/de/guides/sichere-fahrradrouten-in-europaeischen-staedten-finden/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/sichere-fahrradrouten-in-europaeischen-staedten-finden/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/encontrar-rutas-seguras-en-bici-en-ciudades-europeas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/trouver-des-itineraires-velo-surs-dans-les-villes-europeennes/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/cum-gasesti-trasee-sigure-de-bicicleta-in-orasele-europene/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/guides/sicherste-fahrradroute/</loc>
@@ -823,7 +923,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/apps/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -843,7 +943,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/apps/alternativas-google-maps-bici/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/google-maps-alternativen-fahrrad/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/google-maps-alternatives-cycling/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/alternativas-google-maps-bici/" />
@@ -863,7 +963,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/apps/alternativas-komoot-rutas-mas-tranquilas/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/komoot-alternativen-ruhigere-routen/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/komoot-alternatives-quieter-routes/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/alternativas-komoot-rutas-mas-tranquilas/" />
@@ -930,6 +1030,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-debutant/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-beginners/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/es/apps/app-ciudades-mas-tranquilas-en-bici/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-fuer-ruhigere-staedte-mit-dem-rad/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/app-for-quieter-cities-by-bike/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-ciudades-mas-tranquilas-en-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-villes-plus-calmes-a-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-orase-mai-linistite-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-quieter-cities-by-bike/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/apps/app-facil-si-me-pierdo-con-facilidad/</loc>
@@ -1022,6 +1132,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-bike-routes-in-barcelona/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/es/apps/app-rutas-bici-mas-tranquilas/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-fuer-ruhigere-fahrradrouten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/app-for-calmer-bike-routes/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-rutas-bici-mas-tranquilas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-itineraires-velo-plus-calmes/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-mai-calme/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-calmer-bike-routes/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/es/apps/bateria-movil-navegacion-bici/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/handy-akku-fahrrad-navigation/" />
@@ -1030,6 +1150,26 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/batterie-telephone-navigation-velo/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/baterie-telefon-navigatie-bicicleta/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/phone-battery-bike-navigation/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/es/apps/defensive-pedal-100-factores-de-riesgo-vs-apps-de-mapas/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/defensive-pedal-100-risikofaktoren-vs-karten-apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/defensive-pedal-100-factores-de-riesgo-vs-apps-de-mapas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/defensive-pedal-100-facteurs-de-risque-vs-applications-de-cartographie/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/defensive-pedal-100-factori-de-risc-vs-aplicatii-de-harti/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/es/apps/defensive-pedal-factores-de-riesgo-vs-google-maps/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/defensive-pedal-risikofaktoren-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/defensive-pedal-risk-factors-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/defensive-pedal-factores-de-riesgo-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/defensive-pedal-facteurs-de-risque-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/defensive-pedal-factori-de-risc-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/defensive-pedal-risk-factors-vs-google-maps/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/apps/demasiado-trafico-paris-que-app/</loc>
@@ -1213,7 +1353,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/guides/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/" />
@@ -1232,6 +1372,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-to-cycle-safely/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/es/guides/encontrar-rutas-seguras-en-bici-en-ciudades-europeas/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/sichere-fahrradrouten-in-europaeischen-staedten-finden/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/encontrar-rutas-seguras-en-bici-en-ciudades-europeas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/trouver-des-itineraires-velo-surs-dans-les-villes-europeennes/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/cum-gasesti-trasee-sigure-de-bicicleta-in-orasele-europene/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/es/guides/ir-al-trabajo-en-bici-con-seguridad/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/sicher-mit-dem-fahrrad-zur-arbeit/" />
@@ -1240,6 +1390,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/aller-au-travail-a-velo-en-securite/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/cum-ajung-cu-bicicleta-in-siguranta-la-munca/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/get-to-work-by-bike-safely/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/es/guides/preguntas-frecuentes-navegacion-segura-en-bici-en-europa/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/faq-sichere-fahrradnavigation-in-europa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/preguntas-frecuentes-navegacion-segura-en-bici-en-europa/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/faq-navigation-velo-sure-en-europe/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/intrebari-frecvente-navigatie-sigura-cu-bicicleta-in-europa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/guides/ruta-en-bici-mas-segura/</loc>
@@ -1253,7 +1413,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -1263,7 +1423,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/alternatives-google-maps-velo/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/google-maps-alternativen-fahrrad/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/google-maps-alternatives-cycling/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/alternativas-google-maps-bici/" />
@@ -1273,7 +1433,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/alternatives-komoot-itineraires-plus-calmes/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/komoot-alternativen-ruhigere-routen/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/komoot-alternatives-quieter-routes/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/alternativas-komoot-rutas-mas-tranquilas/" />
@@ -1340,6 +1500,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-itineraires-velo-barcelone/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-barcelona/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-bike-routes-in-barcelona/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/fr/apps/application-itineraires-velo-plus-calmes/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-fuer-ruhigere-fahrradrouten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/app-for-calmer-bike-routes/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-rutas-bici-mas-tranquilas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-itineraires-velo-plus-calmes/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-mai-calme/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-calmer-bike-routes/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/application-pour-les-carrefours/</loc>
@@ -1432,6 +1602,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-commuting/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/fr/apps/application-villes-plus-calmes-a-velo/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-fuer-ruhigere-staedte-mit-dem-rad/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/app-for-quieter-cities-by-bike/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-ciudades-mas-tranquilas-en-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-villes-plus-calmes-a-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-orase-mai-linistite-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-quieter-cities-by-bike/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/fr/apps/application-voyage-velo-espagne/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-radtour-spanien/" />
@@ -1490,6 +1670,26 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/carte-velo-stress-circulation/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/harta-bicicleta-trafic-stresant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/fr/apps/defensive-pedal-100-facteurs-de-risque-vs-applications-de-cartographie/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/defensive-pedal-100-risikofaktoren-vs-karten-apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/defensive-pedal-100-factores-de-riesgo-vs-apps-de-mapas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/defensive-pedal-100-facteurs-de-risque-vs-applications-de-cartographie/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/defensive-pedal-100-factori-de-risc-vs-aplicatii-de-harti/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/fr/apps/defensive-pedal-facteurs-de-risque-vs-google-maps/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/defensive-pedal-risikofaktoren-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/defensive-pedal-risk-factors-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/defensive-pedal-factores-de-riesgo-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/defensive-pedal-facteurs-de-risque-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/defensive-pedal-factori-de-risc-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/defensive-pedal-risk-factors-vs-google-maps/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/en-plus-de-google-maps-pour-le-velo/</loc>
@@ -1643,7 +1843,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/guides/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/" />
@@ -1679,6 +1879,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-to-cycle-safely/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/fr/guides/faq-navigation-velo-sure-en-europe/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/faq-sichere-fahrradnavigation-in-europa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/preguntas-frecuentes-navegacion-segura-en-bici-en-europa/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/faq-navigation-velo-sure-en-europe/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/intrebari-frecvente-navigatie-sigura-cu-bicicleta-in-europa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/fr/guides/itineraire-velo-le-plus-sur/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/sicherste-fahrradroute/" />
@@ -1689,8 +1899,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/safest-bike-route/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/fr/guides/trouver-des-itineraires-velo-surs-dans-les-villes-europeennes/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/sichere-fahrradrouten-in-europaeischen-staedten-finden/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/encontrar-rutas-seguras-en-bici-en-ciudades-europeas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/trouver-des-itineraires-velo-surs-dans-les-villes-europeennes/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/cum-gasesti-trasee-sigure-de-bicicleta-in-orasele-europene/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/guides/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/" />
@@ -1719,6 +1939,26 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-to-cycle-safely/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/sichere-fahrradrouten-in-europaeischen-staedten-finden/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/encontrar-rutas-seguras-en-bici-en-ciudades-europeas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/trouver-des-itineraires-velo-surs-dans-les-villes-europeennes/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/cum-gasesti-trasee-sigure-de-bicicleta-in-orasele-europene/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/faq-sichere-fahrradnavigation-in-europa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/preguntas-frecuentes-navegacion-segura-en-bici-en-europa/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/faq-navigation-velo-sure-en-europe/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/intrebari-frecvente-navigatie-sigura-cu-bicicleta-in-europa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/guides/safest-bike-route/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/sicherste-fahrradroute/" />
@@ -1737,7 +1977,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/apps/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -1747,7 +1987,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/apps/alternative-google-maps-bicicleta/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/google-maps-alternativen-fahrrad/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/google-maps-alternatives-cycling/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/alternativas-google-maps-bici/" />
@@ -1767,7 +2007,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/apps/alternative-komoot-trasee-mai-linistite/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/komoot-alternativen-ruhigere-routen/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/komoot-alternatives-quieter-routes/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/alternativas-komoot-rutas-mas-tranquilas/" />
@@ -1866,6 +2106,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-commuting/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/ro/apps/aplicatie-orase-mai-linistite-bicicleta/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-fuer-ruhigere-staedte-mit-dem-rad/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/app-for-quieter-cities-by-bike/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-ciudades-mas-tranquilas-en-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-villes-plus-calmes-a-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-orase-mai-linistite-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-quieter-cities-by-bike/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/ro/apps/aplicatie-pentru-intersectii/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-fuer-kreuzungen/" />
@@ -1904,6 +2154,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-itineraires-velo-barcelone/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-barcelona/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-bike-routes-in-barcelona/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-mai-calme/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/app-fuer-ruhigere-fahrradrouten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/app-for-calmer-bike-routes/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-rutas-bici-mas-tranquilas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-itineraires-velo-plus-calmes/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-mai-calme/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-for-calmer-bike-routes/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/apps/aplicatie-tura-bicicleta-spania/</loc>
@@ -1974,6 +2234,26 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/sur-quelle-plateforme-application-itineraire-velo/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/de-pe-ce-platforma-aplicatie-rutare-bicicleta/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/which-platform-bike-routing-app/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/ro/apps/defensive-pedal-100-factori-de-risc-vs-aplicatii-de-harti/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/defensive-pedal-100-risikofaktoren-vs-karten-apps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/defensive-pedal-100-factores-de-riesgo-vs-apps-de-mapas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/defensive-pedal-100-facteurs-de-risque-vs-applications-de-cartographie/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/defensive-pedal-100-factori-de-risc-vs-aplicatii-de-harti/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/ro/apps/defensive-pedal-factori-de-risc-vs-google-maps/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/defensive-pedal-risikofaktoren-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/defensive-pedal-risk-factors-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/defensive-pedal-factores-de-riesgo-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/defensive-pedal-facteurs-de-risque-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/defensive-pedal-factori-de-risc-vs-google-maps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/defensive-pedal-risk-factors-vs-google-maps/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/apps/descarca-aplicatie-rute-mai-sigure-oras/</loc>
@@ -2127,7 +2407,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/guides/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/" />
@@ -2156,6 +2436,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/get-to-work-by-bike-safely/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/ro/guides/cum-gasesti-trasee-sigure-de-bicicleta-in-orasele-europene/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/sichere-fahrradrouten-in-europaeischen-staedten-finden/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/encontrar-rutas-seguras-en-bici-en-ciudades-europeas/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/trouver-des-itineraires-velo-surs-dans-les-villes-europeennes/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/cum-gasesti-trasee-sigure-de-bicicleta-in-orasele-europene/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/ro/guides/cum-pedalez-in-siguranta/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/wie-fahre-ich-sicher-fahrrad/" />
@@ -2164,5 +2454,15 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/comment-rouler-a-velo-en-securite/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/cum-pedalez-in-siguranta/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-to-cycle-safely/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/ro/guides/intrebari-frecvente-navigatie-sigura-cu-bicicleta-in-europa/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/faq-sichere-fahrradnavigation-in-europa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/preguntas-frecuentes-navegacion-segura-en-bici-en-europa/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/faq-navigation-velo-sure-en-europe/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/intrebari-frecvente-navigatie-sigura-cu-bicicleta-in-europa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/" />
   </url>
 </urlset>
