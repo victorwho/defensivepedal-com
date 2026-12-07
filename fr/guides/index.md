@@ -1,3 +1,9 @@
+---
+title: "Guides : se mettre au vélo dans une ville européenne — Defensive Pedal"
+description: "Une question par page, et la réponse d’abord. Comment aller au travail à vélo en sécurité ? Comment se mettre au vélotaf quand la circulation fait peur ? Comment rouler à vélo en sécurité ? Quel est l'itinéraire à vélo le plus sûr ?"
+image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
+---
+
 # Guides : se mettre au vélo dans une ville européenne
 
 Une question par page, et la réponse d’abord.
@@ -21,3 +27,7 @@ Aucun itinéraire n'est le plus sûr dans l'absolu, mais entre deux points il y 
 © 2026 Defensive Pedal SRL · [Accueil](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/fr/guides/) · [Applications](https://defensivepedal.tech/fr/apps/) · [Méthodologie](https://defensivepedal.tech/methodology) · [Confidentialité](https://defensivepedal.tech/privacy) · [Conditions d’utilisation](https://defensivepedal.tech/terms) · [Actualités (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/guides/) · [English](https://defensivepedal.tech/guides/) · [Español](https://defensivepedal.tech/es/guides/) · [Română](https://defensivepedal.tech/ro/guides/)
 
 Source: https://defensivepedal.tech/fr/guides/
+
+```json
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Defensive Pedal SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"CollectionPage","@id":"https://defensivepedal.tech/fr/guides/#webpage","url":"https://defensivepedal.tech/fr/guides/","name":"Guides : se mettre au vélo dans une ville européenne","inLanguage":"fr","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-06","hasPart":[{"@id":"https://defensivepedal.tech/fr/guides/aller-au-travail-a-velo-en-securite/#article"},{"@id":"https://defensivepedal.tech/fr/guides/commencer-le-velotaf/#article"},{"@id":"https://defensivepedal.tech/fr/guides/comment-rouler-a-velo-en-securite/#article"},{"@id":"https://defensivepedal.tech/fr/guides/itineraire-velo-le-plus-sur/#article"}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/fr/guides/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://defensivepedal.tech/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://defensivepedal.tech/fr/guides/"}]}]}
+```

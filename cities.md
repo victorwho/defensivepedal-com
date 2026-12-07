@@ -1,3 +1,9 @@
+---
+title: "Street-level cycling risk and planning simulator for cities — Defensive Pedal"
+description: "Predicted cycling risk for every street segment in your city, at a fraction of the cost of a survey, plus a simulator that shows what any planning change does to the whole network. Same model across 300 European cities."
+image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
+---
+
 For cities
 
 # Predict cycling risk on every street, then test your plan before you build it.
@@ -133,3 +139,7 @@ Prefer email? [victor@defensivepedal.com](mailto:victor@defensivepedal.com)
 © 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Consultancies](https://defensivepedal.tech/partners) · [Pedalability Index: Cycling Risk](https://defensivepedal.tech/pedalability-index/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms)
 
 Source: https://defensivepedal.tech/cities
+
+```json
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Defensive Pedal SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"WebSite","@id":"https://defensivepedal.tech/#website","url":"https://defensivepedal.tech/","name":"Defensive Pedal","inLanguage":"en","publisher":{"@id":"https://defensivepedal.tech/#organization"}},{"@type":"Service","@id":"https://defensivepedal.tech/cities#service","name":"Street Risk Review","serviceType":"Cycling risk assessment for municipalities","provider":{"@id":"https://defensivepedal.tech/#organization"},"areaServed":"Europe","url":"https://defensivepedal.tech/cities"},{"@type":"WebPage","@id":"https://defensivepedal.tech/cities#webpage","url":"https://defensivepedal.tech/cities","name":"Street-level cycling risk and planning simulator for cities — Defensive Pedal","inLanguage":"en","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-11-24"}]}
+```

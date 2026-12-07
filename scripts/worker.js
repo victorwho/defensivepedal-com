@@ -27,6 +27,7 @@ export default {
             'Content-Type': 'text/markdown; charset=utf-8',
             'Cache-Control': 'public, max-age=300, must-revalidate',
             'Vary': 'Accept',
+            'Content-Signal': 'search=yes, ai-input=yes, ai-train=yes', // same preferences as robots.txt
             'X-Markdown-Tokens': String(Math.ceil(text.length / 4)),
             'X-Content-Type-Options': 'nosniff',
             ...(url.pathname === '/' && { Link: HOME_LINK }),

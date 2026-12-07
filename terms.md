@@ -1,3 +1,9 @@
+---
+title: "Terms of Use — Defensive Pedal"
+description: "Terms of use for the Defensive Pedal cycling navigation app and website: safety disclaimer, licence to use the app, user content, limitation of liability and contact details."
+image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
+---
+
 # Terms of Use
 
 Last updated: 12 October 2026 · Applies to the Defensive Pedal app (Android and iOS) and defensivepedal.com
@@ -109,3 +115,7 @@ Email: [contact@defensivepedal.com](mailto:contact@defensivepedal.com)
 See also: [Home](https://defensivepedal.tech/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy Policy](https://defensivepedal.tech/privacy) · [Terms of Use](https://defensivepedal.tech/terms) · [Updates feed](https://defensivepedal.tech/feed.xml) · In Romanian: [Acasă](https://defensivepedal.tech/ro/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms)
 
 Source: https://defensivepedal.tech/terms
+
+```json
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Defensive Pedal SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"WebSite","@id":"https://defensivepedal.tech/#website","url":"https://defensivepedal.tech/","name":"Defensive Pedal","inLanguage":"en","publisher":{"@id":"https://defensivepedal.tech/#organization"}},{"@type":"WebPage","@id":"https://defensivepedal.tech/terms#webpage","url":"https://defensivepedal.tech/terms","name":"Terms of Use — Defensive Pedal","description":"Terms of use for the Defensive Pedal cycling navigation app and website: safety disclaimer, licence to use the app, user content, limitation of liability and contact details.","inLanguage":"en","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-11-28"}]}
+```

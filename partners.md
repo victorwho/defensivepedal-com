@@ -1,3 +1,9 @@
+---
+title: "Cycling risk evidence for consultancy bids — Defensive Pedal"
+description: "Win cycling bids with predicted risk for every street in the city and a simulator that tests your proposals, under your brand. One model across 300 European cities."
+image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
+---
+
 For consultancies
 
 # Win cycling bids with risk evidence for every street in the city.
@@ -60,3 +66,7 @@ Prefer email? [victor@defensivepedal.com](mailto:victor@defensivepedal.com)
 © 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Cities](https://defensivepedal.tech/cities) · [Pedalability Index: Cycling Risk](https://defensivepedal.tech/pedalability-index/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms)
 
 Source: https://defensivepedal.tech/partners
+
+```json
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Defensive Pedal SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"WebSite","@id":"https://defensivepedal.tech/#website","url":"https://defensivepedal.tech/","name":"Defensive Pedal","inLanguage":"en","publisher":{"@id":"https://defensivepedal.tech/#organization"}},{"@type":"WebPage","@id":"https://defensivepedal.tech/partners#webpage","url":"https://defensivepedal.tech/partners","name":"Cycling risk evidence for consultancy bids — Defensive Pedal","inLanguage":"en","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-11-24"},{"@type":"Service","@id":"https://defensivepedal.tech/partners#service","name":"White-label cycling risk layer","serviceType":"Cycling risk evidence for transport consultancies","provider":{"@id":"https://defensivepedal.tech/#organization"},"areaServed":"Europe","url":"https://defensivepedal.tech/partners"}]}
+```

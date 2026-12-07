@@ -33,7 +33,30 @@ export function toMarkdown(html, url) {
     .replace(/<\/?(p|div|section|article|figure|figcaption|ul|ol|details|br|hr|dl|dt|dd)\b[^>]*>/gi, '\n\n')
     .replace(/<[^>]+>/g, '');
   const text = decode(body).split('\n').map((l) => l.replace(/[ \t]+/g, ' ').trim()).join('\n').replace(/\n{3,}/g, '\n\n').trim();
-  return `${text}\n\nSource: ${SITE}${url}\n`;
+  return `${frontmatter(html)}${text}\n\nSource: ${SITE}${url}\n${jsonLd(html)}`;
+}
+
+// Same layout as Cloudflare's Markdown for Agents: YAML front matter from the meta tags, the body, then the page's JSON-LD.
+function frontmatter(html) {
+  const tags = html.match(/<meta\b[^>]*>/gi) || [];
+  const meta = (attr, name) => {
+    const tag = tags.find((t) => t.toLowerCase().includes(`${attr}="${name}"`));
+    const content = tag && /\bcontent="([^"]*)"/i.exec(tag);
+    return content ? decode(content[1]).trim() : '';
+  };
+  const fields = {
+    title: meta('name', 'title') || meta('property', 'og:title'),
+    description: meta('name', 'description') || meta('property', 'og:description'),
+    image: meta('property', 'og:image'),
+  };
+  const lines = Object.entries(fields).filter(([, v]) => v).map(([k, v]) => `${k}: ${JSON.stringify(v)}`);
+  return lines.length ? `---\n${lines.join('\n')}\n---\n\n` : '';
+}
+
+function jsonLd(html) {
+  const blocks = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)]
+    .map((m) => JSON.stringify(JSON.parse(m[1]))); // one line per script; a malformed block fails the build
+  return blocks.length ? `\n\`\`\`json\n${blocks.join('\n')}\n\`\`\`\n` : '';
 }
 
 export const markdownFile = (file) => file.replace(/\.html$/, '.md');

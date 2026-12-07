@@ -1,3 +1,9 @@
+---
+title: "Guides: starting to cycle in a European city — Defensive Pedal"
+description: "One question per page, answered first. How do I get to work safely by bike? How do I cycle safely? What is the safest bike route? How do I start cycling to work if traffic scares me?"
+image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
+---
+
 # Guides: starting to cycle in a European city
 
 One question per page, answered first.
@@ -21,3 +27,7 @@ Start with the route, not the bike. Traffic is what holds most would-be cyclists
 © 2026 Defensive Pedal SRL · [Home](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guides](https://defensivepedal.tech/guides/) · [Apps](https://defensivepedal.tech/apps/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms) · [Updates (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/guides/) · [Español](https://defensivepedal.tech/es/guides/) · [Français](https://defensivepedal.tech/fr/guides/) · [Română](https://defensivepedal.tech/ro/guides/)
 
 Source: https://defensivepedal.tech/guides/
+
+```json
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Defensive Pedal SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"CollectionPage","@id":"https://defensivepedal.tech/guides/#webpage","url":"https://defensivepedal.tech/guides/","name":"Guides: starting to cycle in a European city","inLanguage":"en","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-06","hasPart":[{"@id":"https://defensivepedal.tech/guides/get-to-work-by-bike-safely/#article"},{"@id":"https://defensivepedal.tech/guides/how-to-cycle-safely/#article"},{"@id":"https://defensivepedal.tech/guides/safest-bike-route/#article"},{"@id":"https://defensivepedal.tech/guides/start-cycling-to-work/#article"}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/guides/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://defensivepedal.tech/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://defensivepedal.tech/guides/"}]}]}
+```

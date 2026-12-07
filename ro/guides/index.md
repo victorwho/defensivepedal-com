@@ -1,3 +1,9 @@
+---
+title: "Ghiduri: cum începi să mergi cu bicicleta într-un oraș european — Defensive Pedal"
+description: "O întrebare pe pagină, cu răspunsul la început. Care e cea mai sigură rută cu bicicleta? Cum ajung pe bicicletă în siguranță la muncă? Cum pedalez în siguranță?"
+image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
+---
+
 # Ghiduri: cum începi să mergi cu bicicleta într-un oraș european
 
 O întrebare pe pagină, cu răspunsul la început.
@@ -17,3 +23,7 @@ Nimeni nu îți poate promite un drum fără risc, dar îl poți reduce, iar cel
 © 2026 Defensive Pedal SRL · [Acasă](https://defensivepedal.tech/ro/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Ghiduri](https://defensivepedal.tech/ro/guides/) · [Aplicații](https://defensivepedal.tech/ro/apps/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni](https://defensivepedal.tech/ro/terms) · [Noutăți (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/guides/) · [English](https://defensivepedal.tech/guides/) · [Español](https://defensivepedal.tech/es/guides/) · [Français](https://defensivepedal.tech/fr/guides/)
 
 Source: https://defensivepedal.tech/ro/guides/
+
+```json
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Defensive Pedal SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"CollectionPage","@id":"https://defensivepedal.tech/ro/guides/#webpage","url":"https://defensivepedal.tech/ro/guides/","name":"Ghiduri: cum începi să mergi cu bicicleta într-un oraș european","inLanguage":"ro","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-06","hasPart":[{"@id":"https://defensivepedal.tech/ro/guides/cea-mai-sigura-ruta-cu-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cum-ajung-cu-bicicleta-in-siguranta-la-munca/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cum-pedalez-in-siguranta/#article"}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/ro/guides/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://defensivepedal.tech/ro/"},{"@type":"ListItem","position":2,"name":"Ghiduri","item":"https://defensivepedal.tech/ro/guides/"}]}]}
+```

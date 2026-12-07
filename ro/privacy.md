@@ -1,3 +1,9 @@
+---
+title: "Politica de confidențialitate — Defensive Pedal"
+description: "Politica de confidențialitate a aplicației Defensive Pedal și a site-ului defensivepedal.com: ce date colectează aplicația pentru rutare, analiticele opționale, drepturile GDPR, cookie-urile și cum contactezi Antifragil SRL, compania din spatele aplicației."
+image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
+---
+
 # Politica de confidențialitate
 
 Ultima actualizare: 12 octombrie 2026 · Se aplică aplicației Defensive Pedal (Android și iOS) și site-ului defensivepedal.com
@@ -98,3 +104,7 @@ Confidențialitate: [privacy@defensivepedal.com](mailto:privacy@defensivepedal.c
 Vezi și: [Acasă](https://defensivepedal.tech/ro/) · [Metodologie](https://defensivepedal.tech/ro/methodology) · [Politica de confidențialitate](https://defensivepedal.tech/ro/privacy) · [Termeni și condiții](https://defensivepedal.tech/ro/terms) · [Fluxul de actualizări](https://defensivepedal.tech/feed.xml) · În engleză: [Home](https://defensivepedal.tech/) · [Methodology](https://defensivepedal.tech/methodology) · [Privacy](https://defensivepedal.tech/privacy) · [Terms](https://defensivepedal.tech/terms)
 
 Source: https://defensivepedal.tech/ro/privacy
+
+```json
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Defensive Pedal SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"WebSite","@id":"https://defensivepedal.tech/#website","url":"https://defensivepedal.tech/","name":"Defensive Pedal","inLanguage":"ro","publisher":{"@id":"https://defensivepedal.tech/#organization"}},{"@type":"WebPage","@id":"https://defensivepedal.tech/ro/privacy#webpage","url":"https://defensivepedal.tech/ro/privacy","name":"Politica de confidențialitate — Defensive Pedal","description":"Politica de confidențialitate a aplicației Defensive Pedal și a site-ului defensivepedal.com: ce date colectează aplicația pentru rutare, analiticele opționale, drepturile GDPR, cookie-urile și cum contactezi Antifragil SRL, compania din spatele aplicației.","inLanguage":"ro","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-11-28"}]}
+```
