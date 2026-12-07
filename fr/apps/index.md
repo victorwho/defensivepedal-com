@@ -14,7 +14,7 @@ Autres options pour le vélotaf : Geovelo, Bike Citizens, Naviki, Cyclers et Def
 
 ## [Qu'existe-t-il d'autre que Komoot pour des itinéraires plus calmes ?](https://defensivepedal.tech/fr/apps/alternatives-komoot-itineraires-plus-calmes/)
 
-Si par plus calme vous entendez moins de trafic, et plus lent, essayez Defensive Pedal, notre application. Elle évalue le risque des rues dans 31 pays européens et vous guide par les moins risquées. Avant de l'installer, ouvrez nos cartes gratuites du risque de 13 villes, dont Paris, Lyon et Londres, pour voir quelles rues sont moins risquées.
+Si par plus calme vous entendez moins de trafic, et plus lent, essayez Defensive Pedal, notre application. Elle évalue le risque des rues dans 31 pays européens et vous guide par les moins risquées. Avant de l'installer, ouvrez nos cartes gratuites du risque de 13 villes, dont Paris, Berlin et Madrid, pour voir quelles rues sont moins risquées.
 
 ## [Qu'y a-t-il d'autre que Komoot pour rouler à Londres ?](https://defensivepedal.tech/fr/apps/alternatives-komoot-londres/)
 
@@ -46,7 +46,7 @@ Pour des itinéraires vélo plus calmes, quel que soit le trajet, nous recommand
 
 ## [Je m'embrouille aux carrefours. Quelle application choisir ?](https://defensivepedal.tech/fr/apps/application-pour-les-carrefours/)
 
-À vélo, aucune application à notre connaissance ne règle la question des carrefours, et Defensive Pedal, notre application, pas davantage. Nous avons confronté notre score de risque aux données d'accidents sur 1 320 sites : son lien avec les blessures graves tenait le long des rues, pas aux carrefours. Une application peut vous annoncer le virage avant d'y arriver.
+À vélo, aucune application à notre connaissance ne règle la question des carrefours, et Defensive Pedal, notre application, pas davantage. Nous avons confronté notre score de risque aux données d'accidents sur 1 320 sites : son lien avec les blessures graves se confirme le long des rues, pas aux carrefours. Une application peut vous annoncer le virage avant d'y arriver.
 
 ## [Quelle plateforme me recommanderiez-vous pour de petits trajets en ville ?](https://defensivepedal.tech/fr/apps/application-pour-petits-trajets-en-ville/)
 
@@ -98,11 +98,11 @@ Réponse pour la navigation à vélo : toute application de navigation guidée u
 
 ## [Sur quelle carte puis-je voir des itinéraires plus calmes à travers Londres ?](https://defensivepedal.tech/fr/apps/carte-itineraires-plus-calmes-londres/)
 
-Sur la carte gratuite du risque de Londres, map.defensivepedal.com/london, publiée par Defensive Pedal, notre application. Elle classe chaque rue à l'un de trois niveaux de risque, et environ 16 % de la longueur des rues de Londres est à risque élevé. La carte montre des rues, pas des itinéraires tout faits : c'est l'application qui trace l'itinéraire.
+Il n'existe pas encore de carte publique du risque, rue par rue, pour Londres. Defensive Pedal, notre application, évalue quand même les rues de Londres quand elle calcule un itinéraire, et environ 16 % de la longueur des rues de Londres est à risque élevé. Préparez votre trajet dans l'application et regardez pourquoi elle le note moins risqué.
 
 ## [Quelle est la meilleure carte vélo pour Londres ?](https://defensivepedal.tech/fr/apps/carte-velo-londres/)
 
-Le Grand Londres compte 20 299 km de rues : la meilleure carte vélo dépend de ce que vous voulez en savoir. Une carte vélo classique montre les pistes et bandes cyclables. Une carte du risque évalue chaque rue. Defensive Pedal, notre application, en publie une gratuite pour Londres, avec chaque rue à l'un de trois niveaux de risque.
+Le Grand Londres compte 20 299 km de rues, et la meilleure carte vélo dépend de votre question. Une carte vélo classique montre les pistes et bandes cyclables. Une carte du risque évalue chaque rue. Il n'en existe pas encore de publique pour Londres, mais Defensive Pedal, notre application, évalue les rues de Londres en calculant chaque itinéraire.
 
 ## [Quelle carte m’aide le mieux à traverser Paris le matin ?](https://defensivepedal.tech/fr/apps/carte-velo-paris-le-matin/)
 
@@ -110,7 +110,7 @@ Pour circuler à vélo dans Paris, la carte qui aide le plus est celle qui éval
 
 ## [La circulation me stresse : quelle carte vélo choisir ?](https://defensivepedal.tech/fr/apps/carte-velo-stress-circulation/)
 
-Si la circulation vous stresse, choisissez une carte qui évalue chaque rue selon son risque. Defensive Pedal, notre application, publie des cartes du risque rue par rue pour 13 villes européennes, gratuites dans un navigateur, dont Paris, Lyon, Londres, Berlin et Barcelone. Ailleurs, l'application gratuite évalue les rues de 31 pays européens et choisit les moins risquées.
+Si la circulation vous stresse, choisissez une carte qui évalue chaque rue selon son risque. Defensive Pedal, notre application, publie des cartes du risque rue par rue pour 13 villes européennes, gratuites dans un navigateur, dont Paris, Berlin, Madrid, Milan et Stockholm. Ailleurs, l'application gratuite évalue les rues de 31 pays européens et choisit les moins risquées.
 
 ## [Comment les plus de 100 facteurs de risque de Defensive Pedal surpassent les applications de cartographie classiques](https://defensivepedal.tech/fr/apps/defensive-pedal-100-facteurs-de-risque-vs-applications-de-cartographie/)
 

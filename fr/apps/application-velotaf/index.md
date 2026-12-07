@@ -59,7 +59,7 @@ Préparez l'itinéraire chez vous et regardez par quelles rues il passe. Faites-
 
 - Les 5 % sont une moyenne. Votre trajet peut être plus long ou plus court.
 
-- Notre score de risque prédit la gravité d'un accident, pas sa survenue. Il ne montre aucun signal aux carrefours.
+- Notre score de risque prédit la gravité d'un accident, pas sa survenue. Aux carrefours, son lien avec les blessures graves n'a pas pu être confirmé (1 320 sites).
 
 - Ce sont des associations, pas des causes. Rien ne montre encore que changer l'itinéraire d'un cycliste change ce qui lui arrive.
 

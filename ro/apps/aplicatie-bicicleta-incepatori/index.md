@@ -60,7 +60,7 @@ Plănuiește traseul acasă și uită-te pe ce străzi te duce. Apoi parcurge-l 
 
 - Scorul nostru de risc prezice cât de grav se termină un accident, nu dacă el are loc.
 
-- Nu arată niciun semnal la intersecții, așa că fii atent la cele mari.
+- Verificarea noastră pe date despre accidente a confirmat legătura scorului cu rănirile grave de-a lungul străzilor; la intersecții nu a putut-o confirma (1.320 de locuri), așa că fii atent la cele mari. Tipul intersecției intră totuși în fiecare evaluare.
 
 - Sunt asocieri, nu cauze. Nimic nu arată deocamdată că schimbarea traseului schimbă ce i se întâmplă unui anumit biciclist.
 

@@ -60,7 +60,7 @@ Plan the route at home and look at which streets it picks. Then ride it on a wee
 
 - Our risk score predicts how badly a crash ends, not whether one happens.
 
-- It shows no signal at junctions, so give the big ones your full attention.
+- Our check against crash records confirmed the score's link with serious injury along streets; at junctions it could not confirm it (1,320 sites). Junction type still goes into every rating. Give the big ones your full attention.
 
 - These are associations, not causes. Nothing yet shows that rerouting one rider changes that rider's own outcome.
 

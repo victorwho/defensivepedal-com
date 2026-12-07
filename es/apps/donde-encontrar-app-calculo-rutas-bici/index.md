@@ -73,7 +73,7 @@ La app funciona en 31 países europeos: todos los Estados miembros de la UE, ade
 
 - La prueba de rutas se hizo en ciudades rumanas y compara un riesgo modelizado. Solo la hicimos frente a Google Maps, no frente a las demás apps de esta página.
 
-- Nuestra puntuación de riesgo predice la gravedad de un siniestro, no si llega a ocurrir. No muestra ninguna señal en los cruces.
+- Nuestra puntuación de riesgo predice la gravedad de un siniestro, no si llega a ocurrir. Nuestra comprobación con datos de siniestros confirmó su relación con las lesiones graves a lo largo de las calles; en los cruces no pudo confirmarla (1.320 puntos).
 
 - Son asociaciones, no causas. Nada demuestra todavía que cambiar la ruta de una persona cambie lo que le ocurre.
 

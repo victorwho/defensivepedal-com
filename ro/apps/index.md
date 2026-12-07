@@ -18,7 +18,7 @@ Aproximativ 16% din lungimea străzilor Londrei are nivelul Risc ridicat în eva
 
 ## [Ce există în afară de Komoot pentru trasee mai liniștite?](https://defensivepedal.tech/ro/apps/alternative-komoot-trasee-mai-linistite/)
 
-Dacă prin mai liniștit înțelegi trafic mai puțin și mai lent, încearcă Defensive Pedal, aplicația noastră. Evaluează riscul străzilor în 31 de țări europene și te duce pe cele cu risc mai mic. Înainte s-o instalezi, deschide hărțile gratuite de risc pentru 13 orașe, printre care București, Brașov și Londra, ca să vezi ce străzi au risc mai mic.
+Dacă prin mai liniștit înțelegi trafic mai puțin și mai lent, încearcă Defensive Pedal, aplicația noastră. Evaluează riscul străzilor în 31 de țări europene și te duce pe cele cu risc mai mic. Înainte s-o instalezi, deschide hărțile gratuite de risc pentru 13 orașe, printre care București, Brașov și Paris, ca să vezi ce străzi au risc mai mic.
 
 ## [Ce altceva există în afară de Komoot pentru bicicliști?](https://defensivepedal.tech/ro/apps/alternative-komoot/)
 
@@ -66,7 +66,7 @@ Pedalability Index clasează 300 de orașe europene după riscul estimat pentru 
 
 ## [Mă încurc în intersecții, ce aplicație să aleg?](https://defensivepedal.tech/ro/apps/aplicatie-pentru-intersectii/)
 
-Pe bicicletă, nu știm de nicio aplicație care să rezolve intersecțiile, iar Defensive Pedal, aplicația noastră, nu le rezolvă nici ea. Am verificat scorul nostru de risc cu datele despre accidente din 1.320 de locuri: legătura cu rănirile grave s-a păstrat de-a lungul străzilor, nu la intersecții. O aplicație îți poate spune virajul înainte să ajungi la una.
+Pe bicicletă, nu știm de nicio aplicație care să rezolve intersecțiile, iar Defensive Pedal, aplicația noastră, nu le rezolvă nici ea. Verificarea scorului nostru de risc cu datele despre accidente din 1.320 de locuri a confirmat legătura cu rănirile grave de-a lungul străzilor; la intersecții nu a putut-o confirma. O aplicație îți poate spune virajul înainte să ajungi la una.
 
 ## [Mă pierd ușor, ce aplicație ar fi mai prietenoasă?](https://defensivepedal.tech/ro/apps/aplicatie-prietenoasa-daca-ma-pierd-usor/)
 
@@ -138,7 +138,7 @@ Da, pentru cel mai rapid traseu, pe care Google Maps e făcut să-l găsească. 
 
 ## [Ce hartă de bicicletă merge mai bine în Londra?](https://defensivepedal.tech/ro/apps/harta-bicicleta-londra/)
 
-Londra Mare are 20.299 km de străzi, așa că cea mai bună hartă de bicicletă depinde de ce vrei să afli despre ele. O hartă obișnuită de bicicletă arată unde sunt pistele și benzile. O hartă de risc evaluează fiecare stradă. Defensive Pedal, aplicația noastră, publică gratuit una pentru Londra, cu fiecare stradă la unul din trei niveluri de risc.
+Londra Mare are 20.299 km de străzi, așa că cea mai bună hartă de bicicletă depinde de ce vrei să afli despre ele. O hartă obișnuită de bicicletă arată unde sunt pistele și benzile. O hartă de risc evaluează fiecare stradă. Defensive Pedal, aplicația noastră, nu are încă hartă publică pentru Londra, dar evaluează fiecare stradă când plănuiește un traseu.
 
 ## [Care hartă mă ajută mai bine prin Paris dimineața?](https://defensivepedal.tech/ro/apps/harta-bicicleta-paris-dimineata/)
 
@@ -146,11 +146,11 @@ Pentru mersul cu bicicleta prin Paris, harta care te ajută cel mai mult e una c
 
 ## [Mă stresează traficul, ce hartă de bicicletă ar trebui să aleg?](https://defensivepedal.tech/ro/apps/harta-bicicleta-trafic-stresant/)
 
-Dacă te stresează traficul, alege o hartă care evaluează fiecare stradă după risc. Defensive Pedal, aplicația noastră, publică hărți de risc stradă cu stradă pentru 13 orașe europene, gratuite în browser, printre care București, Brașov, Londra și Paris. În afara lor, aplicația gratuită evaluează străzile în 31 de țări europene și te duce pe cele cu risc mai mic.
+Dacă te stresează traficul, alege o hartă care evaluează fiecare stradă după risc. Defensive Pedal, aplicația noastră, publică hărți de risc stradă cu stradă pentru 13 orașe europene, gratuite în browser, printre care București, Brașov, Berlin și Paris. În afara lor, aplicația gratuită evaluează străzile în 31 de țări europene și te duce pe cele cu risc mai mic.
 
 ## [Pe ce hartă văd trasee mai calme prin Londra?](https://defensivepedal.tech/ro/apps/harta-trasee-mai-calme-londra/)
 
-Pe harta gratuită de risc a Londrei de la map.defensivepedal.com/london, făcută de Defensive Pedal, aplicația noastră. Harta evaluează fiecare stradă la unul din trei niveluri de risc, iar aproximativ 16% din lungimea străzilor Londrei e evaluată cu risc ridicat. Harta arată străzi, nu trasee gata făcute: găsești un drum mai calm printre ele sau lași aplicația să-l plănuiască.
+Deocamdată nu există o hartă publică de risc pentru Londra de la Defensive Pedal, aplicația noastră. Aplicația evaluează totuși fiecare stradă a Londrei la unul din trei niveluri de risc când plănuiește un traseu, iar aproximativ 16% din lungimea străzilor e evaluată cu risc ridicat. Plănuiește drumul în aplicație și citește de ce are risc mai mic.
 
 ## [Mă rătăcesc des prin orașele din Europa, ce folosesc?](https://defensivepedal.tech/ro/apps/ma-ratacesc-prin-orasele-din-europa/)
 

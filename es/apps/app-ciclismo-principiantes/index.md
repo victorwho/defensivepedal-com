@@ -60,7 +60,7 @@ Planifica la ruta en casa y mira por qué calles pasa. Después recórrela un fi
 
 - Nuestra puntuación de riesgo predice la gravedad de un siniestro, no si llega a ocurrir.
 
-- No muestra ninguna señal en los cruces: presta atención a los grandes.
+- Nuestra comprobación con datos de siniestros confirmó su relación con las lesiones graves a lo largo de las calles; en los cruces no pudo confirmarla (1.320 puntos). Aun así, el tipo de cruce forma parte de cada valoración. Presta atención a los grandes.
 
 - Son asociaciones, no causas. Nada demuestra todavía que cambiar la ruta de una persona cambie lo que le ocurre.
 

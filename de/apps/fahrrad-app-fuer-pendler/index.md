@@ -59,7 +59,7 @@ Plane die Route zu Hause und sieh dir an, über welche Straßen sie führt. Fahr
 
 - Die 5 % sind ein Durchschnitt. Dein eigener Weg kann länger oder kürzer ausfallen.
 
-- Unser Risiko-Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert. An Kreuzungen zeigt er kein Signal.
+- Unser Risiko-Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert. Unsere Prüfung an Unfalldaten hat seinen Zusammenhang mit schweren Verletzungen entlang der Straßen bestätigt; an Kreuzungen konnte sie ihn nicht bestätigen (1.320 Orte).
 
 - Es handelt sich um Zusammenhänge, nicht um Ursachen. Bisher zeigt nichts, dass eine andere Route für eine einzelne Person etwas am Ausgang ändert.
 

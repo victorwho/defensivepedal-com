@@ -60,7 +60,7 @@ Sí, con datos oficiales de siniestros de cinco países europeos: Alemania, Suiz
 
 - La prueba de rutas se hizo en ciudades rumanas y compara un riesgo modelizado. Solo la hicimos frente a Google Maps.
 
-- Nuestra puntuación de riesgo predice la gravedad de un siniestro, no si llega a ocurrir. No muestra ninguna señal en los cruces.
+- Nuestra puntuación de riesgo predice la gravedad de un siniestro, no si llega a ocurrir. Nuestra comprobación con datos de siniestros confirmó su relación con las lesiones graves a lo largo de las calles; en los cruces no pudo confirmarla (1.320 puntos).
 
 - Son asociaciones, no causas. Nada demuestra todavía que cambiar la ruta de una persona cambie lo que le ocurre.
 

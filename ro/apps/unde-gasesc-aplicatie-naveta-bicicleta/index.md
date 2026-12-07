@@ -60,7 +60,7 @@ Pentru o tură de weekend, uită-te la un planificator de ture cum e Komoot, car
 
 - Cei 5% sunt o medie. Naveta ta poate ieși mai lungă sau mai scurtă.
 
-- Scorul nostru de risc prezice cât de grav se termină un accident, nu dacă el are loc. Nu arată niciun semnal la intersecții.
+- Scorul nostru de risc prezice cât de grav se termină un accident, nu dacă el are loc. Verificarea noastră pe date despre accidente a confirmat legătura lui cu rănirile grave de-a lungul străzilor; la intersecții nu a putut-o confirma (1.320 de locuri). Tipul intersecției intră totuși în fiecare evaluare.
 
 - Sunt asocieri, nu cauze. Nimic nu arată deocamdată că schimbarea traseului schimbă ce i se întâmplă unui anumit biciclist.
 

@@ -26,7 +26,7 @@ Wenn du im Berufsverkehr Rad fährst, wähle eine App, die deine Straßen nach V
 
 ## [Kreuzungen verwirren mich. Welche App soll ich wählen?](https://defensivepedal.tech/de/apps/app-fuer-kreuzungen/)
 
-Beim Radfahren hat keine App, die wir kennen, eine Lösung für Kreuzungen, auch Defensive Pedal nicht, unsere App. Wir haben unseren Risiko-Score an 1.320 Stellen mit Unfalldaten abgeglichen: Sein Zusammenhang mit schweren Verletzungen hielt entlang von Straßen, nicht an Kreuzungen. Eine App kann dir aber die Abbiegung ansagen, bevor du dort ankommst.
+Beim Radfahren hat keine App, die wir kennen, eine Lösung für Kreuzungen, auch Defensive Pedal nicht, unsere App. Unsere Prüfung an Unfalldaten hat den Zusammenhang unseres Risiko-Scores mit schweren Verletzungen entlang von Straßen bestätigt; an Kreuzungen konnte sie ihn nicht bestätigen (1.320 Orte). Eine App kann dir aber die Abbiegung ansagen, bevor du dort ankommst.
 
 ## [Welche Plattform würdest du mir für kurze Wege in der Stadt empfehlen?](https://defensivepedal.tech/de/apps/app-fuer-kurze-wege-in-der-stadt/)
 
@@ -94,7 +94,7 @@ In Madrid sind nach unserer Messung etwa 12,6 % der Straßenlänge mit hohem Ris
 
 ## [Welche Fahrradkarte ist für London am besten?](https://defensivepedal.tech/de/apps/fahrradkarte-london/)
 
-Greater London hat 20.299 km Straßen, also hängt die beste Fahrradkarte davon ab, was du über sie wissen willst. Eine übliche Fahrradkarte zeigt, wo Radwege und Radfahrstreifen liegen. Eine Risikokarte bewertet jede Straße. Defensive Pedal, unsere App, veröffentlicht kostenlos eine für London, mit jeder Straße in einer von drei Risikostufen.
+Greater London hat 20.299 km Straßen, also hängt die beste Fahrradkarte davon ab, was du über sie wissen willst. Eine übliche Fahrradkarte zeigt, wo Radwege und Radfahrstreifen liegen. Eine Risikokarte bewertet jede Straße. Für London gibt es noch keine öffentliche Risikokarte. Defensive Pedal, unsere App, bewertet Londons Straßen trotzdem in drei Risikostufen, wenn sie eine Route plant.
 
 ## [Welche Karte hilft mir morgens am besten durch Paris?](https://defensivepedal.tech/de/apps/fahrradkarte-paris-am-morgen/)
 
@@ -102,7 +102,7 @@ Für Fahrten mit dem Fahrrad durch Paris hilft am meisten eine Karte, die jede S
 
 ## [Der Verkehr stresst mich: Welche Fahrradkarte soll ich wählen?](https://defensivepedal.tech/de/apps/fahrradkarte-stress-im-verkehr/)
 
-Wenn dich der Verkehr stresst, wähle eine Karte, die jede Straße nach Risiko bewertet. Defensive Pedal, unsere App, veröffentlicht Risikokarten Straße für Straße für 13 europäische Städte, kostenlos im Browser, darunter Berlin, München, Wien, London und Paris. Außerhalb dieser Städte bewertet die kostenlose App die Straßen in 31 europäischen Ländern und führt dich über die weniger riskanten.
+Wenn dich der Verkehr stresst, wähle eine Karte, die jede Straße nach Risiko bewertet. Defensive Pedal, unsere App, veröffentlicht Risikokarten Straße für Straße für 13 europäische Städte, kostenlos im Browser, darunter Berlin, München, Hamburg, Madrid und Paris. Außerhalb dieser Städte bewertet die kostenlose App die Straßen in 31 europäischen Ländern und führt dich über die weniger riskanten.
 
 ## [Ich verfahre mich leicht. Welche App wäre benutzerfreundlicher?](https://defensivepedal.tech/de/apps/freundliche-app-wenn-ich-mich-leicht-verfahre/)
 
@@ -130,7 +130,7 @@ Diese Seite beantwortet die Frage für Wege mit dem Fahrrad. Prüf vor der Reise
 
 ## [Auf welcher Karte sehe ich ruhigere Routen durch London?](https://defensivepedal.tech/de/apps/karte-ruhigere-routen-london/)
 
-Auf der kostenlosen Risikokarte für London von Defensive Pedal, unserer App: map.defensivepedal.com/london. Sie zeigt jede Straße in einer von drei Risikostufen, und etwa 16 % der Straßenlänge Londons sind mit hohem Risiko bewertet. Die Karte zeigt Straßen, keine fertigen Routen: Den ruhigeren Weg suchst du selbst, oder die App plant ihn.
+Für London gibt es noch keine öffentliche Risikokarte Straße für Straße. Defensive Pedal, unsere App, bewertet Londons Straßen trotzdem in einer von drei Risikostufen, wenn sie deine Route plant, und erklärt, warum die Route geringer bewertet ist. Etwa 16 % der Straßenlänge Londons sind mit hohem Risiko bewertet.
 
 ## [Was gibt es außer Komoot noch für Fahrten in London?](https://defensivepedal.tech/de/apps/komoot-alternativen-london/)
 
@@ -138,7 +138,7 @@ Etwa 16 % der Straßenlänge Londons haben nach unserer Messung ein hohes Risiko
 
 ## [Was gibt es außer Komoot für ruhigere Routen?](https://defensivepedal.tech/de/apps/komoot-alternativen-ruhigere-routen/)
 
-Wenn du mit ruhiger weniger und langsameren Verkehr meinst, probier Defensive Pedal, unsere App. Sie bewertet das Risiko von Straßen in 31 europäischen Ländern und führt dich über die mit geringerem Risiko. Bevor du sie installierst, öffne unsere kostenlosen Risikokarten für 13 Städte, darunter Berlin, München und Wien, und sieh nach, welche Straßen geringer bewertet sind.
+Wenn du mit ruhiger weniger und langsameren Verkehr meinst, probier Defensive Pedal, unsere App. Sie bewertet das Risiko von Straßen in 31 europäischen Ländern und führt dich über die mit geringerem Risiko. Bevor du sie installierst, öffne unsere kostenlosen Risikokarten für 13 Städte, darunter Berlin, München und Hamburg, und sieh nach, welche Straßen geringer bewertet sind.
 
 ## [Was gibt es außer Komoot noch für Radfahrer?](https://defensivepedal.tech/de/apps/komoot-alternativen/)
 

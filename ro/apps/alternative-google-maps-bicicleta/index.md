@@ -58,7 +58,7 @@ Apoi parcurge varianta o dată într-un weekend, când drumurile sunt mai liniș
 
 - Testul compară riscul modelat. Nu numără ce li s-a întâmplat celor care au mers pe acele trasee.
 
-- Scorul nostru de risc prezice cât de grav se termină un accident, nu dacă el are loc. Nu arată niciun semnal la intersecții.
+- Scorul nostru de risc prezice cât de grav se termină un accident, nu dacă el are loc. Verificarea noastră pe date despre accidente a confirmat legătura lui cu rănirile grave de-a lungul străzilor; la intersecții nu a putut-o confirma (1.320 de locuri). Tipul intersecției intră totuși în fiecare evaluare.
 
 - Sunt asocieri, nu cauze. Nimic nu arată deocamdată că schimbarea traseului schimbă ce i se întâmplă unui anumit biciclist.
 

@@ -111,7 +111,7 @@ See also: Home · Methodology · Privacy Policy · Terms of Use · Updates feed 
 ## What this score doesn't tell you
 
 The score predicts how badly a crash ends (injury severity), not whether a crash happens.
-It was checked against official crash records from major European cities in five countries. That check found the score's signal along streets and not at junctions, where much urban cycling harm happens.
+It was checked against official crash records from major European cities in five countries. That check confirmed the score's link with serious injury along streets; at junctions it could not confirm it (1,320 sites). Junction type still goes into every rating.
 The figures are associations, not causes. Nothing yet shows that changing one rider's route changes their outcome.
 A city's score is an average over its whole street network. Risk changes street by street.
 

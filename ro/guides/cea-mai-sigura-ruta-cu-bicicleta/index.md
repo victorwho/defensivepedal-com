@@ -52,7 +52,7 @@ Pentru 13 orașe, printre care București și Brașov, poți vedea și evaluarea
 
 - Noi facem Defensive Pedal, deci citește părțile despre aplicație ca pe părerea celui care a făcut-o.
 
-- Scorul nostru de risc prezice cât de grav se termină un accident, nu dacă el are loc. Nu arată niciun semnal la intersecții, iar orice rută are intersecții.
+- Scorul nostru de risc prezice cât de grav se termină un accident, nu dacă el are loc. Verificarea noastră pe date despre accidente a confirmat legătura lui cu rănirile grave de-a lungul străzilor; la intersecții nu a putut-o confirma (1.320 de locuri). Tipul intersecției intră totuși în fiecare evaluare. Orice rută are intersecții.
 
 - Notele despre tipurile de piste descriu cum le notează modelul nostru. Nu sunt efecte măsurate ale fiecărui tip.
 

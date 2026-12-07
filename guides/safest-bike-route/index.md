@@ -52,7 +52,7 @@ For 13 cities you can also see every street's rating on a free map at [map.defen
 
 - We make Defensive Pedal, so read the parts about it as the maker's view.
 
-- Our risk score predicts how badly a crash ends, not whether one happens. It shows no signal at junctions, and every route has junctions.
+- Our risk score predicts how badly a crash ends, not whether one happens. Our check against crash records confirmed its link with serious injury along streets; at junctions it could not confirm it (1,320 sites). Junction type still goes into every rating.
 
 - The lane-type notes describe how our model scores each type. They are not measured effects of each lane.
 

@@ -73,7 +73,7 @@ Aplicația funcționează în 31 de țări europene: toate statele membre UE, pl
 
 - Testul de rutare a fost făcut în orașe din România și compară riscul modelat. Am testat doar față de Google Maps, nu față de celelalte aplicații de pe această pagină.
 
-- Scorul nostru de risc prezice cât de grav se termină un accident, nu dacă el are loc. Nu arată niciun semnal la intersecții.
+- Scorul nostru de risc prezice cât de grav se termină un accident, nu dacă el are loc. Verificarea noastră pe date despre accidente a confirmat legătura lui cu rănirile grave de-a lungul străzilor; la intersecții nu a putut-o confirma (1.320 de locuri). Tipul intersecției intră totuși în fiecare evaluare.
 
 - Sunt asocieri, nu cauze. Nimic nu arată deocamdată că schimbarea traseului schimbă ce i se întâmplă unui anumit biciclist.
 

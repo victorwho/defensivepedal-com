@@ -35,7 +35,7 @@
         "heading": "Ce nu spune acest scor",
         "paragraphs": [
           "Scorul arată cât de grav se poate termina un accident (gravitatea rănilor), nu dacă se produce unul.",
-          "A fost verificat pe evidențele oficiale de accidente din orașe mari din cinci țări europene. Verificarea a găsit semnal de-a lungul străzilor, nu și în intersecții, unde au loc multe dintre rănirile bicicliștilor în orașe.",
+          "A fost verificat pe evidențele oficiale de accidente din orașe mari din cinci țări europene. Verificarea a confirmat legătura scorului cu rănirile grave de-a lungul străzilor; la intersecții nu a putut-o confirma (1.320 de locuri). Tipul intersecției intră totuși în fiecare evaluare.",
           "Sunt asocieri, nu cauze. Deocamdată nimic nu arată că, schimbându-și traseul, un biciclist își schimbă propriul risc.",
           "Scorul unui oraș este o medie pe toată rețeaua lui de străzi. Riscul diferă de la o stradă la alta."
         ]
@@ -87,7 +87,7 @@
         "faq_score_q": "Ce înseamnă scorul de {score} al orașului {city}?",
         "faq_score_a": "{city} este pe locul {rank_ord} dintre cele 300 de orașe europene din Pedalability Index 2026. Indexul merge de la 0 la 100, pe o scală fixă. Scor mai mare înseamnă risc evaluat mai mic. Un scor de 0,0 înseamnă ultimul loc dintre cele 300 de orașe, nu lipsa oricărei siguranțe, și niciun scor nu înseamnă că un oraș e lipsit de risc.",
         "faq_crash_q": "Spune scorul cât de probabil este un accident în {city}?",
-        "faq_crash_a": "Nu. Scorul arată cât de grav se poate termina un accident, nu dacă se produce unul. Nu arată niciun semnal în intersecții, unde au loc multe dintre rănirile bicicliștilor în orașe.",
+        "faq_crash_a": "Nu. Scorul arată cât de grav se poate termina un accident, nu dacă se produce unul. Verificarea cu datele despre accidente a confirmat legătura lui cu rănirile grave de-a lungul străzilor; la intersecții nu a putut-o confirma. Tipul intersecției intră totuși în fiecare evaluare.",
         "updated": "Actualizat pe {date} · Victor Rotariu · <a href=\"/ro/methodology\">Cum se calculează scorul</a>",
         "source": "Date: <a href=\"/pedalability-index/data/eu300_city_index.csv\">fișierul cu orașele din Pedalability Index 2026</a> (CSV, CC BY 4.0). Clasamentul complet: <a href=\"/pedalability-index/\">Pedalability Index 2026</a> (în engleză).",
         "app": "Defensive Pedal este o aplicație de navigație pentru bicicliști care ocolește străzile cu risc ridicat. <a href=\"https://smartlinkg.vercel.app/get?utm_source=web&amp;utm_content={slug}\">Instalează aplicația</a>.",
@@ -136,7 +136,7 @@
         "heading": "Ce que ce score ne dit pas",
         "paragraphs": [
           "Le score prédit la gravité des blessures en cas d’accident, pas la probabilité qu’un accident se produise.",
-          "Il a été confronté aux relevés officiels d’accidents de grandes villes européennes dans cinq pays. Cette vérification a trouvé un signal le long des rues, mais pas aux carrefours, où se produit une grande partie des blessures de cyclistes en ville.",
+          "Il a été confronté aux relevés officiels d’accidents de grandes villes européennes dans cinq pays. Cette vérification a confirmé le lien du score avec les blessures graves le long des rues ; aux carrefours, elle n’a pas pu le confirmer (1 320 sites). Le type de carrefour entre malgré tout dans chaque évaluation.",
           "Ce sont des associations, pas des causes. Rien ne montre encore qu’un cycliste qui change d’itinéraire modifie pour autant son propre risque.",
           "Le score d’une ville est une moyenne sur l’ensemble de son réseau de rues. Le risque change d’une rue à l’autre."
         ]
@@ -187,7 +187,7 @@
         "faq_score_q": "Que signifie le score de {score} de {city} ?",
         "faq_score_a": "Il place {city} au {rank_ord} rang des 300 villes européennes du Pedalability Index 2026. L’indice va de 0 à 100 sur une échelle fixe. Plus le score est élevé, plus le risque évalué est faible. Un score de 0,0 désigne la ville la moins bien classée des 300, pas une absence de sécurité, et aucun score ne signifie qu’une ville est sans risque.",
         "faq_crash_q": "Le score indique-t-il la probabilité d’un accident à {city} ?",
-        "faq_crash_a": "Non. Le score prédit la gravité d’un accident, pas sa probabilité. Il ne montre pas non plus de signal aux carrefours, où se produit une grande partie des blessures de cyclistes en ville.",
+        "faq_crash_a": "Non. Le score prédit la gravité d’un accident, pas sa probabilité. La vérification sur les données d’accidents a confirmé son lien avec les blessures graves le long des rues ; aux carrefours, elle n’a pas pu le confirmer. Le type de carrefour entre malgré tout dans chaque évaluation.",
         "updated": "Mis à jour le {date} · Victor Rotariu · <a href=\"/methodology\">Comment le score est calculé</a> (en anglais)",
         "source": "Données : <a href=\"/pedalability-index/data/eu300_city_index.csv\">fichier des villes du Pedalability Index 2026</a> (CSV, CC BY 4.0). Classement complet : <a href=\"/pedalability-index/\">Pedalability Index 2026</a> (en anglais).",
         "app": "Defensive Pedal est une application de navigation à vélo qui contourne les rues les plus risquées. <a href=\"https://smartlinkg.vercel.app/get?utm_source=web&amp;utm_content={slug}\">Télécharger l’application</a>.",
@@ -370,7 +370,7 @@
     "heading": "What this score doesn't tell you",
     "paragraphs": [
       "The score predicts how badly a crash ends (injury severity), not whether a crash happens.",
-      "It was checked against official crash records from major European cities in five countries. That check found the score's signal along streets and not at junctions, where much urban cycling harm happens.",
+      "It was checked against official crash records from major European cities in five countries. That check confirmed the score's link with serious injury along streets; at junctions it could not confirm it (1,320 sites). Junction type still goes into every rating.",
       "The figures are associations, not causes. Nothing yet shows that changing one rider's route changes their outcome.",
       "A city's score is an average over its whole street network. Risk changes street by street."
     ]
@@ -418,7 +418,7 @@
     "faq_score_q": "What does {city}'s score of {score} mean?",
     "faq_score_a": "It places {city} {rank_ord} of the 300 European cities in the Pedalability Index 2026. The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities, not an absence of safety, and no score means a city is free of risk.",
     "faq_crash_q": "Does the score say how likely a crash is in {city}?",
-    "faq_crash_a": "No. The score predicts how badly a crash ends, not whether one happens. It also has no signal at junctions, where much urban cycling harm happens.",
+    "faq_crash_a": "No. The score predicts how badly a crash ends, not whether one happens. Our check against crash records confirmed its link with serious injury along streets; at junctions it could not confirm it. Junction type still goes into every rating.",
     "updated": "Updated {date} · Victor Rotariu · <a href=\"/methodology\">How the score works</a>",
     "source": "Data: <a href=\"/pedalability-index/data/eu300_city_index.csv\">Pedalability Index 2026 city file</a> (CSV, CC BY 4.0). Full ranking: <a href=\"/pedalability-index/\">Pedalability Index 2026</a>.",
     "app": "Defensive Pedal is a cycling navigation app that routes around higher-risk streets. <a href=\"https://smartlinkg.vercel.app/get?utm_source=web&amp;utm_content={slug}\">Get the app</a>.",
@@ -458,7 +458,7 @@
       },
       {
         "q": "Does a high score mean a city is safe to cycle in?",
-        "a": "No. The score compares cities with each other. It predicts how badly a crash ends (injury severity), not whether one happens, and it has no signal at junctions. A score of 0.0 means the lowest of the 300 cities, not an absence of safety."
+        "a": "No. The score compares cities with each other. It predicts how badly a crash ends (injury severity), not whether one happens. Our check against crash records could not confirm its link with serious injury at junctions, though junction type goes into every rating. A score of 0.0 means the lowest of the 300 cities, not an absence of safety."
       }
     ]
   },

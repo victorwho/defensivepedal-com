@@ -59,7 +59,7 @@ Plan the route at home and look at which streets it picks. Ride it once on a wee
 
 - The 5% is an average. Your own commute may come out longer or shorter.
 
-- Our risk score predicts how badly a crash ends, not whether one happens. It shows no signal at junctions.
+- Our risk score predicts how badly a crash ends, not whether one happens. Our check against crash records confirmed its link with serious injury along streets; at junctions it could not confirm it (1,320 sites). Junction type still goes into every rating.
 
 - These are associations, not causes. Nothing yet shows that rerouting one rider changes that rider's own outcome.
 

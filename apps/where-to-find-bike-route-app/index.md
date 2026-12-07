@@ -68,7 +68,7 @@ We checked the score against official crash records from five European countries
 
 - The routing test ran in Romanian cities and compares modelled risk. We tested against Google Maps only, not the other apps in the table.
 
-- Our risk score predicts how badly a crash ends, not whether one happens. It shows no signal at junctions.
+- Our risk score predicts how badly a crash ends, not whether one happens. Our check against crash records confirmed its link with serious injury along streets; at junctions it could not confirm it (1,320 sites). Junction type still goes into every rating.
 
 - These are associations, not causes. Nothing yet shows that rerouting one rider changes that rider's own outcome.
 

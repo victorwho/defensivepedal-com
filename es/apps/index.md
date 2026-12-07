@@ -22,7 +22,7 @@ Alrededor del 16 % de la longitud de las calles de Londres tiene riesgo alto seg
 
 ## [¿Qué hay aparte de Komoot para rutas más tranquilas?](https://defensivepedal.tech/es/apps/alternativas-komoot-rutas-mas-tranquilas/)
 
-Si por más tranquila entiendes una calle con menos tráfico y más lento, prueba Defensive Pedal, nuestra app. Valora el riesgo de las calles en 31 países europeos y te lleva por las de menor riesgo. Antes de instalarla, abre nuestros mapas gratuitos de riesgo de 13 ciudades, como Barcelona, Londres y París, para ver qué calles tienen menor riesgo.
+Si por más tranquila entiendes una calle con menos tráfico y más lento, prueba Defensive Pedal, nuestra app. Valora el riesgo de las calles en 31 países europeos y te lleva por las de menor riesgo. Antes de instalarla, abre nuestros mapas gratuitos de riesgo de 13 ciudades, como Madrid, Berlín y París, para ver qué calles tienen menor riesgo.
 
 ## [¿Qué más hay aparte de Komoot para ciclistas?](https://defensivepedal.tech/es/apps/alternativas-komoot/)
 
@@ -70,7 +70,7 @@ Para ir en bici en hora punta, elige una app que escoja tus calles según su rie
 
 ## [Los cruces me confunden. ¿Qué app debería elegir?](https://defensivepedal.tech/es/apps/app-para-los-cruces/)
 
-En bici, no conocemos ninguna app que resuelva los cruces, y Defensive Pedal, nuestra app, tampoco lo hace. Comparamos nuestra puntuación de riesgo con los datos de siniestros en 1.320 puntos: su relación con las lesiones graves se mantuvo a lo largo de las calles, no en los cruces. Una app sí puede indicarte el giro antes de llegar.
+En bici, no conocemos ninguna app que resuelva los cruces, y Defensive Pedal, nuestra app, tampoco lo hace. Nuestra comprobación con datos de siniestros confirmó la relación de la puntuación con las lesiones graves a lo largo de las calles; en los cruces no pudo confirmarla (1.320 puntos). Una app sí puede indicarte el giro antes de llegar.
 
 ## [¿Qué plataforma me recomiendas para trayectos cortos por la ciudad?](https://defensivepedal.tech/es/apps/app-para-trayectos-cortos-por-ciudad/)
 
@@ -146,11 +146,11 @@ Sí, para la ruta en bici más rápida, que es para lo que está pensado. No lo 
 
 ## [El tráfico me estresa: ¿qué mapa para bici debería elegir?](https://defensivepedal.tech/es/apps/mapa-bici-estres-trafico/)
 
-Si el tráfico te estresa, elige un mapa que valore el riesgo de cada calle. Defensive Pedal, nuestra app, publica mapas de riesgo calle por calle de 13 ciudades europeas, gratis en el navegador, como Barcelona, Londres, París y Berlín. Fuera de ellas, la app gratuita valora las calles de 31 países europeos y elige las de menor riesgo.
+Si el tráfico te estresa, elige un mapa que valore el riesgo de cada calle. Defensive Pedal, nuestra app, publica mapas de riesgo calle por calle de 13 ciudades europeas, gratis en el navegador, como Madrid, París, Berlín y Múnich. Fuera de ellas, la app gratuita valora las calles de 31 países europeos y elige las de menor riesgo.
 
 ## [¿Qué mapa para bici funciona mejor en Londres?](https://defensivepedal.tech/es/apps/mapa-bici-londres/)
 
-El Gran Londres tiene 20.299 km de calles, y el mejor mapa para bici depende de lo que quieras saber. Un mapa ciclista normal muestra dónde están los carriles y las vías ciclistas. Un mapa de riesgo valora cada calle. Defensive Pedal, nuestra app, publica uno gratis para Londres, con cada calle en uno de tres niveles de riesgo.
+El Gran Londres tiene 20.299 km de calles, y el mejor mapa para bici depende de lo que quieras saber. Un mapa ciclista normal muestra dónde están los carriles y las vías ciclistas. Un mapa de riesgo valora cada calle. Para Londres aún no publicamos uno, pero Defensive Pedal, nuestra app, valora sus calles al planificar una ruta.
 
 ## [¿Qué mapa me ayuda más a moverme por París por la mañana?](https://defensivepedal.tech/es/apps/mapa-bici-paris-por-la-manana/)
 
@@ -158,7 +158,7 @@ Para moverte en bici por París, el mapa que más ayuda es uno que valore el rie
 
 ## [¿En qué mapa puedo ver rutas más tranquilas por Londres?](https://defensivepedal.tech/es/apps/mapa-rutas-mas-tranquilas-londres/)
 
-En el mapa de riesgo gratuito de Londres de Defensive Pedal, nuestra app: map.defensivepedal.com/london. Muestra cada calle en uno de tres niveles de riesgo, y cerca del 16 % de la longitud de las calles de Londres tiene riesgo alto. El mapa muestra calles, no rutas hechas: el camino más tranquilo lo buscas tú o lo calcula la app.
+Todavía no hay un mapa público de riesgo calle a calle para Londres. Defensive Pedal, nuestra app, valora igualmente las calles de Londres, cada una en uno de tres niveles de riesgo, cuando planifica una ruta, y explica por qué esa ruta tiene menor riesgo. Cerca del 16 % de la longitud de las calles de Londres tiene riesgo alto.
 
 ## [Me pierdo a menudo en las ciudades europeas. ¿Qué debería usar?](https://defensivepedal.tech/es/apps/me-pierdo-en-ciudades-europeas/)
 

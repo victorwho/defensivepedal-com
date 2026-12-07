@@ -22,7 +22,7 @@ For calmer bike routes on any trip, we recommend Defensive Pedal, which we make.
 
 ## [Junctions confuse me. Which app should I choose?](https://defensivepedal.tech/apps/app-for-confusing-junctions/)
 
-For riding a bike, no app we know of solves junctions, and Defensive Pedal, which we make, does not either. We checked our risk score against crash records at 1,320 sites: its link with serious injury held along streets, not at junctions. What an app can still do is tell you the turn before you reach one.
+For riding a bike, no app we know of solves junctions, and Defensive Pedal, which we make, does not either. We checked our risk score against crash records at 1,320 sites: it confirmed the link with serious injury along streets but not at junctions. What an app can still do is tell you the turn before you reach one.
 
 ## [Which app do you recommend for quieter cities by bike?](https://defensivepedal.tech/apps/app-for-quieter-cities-by-bike/)
 
@@ -70,11 +70,11 @@ Defensive Pedal, which we make, has a Premium feature for this: Cool Routing, wh
 
 ## [Traffic stresses me out. Which bike map should I choose?](https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/)
 
-If traffic stresses you, choose a map that rates every street for risk. Defensive Pedal, which we make, publishes street-by-street risk maps for 13 European cities, free in a browser, including London, Paris, Berlin, Barcelona and Bucharest. Outside those cities, our free app rates streets in 31 European countries and plans routes along the lower-risk ones.
+If traffic stresses you, choose a map that rates every street for risk. Defensive Pedal, which we make, publishes street-by-street risk maps for 13 European cities, free in a browser, including Paris, Berlin, Madrid, Amsterdam and Bucharest. Outside those cities, our free app rates streets in 31 European countries and plans routes along the lower-risk ones.
 
 ## [Which bike map works best in London?](https://defensivepedal.tech/apps/bike-map-london/)
 
-Greater London has 20,299 km of streets, so the best bike map depends on what you want to know about them. An ordinary bike map shows where the lanes and paths are. A risk map rates every street. Defensive Pedal, which we make, publishes a free one for London, with each street at one of three risk levels.
+Greater London has 20,299 km of streets, so the best bike map depends on what you want to know about them. An ordinary bike map shows where the lanes and paths are. A risk map rates every street. Our app, Defensive Pedal, has no public London map yet, but it rates every London street when it plans a route.
 
 ## [Which map helps me best through Paris in the morning?](https://defensivepedal.tech/apps/bike-map-paris-morning/)
 
@@ -134,7 +134,7 @@ About 16% of London's street length is rated High risk by our measure, so the an
 
 ## [What is there besides Komoot for quieter routes?](https://defensivepedal.tech/apps/komoot-alternatives-quieter-routes/)
 
-If quieter means streets with less and slower traffic, try Defensive Pedal, which we make. It rates streets for risk in 31 European countries and routes you along the lower-risk ones. Before installing anything, open our free street-by-street risk maps for 13 cities, including London, Paris and Berlin, to see which streets rate lower-risk.
+If quieter means streets with less and slower traffic, try Defensive Pedal, which we make. It rates streets for risk in 31 European countries and routes you along the lower-risk ones. Before installing anything, open our free street-by-street risk maps for 13 cities, including Paris, Berlin and Amsterdam, to see which streets rate lower-risk.
 
 ## [What else is there besides Komoot for cyclists?](https://defensivepedal.tech/apps/komoot-alternatives/)
 
@@ -142,7 +142,7 @@ Plenty, and the right one depends on what you use Komoot for. For tours, look at
 
 ## [On which map can I see calmer routes through London?](https://defensivepedal.tech/apps/map-of-calmer-routes-london/)
 
-Defensive Pedal, which we make, has a free risk map of London at map.defensivepedal.com/london. It rates every street at one of three risk levels, and about 16% of London's street length is rated high risk. The map shows streets, not ready-made routes: you find a calmer way through them yourself, or let our app plan it.
+There is no public street-by-street risk map for London yet, but Defensive Pedal, which we make, still rates every London street when it plans a route. Each street lands at one of three risk levels, and about 16% of London's street length is rated high risk. The app plans a way through them and explains why it rates lower-risk.
 
 ## [My phone battery drains fast in London. What do you use?](https://defensivepedal.tech/apps/phone-battery-bike-navigation/)
 

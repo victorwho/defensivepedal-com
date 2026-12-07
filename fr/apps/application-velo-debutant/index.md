@@ -60,7 +60,7 @@ Préparez l'itinéraire chez vous et regardez par quelles rues il passe. Faites-
 
 - Notre score de risque prédit la gravité d'un accident, pas sa survenue.
 
-- Il ne montre aucun signal aux carrefours : restez très attentif aux plus grands.
+- Il n'est pas confirmé aux carrefours : restez très attentif aux plus grands.
 
 - Ce sont des associations, pas des causes. Rien ne montre encore que changer l'itinéraire d'un cycliste change ce qui lui arrive.
 
