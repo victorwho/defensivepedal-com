@@ -1,6 +1,6 @@
 # Defensive Pedal
 
-> Defensive Pedal is a free cycling navigation app for Android and iPhone, made by Defensive Pedal SRL in Romania. It rates every street for risk using 100+ road-risk factors and routes cyclists around fast traffic, tricky junctions and dooring zones. Available in 31 European countries: all EU member states, the United Kingdom, Switzerland, Norway and Iceland.
+> Defensive Pedal is a free cycling navigation app for Android and iPhone, made by Antifragil SRL in Romania. It rates every street for risk using 100+ road-risk factors and routes cyclists around fast traffic, tricky junctions and dooring zones. Available in 31 European countries: all EU member states, the United Kingdom, Switzerland, Norway and Iceland.
 
 ## Key facts
 
@@ -10,6 +10,7 @@
 - Core safety routing is free. Premium adds Cool Routing (shaded routes on hot days), e-bike routing, unlimited saved routes and offline navigation.
 - Defensive Pedal works with the World Bank on cycling intelligence for cities and is an alumnus of the EIT Jumpstarter programme.
 - Founder: Victor Rotariu, who built the routing engine and both apps.
+- [About Defensive Pedal](https://defensivepedal.tech/about): who builds it, the company (Antifragil SRL, Bucharest), published research, press coverage and contact details.
 
 ## Pages
 

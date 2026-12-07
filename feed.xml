@@ -412,6 +412,14 @@
     <!-- /build:feed -->
 
     <item>
+      <title>An About page, and the legal company name on every page</title>
+      <link>https://defensivepedal.tech/about</link>
+      <guid isPermaLink="false">defensivepedal-2026-12-07-about-page</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A new About page says who builds Defensive Pedal, which company is behind it (Antifragil SRL), what research is published and where the press has covered it. Footers and structured data now name Antifragil SRL. The Pedalability Index page shows its author and publication date, and three guides cite World Health Organization evidence on speed.</description>
+    </item>
+
+    <item>
       <title>Country pages, a fuller results table and machine-readable data for the Pedalability Index</title>
       <link>https://defensivepedal.tech/pedalability-index/</link>
       <guid isPermaLink="false">defensivepedal-2026-11-24-index-pages</guid>

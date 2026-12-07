@@ -28,6 +28,12 @@ const HAND = [
   { file: 'ro/privacy.html', url: '/ro/privacy', lang: 'ro', key: 'privacy' },
   { file: 'terms.html', url: '/terms', lang: 'en', key: 'terms' },
   { file: 'ro/terms.html', url: '/ro/terms', lang: 'ro', key: 'terms' },
+  { file: 'about.html', url: '/about', lang: 'en', key: 'about',
+    nodes: [{
+      '@type': 'AboutPage', '@id': `${SITE}/about#webpage`, url: `${SITE}/about`, name: 'About Defensive Pedal',
+      inLanguage: 'en', isPartOf: { '@id': `${SITE}/#website` }, about: { '@id': ORG['@id'] },
+      datePublished: '2026-12-07', dateModified: '',
+    }] },
   { file: 'cities.html', url: '/cities', lang: 'en', key: 'cities',
     nodes: [service('/cities', 'Street Risk Review', 'Cycling risk assessment for municipalities', 'Europe')] },
   { file: 'partners.html', url: '/partners', lang: 'en', key: 'partners',
@@ -95,7 +101,7 @@ export function renderHandPages(extraNodes, texts) {
       upsert(graph, ORG);
       if (page.hidden) return;
       if (!graph.some((n) => n['@type'] === 'WebSite')) graph.splice(1, 0, WEBSITE(page.lang));
-      if (!graph.some((n) => n['@type'] === 'WebPage')) {
+      if (!graph.some((n) => n['@type'] === 'WebPage' || n['@id'] === `${SITE}${page.url}#webpage`)) {
         graph.push({
           '@type': 'WebPage', '@id': `${SITE}${page.url}#webpage`, url: `${SITE}${page.url}`, name: page.title,
           inLanguage: page.lang, isPartOf: { '@id': `${SITE}/#website` }, dateModified: '',

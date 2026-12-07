@@ -38,6 +38,8 @@ requests that send `Accept: text/markdown`.
 - Links, navigation and hreflang only point at pages that exist in this build.
 - A page's date (`dateModified`, sitemap `lastmod`, the visible "Updated" line) changes only when
   its content changes. `content/lastmod.json` records this; don't edit dates by hand.
+  For a boilerplate-only change (a footer line, the Organization block), build with `KEEP_DATES=1`
+  so the pages keep their dates.
 
 ### `content/city_notes.csv`
 

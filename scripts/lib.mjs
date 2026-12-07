@@ -21,7 +21,7 @@ export const FOUNDER = {
   '@type': 'Person',
   '@id': `${SITE}/#founder`,
   name: 'Victor Rotariu',
-  sameAs: ['https://www.linkedin.com/in/victorrotariu/'],
+  sameAs: ['https://www.linkedin.com/in/victorrotariu/', 'https://github.com/victorwho'],
 };
 
 // The one Organization block. Every page carries exactly this.
@@ -29,7 +29,7 @@ export const ORG = {
   '@type': 'Organization',
   '@id': `${SITE}/#organization`,
   name: 'Defensive Pedal',
-  legalName: 'Defensive Pedal SRL',
+  legalName: 'Antifragil SRL',
   url: `${SITE}/`,
   logo: `${SITE}/app_icon_23Apr26_v1.png`,
   founder: FOUNDER,
@@ -147,7 +147,8 @@ export function stamp(url, contentWithoutDates) {
   const hash = crypto.createHash('sha256').update(contentWithoutDates.replace(/\r\n/g, '\n')).digest('hex').slice(0, 16);
   const prev = manifest[url];
   if (!prev) manifest[url] = { hash, modified: TODAY, published: TODAY };
-  else if (prev.hash !== hash) manifest[url] = { ...prev, hash, modified: TODAY };
+  // KEEP_DATES=1 is for boilerplate-only changes (a footer line, the Organization block): pages keep their dates.
+  else if (prev.hash !== hash) manifest[url] = { ...prev, hash, modified: process.env.KEEP_DATES ? prev.modified : TODAY };
   seen.add(url);
   return manifest[url];
 }
@@ -214,7 +215,7 @@ export function shell({ page, title, description, body, graph, ogImage, texts })
   const to = (key) => `<a href="${localized(key, lang).url}">${esc(texts.shell[key])}</a>`;
   const nav = [`<a href="/pedalability-index/" class="nav__index">Pedalability Index</a>`, ...sections, to('methodology')];
   const foot = [to('home'), `<a href="/pedalability-index/">Pedalability Index</a>`, ...sections,
-    to('methodology'), to('privacy'), to('terms'), `<a href="/feed.xml">${esc(texts.shell.feed)}</a>`];
+    to('methodology'), to('about'), to('privacy'), to('terms'), `<a href="/feed.xml">${esc(texts.shell.feed)}</a>`];
   const others = alternates(page).filter(([l]) => l !== lang && l !== 'x-default')
     .map(([l, url]) => `<a href="${url}" lang="${l}" hreflang="${l}">${LANG_NAMES[l] || l}</a>`);
   const canonical = `${SITE}${page.url}`;

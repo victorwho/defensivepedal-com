@@ -6,6 +6,7 @@
     "app_button": "Get the app",
     "home": "Home",
     "methodology": "Methodology",
+    "about": "About",
     "privacy": "Privacy",
     "terms": "Terms",
     "feed": "Updates (RSS)"
@@ -25,6 +26,7 @@
         "app_button": "Instalează aplicația",
         "home": "Acasă",
         "methodology": "Metodologie",
+        "about": "Despre noi",
         "privacy": "Confidențialitate",
         "terms": "Termeni",
         "feed": "Noutăți (RSS)"
@@ -125,6 +127,7 @@
         "app_button": "Télécharger l’application",
         "home": "Accueil",
         "methodology": "Méthodologie",
+        "about": "À propos",
         "privacy": "Confidentialité",
         "terms": "Conditions d’utilisation",
         "feed": "Actualités (RSS)"
@@ -224,6 +227,7 @@
         "app_button": "App holen",
         "home": "Startseite",
         "methodology": "Methodik",
+        "about": "Über uns",
         "privacy": "Datenschutz",
         "terms": "Nutzungsbedingungen",
         "feed": "Neuigkeiten (RSS)"
@@ -257,6 +261,7 @@
         "app_button": "Descargar la app",
         "home": "Inicio",
         "methodology": "Metodología",
+        "about": "Quiénes somos",
         "privacy": "Privacidad",
         "terms": "Condiciones",
         "feed": "Novedades (RSS)"
