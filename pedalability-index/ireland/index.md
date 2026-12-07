@@ -14,7 +14,7 @@ Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defen
 
 | Rank of 300 | City | Score | Likely rank range | Street length rated High risk | Tier |
 | --- | --- | --- | --- | --- | --- |
-| 159 | Dublin | 54.4 | 124–187 | 12.1% | Tier 2 (middle) |
+| 159 | [Dublin](https://defensivepedal.tech/pedalability-index/ireland/dublin/) | 54.4 | 124–187 | 12.1% | Tier 2 (middle) |
 | 250 | Cork | 32.5 | 243–262 | 17.4% | Tier 3 (higher assessed risk) |
 
 The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.

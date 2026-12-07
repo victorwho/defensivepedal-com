@@ -403,7 +403,7 @@ Interval = 90% rank range over the same re-runs.
 | 135 | 🇬🇧 Bedford* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 58.4 | 47.1–71.3 | 90–175 | 2 |
 | 136 | 🇩🇪 Mönchengladbach | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 58.3 | 55.2–61.5 | 114–175 | 2 |
 | 137 | 🇵🇱 Gdynia | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 58.2 | 54.3–62.3 | 130–160 | 2 |
-| 138 | 🇬🇧 Edinburgh* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 58.2 | 50.0–71.6 | 88–163 | 2 |
+| 138 | 🇬🇧 [Edinburgh](https://defensivepedal.tech/pedalability-index/united-kingdom/edinburgh/)* | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 58.2 | 50.0–71.6 | 88–163 | 2 |
 | 139 | 🇪🇸 [Madrid](https://defensivepedal.tech/pedalability-index/spain/madrid/) | [Spain](https://defensivepedal.tech/pedalability-index/spain/) | 58.2 | 52.2–67.8 | 110–161 | 2 |
 | 140 | 🇮🇸 Reykjavik | [Iceland](https://defensivepedal.tech/pedalability-index/iceland/) | 57.8 | 53.2–63.5 | 115–177 | 2 |
 | 141 | 🇩🇪 Mülheim an der Ruhr | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 57.7 | 53.7–62.2 | 126–177 | 2 |
@@ -424,7 +424,7 @@ Interval = 90% rank range over the same re-runs.
 | 156 | 🇵🇱 [Kraków](https://defensivepedal.tech/pedalability-index/poland/krakow/) | [Poland](https://defensivepedal.tech/pedalability-index/poland/) | 54.9 | 48.0–61.8 | 140–173 | 2 |
 | 157 | 🇬🇧 Brighton and Hove | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 54.8 | 48.0–61.8 | 136–179 | 2 |
 | 158 | 🇫🇷 Mulhouse | [France](https://defensivepedal.tech/pedalability-index/france/) | 54.6 | 50.2–59.5 | 144–191 | 2 |
-| 159 | 🇮🇪 Dublin | [Ireland](https://defensivepedal.tech/pedalability-index/ireland/) | 54.4 | 46.8–63.3 | 124–187 | 2 |
+| 159 | 🇮🇪 [Dublin](https://defensivepedal.tech/pedalability-index/ireland/dublin/) | [Ireland](https://defensivepedal.tech/pedalability-index/ireland/) | 54.4 | 46.8–63.3 | 124–187 | 2 |
 | 160 | 🇮🇹 Modena* | [Italy](https://defensivepedal.tech/pedalability-index/italy/) | 54.3 | 43.2–73.5 | 75–219 | 2 |
 | 161 | 🇩🇪 Bielefeld | [Germany](https://defensivepedal.tech/pedalability-index/germany/) | 54.1 | 47.9–61.5 | 135–191 | 2 |
 | 162 | 🇬🇧 Nottingham | [United Kingdom](https://defensivepedal.tech/pedalability-index/united-kingdom/) | 54.0 | 50.1–58.5 | 150–187 | 2 |

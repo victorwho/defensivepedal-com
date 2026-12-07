@@ -16,7 +16,7 @@ Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defen
 | --- | --- | --- | --- | --- | --- |
 | 71 | Milton Keynes | 70.7 | 12–98 | 9.8% | Tier 1 (lower assessed risk) |
 | 135 | Bedford | 58.4 | 90–175 | 8.2% | Tier 2 (middle) |
-| 138 | Edinburgh | 58.2 | 88–163 | 18.1% | Tier 2 (middle) |
+| 138 | [Edinburgh](https://defensivepedal.tech/pedalability-index/united-kingdom/edinburgh/) | 58.2 | 88–163 | 18.1% | Tier 2 (middle) |
 | 144 | Peterborough | 57.2 | 85–174 | 12.9% | Tier 2 (middle) |
 | 146 | [Manchester](https://defensivepedal.tech/pedalability-index/united-kingdom/manchester/) | 57.0 | 117–166 | 17.7% | Tier 2 (middle) |
 | 147 | York | 56.9 | 112–171 | 12.0% | Tier 2 (middle) |

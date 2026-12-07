@@ -15,7 +15,7 @@
   "published": "2026-12-07"
  },
  "/apps/": {
-  "hash": "c30c6ac6e57bca93",
+  "hash": "b4714816ec24f0bd",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -83,6 +83,11 @@
   "hash": "c3c38357b09f2ffe",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/apps/best-cycling-app-for-safer-routes/": {
+  "hash": "2eeb639206bc61f1",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/apps/best-cycling-navigation-app-europe/": {
   "hash": "252968e164e0f65c",
@@ -245,7 +250,7 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "0f75b5006b7a3f25",
+  "hash": "fecb8a1088990866",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -308,6 +313,11 @@
   "hash": "829dc9d931cae114",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/de/apps/beste-fahrrad-app-sicherere-routen/": {
+  "hash": "6190a2771b1f083e",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/de/apps/beste-fahrrad-navi-app-europa/": {
   "hash": "c4171bf26a6bacd0",
@@ -530,7 +540,7 @@
   "published": "2026-12-07"
  },
  "/es/apps/": {
-  "hash": "8ed4f0e15ef9461a",
+  "hash": "4c2144694c19edc6",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -729,6 +739,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/es/apps/mejor-app-bici-rutas-mas-seguras/": {
+  "hash": "ca8afb5e08064e1d",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/es/apps/mejor-app-navegacion-bici-europa/": {
   "hash": "b4f4984de1c2e4a3",
   "modified": "2026-12-07",
@@ -810,7 +825,7 @@
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "4723435dd766a571",
+  "hash": "1483a8313a07bf7d",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -994,6 +1009,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/fr/apps/meilleure-application-velo-itineraires-plus-surs/": {
+  "hash": "35e77f9dbc34d779",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "/fr/apps/ou-payer-application-itineraire/": {
   "hash": "614f339d9837bcd7",
   "modified": "2026-12-07",
@@ -1165,7 +1185,7 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/": {
-  "hash": "5b0e81034f2aa19f",
+  "hash": "e73362893329b732",
   "modified": "2026-12-07",
   "published": "2026-11-03"
  },
@@ -1355,9 +1375,14 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/ireland/": {
-  "hash": "bc13376d8042c5e2",
+  "hash": "b06a5fed7d35d21c",
   "modified": "2026-12-07",
   "published": "2026-11-24"
+ },
+ "/pedalability-index/ireland/dublin/": {
+  "hash": "7d933448224bca18",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/pedalability-index/italy/": {
   "hash": "a40989f14b2ffa77",
@@ -1570,7 +1595,7 @@
   "published": "2026-11-24"
  },
  "/pedalability-index/united-kingdom/": {
-  "hash": "5e43dfcb48104328",
+  "hash": "4768052fd06d4505",
   "modified": "2026-12-07",
   "published": "2026-11-24"
  },
@@ -1588,6 +1613,11 @@
   "hash": "f289349029a39019",
   "modified": "2026-12-07",
   "published": "2026-11-29"
+ },
+ "/pedalability-index/united-kingdom/edinburgh/": {
+  "hash": "7b6baafa7260b73f",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/pedalability-index/united-kingdom/glasgow/": {
   "hash": "5c1dbf4b0046e352",
@@ -1630,7 +1660,7 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "72c98c02c2062bad",
+  "hash": "30483eab4d77e4c0",
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
@@ -1738,6 +1768,11 @@
   "hash": "78255e3481aafc02",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/ro/apps/cea-mai-buna-aplicatie-bicicleta-trasee-mai-sigure/": {
+  "hash": "b2793efb9f5daed3",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta-europa/": {
   "hash": "876585bcd9287244",

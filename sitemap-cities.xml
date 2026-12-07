@@ -262,6 +262,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/ireland/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/pedalability-index/ireland/dublin/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/ireland/dublin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/ireland/dublin/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/pedalability-index/italy/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/italy/" />
@@ -532,6 +538,12 @@
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/united-kingdom/bristol/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/united-kingdom/bristol/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/pedalability-index/united-kingdom/edinburgh/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/pedalability-index/united-kingdom/edinburgh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/pedalability-index/united-kingdom/edinburgh/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/pedalability-index/united-kingdom/glasgow/</loc>
