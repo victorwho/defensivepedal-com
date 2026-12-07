@@ -2,13 +2,13 @@
 
 Defensive Pedal, aplicația noastră, e gratuită în App Store și Google Play și alege traseul după riscul din trafic. Am verificat scorul de risc cu date oficiale despre accidente din 5 țări europene: pe drumurile evaluate cel mai prost, bicicliștii au fost răniți grav pe călătorie de aproximativ două ori mai des decât pe cele evaluate cel mai bine.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## De unde o iau și cât costă?
 
 Caută Defensive Pedal în App Store sau în Google Play, ori folosește linkul de la finalul paginii. Rutarea de bază e gratuită.
 
-Există și opțiuni plătite: rutare pentru biciclete electrice, navigare offline, trasee salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele toride. Nu ai nevoie de niciuna ca să plănuiești un traseu cu risc mai mic.
+Există și opțiuni plătite: rutare pentru biciclete electrice, navigare offline nelimitată, trasee salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele toride. Nu ai nevoie de niciuna ca să plănuiești un traseu cu risc mai mic.
 
 Aplicația funcționează în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda.
 

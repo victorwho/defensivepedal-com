@@ -2,7 +2,7 @@
 
 Cette page répond à la question pour les déplacements à vélo. Avant de partir, vérifiez si votre destination fait partie des 13 villes européennes qui ont une carte publique du risque, gratuite, puis laissez une seule application vous guider de la même façon partout. Defensive Pedal, notre application, évalue chaque rue dans 31 pays européens.
 
-Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Pourquoi une ville inconnue est-elle plus difficile à vélo ?
 
@@ -18,7 +18,7 @@ Vous réglez vos préférences une seule fois : jusqu'où vous êtes prêt à vo
 
 La couverture est la meilleure dans les grandes villes européennes. Le détail des notes dépend des données OpenStreetMap locales, qui s'améliorent à mesure que les cyclistes signalent des dangers d'un simple geste.
 
-À l'étranger, vous roulerez peut-être sans données mobiles. C'est aussi notre raisonnement. La navigation hors ligne existe, en option payante.
+À l'étranger, vous roulerez peut-être sans données mobiles. C'est aussi notre raisonnement. La navigation hors ligne est limitée dans l'application gratuite et illimitée en Premium.
 
 ## Puis-je regarder une ville avant d'arriver ?
 

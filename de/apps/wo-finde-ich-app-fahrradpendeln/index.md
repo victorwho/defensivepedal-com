@@ -2,11 +2,11 @@
 
 Im App Store und bei Google Play, und das Ausprobieren dauert ein paar Minuten. Defensive Pedal, unsere App, lädst du dort kostenlos herunter, und sie funktioniert in 31 europäischen Ländern. Sie plant deinen Arbeitsweg um die Straßen herum, die sie mit hohem Risiko bewertet. Installiere sie heute Abend und plane den Weg zur Arbeit, bevor du ihn fährst.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Wo bekomme ich eine Pendler-App?
 
-Im App Store deines Handys. Defensive Pedal gibt es im App Store fürs iPhone und bei Google Play für Android. Die grundlegende Routenplanung ist kostenlos. Die kostenpflichtigen Extras sind E-Bike-Routing, Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
+Im App Store deines Handys. Defensive Pedal gibt es im App Store fürs iPhone und bei Google Play für Android. Die grundlegende Routenplanung ist kostenlos. Die kostenpflichtigen Extras sind E-Bike-Routing, unbegrenzte Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
 
 In 13 Städten, darunter Berlin, München und Wien, kannst du vor der Installation schauen: Unsere [Risikokarten](https://map.defensivepedal.com/), Straße für Straße, öffnen sich kostenlos im Browser.
 
@@ -34,7 +34,7 @@ Unser Leitfaden zum [Einstieg ins Pendeln mit dem Rad](https://defensivepedal.te
 
 **Wie viel länger ist sie?** Die Routen von Defensive Pedal sind im Schnitt etwa 5 % länger als die kürzeste. Auf einem Arbeitsweg von 5 km sind das rund 250 Meter, bei 15 km/h etwa eine Minute. In einem Test mit 10.149 Fahrten in rumänischen Städten hatten diese Routen bei 99 von 100 Fahrten ein geringeres modelliertes Risiko als die Fahrradrouten von Google Maps, im Schnitt ein 2,1-mal geringeres. Google Maps ist darauf ausgelegt, die schnellste Route zu finden. Der Vergleich zeigt also, wofür jede App gedacht ist.
 
-**Funktioniert sie ohne Netz?** Offline-Navigation ist bei Defensive Pedal ein kostenpflichtiges Extra und gehört nicht zur kostenlosen Routenplanung. Denk daran, wenn dein Arbeitsweg durch ein Funkloch führt.
+**Funktioniert sie ohne Netz?** Offline-Navigation ist bei Defensive Pedal in der kostenlosen App begrenzt und in Premium unbegrenzt. Wenn dein Arbeitsweg durch ein Funkloch führt, prüfe, ob dir die Begrenzung der kostenlosen App reicht; Premium hebt sie auf.
 
 ## Passt die Risikobewertung zu dem, was auf der Straße passiert?
 

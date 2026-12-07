@@ -2,7 +2,7 @@
 
 You'll find bike route apps on the App Store and Google Play. The harder part is choosing, because "bike route" can mean a route for an outing or a route to get somewhere. Defensive Pedal, which we make, is built for the second: it rates every street for risk using 100+ factors and works in 31 European countries.
 
-Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Where are bike route apps found?
 
@@ -42,7 +42,7 @@ The other apps' lines come from their own websites, checked on 4 December 2026. 
 
 **Where it works.** In 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland.
 
-**What is free.** Core routing, on iPhone and Android. The paid extras are e-bike routing, offline navigation, unlimited saved routes and Cool Routing, which picks shaded streets on hot days.
+**What is free.** Core routing, on iPhone and Android. The paid extras are e-bike routing, unlimited offline navigation, unlimited saved routes and Cool Routing, which picks shaded streets on hot days.
 
 **Why it chose a street.** The app shows each street at one of three risk levels: lower, typical or high. For 13 cities, such as Paris and Bucharest, the street-by-street map is free to open at [map.defensivepedal.com](https://map.defensivepedal.com/).
 

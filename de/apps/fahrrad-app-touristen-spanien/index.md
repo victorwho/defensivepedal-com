@@ -2,7 +2,7 @@
 
 In Madrid sind nach unserer Messung etwa 12,6 % der Straßenlänge mit hohem Risiko bewertet, in Málaga 5,6 %. Als Tourist weißt du nicht, welche Straßen das sind. Nimm also eine App, die jede Straße bewertet und die riskanteren umgeht. Defensive Pedal, unsere App, tut das in 31 europäischen Ländern, auch in Spanien, mit kostenloser Routenplanung.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Was braucht ein Tourist von einer Fahrrad-App?
 
@@ -28,7 +28,7 @@ Der Platz einer Stadt fasst alle ihre Straßen zusammen, und ein paar Tage Radfa
 
 Es ist dieselbe App in 31 europäischen Ländern: in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island. Du findest sie im App Store und bei Google Play. Beim ersten Öffnen legst du ein kostenloses Konto an, und zum Installieren brauchst du keine Zahlungskarte. Die Routenplanung ist kostenlos, ohne Limit bei den Fahrten. Defensive Pedal ist eine Navi-App, die dich Abbiegung für Abbiegung führt. Du wählst, wie weit du für eine ruhigere Straße ausweichst, von der Route mit dem geringsten Risiko bis zu einem Ausgleich mit dem Tempo.
 
-Offline-Navigation ist ein kostenpflichtiges Extra und gehört nicht zur kostenlosen Routenplanung. Denk daran, wenn du im Ausland ohne mobile Daten unterwegs bist.
+Offline-Navigation ist in der kostenlosen App begrenzt und in Premium unbegrenzt. Wenn du im Ausland ohne mobile Daten unterwegs bist, kannst du schon mit der kostenlosen App offline navigieren, und Premium hebt die Begrenzung auf.
 
 Am besten ist die Abdeckung in großen europäischen Städten. Wie detailliert die Bewertungen sind, hängt von den örtlichen OpenStreetMap-Daten ab.
 

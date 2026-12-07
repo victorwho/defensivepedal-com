@@ -2,7 +2,7 @@
 
 Esta página responde a la pregunta para moverse en bici. Solo tú puedes juzgar si una app te resulta fácil, así que pruébala en un trayecto que ya conozcas antes de fiarte de ella. Defensive Pedal, nuestra app, ofrece navegación giro a giro en 31 países europeos, y su cálculo de rutas básico es gratuito.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿A qué se reduce casi siempre perderse en bici?
 
@@ -32,7 +32,7 @@ No hemos publicado nada sobre cómo se ve o cómo suena la app, así que no la d
 
 - Muestra alertas de peligro mientras circulas.
 
-- El cálculo de rutas básico es gratuito en iPhone y Android. La navegación sin conexión es un extra de pago.
+- El cálculo de rutas básico es gratuito en iPhone y Android. La navegación sin conexión es limitada en la app gratuita e ilimitada en Premium.
 
 ## ¿Puede una ruta de menor riesgo tener más giros?
 
@@ -62,7 +62,7 @@ Sí, por separado de la prueba de rutas. Esa valoración se ha comparado con dat
 
 ## Preguntas frecuentes
 
-**¿Es gratuita la navegación giro a giro en Defensive Pedal?** Sí. El cálculo de rutas y la navegación son gratuitos en iPhone y Android. La navegación sin conexión es un extra de pago.
+**¿Es gratuita la navegación giro a giro en Defensive Pedal?** Sí. El cálculo de rutas y la navegación son gratuitos en iPhone y Android. La navegación sin conexión es limitada en la app gratuita e ilimitada en Premium.
 
 **Estoy empezando con la bici. ¿Por dónde empiezo?** Mira [¿Qué app de ciclismo recomendarías a un principiante?](https://defensivepedal.tech/es/apps/app-ciclismo-principiantes/)
 

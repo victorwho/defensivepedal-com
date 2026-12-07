@@ -2,7 +2,7 @@
 
 Les applications d'itinéraires à vélo se trouvent sur l'App Store et Google Play. Le plus dur, c'est de choisir, car « itinéraire » peut désigner une sortie ou un déplacement. Defensive Pedal, notre application, est faite pour le second : elle évalue chaque rue selon son risque à partir de plus de 100 facteurs, dans 31 pays européens.
 
-Mis à jour le 4 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Où trouve-t-on les applications d'itinéraires ?
 
@@ -42,7 +42,7 @@ Les lignes sur les autres applications viennent de leurs propres sites, consult�
 
 **Où il fonctionne.** Dans 31 pays européens : tous les États membres de l'UE, ainsi que le Royaume-Uni, la Suisse, la Norvège et l'Islande.
 
-**Ce qui est gratuit.** Le calcul d'itinéraire de base, sur iPhone et Android. Les options payantes sont les itinéraires pour vélo électrique, la navigation hors ligne, les itinéraires enregistrés illimités et Cool Routing, qui choisit des rues ombragées les jours de chaleur.
+**Ce qui est gratuit.** Le calcul d'itinéraire de base, sur iPhone et Android. Les options payantes sont les itinéraires pour vélo électrique, la navigation hors ligne illimitée, les itinéraires enregistrés illimités et Cool Routing, qui choisit des rues ombragées les jours de chaleur.
 
 **Pourquoi telle rue.** L'application montre chaque rue à l'un de trois niveaux de risque : plus faible, courant ou élevé. Pour 13 villes, dont Paris et Lyon, la carte rue par rue s'ouvre gratuitement sur [map.defensivepedal.com](https://map.defensivepedal.com/).
 

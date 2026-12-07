@@ -2,7 +2,7 @@
 
 Wenn du mit dem Fahrrad durch Paris fährst, sind die meisten Straßen nicht das Problem: Unser Modell bewertet etwa 6 % der Pariser Straßenlänge mit hohem Risiko. Eine Route mit weniger Verkehr gibt es also meistens. Um sie zu finden, wechsle zu einer App, die nach dem Risiko der Straßen plant, etwa Defensive Pedal, unsere App.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Warum gibt es in Paris meistens einen ruhigeren Weg?
 
@@ -54,7 +54,7 @@ Davon getrennt ist Frankreich eines der fünf europäischen Länder, mit deren a
 
 ## Häufige Fragen
 
-**Ist die App kostenlos?** Die Routenplanung ist kostenlos. Kostenpflichtige Extras sind E-Bike-Routing, Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
+**Ist die App kostenlos?** Die Routenplanung ist kostenlos. Kostenpflichtige Extras sind E-Bike-Routing, unbegrenzte Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
 
 **Der Verkehr hält mich ganz vom Radfahren ab. Wo fange ich an?** Lies [Der Verkehr macht mir Angst: Welche App schickt mich woanders lang?](https://defensivepedal.tech/de/apps/app-die-mich-vom-verkehr-wegfuehrt/)
 

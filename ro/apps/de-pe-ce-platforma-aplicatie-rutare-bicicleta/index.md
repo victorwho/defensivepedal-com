@@ -2,7 +2,7 @@
 
 Din trei locuri. Pe iPhone, din App Store; pe un telefon Android, din Google Play. În ambele găsești Defensive Pedal, aplicația noastră, cu rutare de bază gratuită în 31 de țări europene. Fără să instalezi nimic, un browser deschide hărțile noastre gratuite de risc, stradă cu stradă, pentru 13 orașe, la map.defensivepedal.com.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Ce primesc pe iPhone și pe un telefon Android?
 
@@ -14,7 +14,7 @@ Tot ce scrie pe această pagină descrie aplicația în ansamblu. Nu enumerăm n
 
 ## Ce verific pe pagina din magazin înainte să instalez?
 
-Verifică numele aplicației și dezvoltatorul, dacă versiunea de sistem a telefonului tău e acceptată și cât costă. Rutarea de bază din Defensive Pedal e gratuită. Opțiunile plătite sunt rutarea pentru e-bike, navigarea offline, traseele salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele caniculare.
+Verifică numele aplicației și dezvoltatorul, dacă versiunea de sistem a telefonului tău e acceptată și cât costă. Rutarea de bază din Defensive Pedal e gratuită. Opțiunile plătite sunt rutarea pentru e-bike, navigarea offline nelimitată, traseele salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele caniculare.
 
 Pagina din magazin nu îți spune cum alege o aplicație traseul. Două aplicații de rutare pot arăta la fel în magazin și totuși să te trimită pe străzi diferite, pentru că fiecare urmărește alt obiectiv. Defensive Pedal evaluează fiecare stradă după peste 100 de factori și te ghidează pe drumul cu cel mai mic risc. Pagina noastră despre [unde găsești o aplicație de rutare](https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-rutare-bicicleta/) explică ce face un router.
 

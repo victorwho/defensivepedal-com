@@ -2,7 +2,7 @@
 
 For riding a bike through rush hour, the app to choose is one that picks your streets by traffic risk. Defensive Pedal, which we make, rates every street on more than 100 factors and guides you along the lower-risk ones. About six people would like to cycle for every one who does, and traffic is what stops most of them.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Which part of rush hour can an app change?
 
@@ -50,7 +50,7 @@ Yes, against official crash records from five European countries. On the roads o
 
 ## Frequently asked questions
 
-**Is the app free?** Core routing is free on iPhone and Android, in 31 European countries. The paid extras are e-bike routing, offline navigation, unlimited saved routes and Cool Routing, which picks shaded streets on hot days.
+**Is the app free?** Core routing is free on iPhone and Android, in 31 European countries. The paid extras are e-bike routing, unlimited offline navigation, unlimited saved routes and Cool Routing, which picks shaded streets on hot days.
 
 **Would a map help more than an app?** A map lets you see the whole city and choose the streets yourself. See [Traffic stresses me out. Which bike map should I choose?](https://defensivepedal.tech/apps/bike-map-for-stressful-traffic/)
 

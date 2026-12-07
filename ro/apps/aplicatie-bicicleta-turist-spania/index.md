@@ -2,7 +2,7 @@
 
 În Madrid, aproximativ 12,6% din lungimea străzilor e evaluată cu risc ridicat după măsurătoarea noastră; în Málaga, 5,6%. Un turist nu știe care sunt acele străzi, așa că alege o aplicație care evaluează fiecare stradă și ocolește străzile cu risc mai mare. Defensive Pedal, aplicația noastră, face asta în 31 de țări europene, inclusiv Spania, cu rutare gratuită.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## De ce are nevoie un turist de la o aplicație de bicicletă?
 
@@ -28,7 +28,7 @@ Locul unui oraș în clasament adună toate străzile lui, iar câteva zile de p
 
 E aceeași aplicație în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda. E în App Store și Google Play. Îți faci un cont gratuit când o deschizi prima dată și nu ai nevoie de card de plată ca s-o instalezi. Rutarea e gratuită, fără limită de trasee. Defensive Pedal e o aplicație de navigare pas cu pas, iar tu alegi cât ești dispus să ocolești pentru o stradă mai liniștită, de la traseul cu cel mai mic risc până la un echilibru cu viteza.
 
-Navigarea offline e o funcție plătită, nu face parte din rutarea gratuită. Ține cont de asta dacă vei fi fără date mobile cât ești în străinătate.
+Navigarea offline este limitată în aplicația gratuită și nelimitată în Premium. Dacă vei fi fără date mobile cât ești în străinătate, aplicația gratuită îți permite deja să navighezi offline, iar Premium elimină limita.
 
 Acoperirea e cea mai bună în marile orașe europene, iar detaliul evaluărilor depinde de datele OpenStreetMap locale.
 

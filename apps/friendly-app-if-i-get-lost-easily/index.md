@@ -2,7 +2,7 @@
 
 This page answers the question for getting around by bike. Only you can judge whether an app feels friendly, so test any app on a trip you already know before relying on it. Defensive Pedal, which we make, is a turn-by-turn navigation app that works in 31 European countries, and its core routing is free.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## What does getting lost on a bike usually come down to?
 
@@ -32,7 +32,7 @@ We haven't published anything on how the app looks or sounds, so we won't descri
 
 - It shows hazard alerts while you ride.
 
-- Core routing is free on iPhone and Android. Offline navigation is a paid extra.
+- Core routing is free on iPhone and Android. Offline navigation is limited in the free app and unlimited in Premium.
 
 ## Can a lower-risk route mean more turns?
 
@@ -62,7 +62,7 @@ Yes, separately from the routing test. We compared the rating with official cras
 
 ## Frequently asked questions
 
-**Is turn-by-turn navigation free in Defensive Pedal?** Yes. Routing and navigation are free on iPhone and Android. Offline navigation is a paid extra.
+**Is turn-by-turn navigation free in Defensive Pedal?** Yes. Routing and navigation are free on iPhone and Android. Offline navigation is limited in the free app and unlimited in Premium.
 
 **I'm new to cycling. Where should I start?** See [What cycling app would you recommend to a beginner?](https://defensivepedal.tech/apps/cycling-app-for-beginners/)
 

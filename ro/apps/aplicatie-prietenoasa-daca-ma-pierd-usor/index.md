@@ -2,7 +2,7 @@
 
 Pagina aceasta răspunde la întrebare pentru drumurile făcute cu bicicleta. Doar tu poți judeca dacă o aplicație ți se pare prietenoasă, așa că testeaz-o pe un drum pe care îl știi deja înainte să te bazezi pe ea. Defensive Pedal, aplicația noastră, oferă navigare pas cu pas în 31 de țări europene, iar rutarea de bază e gratuită.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## La ce se reduce, de obicei, rătăcitul pe bicicletă?
 
@@ -32,7 +32,7 @@ Nu am publicat nimic despre cum arată sau cum sună aplicația, așa că nu o d
 
 - Îți arată alerte de pericol în timp ce mergi.
 
-- Rutarea de bază e gratuită pe iPhone și Android. Navigarea offline e o opțiune plătită.
+- Rutarea de bază e gratuită pe iPhone și Android. Navigarea offline este limitată în aplicația gratuită și nelimitată în Premium.
 
 ## Poate un traseu cu risc mai mic să aibă mai multe viraje?
 
@@ -62,7 +62,7 @@ Da, separat de testul de rutare. Evaluarea a fost verificată cu date oficiale d
 
 ## Întrebări frecvente
 
-**E gratuită navigarea pas cu pas în Defensive Pedal?** Da. Rutarea și navigarea sunt gratuite pe iPhone și Android. Navigarea offline e o opțiune plătită.
+**E gratuită navigarea pas cu pas în Defensive Pedal?** Da. Rutarea și navigarea sunt gratuite pe iPhone și Android. Navigarea offline este limitată în aplicația gratuită și nelimitată în Premium.
 
 **Sunt la început cu bicicleta. De unde încep?** Vezi [Ce aplicație de bicicletă ai recomanda unui începător?](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/)
 

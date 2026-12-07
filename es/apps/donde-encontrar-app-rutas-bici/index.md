@@ -2,7 +2,7 @@
 
 Las apps de rutas en bici están en App Store y Google Play. Lo difícil es elegir, porque «ruta» puede ser una salida o un trayecto para llegar a algún sitio. Defensive Pedal, nuestra app, está hecha para lo segundo: valora cada calle según su riesgo con más de 100 factores y funciona en 31 países europeos.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Dónde se encuentran las apps de rutas en bici?
 
@@ -42,7 +42,7 @@ Las líneas sobre las demás apps vienen de sus propios sitios web, consultados 
 
 **Dónde funciona.** En 31 países europeos: todos los Estados miembros de la UE, además del Reino Unido, Suiza, Noruega e Islandia.
 
-**Qué es gratis.** El cálculo de rutas básico, en iPhone y Android. Los extras de pago son las rutas para bici eléctrica, la navegación sin conexión, las rutas guardadas ilimitadas y Cool Routing, que elige calles con sombra los días de calor.
+**Qué es gratis.** El cálculo de rutas básico, en iPhone y Android. Los extras de pago son las rutas para bici eléctrica, la navegación sin conexión ilimitada, las rutas guardadas ilimitadas y Cool Routing, que elige calles con sombra los días de calor.
 
 **Por qué esa calle.** La app muestra cada calle en uno de tres niveles de riesgo: más bajo, habitual o alto. Para 13 ciudades, entre ellas Barcelona, el mapa calle por calle se abre gratis en [map.defensivepedal.com](https://map.defensivepedal.com/).
 

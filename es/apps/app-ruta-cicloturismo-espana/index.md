@@ -2,7 +2,7 @@
 
 Para un viaje de varios días encaja mejor un planificador de salidas como Komoot, Ride with GPS, Bikemap u Outdooractive que Defensive Pedal, nuestra app, pensada para la ciudad a diario. Ayuda los días en que entras en una ciudad, la cruzas o sales de ella: valora el riesgo de cada calle, y el índice incluye 35 ciudades españolas.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Necesito un planificador de salidas o una app para la ciudad?
 
@@ -32,7 +32,7 @@ Nuestras rutas son de media alrededor de un 5 % más largas que la más corta: u
 
 ## ¿Y los mapas sin conexión y la batería en los días largos?
 
-La navegación sin conexión es un extra de pago en Defensive Pedal. OsmAnd se describe como mapas y navegación sin conexión; no lo hemos probado.
+En Defensive Pedal, la navegación sin conexión es limitada en la app gratuita e ilimitada en Premium. OsmAnd se describe como mapas y navegación sin conexión; no lo hemos probado.
 
 El consumo de batería de Defensive Pedal está en línea con el de otras apps de navegación GPS. En salidas de más de un par de horas, ayuda una batería externa o un cargador en el manillar.
 
@@ -58,7 +58,7 @@ No. Nuestra prueba de rutas abarcó 10.149 trayectos entre puntos aleatorios en 
 
 **¿Funciona Defensive Pedal en España?** Sí. Funciona en 31 países europeos, entre ellos todos los Estados miembros de la UE.
 
-**¿Es gratis?** El cálculo de rutas es gratis, sin límite de trayectos. Las rutas para bici eléctrica, la navegación sin conexión, las rutas guardadas ilimitadas y Cool Routing son extras de pago.
+**¿Es gratis?** El cálculo de rutas es gratis, sin límite de trayectos. Las rutas para bici eléctrica, la navegación sin conexión ilimitada, las rutas guardadas ilimitadas y Cool Routing son extras de pago.
 
 Defensive Pedal calcula rutas en bici que evitan las calles de riesgo alto. Gratis en [iPhone y Android](https://smartlinkg.vercel.app/get).
 

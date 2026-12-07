@@ -2,7 +2,7 @@
 
 About six people would like to cycle for every one who does, and traffic is what stops most of them. Defensive Pedal, which we make, is a free navigation app that routes you away from it in 31 European countries: it rates every street for risk and picks the lower-risk ones, crossing main roads instead of following them.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## How many people hold back because of traffic?
 
@@ -56,7 +56,7 @@ Our guide on [starting to cycle to work](https://defensivepedal.tech/guides/star
 
 ## Frequently asked questions
 
-**Is the app free?** Routing and navigation are free on iPhone and Android. Paid extras include e-bike routing and offline navigation. It works in 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland.
+**Is the app free?** Routing and navigation are free on iPhone and Android. Paid extras include e-bike routing and unlimited offline navigation. It works in 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland.
 
 **Will it always find a quiet way?** No. It picks the lower-risk way among the streets that exist. Where there is no quiet way through, the route still uses the busy stretch.
 

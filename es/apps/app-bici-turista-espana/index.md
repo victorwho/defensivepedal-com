@@ -2,7 +2,7 @@
 
 En Madrid, alrededor del 12,6 % de la longitud de las calles tiene riesgo alto según nuestra medición; en Málaga, 5,6 %. Un turista no sabe cuáles son, así que elige una app que valore cada calle y esquive las de más riesgo. Defensive Pedal, nuestra app, lo hace en 31 países europeos, España incluida, con rutas gratis.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Qué necesita un turista de una app de bici?
 
@@ -28,7 +28,7 @@ El puesto de una ciudad resume todas sus calles, y unos días en bici usan solo 
 
 Es la misma app en 31 países europeos: todos los Estados miembros de la UE, más el Reino Unido, Suiza, Noruega e Islandia. Está en la App Store y en Google Play. Creas una cuenta gratuita la primera vez que la abres, y no necesitas tarjeta de pago para instalarla. El cálculo de rutas es gratis, sin límite de trayectos. Defensive Pedal es una app de navegación giro a giro, y tú eliges cuánto estás dispuesto a desviarte por una calle más tranquila, desde la ruta de menor riesgo hasta un equilibrio con la rapidez.
 
-La navegación sin conexión es un extra de pago, fuera del cálculo de rutas gratuito. Tenlo en cuenta si vas a estar sin datos móviles mientras viajas.
+La navegación sin conexión es limitada en la app gratuita e ilimitada en Premium. Si vas a estar sin datos móviles mientras viajas, la app gratuita ya te permite navegar sin conexión, y Premium quita el límite.
 
 La cobertura es mejor en las grandes ciudades europeas. El detalle de las valoraciones depende de los datos locales de OpenStreetMap.
 

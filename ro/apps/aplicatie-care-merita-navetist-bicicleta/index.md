@@ -2,7 +2,7 @@
 
 Pentru o navetă zilnică, timpul în plus e cam un minut la 15 km/h. Defensive Pedal, aplicația noastră, alege străzi cu risc mai mic, pe trasee în medie cu circa 250 de metri mai lungi la 5 km. Rutarea de bază e gratuită, deci încercarea te costă acel minut. O opțiune plătită merită în funcție de bicicletă și de vreme.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Ce înseamnă „merită” când faci același drum în fiecare zi?
 
@@ -24,7 +24,7 @@ Sunt patru, fiecare potrivită pentru un anumit fel de navetă. Le numim fără 
 
 - **Cool Routing** alege străzi umbrite în zilele toride. Contează dacă pedalezi prin veri fierbinți.
 
-- **Navigarea offline** contează mai puțin la navetă decât pe un drum nou. După câteva drumuri, s-ar putea să știi deja drumul.
+- **Navigarea offline nelimitată** contează mai puțin la navetă decât pe un drum nou. După câteva drumuri, s-ar putea să știi deja drumul.
 
 - **Traseele salvate nelimitate** contează dacă păstrezi multe trasee. O navetă înseamnă adesea un traseu dus și unul întors.
 

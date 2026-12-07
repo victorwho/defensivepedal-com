@@ -2,11 +2,11 @@
 
 În App Store și Google Play, iar încercarea durează câteva minute. Defensive Pedal, aplicația noastră, se descarcă gratuit de acolo și funcționează în 31 de țări europene. Îți plănuiește drumul spre serviciu ocolind străzile pe care le evaluează cu risc ridicat. Instaleaz-o diseară și plănuiește traseul de acasă la serviciu înainte să-l parcurgi.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## De unde iau o aplicație pentru navetă?
 
-Din magazinul de aplicații al telefonului. Defensive Pedal e în App Store pentru iPhone și în Google Play pentru Android. Rutarea de bază e gratuită. Opțiunile plătite sunt rutarea pentru biciclete electrice, navigarea offline, traseele salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele toride.
+Din magazinul de aplicații al telefonului. Defensive Pedal e în App Store pentru iPhone și în Google Play pentru Android. Rutarea de bază e gratuită. Opțiunile plătite sunt rutarea pentru biciclete electrice, navigarea offline nelimitată, traseele salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele toride.
 
 În 13 orașe, printre care București, Brașov și Berlin, te poți uita înainte să instalezi: [hărțile noastre de risc](https://map.defensivepedal.com/), stradă cu stradă, se deschid gratuit în browser.
 
@@ -34,7 +34,7 @@ Ghidul nostru despre [cum începi să mergi cu bicicleta la serviciu](https://de
 
 **Cu cât e mai lung?** Traseele Defensive Pedal sunt în medie cu aproximativ 5% mai lungi decât cel mai scurt drum. La o navetă de 5 km înseamnă în jur de 250 de metri, adică aproximativ un minut la 15 km/h. Într-un test cu 10.149 de trasee în orașe din România, aceste trasee au avut un risc modelat mai mic decât indicațiile pentru bicicletă din Google Maps la 99 din 100 și de 2,1 ori mai mic în medie. Google Maps e făcut să găsească traseul cel mai rapid, deci comparația arată pentru ce a fost gândită fiecare aplicație.
 
-**Merge fără semnal?** Navigarea offline e o opțiune plătită în Defensive Pedal, nu face parte din rutarea gratuită. Ține cont de asta dacă naveta ta trece printr-o zonă fără semnal.
+**Merge fără semnal?** În Defensive Pedal, navigarea offline este limitată în aplicația gratuită și nelimitată în Premium. Dacă naveta ta trece printr-o zonă fără semnal, verifică dacă limita din aplicația gratuită îți ajunge; Premium o elimină.
 
 ## Se potrivește evaluarea riscului cu ce se întâmplă pe stradă?
 

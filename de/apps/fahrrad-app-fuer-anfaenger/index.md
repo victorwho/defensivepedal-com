@@ -2,7 +2,7 @@
 
 Einem Anfänger, der in der Stadt fährt, würde ich eine App empfehlen, die die Route nach dem Verkehrsrisiko wählt und nicht nach der Geschwindigkeit. Defensive Pedal, unsere App, macht das und ist kostenlos. In einem Test mit 10.149 Fahrten in rumänischen Städten hatten ihre Routen bei 99 von 100 Fahrten ein geringeres modelliertes Risiko als die von Google Maps.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Was braucht ein Anfänger von einer Fahrrad-App?
 
@@ -36,7 +36,7 @@ Im rumänischen Test hatten diese Routen im Schnitt ein 2,1-mal geringeres model
 
 ## Ist sie kostenlos, und wo funktioniert sie?
 
-Die Routenplanung ist auf iPhone und Android kostenlos. Es gibt kostenpflichtige Extras wie Offline-Navigation und E-Bike-Routing, aber zum Einstieg brauchst du sie nicht.
+Die Routenplanung ist auf iPhone und Android kostenlos. Es gibt kostenpflichtige Extras wie unbegrenzte Offline-Navigation und E-Bike-Routing, aber zum Einstieg brauchst du sie nicht.
 
 Die App funktioniert in 31 europäischen Ländern: in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island.
 

@@ -2,7 +2,7 @@
 
 For a daily commute, the extra time is about a minute at 15 km/h. Defensive Pedal, which we make, plans routes on lower-risk streets that average about 250 metres longer on a 5 km trip. Core routing is free, so trying it costs that minute. Whether a paid extra is worth it depends on your bike and your weather.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## What does "worth it" mean when you ride the same trip every day?
 
@@ -24,7 +24,7 @@ There are four, each fitting a particular kind of commute. We name them without 
 
 - **Cool Routing** picks shaded streets on hot days. It matters if you ride through hot summers.
 
-- **Offline navigation** matters less on a commute than on a trip somewhere new. After a few rides on the same route, you may know the way.
+- **Unlimited offline navigation** matters less on a commute than on a trip somewhere new. After a few rides on the same route, you may know the way.
 
 - **Unlimited saved routes** matters if you keep many routes. A commute is often one route there and one back.
 

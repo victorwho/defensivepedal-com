@@ -2,7 +2,7 @@
 
 Wenn du im Berufsverkehr Rad fährst, wähle eine App, die deine Straßen nach Verkehrsrisiko auswählt. Defensive Pedal, unsere App, bewertet jede Straße anhand von mehr als 100 Faktoren und führt dich über die Straßen mit geringerem Risiko. Auf jeden Menschen, der Rad fährt, kommen etwa sechs, die es gern täten, und die meisten hält der Verkehr davon ab.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Welchen Teil des Berufsverkehrs kann eine App ändern?
 
@@ -50,7 +50,7 @@ Ja, mit amtlichen Unfalldaten aus fünf europäischen Ländern. Auf den Straßen
 
 ## Häufige Fragen
 
-**Ist die App kostenlos?** Die grundlegende Routenplanung ist auf iPhone und Android kostenlos, in 31 europäischen Ländern. Kostenpflichtige Extras sind E-Bike-Routing, Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
+**Ist die App kostenlos?** Die grundlegende Routenplanung ist auf iPhone und Android kostenlos, in 31 europäischen Ländern. Kostenpflichtige Extras sind E-Bike-Routing, unbegrenzte Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
 
 **Würde mir eine Karte mehr helfen als eine App?** Eine Karte zeigt dir die ganze Stadt, und du wählst die Straßen selbst. Siehe [Der Verkehr stresst mich: Welche Fahrradkarte soll ich wählen?](https://defensivepedal.tech/de/apps/fahrradkarte-stress-im-verkehr/)
 

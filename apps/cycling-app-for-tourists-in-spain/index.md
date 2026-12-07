@@ -2,7 +2,7 @@
 
 In Madrid about 12.6% of street length is rated High risk by our measure; in Málaga, 5.6%. A visitor can't know which streets those are, so pick an app that rates every street and routes around the riskier ones. Defensive Pedal, which we make, does that in 31 European countries, Spain included, with free routing.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## What does a visitor need from a cycling app?
 
@@ -28,7 +28,7 @@ A city's rank sums up all its streets, and a few days of riding uses only some o
 
 It is the same app in 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland. It is on the App Store and Google Play. You create a free account when you first open it, and you don't need a payment card to install it. Routing is free with no limit on rides. Defensive Pedal is a turn-by-turn navigation app, and you choose how far you will detour for a calmer street, from the lowest-risk route to a balance with speed.
 
-Offline navigation is a paid extra, not part of the free routing. Keep that in mind if you will be without mobile data while you are abroad.
+Offline navigation is limited in the free app and unlimited in Premium. If you will be without mobile data while you are abroad, the free app already lets you navigate offline, and Premium removes the limit.
 
 Coverage is strongest in major European cities, and the detail of the ratings depends on local OpenStreetMap data.
 

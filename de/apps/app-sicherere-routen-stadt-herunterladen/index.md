@@ -2,13 +2,13 @@
 
 Defensive Pedal, unsere App, ist kostenlos im App Store und bei Google Play und plant die Route nach dem Verkehrsrisiko. Wir haben ihren Score mit amtlichen Unfalldaten aus 5 europäischen Ländern abgeglichen: Auf den am schlechtesten bewerteten Straßen wurden Radfahrende pro Fahrt etwa doppelt so häufig schwer verletzt wie auf den am besten bewerteten.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Wo bekomme ich sie, und was kostet sie?
 
 Such im App Store oder bei Google Play nach Defensive Pedal, oder nimm den Link am Ende dieser Seite. Die grundlegende Routenplanung ist kostenlos.
 
-Es gibt kostenpflichtige Extras: E-Bike-Routing, Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt. Für eine Route mit geringerem Risiko brauchst du keines davon.
+Es gibt kostenpflichtige Extras: E-Bike-Routing, unbegrenzte Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt. Für eine Route mit geringerem Risiko brauchst du keines davon.
 
 Die App funktioniert in 31 europäischen Ländern: in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island.
 

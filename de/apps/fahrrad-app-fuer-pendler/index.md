@@ -2,7 +2,7 @@
 
 Für den täglichen Arbeitsweg ist die beste App die, die Straßen wählt, auf denen du jeden Tag fahren magst. Defensive Pedal, unsere App, plant die Route nach dem Verkehrsrisiko und ist kostenlos. Ihre Routen sind im Schnitt etwa 5 % länger als die kürzeste, also rund 250 Meter auf 5 km.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Was braucht ein Pendler von einer App?
 
@@ -37,7 +37,7 @@ Für Pendler summiert sich das, weil sie immer wieder dieselben Straßen fahren.
 
 ## Und E-Bikes, Offline-Nutzung und heiße Tage?
 
-Die grundlegende Routenplanung in Defensive Pedal ist auf iPhone und Android kostenlos. Die kostenpflichtigen Extras sind die, nach denen Pendler oft fragen: E-Bike-Routing, Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
+Die grundlegende Routenplanung in Defensive Pedal ist auf iPhone und Android kostenlos. Die kostenpflichtigen Extras sind die, nach denen Pendler oft fragen: E-Bike-Routing, unbegrenzte Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
 
 Die App funktioniert in 31 europäischen Ländern: in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island.
 

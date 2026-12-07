@@ -2,7 +2,7 @@
 
 Cette page répond à la question pour les déplacements à vélo. C'est à vous de juger si une application vous paraît simple : testez-la donc sur un trajet que vous connaissez déjà avant de vous y fier. Defensive Pedal, notre application, propose une navigation pas à pas dans 31 pays européens, et son calcul d'itinéraire de base est gratuit.
 
-Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## À quoi tient le plus souvent le fait de se perdre à vélo ?
 
@@ -32,7 +32,7 @@ Nous n'avons rien publié sur son apparence ni sur ce qu'elle fait entendre, nou
 
 - Elle affiche des alertes de danger pendant que vous roulez.
 
-- Le calcul d'itinéraire de base est gratuit sur iPhone et Android. La navigation hors ligne est une option payante.
+- Le calcul d'itinéraire de base est gratuit sur iPhone et Android. La navigation hors ligne est limitée dans l'application gratuite et illimitée en Premium.
 
 ## Un itinéraire moins risqué peut-il compter plus de virages ?
 
@@ -62,7 +62,7 @@ Oui, séparément du test d'itinéraires. Cette évaluation a été confrontée 
 
 ## Questions fréquentes
 
-**La navigation pas à pas est-elle gratuite dans Defensive Pedal ?** Oui. Le calcul d'itinéraire et la navigation sont gratuits sur iPhone et Android. La navigation hors ligne est une option payante.
+**La navigation pas à pas est-elle gratuite dans Defensive Pedal ?** Oui. Le calcul d'itinéraire et la navigation sont gratuits sur iPhone et Android. La navigation hors ligne est limitée dans l'application gratuite et illimitée en Premium.
 
 **Je débute à vélo. Par où commencer ?** Voir [Quelle application vélo recommander à un débutant ?](https://defensivepedal.tech/fr/apps/application-velo-debutant/)
 

@@ -2,7 +2,7 @@
 
 Three places. On an iPhone, from the App Store; on an Android phone, from Google Play. Both carry Defensive Pedal, which we make, with free core routing in 31 European countries. Without installing anything, a web browser opens our free street-by-street risk maps for 13 cities at map.defensivepedal.com.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## What do I get on an iPhone and on an Android phone?
 
@@ -14,7 +14,7 @@ Everything on this page describes the app as a whole. We don't list any differen
 
 ## What should I check on the store page before installing?
 
-Check the app name and the developer, whether your phone's system version is supported, and what it costs. Defensive Pedal's core routing is free. The paid extras are e-bike routing, offline navigation, unlimited saved routes and Cool Routing, which picks shaded streets on hot days.
+Check the app name and the developer, whether your phone's system version is supported, and what it costs. Defensive Pedal's core routing is free. The paid extras are e-bike routing, unlimited offline navigation, unlimited saved routes and Cool Routing, which picks shaded streets on hot days.
 
 A store page won't tell you how an app chooses a route. Two routing apps can look alike in a store and still send you down different streets, because each is told to optimise something different. Defensive Pedal rates every street using more than 100 factors and guides you along the lowest-risk way. Our page on [where to find a bike routing app](https://defensivepedal.tech/apps/where-to-find-bike-routing-app/) explains what a router does.
 

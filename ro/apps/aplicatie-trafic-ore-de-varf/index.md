@@ -2,7 +2,7 @@
 
 Pentru mersul cu bicicleta la orele de vârf, alege o aplicație care îți selectează străzile după riscul din trafic. Defensive Pedal, aplicația noastră, evaluează fiecare stradă după peste 100 de factori și te ghidează pe cele cu risc mai mic. Pentru fiecare om care merge cu bicicleta, cam șase ar vrea, iar pe cei mai mulți îi oprește traficul.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Ce parte din orele de vârf poate schimba o aplicație?
 
@@ -50,7 +50,7 @@ Da, cu date oficiale despre accidente din cinci țări europene. Pe drumurile pe
 
 ## Întrebări frecvente
 
-**Aplicația e gratuită?** Rutarea de bază e gratuită pe iPhone și Android, în 31 de țări europene. Opțiunile plătite sunt rutarea pentru bicicleta electrică, navigarea offline, traseele salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele caniculare.
+**Aplicația e gratuită?** Rutarea de bază e gratuită pe iPhone și Android, în 31 de țări europene. Opțiunile plătite sunt rutarea pentru bicicleta electrică, navigarea offline nelimitată, traseele salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele caniculare.
 
 **M-ar ajuta mai mult o hartă decât o aplicație?** Harta îți arată tot orașul și alegi tu străzile. Vezi [Mă stresează traficul, ce hartă de bicicletă ar trebui să aleg?](https://defensivepedal.tech/ro/apps/harta-bicicleta-trafic-stresant/)
 

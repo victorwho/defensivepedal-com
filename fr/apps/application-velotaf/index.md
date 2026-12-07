@@ -2,7 +2,7 @@
 
 Pour un trajet quotidien, la meilleure application est celle qui choisit des rues que vous acceptez de prendre tous les jours. Defensive Pedal, notre application, calcule l'itinéraire selon le risque routier et elle est gratuite. Ses itinéraires sont en moyenne environ 5 % plus longs que le plus court, soit à peu près 250 mètres sur 5 km.
 
-Mis à jour le 4 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## De quoi un vélotafeur a-t-il besoin dans une application ?
 
@@ -37,7 +37,7 @@ Pour un vélotafeur, cela s'additionne, puisqu'il reprend sans cesse les mêmes 
 
 ## Et le vélo électrique, le hors-ligne et les jours de chaleur ?
 
-Le calcul d'itinéraire de base de Defensive Pedal est gratuit sur iPhone et Android. Les options payantes sont celles que demandent souvent les vélotafeurs : itinéraires pour vélo électrique, navigation hors ligne, itinéraires enregistrés illimités, et Cool Routing, qui choisit des rues ombragées les jours de chaleur.
+Le calcul d'itinéraire de base de Defensive Pedal est gratuit sur iPhone et Android. Les options payantes sont celles que demandent souvent les vélotafeurs : itinéraires pour vélo électrique, navigation hors ligne illimitée, itinéraires enregistrés illimités, et Cool Routing, qui choisit des rues ombragées les jours de chaleur.
 
 L'application fonctionne dans 31 pays européens : tous les États membres de l'UE, ainsi que le Royaume-Uni, la Suisse, la Norvège et l'Islande.
 

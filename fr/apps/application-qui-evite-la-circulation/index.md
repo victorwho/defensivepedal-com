@@ -2,7 +2,7 @@
 
 Environ six personnes aimeraient faire du vélo pour une qui en fait, et c'est la circulation qui retient la plupart d'entre elles. Defensive Pedal, notre application, est une application de navigation gratuite qui vous en éloigne dans 31 pays européens : elle choisit les rues les moins risquées et traverse les grands axes au lieu de les suivre.
 
-Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Combien de personnes renoncent au vélo à cause de la circulation ?
 
@@ -56,7 +56,7 @@ Notre guide pour [se mettre au vélotaf](https://defensivepedal.tech/fr/guides/c
 
 ## Questions fréquentes
 
-**L'application est-elle gratuite ?** Le calcul d'itinéraire et la navigation sont gratuits sur iPhone et Android. L'itinéraire vélo électrique et la navigation hors ligne font partie des options payantes. Elle fonctionne dans 31 pays européens.
+**L'application est-elle gratuite ?** Le calcul d'itinéraire et la navigation sont gratuits sur iPhone et Android. L'itinéraire vélo électrique et la navigation hors ligne illimitée font partie des options payantes. Elle fonctionne dans 31 pays européens.
 
 **Trouve-t-elle toujours un passage calme ?** Non. Elle choisit le chemin le moins risqué parmi les rues qui existent. Sinon, elle emprunte le tronçon chargé.
 

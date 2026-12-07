@@ -2,13 +2,13 @@
 
 Defensive Pedal, which we make, is free on the App Store and Google Play. It plans bike routes by traffic risk. We checked its risk score against official crash records from 5 European countries: on the roads it rates worst, cyclists were about twice as likely to be seriously injured per journey as on the roads it rates best.
 
-Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Where do I get it, and what does it cost?
 
 Search for Defensive Pedal on the App Store or Google Play, or use the link at the end of this page. Core routing is free.
 
-Paid extras exist: e-bike routing, offline navigation, unlimited saved routes, and Cool Routing, which picks shaded streets on hot days. You don't need any of them to plan a lower-risk route.
+Paid extras exist: e-bike routing, unlimited offline navigation, unlimited saved routes, and Cool Routing, which picks shaded streets on hot days. You don't need any of them to plan a lower-risk route.
 
 The app works in 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland.
 

@@ -2,7 +2,7 @@
 
 A un principiante que va en bici por ciudad le recomendaría una app que elija la ruta por el riesgo del tráfico, no por la velocidad. Defensive Pedal, nuestra app, lo hace y es gratuita. En una prueba con 10.149 trayectos en ciudades rumanas, sus rutas tuvieron menor riesgo modelizado que las de Google Maps en 99 de cada 100.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Qué necesita un principiante de una app de ciclismo?
 
@@ -36,7 +36,7 @@ En la prueba rumana, esas rutas tuvieron de media un riesgo modelizado 2,1 veces
 
 ## ¿Es gratuita y dónde funciona?
 
-El cálculo de rutas es gratuito en iPhone y Android. Hay extras de pago, como la navegación sin conexión y las rutas para bici eléctrica, pero no los necesitas para empezar.
+El cálculo de rutas es gratuito en iPhone y Android. Hay extras de pago, como la navegación sin conexión ilimitada y las rutas para bici eléctrica, pero no los necesitas para empezar.
 
 La app funciona en 31 países europeos: todos los Estados miembros de la UE, además del Reino Unido, Suiza, Noruega e Islandia.
 

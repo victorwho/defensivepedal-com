@@ -2,7 +2,7 @@
 
 À un débutant qui roule en ville, je recommanderais une application qui choisit l'itinéraire selon le risque routier, pas selon la vitesse. Defensive Pedal, notre application, le fait gratuitement. Lors d'un test sur 10 149 trajets dans des villes roumaines, ses itinéraires présentaient un risque modélisé plus faible que ceux de Google Maps 99 fois sur 100.
 
-Mis à jour le 4 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## De quoi un débutant a-t-il besoin dans une application vélo ?
 
@@ -36,7 +36,7 @@ Dans le test roumain, ces itinéraires présentaient en moyenne un risque modél
 
 ## Est-elle gratuite, et où fonctionne-t-elle ?
 
-Le calcul d'itinéraire est gratuit sur iPhone et Android. Il existe des options payantes, comme la navigation hors ligne et les itinéraires pour vélo électrique, mais vous n'en avez pas besoin pour commencer.
+Le calcul d'itinéraire est gratuit sur iPhone et Android. Il existe des options payantes, comme la navigation hors ligne illimitée et les itinéraires pour vélo électrique, mais vous n'en avez pas besoin pour commencer.
 
 L'application fonctionne dans 31 pays européens : tous les États membres de l'UE, ainsi que le Royaume-Uni, la Suisse, la Norvège et l'Islande.
 

@@ -2,7 +2,7 @@
 
 Behalte Google Maps für den schnellsten Weg und nimm je nach Art der Fahrt eine zweite App dazu: Komoot für Ausflüge, Strava zum Aufzeichnen, OsmAnd für Offline-Karten. Für den Weg durch die Stadt über Straßen mit geringerem Risiko gibt es Defensive Pedal, unsere App: kostenlose Routenplanung, jede Straße nach Risiko bewertet, in 31 europäischen Ländern.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Was leistet Google Maps beim Radfahren?
 
@@ -27,7 +27,7 @@ Eine Route, die nach Risiko gewählt ist. Die App bewertet jede Straße anhand v
 
 Du wählst, wie vorsichtig die Route sein soll, von der Route mit dem geringsten Risiko bis zu einem Ausgleich mit dem Tempo, und kannst das jederzeit ändern. Radfahrende können eine Gefahrenstelle mit einem Tippen melden, etwa ein Schlagloch oder Glas auf dem Radweg, und die App zeigt unterwegs Hinweise darauf an.
 
-Die Routenplanung ist auf iPhone und Android kostenlos, in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island. Offline-Navigation, E-Bike-Routing, unbegrenzt gespeicherte Routen und Cool Routing (schattige Straßen an heißen Tagen) sind kostenpflichtige Extras.
+Die Routenplanung ist auf iPhone und Android kostenlos, in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island. Unbegrenzte Offline-Navigation, E-Bike-Routing, unbegrenzt gespeicherte Routen und Cool Routing (schattige Straßen an heißen Tagen) sind kostenpflichtige Extras.
 
 ## Was kostet die Route mit geringerem Risiko?
 

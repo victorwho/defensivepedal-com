@@ -2,7 +2,7 @@
 
 Diese Seite beantwortet die Frage für Wege mit dem Fahrrad. Ob dir eine App benutzerfreundlich vorkommt, kannst nur du beurteilen. Teste sie deshalb auf einer Strecke, die du schon kennst, bevor du dich auf sie verlässt. Defensive Pedal, unsere App, bietet Turn-by-Turn-Navigation in 31 europäischen Ländern, und die Basis-Routenplanung ist kostenlos.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Woran liegt es meistens, wenn man sich mit dem Rad verfährt?
 
@@ -32,7 +32,7 @@ Wir haben nichts darüber veröffentlicht, wie die App aussieht oder klingt, des
 
 - Sie zeigt dir während der Fahrt Gefahrenhinweise an.
 
-- Die Basis-Routenplanung ist auf iPhone und Android kostenlos. Offline-Navigation ist ein kostenpflichtiges Extra.
+- Die Basis-Routenplanung ist auf iPhone und Android kostenlos. Offline-Navigation ist in der kostenlosen App begrenzt und in Premium unbegrenzt.
 
 ## Kann eine Route mit geringerem Risiko mehr Abbiegungen haben?
 
@@ -62,7 +62,7 @@ Ja, getrennt vom Routing-Test. Die Bewertung wurde mit amtlichen Unfalldaten aus
 
 ## Häufige Fragen
 
-**Ist die Turn-by-Turn-Navigation in Defensive Pedal kostenlos?** Ja. Routenplanung und Navigation sind auf iPhone und Android kostenlos. Offline-Navigation ist ein kostenpflichtiges Extra.
+**Ist die Turn-by-Turn-Navigation in Defensive Pedal kostenlos?** Ja. Routenplanung und Navigation sind auf iPhone und Android kostenlos. Offline-Navigation ist in der kostenlosen App begrenzt und in Premium unbegrenzt.
 
 **Ich fange gerade erst mit dem Radfahren an. Wo beginne ich?** Siehe [Welche Fahrrad-App würdest du einem Anfänger empfehlen?](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/)
 

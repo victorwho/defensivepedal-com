@@ -2,7 +2,7 @@
 
 Defensive Pedal, which we make, works in 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland. We don't crown a best app. In Europe, ask whether an app works in your country and how it picks your streets. Ours rates every street for risk, checked against official crash records from five countries.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## What does "in Europe" change about the question?
 
@@ -61,7 +61,7 @@ These lines come from each app's own website, checked on 4 December 2026. We hav
 
 **Is there a risk map for my city?** There are free public maps for 13 cities: Amsterdam, Barcelona, Berlin, Brașov, Bucharest, Budapest, Copenhagen, London, Lyon, Milan, Munich, Paris and Vienna. Open them at [map.defensivepedal.com](https://map.defensivepedal.com/).
 
-**What does the app cost outside the free routing?** Paid extras are e-bike routing, offline navigation, unlimited saved routes and Cool Routing, which looks for shaded streets on hot days.
+**What does the app cost outside the free routing?** Paid extras are e-bike routing, unlimited offline navigation, unlimited saved routes and Cool Routing, which looks for shaded streets on hot days.
 
 Defensive Pedal plans bike routes that steer around high-risk streets. Free on [iPhone and Android](https://smartlinkg.vercel.app/get).
 

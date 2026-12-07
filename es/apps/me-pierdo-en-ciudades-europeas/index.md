@@ -2,7 +2,7 @@
 
 Esta página responde a la pregunta para moverse en bici. Antes de viajar, mira si tu destino es una de las 13 ciudades europeas con mapa de riesgo público y gratuito, y deja que una sola app te guíe de la misma manera en todas partes. Defensive Pedal, nuestra app, valora el riesgo de cada calle en 31 países europeos.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Por qué cuesta más ir en bici por una ciudad que no conozco?
 
@@ -18,7 +18,7 @@ Eliges tus preferencias una sola vez: cuánto estás dispuesto a desviarte por u
 
 La cobertura es mejor en las grandes ciudades europeas. El detalle de las valoraciones depende de los datos locales de OpenStreetMap, que mejoran a medida que los ciclistas avisan de peligros con un toque.
 
-En el extranjero quizá vayas sin datos móviles. También es nuestro razonamiento. La navegación sin conexión existe como extra de pago.
+En el extranjero quizá vayas sin datos móviles. También es nuestro razonamiento. La navegación sin conexión es limitada en la app gratuita e ilimitada en Premium.
 
 ## ¿Puedo ver una ciudad antes de llegar?
 

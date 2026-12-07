@@ -2,7 +2,7 @@
 
 Aplicațiile de trasee pe bicicletă le găsești în App Store și în Google Play. Partea grea e alegerea, pentru că „traseu” poate însemna o ieșire de plăcere sau un drum până undeva. Defensive Pedal, aplicația noastră, e făcută pentru al doilea: evaluează fiecare stradă după risc, pe baza a peste 100 de factori, în 31 de țări europene.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Unde se găsesc aplicațiile de trasee?
 
@@ -42,7 +42,7 @@ Descrierile celorlalte aplicații vin de pe site-urile lor, verificate la 4 dece
 
 **Unde funcționează.** În 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda.
 
-**Ce e gratuit.** Rutarea de bază, pe iPhone și Android. Opțiunile plătite sunt rutarea pentru biciclete electrice, navigarea offline, traseele salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele toride.
+**Ce e gratuit.** Rutarea de bază, pe iPhone și Android. Opțiunile plătite sunt rutarea pentru biciclete electrice, navigarea offline nelimitată, traseele salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele toride.
 
 **De ce a ales o stradă.** Aplicația arată fiecare stradă la unul din trei niveluri de risc: mai mic, obișnuit sau ridicat. Pentru 13 orașe, printre care București și Brașov, harta stradă cu stradă se deschide gratuit la [map.defensivepedal.com](https://map.defensivepedal.com/).
 

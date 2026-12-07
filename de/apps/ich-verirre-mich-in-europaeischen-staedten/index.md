@@ -2,7 +2,7 @@
 
 Diese Seite beantwortet die Frage für Wege mit dem Fahrrad. Prüf vor der Reise, ob dein Ziel eine der 13 europäischen Städte mit einer kostenlosen öffentlichen Risikokarte ist, und lass dich dann überall von derselben App auf dieselbe Weise führen. Defensive Pedal, unsere App, bewertet in 31 europäischen Ländern jede Straße nach Risiko.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Warum ist eine fremde Stadt auf dem Rad schwieriger?
 
@@ -18,7 +18,7 @@ Deine Vorlieben legst du einmal fest: wie weit du für eine ruhigere Straße aus
 
 Am besten ist die Abdeckung in großen europäischen Städten. Wie detailliert die Bewertungen sind, hängt von den lokalen OpenStreetMap-Daten ab, die besser werden, wenn Radfahrende Gefahren mit einem Tippen melden.
 
-Im Ausland fährst du vielleicht ohne mobile Daten. Auch das ist unsere Überlegung. Offline-Navigation gibt es als kostenpflichtiges Extra.
+Im Ausland fährst du vielleicht ohne mobile Daten. Auch das ist unsere Überlegung. Offline-Navigation ist in der kostenlosen App begrenzt und in Premium unbegrenzt.
 
 ## Kann ich mir eine Stadt vor der Ankunft ansehen?
 

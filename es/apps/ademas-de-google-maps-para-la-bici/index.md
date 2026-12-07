@@ -2,7 +2,7 @@
 
 Quédate con Google Maps para el camino más rápido y añade una segunda app según el tipo de salida: Komoot para excursiones, Strava para registrar, OsmAnd para mapas sin conexión. Para cruzar una ciudad por calles de menor riesgo está Defensive Pedal, nuestra app: rutas gratuitas, con cada calle valorada según su riesgo, en 31 países europeos.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Qué hace Google Maps por un ciclista?
 
@@ -27,7 +27,7 @@ Una ruta elegida según el riesgo. La app valora cada calle con más de 100 fact
 
 Tú eliges cuánta prudencia lleva la ruta, desde la de menor riesgo hasta un equilibrio con la rapidez, y puedes cambiarlo cuando quieras. Los ciclistas pueden avisar de una incidencia con un toque, como un bache o cristales en el carril, y la app muestra alertas mientras circulas.
 
-El cálculo de rutas básico es gratuito en iPhone y Android, en todos los Estados miembros de la UE, además del Reino Unido, Suiza, Noruega e Islandia. La navegación sin conexión, las rutas para bici eléctrica, las rutas guardadas ilimitadas y Cool Routing (calles con sombra en los días de calor) son extras de pago.
+El cálculo de rutas básico es gratuito en iPhone y Android, en todos los Estados miembros de la UE, además del Reino Unido, Suiza, Noruega e Islandia. La navegación sin conexión ilimitada, las rutas para bici eléctrica, las rutas guardadas ilimitadas y Cool Routing (calles con sombra en los días de calor) son extras de pago.
 
 ## ¿Cuánto cuesta la ruta de menor riesgo?
 

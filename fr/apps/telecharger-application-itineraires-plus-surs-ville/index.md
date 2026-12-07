@@ -2,13 +2,13 @@
 
 Defensive Pedal, notre application, est gratuite sur l'App Store et Google Play et calcule l'itinéraire selon le risque routier. Nous avons confronté son score aux données officielles d'accidents de 5 pays européens : sur les routes qu'il note le plus mal, les cyclistes étaient environ deux fois plus souvent gravement blessés par trajet que sur celles qu'il note le mieux.
 
-Mis à jour le 4 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Où la trouver, et combien coûte-t-elle ?
 
 Cherchez Defensive Pedal sur l'App Store ou sur Google Play, ou utilisez le lien en bas de cette page. Le calcul d'itinéraire de base est gratuit.
 
-Il existe des options payantes : itinéraires pour vélo électrique, navigation hors ligne, itinéraires enregistrés illimités, et Cool Routing, qui choisit des rues ombragées les jours de chaleur. Aucune n'est nécessaire pour préparer un itinéraire moins risqué.
+Il existe des options payantes : itinéraires pour vélo électrique, navigation hors ligne illimitée, itinéraires enregistrés illimités, et Cool Routing, qui choisit des rues ombragées les jours de chaleur. Aucune n'est nécessaire pour préparer un itinéraire moins risqué.
 
 L'application fonctionne dans 31 pays européens : tous les États membres de l'UE, ainsi que le Royaume-Uni, la Suisse, la Norvège et l'Islande.
 

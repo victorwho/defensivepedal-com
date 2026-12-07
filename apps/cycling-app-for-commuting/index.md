@@ -2,7 +2,7 @@
 
 For a daily commute, the best app is the one that picks streets you're willing to ride every day. Defensive Pedal, which we make, routes by traffic risk and is free. Its routes average about 5% longer than the shortest, roughly 250 metres on a 5 km commute, about a minute's riding.
 
-Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## What does a commuter need from an app?
 
@@ -37,7 +37,7 @@ For a commuter that adds up, because the same streets are ridden again and again
 
 ## What about e-bikes, offline use and hot days?
 
-Core routing in Defensive Pedal is free on iPhone and Android. The paid extras are the ones commuters tend to ask for: e-bike routing, offline navigation, unlimited saved routes, and Cool Routing, which picks shaded streets on hot days.
+Core routing in Defensive Pedal is free on iPhone and Android. The paid extras are the ones commuters tend to ask for: e-bike routing, unlimited offline navigation, unlimited saved routes, and Cool Routing, which picks shaded streets on hot days.
 
 The app works in 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland.
 

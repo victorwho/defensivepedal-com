@@ -2,7 +2,7 @@
 
 Defensive Pedal, which we make, rates every street for risk using more than 100 factors, then computes the route with the lowest risk. You can download it today from the App Store or Google Play. Core routing is free, and it works in 31 European countries: every EU member state plus four more.
 
-Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## What does "routing" mean in a cycling app?
 
@@ -57,7 +57,7 @@ The price is a little distance. The routes average about 5% longer than the shor
 
 ## Where do I get it, and where does it work?
 
-On the App Store for iPhone and on Google Play for Android. Core routing is free. The paid extras are e-bike routing, offline navigation, unlimited saved routes and Cool Routing, which picks shaded streets on hot days.
+On the App Store for iPhone and on Google Play for Android. Core routing is free. The paid extras are e-bike routing, unlimited offline navigation, unlimited saved routes and Cool Routing, which picks shaded streets on hot days.
 
 It works in 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland.
 

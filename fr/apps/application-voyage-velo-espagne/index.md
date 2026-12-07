@@ -2,7 +2,7 @@
 
 Pour un voyage de plusieurs jours, un planificateur de sorties comme Komoot, Ride with GPS, Bikemap ou Outdooractive convient mieux que Defensive Pedal, notre application, faite pour la ville au quotidien. Elle aide les jours où vous entrez dans une ville, la traversez ou en sortez : elle évalue le risque de chaque rue, et l'indice compte 35 villes espagnoles.
 
-Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Faut-il un planificateur de sorties ou une application pour la ville ?
 
@@ -32,7 +32,7 @@ Nos itinéraires sont en moyenne environ 5 % plus longs que le plus court : à p
 
 ## Et les cartes hors ligne, et la batterie sur les longues journées ?
 
-La navigation hors ligne est une option payante de Defensive Pedal. OsmAnd se présente comme des cartes et une navigation hors ligne.
+Dans Defensive Pedal, la navigation hors ligne est limitée dans l'application gratuite et illimitée en Premium. OsmAnd se présente comme des cartes et une navigation hors ligne.
 
 La consommation de batterie de Defensive Pedal est comparable à celle des autres applications de navigation GPS. Au-delà de deux heures de route environ, une batterie externe ou un chargeur au guidon aide.
 
@@ -58,7 +58,7 @@ Non. Notre test d'itinéraires a porté sur 10 149 trajets entre des points alé
 
 **Defensive Pedal fonctionne-t-il en Espagne ?** Oui. Il fonctionne dans 31 pays européens, dont tous les États membres de l'UE.
 
-**Est-ce gratuit ?** Le calcul d'itinéraire est gratuit, sans limite de trajets. Les itinéraires pour vélo électrique, la navigation hors ligne, les itinéraires enregistrés illimités et Cool Routing sont des options payantes.
+**Est-ce gratuit ?** Le calcul d'itinéraire est gratuit, sans limite de trajets. Les itinéraires pour vélo électrique, la navigation hors ligne illimitée, les itinéraires enregistrés illimités et Cool Routing sont des options payantes.
 
 Defensive Pedal calcule des itinéraires à vélo qui contournent les rues à risque élevé. Gratuit sur [iPhone et Android](https://smartlinkg.vercel.app/get).
 

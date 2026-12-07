@@ -2,7 +2,7 @@
 
 If you ride a bike through Paris, most of the city's streets are not the problem: our model rates about 6% of Paris's street length High risk. So a route with less traffic usually exists. To find it, switch to an app that routes by street risk, such as Defensive Pedal, which we make.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Why does a calmer way usually exist in Paris?
 
@@ -54,7 +54,7 @@ Separately, France is one of the five European countries whose official crash re
 
 ## Frequently asked questions
 
-**Is the app free?** Routing is free. Paid extras are e-bike routing, offline navigation, unlimited saved routes and Cool Routing (shaded streets on hot days).
+**Is the app free?** Routing is free. Paid extras are e-bike routing, unlimited offline navigation, unlimited saved routes and Cool Routing (shaded streets on hot days).
 
 **Traffic puts me off cycling altogether. Where do I start?** See [Traffic scares me. Which app sends me somewhere else?](https://defensivepedal.tech/apps/app-that-routes-away-from-traffic/)
 

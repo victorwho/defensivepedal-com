@@ -2,11 +2,11 @@
 
 On the App Store and Google Play, and trying one takes a few minutes. Defensive Pedal, which we make, is free to download there and works in 31 European countries. It plans your way to work around the streets it rates high-risk. Install it tonight and plan your home-to-work trip before you ride it.
 
-Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Where do I get a commuting app?
 
-In your phone's app store. Defensive Pedal is on the App Store for iPhone and on Google Play for Android. Core routing is free. The paid extras are e-bike routing, offline navigation, unlimited saved routes, and Cool Routing, which picks shaded streets on hot days.
+In your phone's app store. Defensive Pedal is on the App Store for iPhone and on Google Play for Android. Core routing is free. The paid extras are e-bike routing, unlimited offline navigation, unlimited saved routes, and Cool Routing, which picks shaded streets on hot days.
 
 In 13 cities, among them London, Paris and Berlin, you can look before you install: our street-by-street [risk maps](https://map.defensivepedal.com/) open free in a browser.
 
@@ -34,7 +34,7 @@ Our guide on [starting to cycle to work](https://defensivepedal.tech/guides/star
 
 **How much longer is it?** Defensive Pedal's routes average about 5% longer than the shortest. On a 5 km commute that is roughly 250 metres, or about a minute at 15 km/h. In a test of 10,149 trips in Romanian cities, those routes carried lower modelled risk than Google Maps' cycling directions on 99 of 100, and 2.1 times lower on average. Google Maps is built to find the quickest route, so the comparison shows what each app is designed to do.
 
-**Does it work without signal?** Offline navigation is a paid extra in Defensive Pedal, not part of the free routing. If your commute crosses a stretch with no signal, keep that in mind.
+**Does it work without signal?** In Defensive Pedal, offline navigation is limited in the free app and unlimited in Premium. If your commute crosses a stretch with no signal, check whether the free app's limit is enough for you; Premium removes it.
 
 ## Does the risk rating match what happens on real streets?
 

@@ -2,7 +2,7 @@
 
 Defensive Pedal, aplicația noastră, evaluează fiecare stradă după risc folosind peste 100 de factori, apoi calculează traseul cu cel mai mic risc. O poți descărca azi din App Store sau Google Play. Rutarea de bază e gratuită și funcționează în 31 de țări europene: toate statele membre UE, plus încă patru.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Ce înseamnă „rutare” într-o aplicație de bicicletă?
 
@@ -57,7 +57,7 @@ Prețul e puțină distanță. Traseele sunt în medie cu aproximativ 5% mai lun
 
 ## De unde o iau și unde funcționează?
 
-Din App Store pentru iPhone și din Google Play pentru Android. Rutarea de bază e gratuită. Opțiunile plătite sunt rutarea pentru biciclete electrice, navigarea offline, traseele salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele toride.
+Din App Store pentru iPhone și din Google Play pentru Android. Rutarea de bază e gratuită. Opțiunile plătite sunt rutarea pentru biciclete electrice, navigarea offline nelimitată, traseele salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele toride.
 
 Aplicația funcționează în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda.
 

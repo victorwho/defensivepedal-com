@@ -2,7 +2,7 @@
 
 Pagina aceasta răspunde la întrebare pentru drumurile făcute cu bicicleta. Înainte să pleci, vezi dacă orașul în care mergi e unul din cele 13 orașe europene cu hartă publică de risc, gratuită, apoi lasă o singură aplicație să te ghideze la fel peste tot. Defensive Pedal, aplicația noastră, evaluează fiecare stradă după risc în 31 de țări europene.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## De ce e mai greu cu bicicleta într-un oraș pe care nu-l cunosc?
 
@@ -18,7 +18,7 @@ Defensive Pedal funcționează în 31 de țări europene: toate statele membre U
 
 Acoperirea e cea mai bună în marile orașe europene. Cât de detaliate sunt evaluările depinde de datele OpenStreetMap locale, care se îmbunătățesc pe măsură ce bicicliștii raportează pericole cu o atingere.
 
-În străinătate s-ar putea să pedalezi fără date mobile. Și acesta e raționamentul nostru. Navigarea offline există, ca opțiune plătită.
+În străinătate s-ar putea să pedalezi fără date mobile. Și acesta e raționamentul nostru. Navigarea offline este limitată în aplicația gratuită și nelimitată în Premium.
 
 ## Pot să mă uit la un oraș înainte să ajung?
 

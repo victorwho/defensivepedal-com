@@ -2,7 +2,7 @@
 
 An drei Orten. Auf dem iPhone im App Store, auf einem Android-Handy bei Google Play. Beide führen Defensive Pedal, unsere App, mit kostenlosem Grund-Routing in 31 europäischen Ländern. Ganz ohne Installation öffnet ein Webbrowser unsere kostenlosen Risikokarten, Straße für Straße, für 13 Städte unter map.defensivepedal.com.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Was bekomme ich auf dem iPhone und auf einem Android-Handy?
 
@@ -14,7 +14,7 @@ Alles auf dieser Seite beschreibt die App als Ganzes. Wir nennen keinen Untersch
 
 ## Was prüfe ich im Store vor der Installation?
 
-Prüfe den Namen der App und den Anbieter, ob die Systemversion deines Handys unterstützt wird und was sie kostet. Das Grund-Routing von Defensive Pedal ist kostenlos. Die kostenpflichtigen Extras sind E-Bike-Routing, Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
+Prüfe den Namen der App und den Anbieter, ob die Systemversion deines Handys unterstützt wird und was sie kostet. Das Grund-Routing von Defensive Pedal ist kostenlos. Die kostenpflichtigen Extras sind E-Bike-Routing, unbegrenzte Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
 
 Die Store-Seite sagt dir nicht, wie eine App die Route wählt. Zwei Routing-Apps können im Store gleich aussehen und dich trotzdem über verschiedene Straßen schicken, weil jede auf etwas anderes optimiert. Defensive Pedal bewertet jede Straße anhand von mehr als 100 Faktoren und führt dich den Weg mit dem geringsten Risiko entlang. Unsere Seite dazu, [wo du eine Routing-App findest](https://defensivepedal.tech/de/apps/wo-finde-ich-fahrrad-routing-app/), erklärt, was ein Router tut.
 

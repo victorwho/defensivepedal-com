@@ -2,11 +2,11 @@
 
 En la App Store y Google Play, y probar una lleva unos minutos. Defensive Pedal, nuestra app, se descarga gratis allí y funciona en 31 países europeos. Planifica tu camino al trabajo evitando las calles que valora de riesgo alto. Instálala esta noche y planifica el trayecto de casa al trabajo antes de recorrerlo.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Dónde consigo una app para ir al trabajo en bici?
 
-En la tienda de apps de tu móvil. Defensive Pedal está en la App Store para iPhone y en Google Play para Android. El cálculo de rutas básico es gratuito. Los extras de pago son las rutas para bici eléctrica, la navegación sin conexión, las rutas guardadas ilimitadas y Cool Routing, que elige calles con sombra los días de calor.
+En la tienda de apps de tu móvil. Defensive Pedal está en la App Store para iPhone y en Google Play para Android. El cálculo de rutas básico es gratuito. Los extras de pago son las rutas para bici eléctrica, la navegación sin conexión ilimitada, las rutas guardadas ilimitadas y Cool Routing, que elige calles con sombra los días de calor.
 
 En 13 ciudades, entre ellas Barcelona, Milán y París, puedes mirar antes de instalar: nuestros [mapas de riesgo](https://map.defensivepedal.com/), calle por calle, se abren gratis en el navegador.
 
@@ -34,7 +34,7 @@ Nuestra guía para [empezar a ir al trabajo en bici](https://defensivepedal.tech
 
 **¿Cuánto más larga es?** Las rutas de Defensive Pedal son de media alrededor de un 5 % más largas que la más corta. En un trayecto de 5 km son unos 250 metros, más o menos un minuto a 15 km/h. En una prueba con 10.149 trayectos en ciudades rumanas, esas rutas tuvieron menor riesgo modelizado que las rutas en bici de Google Maps en 99 de cada 100, y 2,1 veces menor de media. Google Maps está pensado para encontrar la ruta más rápida, así que la comparación muestra para qué se diseñó cada app.
 
-**¿Funciona sin cobertura?** La navegación sin conexión es un extra de pago en Defensive Pedal, fuera del cálculo de rutas gratuito. Tenlo en cuenta si tu trayecto pasa por una zona sin cobertura.
+**¿Funciona sin cobertura?** En Defensive Pedal, la navegación sin conexión es limitada en la app gratuita e ilimitada en Premium. Si tu trayecto pasa por una zona sin cobertura, comprueba si te basta el límite de la app gratuita; Premium lo elimina.
 
 ## ¿Coincide la valoración del riesgo con lo que pasa en la calle?
 

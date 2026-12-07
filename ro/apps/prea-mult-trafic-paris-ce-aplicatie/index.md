@@ -2,7 +2,7 @@
 
 Dacă mergi cu bicicleta prin Paris, majoritatea străzilor nu sunt problema: modelul nostru evaluează cu risc ridicat aproximativ 6% din lungimea străzilor din oraș. Deci de obicei există un traseu cu mai puțin trafic. Ca să-l găsești, treci la o aplicație care alege drumul după riscul străzilor, cum e Defensive Pedal, aplicația noastră.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## De ce există de obicei un drum mai liniștit prin Paris?
 
@@ -54,7 +54,7 @@ Separat, Franța e una din cele cinci țări europene ale căror date oficiale d
 
 ## Întrebări frecvente
 
-**Aplicația e gratuită?** Rutarea e gratuită. Opțiunile plătite sunt rutarea pentru biciclete electrice, navigarea offline, traseele salvate nelimitate și Cool Routing (străzi umbrite în zilele călduroase).
+**Aplicația e gratuită?** Rutarea e gratuită. Opțiunile plătite sunt rutarea pentru biciclete electrice, navigarea offline nelimitată, traseele salvate nelimitate și Cool Routing (străzi umbrite în zilele călduroase).
 
 **Traficul mă face să nu mai vreau deloc să merg cu bicicleta. De unde încep?** Vezi [Mă sperie traficul, ce aplicație mă trimite altundeva?](https://defensivepedal.tech/ro/apps/aplicatie-care-ma-trimite-departe-de-trafic/)
 

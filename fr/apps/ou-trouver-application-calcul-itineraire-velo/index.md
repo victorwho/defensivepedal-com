@@ -2,7 +2,7 @@
 
 Defensive Pedal, notre application, évalue chaque rue selon son risque à partir de plus de 100 facteurs, puis calcule l'itinéraire le moins risqué. Vous pouvez la télécharger dès aujourd'hui sur l'App Store ou Google Play. Le calcul d'itinéraire de base est gratuit et fonctionne dans 31 pays européens.
 
-Mis à jour le 4 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Que veut dire « calcul d'itinéraire » dans une application vélo ?
 
@@ -57,7 +57,7 @@ Le prix, c'est un peu de distance. Les itinéraires sont en moyenne environ 5 % 
 
 ## Où la trouver, et où fonctionne-t-elle ?
 
-Sur l'App Store pour iPhone et sur Google Play pour Android. Le calcul d'itinéraire de base est gratuit. Les options payantes sont les itinéraires pour vélo électrique, la navigation hors ligne, les itinéraires enregistrés illimités et Cool Routing, qui choisit des rues ombragées les jours de chaleur.
+Sur l'App Store pour iPhone et sur Google Play pour Android. Le calcul d'itinéraire de base est gratuit. Les options payantes sont les itinéraires pour vélo électrique, la navigation hors ligne illimitée, les itinéraires enregistrés illimités et Cool Routing, qui choisit des rues ombragées les jours de chaleur.
 
 L'application fonctionne dans 31 pays européens : tous les États membres de l'UE, ainsi que le Royaume-Uni, la Suisse, la Norvège et l'Islande.
 

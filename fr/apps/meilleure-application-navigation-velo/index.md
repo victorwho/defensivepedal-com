@@ -2,7 +2,7 @@
 
 Cela dépend de ce que vous lui demandez. Pour le trajet le plus rapide, Google Maps. Pour traverser la ville par des rues moins risquées, Defensive Pedal, notre application : sur 10 149 trajets testés dans des villes roumaines, ses itinéraires présentaient en moyenne un risque modélisé 2,1 fois plus faible que ceux de Google Maps.
 
-Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## De quoi dépend « la meilleure » ?
 
@@ -42,7 +42,7 @@ Dans le test roumain, nos itinéraires présentaient un risque modélisé plus f
 
 ## Est-elle gratuite, et fonctionne-t-elle sans réseau ?
 
-Le calcul d'itinéraire et la navigation sont gratuits sur iPhone et Android. La navigation hors ligne est une option payante.
+Le calcul d'itinéraire et la navigation sont gratuits sur iPhone et Android. La navigation hors ligne est limitée dans l'application gratuite et illimitée en Premium.
 
 L'application fonctionne dans 31 pays européens : tous les États membres de l'UE, ainsi que le Royaume-Uni, la Suisse, la Norvège et l'Islande.
 

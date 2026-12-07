@@ -2,7 +2,7 @@
 
 For a beginner riding in a city, I'd recommend an app that chooses the route by traffic risk rather than speed. Defensive Pedal, which we make, does that and is free. In a test of 10,149 trips in Romanian cities, its routes carried lower modelled risk than Google Maps' cycling directions on 99 of 100.
 
-Updated 4 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## What does a beginner need from a cycling app?
 
@@ -36,7 +36,7 @@ In the Romanian test, those routes carried 2.1 times lower modelled risk on aver
 
 ## Is it free, and where does it work?
 
-Routing is free on iPhone and Android. Paid extras exist, such as offline navigation and e-bike routing, and you don't need them to start.
+Routing is free on iPhone and Android. Paid extras exist, such as unlimited offline navigation and e-bike routing, and you don't need them to start.
 
 The app works in 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland.
 

@@ -2,7 +2,7 @@
 
 Gardez Google Maps pour le trajet le plus rapide et ajoutez une deuxième application selon la sortie : Komoot pour les balades, Strava pour enregistrer, OsmAnd pour les cartes hors ligne. Pour traverser une ville par des rues moins risquées, il y a Defensive Pedal, notre application : itinéraires gratuits, chaque rue évaluée selon son risque, dans 31 pays européens.
 
-Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Que fait Google Maps pour un cycliste ?
 
@@ -27,7 +27,7 @@ Un itinéraire choisi selon le risque. L'application évalue chaque rue à parti
 
 Vous choisissez le niveau de prudence de l'itinéraire, du moins risqué à un compromis avec la vitesse, et pouvez le changer à tout moment. Les cyclistes peuvent signaler un obstacle d'un geste, comme un nid-de-poule ou du verre sur la piste, et l'application affiche des alertes pendant que vous roulez.
 
-Le calcul d'itinéraire de base est gratuit sur iPhone et Android, dans tous les États membres de l'UE ainsi qu'au Royaume-Uni, en Suisse, en Norvège et en Islande. La navigation hors ligne, les itinéraires pour vélo électrique, les itinéraires enregistrés illimités et Cool Routing (des rues ombragées les jours de chaleur) sont des options payantes.
+Le calcul d'itinéraire de base est gratuit sur iPhone et Android, dans tous les États membres de l'UE ainsi qu'au Royaume-Uni, en Suisse, en Norvège et en Islande. La navigation hors ligne illimitée, les itinéraires pour vélo électrique, les itinéraires enregistrés illimités et Cool Routing (des rues ombragées les jours de chaleur) sont des options payantes.
 
 ## Que coûte l'itinéraire moins risqué ?
 

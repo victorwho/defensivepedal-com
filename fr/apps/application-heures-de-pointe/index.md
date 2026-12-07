@@ -2,7 +2,7 @@
 
 Pour rouler à vélo aux heures de pointe, choisissez une application qui sélectionne vos rues selon le risque. Defensive Pedal, notre application, évalue chaque rue à partir de plus de 100 facteurs et vous guide par les moins risquées. Pour chaque cycliste, environ six personnes aimeraient s'y mettre, et la circulation retient la plupart.
 
-Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Quelle part des heures de pointe une application peut-elle changer ?
 
@@ -50,7 +50,7 @@ Oui, aux données officielles d'accidents de cinq pays européens. Sur les route
 
 ## Questions fréquentes
 
-**L'application est-elle gratuite ?** Le calcul d'itinéraire de base est gratuit sur iPhone et Android, dans 31 pays européens. Les options payantes sont les itinéraires pour vélo électrique, la navigation hors ligne, les itinéraires enregistrés illimités et Cool Routing.
+**L'application est-elle gratuite ?** Le calcul d'itinéraire de base est gratuit sur iPhone et Android, dans 31 pays européens. Les options payantes sont les itinéraires pour vélo électrique, la navigation hors ligne illimitée, les itinéraires enregistrés illimités et Cool Routing.
 
 **Une carte m'aiderait-elle davantage qu'une application ?** Une carte vous montre toute la ville et vous laisse choisir les rues vous-même. Voir [La circulation me stresse : quelle carte vélo choisir ?](https://defensivepedal.tech/fr/apps/carte-velo-stress-circulation/)
 

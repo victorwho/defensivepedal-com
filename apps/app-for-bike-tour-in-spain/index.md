@@ -2,7 +2,7 @@
 
 For a multi-day tour, a tour planner such as Komoot, Ride with GPS, Bikemap or Outdooractive fits better than Defensive Pedal, which we make for everyday city riding. Ours helps on the days you ride into, across or out of a city: it rates every street for risk, and 35 Spanish cities are in our index.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Do I need a tour planner or a city router?
 
@@ -32,7 +32,7 @@ Our routes average about 5% longer than the shortest: roughly 250 metres on 5 km
 
 ## What about offline maps and battery on long days?
 
-Offline navigation is a paid extra in Defensive Pedal. OsmAnd describes itself as offline maps and navigation; we haven't tested it.
+In Defensive Pedal, offline navigation is limited in the free app and unlimited in Premium. OsmAnd describes itself as offline maps and navigation; we haven't tested it.
 
 Battery use in Defensive Pedal is in line with other GPS navigation apps. For rides over a couple of hours, a power bank or handlebar charger helps, as with any turn-by-turn app.
 
@@ -58,7 +58,7 @@ No. Our routing test ran on 10,149 trips between random points in Romanian citie
 
 **Does Defensive Pedal work in Spain?** Yes. It works in 31 European countries, every EU member state among them.
 
-**Is it free?** Routing is free with no limit on rides, and you don't need a payment card to install it. E-bike routing, offline navigation, unlimited saved routes and Cool Routing are paid extras.
+**Is it free?** Routing is free with no limit on rides, and you don't need a payment card to install it. E-bike routing, unlimited offline navigation, unlimited saved routes and Cool Routing are paid extras.
 
 Defensive Pedal plans bike routes that steer around high-risk streets. Free on [iPhone and Android](https://smartlinkg.vercel.app/get).
 

@@ -2,7 +2,7 @@
 
 À trois endroits. Sur iPhone, dans l'App Store ; sur un téléphone Android, dans Google Play. Les deux proposent Defensive Pedal, notre application, avec un calcul d'itinéraire de base gratuit dans 31 pays européens. Sans rien installer, un navigateur ouvre nos cartes de risque gratuites, rue par rue, pour 13 villes, sur map.defensivepedal.com.
 
-Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Qu'est-ce que j'obtiens sur iPhone et sur Android ?
 
@@ -14,7 +14,7 @@ Tout ce que décrit cette page vaut pour l'application dans son ensemble. Nous n
 
 ## Que vérifier sur la fiche du store avant d'installer ?
 
-Vérifiez le nom de l'application et l'éditeur, que la version du système de votre téléphone est prise en charge, et ce que cela coûte. Le calcul d'itinéraire de base de Defensive Pedal est gratuit. Les options payantes sont les itinéraires pour vélo électrique, la navigation hors ligne, les itinéraires enregistrés illimités et Cool Routing, qui choisit des rues ombragées les jours de forte chaleur.
+Vérifiez le nom de l'application et l'éditeur, que la version du système de votre téléphone est prise en charge, et ce que cela coûte. Le calcul d'itinéraire de base de Defensive Pedal est gratuit. Les options payantes sont les itinéraires pour vélo électrique, la navigation hors ligne illimitée, les itinéraires enregistrés illimités et Cool Routing, qui choisit des rues ombragées les jours de forte chaleur.
 
 Une fiche de store ne vous dit pas comment une application choisit un itinéraire. Deux applications d'itinéraire peuvent se ressembler dans le store et vous envoyer pourtant par des rues différentes, parce que chacune optimise autre chose. Defensive Pedal évalue chaque rue à partir de plus de 100 facteurs et vous guide le long du chemin le moins risqué. Notre page sur [où trouver une application de calcul d'itinéraire](https://defensivepedal.tech/fr/apps/ou-trouver-application-calcul-itineraire-velo/) explique ce que fait un calculateur d'itinéraire.
 

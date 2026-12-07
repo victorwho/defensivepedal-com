@@ -2,7 +2,7 @@
 
 Für eine Fahrrad-Routing-App musst du bei unserer nichts bezahlen. Defensive Pedal, unsere App, bietet kostenloses Routing ohne Begrenzung der Fahrten in 31 europäischen Ländern. Zum Installieren aus dem App Store oder von Google Play brauchst du keine Zahlungskarte, und beim ersten Öffnen legst du ein kostenloses Konto an.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Muss ich überhaupt etwas bezahlen?
 
@@ -14,7 +14,7 @@ Es gibt vier kostenpflichtige Extras. Wir nennen sie ohne Preise.
 
 - **E-Bike-Routing**, für alle, die E-Bike fahren. Du stellst es einmal ein, und jede Route hält sich daran.
 
-- **Offline-Navigation**, für Fahrten ohne mobile Daten.
+- **Unbegrenzte Offline-Navigation**, für Fahrten ohne mobile Daten.
 
 - **Unbegrenzt gespeicherte Routen**, für Pendelnde mit vielen Routen.
 

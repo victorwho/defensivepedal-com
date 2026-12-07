@@ -2,7 +2,7 @@
 
 Păstrează Google Maps pentru drumul cel mai rapid și adaugă o a doua aplicație după tipul de tură: Komoot pentru ieșiri, Strava pentru înregistrare, OsmAnd pentru hărți offline. Pentru a traversa orașul pe străzi cu risc mai mic există Defensive Pedal, aplicația noastră: rutare gratuită, cu fiecare stradă evaluată după risc, în 31 de țări europene.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Ce face Google Maps pentru un biciclist?
 
@@ -27,7 +27,7 @@ Un traseu ales după risc. Aplicația evaluează fiecare stradă după peste 100
 
 Alegi cât de prudent e traseul, de la cel cu cel mai mic risc până la un echilibru cu viteza, și poți schimba oricând. Bicicliștii pot semnala cu o atingere un pericol pe drum, cum ar fi o groapă sau cioburi pe bandă, iar aplicația arată alertele în timp ce mergi.
 
-Rutarea de bază e gratuită pe iPhone și Android, în toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda. Navigarea offline, rutarea pentru bicicleta electrică, traseele salvate nelimitat și Cool Routing (străzi umbrite în zilele toride) sunt opțiuni plătite.
+Rutarea de bază e gratuită pe iPhone și Android, în toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda. Navigarea offline nelimitată, rutarea pentru bicicleta electrică, traseele salvate nelimitat și Cool Routing (străzi umbrite în zilele toride) sunt opțiuni plătite.
 
 ## Cât costă traseul cu risc mai mic?
 

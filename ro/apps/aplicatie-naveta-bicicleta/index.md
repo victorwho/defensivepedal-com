@@ -2,7 +2,7 @@
 
 Pentru naveta zilnică, cea mai bună aplicație e cea care alege străzi pe care ești dispus să mergi în fiecare zi. Defensive Pedal, aplicația noastră, alege traseul după riscul din trafic și e gratuită. Traseele ei sunt în medie cu aproximativ 5% mai lungi decât cel mai scurt drum, adică vreo 250 de metri la 5 km.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## De ce are nevoie un navetist de la o aplicație?
 
@@ -37,7 +37,7 @@ Pentru un navetist asta se adună, pentru că merge mereu pe aceleași străzi.
 
 ## Dar bicicletele electrice, mersul fără internet și zilele toride?
 
-Rutarea de bază din Defensive Pedal e gratuită pe iPhone și Android. Opțiunile plătite sunt cele pe care le cer de obicei navetiștii: rutare pentru biciclete electrice, navigare offline, trasee salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele toride.
+Rutarea de bază din Defensive Pedal e gratuită pe iPhone și Android. Opțiunile plătite sunt cele pe care le cer de obicei navetiștii: rutare pentru biciclete electrice, navigare offline nelimitată, trasee salvate nelimitate și Cool Routing, care alege străzi umbrite în zilele toride.
 
 Aplicația funcționează în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda.
 

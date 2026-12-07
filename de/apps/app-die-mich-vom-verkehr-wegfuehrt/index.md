@@ -2,7 +2,7 @@
 
 Auf jeden Menschen, der Rad fährt, kommen etwa sechs, die es gern täten, und die meisten hält der Verkehr davon ab. Defensive Pedal, unsere App, ist eine kostenlose Navi-App, die dich in 31 europäischen Ländern vom Verkehr wegführt: Sie wählt die Straßen mit geringerem Risiko und quert Hauptstraßen, statt ihnen zu folgen.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Wie viele Menschen lassen das Rad wegen des Verkehrs stehen?
 
@@ -56,7 +56,7 @@ Unser Leitfaden zum [Einstieg ins Pendeln mit dem Rad](https://defensivepedal.te
 
 ## Häufige Fragen
 
-**Ist die App kostenlos?** Routenplanung und Navigation sind auf iPhone und Android kostenlos. Zu den kostenpflichtigen Extras gehören E-Bike-Routing und Offline-Navigation. Sie funktioniert in 31 europäischen Ländern: in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island.
+**Ist die App kostenlos?** Routenplanung und Navigation sind auf iPhone und Android kostenlos. Zu den kostenpflichtigen Extras gehören E-Bike-Routing und unbegrenzte Offline-Navigation. Sie funktioniert in 31 europäischen Ländern: in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island.
 
 **Findet sie immer einen ruhigen Weg?** Nein. Sie wählt unter den vorhandenen Straßen den Weg mit geringerem Risiko. Wo es keinen ruhigen Weg gibt, nutzt die Route trotzdem den vollen Abschnitt.
 

@@ -2,7 +2,7 @@
 
 Para el trayecto diario, la mejor app es la que elige calles por las que aceptas ir todos los días. Defensive Pedal, nuestra app, calcula la ruta según el riesgo del tráfico y es gratuita. Sus rutas son de media alrededor de un 5 % más largas que la más corta, unos 250 metros en 5 km.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Qué necesita de una app quien va al trabajo en bici?
 
@@ -37,7 +37,7 @@ Para quien va al trabajo en bici eso se acumula, porque recorre siempre las mism
 
 ## ¿Y las bicis eléctricas, el uso sin conexión y los días de calor?
 
-El cálculo de rutas básico de Defensive Pedal es gratuito en iPhone y Android. Los extras de pago son los que suele pedir quien va al trabajo en bici: rutas para bici eléctrica, navegación sin conexión, rutas guardadas ilimitadas y Cool Routing, que elige calles con sombra los días de calor.
+El cálculo de rutas básico de Defensive Pedal es gratuito en iPhone y Android. Los extras de pago son los que suele pedir quien va al trabajo en bici: rutas para bici eléctrica, navegación sin conexión ilimitada, rutas guardadas ilimitadas y Cool Routing, que elige calles con sombra los días de calor.
 
 La app funciona en 31 países europeos: todos los Estados miembros de la UE, además del Reino Unido, Suiza, Noruega e Islandia.
 

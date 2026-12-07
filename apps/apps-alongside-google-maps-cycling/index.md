@@ -2,7 +2,7 @@
 
 Keep Google Maps for the quickest way and add a second app for the kind of ride: Komoot for outings, Strava for recording, OsmAnd for offline maps. For crossing a city on lower-risk streets there is Defensive Pedal, which we make: free routing, with every street rated for risk, in 31 European countries.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## What does Google Maps do for a cyclist?
 
@@ -27,7 +27,7 @@ A route chosen by risk. The app rates every street using more than 100 factors, 
 
 You choose how cautious the route is, from the lowest-risk route to a balance with speed, and can change it at any time. Riders can report a hazard, such as a pothole or glass in a lane, with a tap, and the app shows hazard alerts while you ride.
 
-Core routing is free on iPhone and Android, in every EU member state plus the United Kingdom, Switzerland, Norway and Iceland. Offline navigation, e-bike routing, unlimited saved routes and Cool Routing (shaded streets on hot days) are paid extras.
+Core routing is free on iPhone and Android, in every EU member state plus the United Kingdom, Switzerland, Norway and Iceland. Unlimited offline navigation, e-bike routing, unlimited saved routes and Cool Routing (shaded streets on hot days) are paid extras.
 
 ## What does the lower-risk route cost?
 

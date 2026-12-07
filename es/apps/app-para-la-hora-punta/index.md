@@ -2,7 +2,7 @@
 
 Para ir en bici en hora punta, elige una app que escoja tus calles según su riesgo. Defensive Pedal, nuestra app, valora cada calle con más de 100 factores y te guía por las de menor riesgo. Por cada persona que va en bici, a unas seis les gustaría hacerlo, y a la mayoría las frena el tráfico.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Qué parte de la hora punta puede cambiar una app?
 
@@ -50,7 +50,7 @@ Sí, con datos oficiales de siniestros de cinco países europeos. En las vías q
 
 ## Preguntas frecuentes
 
-**¿La app es gratis?** El cálculo de rutas básico es gratuito en iPhone y Android, en 31 países europeos. Los extras de pago son las rutas para bici eléctrica, la navegación sin conexión, las rutas guardadas ilimitadas y Cool Routing.
+**¿La app es gratis?** El cálculo de rutas básico es gratuito en iPhone y Android, en 31 países europeos. Los extras de pago son las rutas para bici eléctrica, la navegación sin conexión ilimitada, las rutas guardadas ilimitadas y Cool Routing.
 
 **¿Me ayudaría más un mapa que una app?** Un mapa te enseña toda la ciudad y eliges tú las calles. Mira [El tráfico me estresa: ¿qué mapa para bici debería elegir?](https://defensivepedal.tech/es/apps/mapa-bici-estres-trafico/)
 

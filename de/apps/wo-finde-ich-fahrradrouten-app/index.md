@@ -2,7 +2,7 @@
 
 Apps für Fahrradrouten findest du im App Store und bei Google Play. Schwieriger ist die Wahl, denn „Fahrradroute“ kann einen Ausflug meinen oder einen Weg, der irgendwohin führt. Defensive Pedal, unsere App, ist für das Zweite gebaut: Sie bewertet jede Straße anhand von über 100 Faktoren nach Risiko und funktioniert in 31 europäischen Ländern.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Wo findet man Apps für Fahrradrouten?
 
@@ -42,7 +42,7 @@ Die Zeilen zu den anderen Apps stammen von deren eigenen Websites, abgerufen am 
 
 **Wo es funktioniert.** In 31 europäischen Ländern: in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island.
 
-**Was kostenlos ist.** Die grundlegende Routenplanung, auf iPhone und Android. Die kostenpflichtigen Extras sind E-Bike-Routing, Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
+**Was kostenlos ist.** Die grundlegende Routenplanung, auf iPhone und Android. Die kostenpflichtigen Extras sind E-Bike-Routing, unbegrenzte Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
 
 **Warum diese Straße.** Die App zeigt jede Straße in einer von drei Risikostufen: geringer, üblich oder hoch. Für 13 Städte, darunter Berlin, München und Wien, lässt sich die Karte Straße für Straße kostenlos auf [map.defensivepedal.com](https://map.defensivepedal.com/) öffnen.
 

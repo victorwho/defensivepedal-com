@@ -2,7 +2,7 @@
 
 Unui începător care merge prin oraș i-aș recomanda o aplicație care alege traseul după riscul din trafic, nu după viteză. Defensive Pedal, aplicația noastră, face asta și e gratuită. Într-un test cu 10.149 de trasee în orașe din România, traseele ei au avut un risc modelat mai mic decât cele din Google Maps la 99 din 100.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## De ce are nevoie un începător de la o aplicație de bicicletă?
 
@@ -36,7 +36,7 @@ Cu puțin. Traseele Defensive Pedal sunt în medie cu aproximativ 5% mai lungi d
 
 ## E gratuită și unde funcționează?
 
-Rutarea e gratuită pe iPhone și Android. Există opțiuni plătite, cum ar fi navigarea offline și rutarea pentru biciclete electrice, dar nu ai nevoie de ele ca să începi.
+Rutarea e gratuită pe iPhone și Android. Există opțiuni plătite, cum ar fi navigarea offline nelimitată și rutarea pentru biciclete electrice, dar nu ai nevoie de ele ca să începi.
 
 Aplicația funcționează în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda.
 

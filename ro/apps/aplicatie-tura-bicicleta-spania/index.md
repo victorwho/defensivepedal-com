@@ -2,7 +2,7 @@
 
 Pentru o tură de mai multe zile, un planificator de ture ca Komoot, Ride with GPS, Bikemap sau Outdooractive se potrivește mai bine decât Defensive Pedal, aplicația noastră pentru mersul zilnic prin oraș. Ea ajută în zilele în care intri într-un oraș, îl traversezi sau ieși din el: evaluează fiecare stradă după risc, iar indexul are 35 de orașe spaniole.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Am nevoie de un planificator de ture sau de o aplicație pentru oraș?
 
@@ -32,7 +32,7 @@ Traseele noastre sunt în medie cu aproximativ 5% mai lungi decât cel mai scurt
 
 ## Ce fac cu hărțile offline și cu bateria în zilele lungi?
 
-Navigarea offline e un extra plătit în Defensive Pedal. OsmAnd se descrie ca hărți și navigare offline; nu l-am testat.
+În Defensive Pedal, navigarea offline este limitată în aplicația gratuită și nelimitată în Premium. OsmAnd se descrie ca hărți și navigare offline; nu l-am testat.
 
 Consumul de baterie al Defensive Pedal e în linie cu al altor aplicații de navigare GPS. Pentru drumuri de peste vreo două ore, ajută o baterie externă sau un încărcător pe ghidon.
 
@@ -58,7 +58,7 @@ Nu. Testul nostru de rutare a cuprins 10.149 de trasee între puncte aleatorii d
 
 **Funcționează Defensive Pedal în Spania?** Da. Funcționează în 31 de țări europene, printre care toate statele membre UE.
 
-**E gratuită?** Rutarea e gratuită, fără limită de drumuri, și nu ai nevoie de card ca s-o instalezi. Rutarea pentru bicicleta electrică, navigarea offline, traseele salvate nelimitat și Cool Routing sunt extra plătite.
+**E gratuită?** Rutarea e gratuită, fără limită de drumuri, și nu ai nevoie de card ca s-o instalezi. Rutarea pentru bicicleta electrică, navigarea offline nelimitată, traseele salvate nelimitat și Cool Routing sunt extra plătite.
 
 Defensive Pedal plănuiește trasee cu bicicleta care ocolesc străzile cu risc ridicat. Gratuit pe [iPhone și Android](https://smartlinkg.vercel.app/get).
 

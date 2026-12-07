@@ -2,7 +2,7 @@
 
 Defensive Pedal, aplicația noastră, funcționează în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda. Nu alegem un câștigător. În Europa, întreabă dacă o aplicație merge în țara ta și cum îți alege străzile. A noastră evaluează fiecare stradă după risc, o evaluare verificată cu date oficiale de accidente din cinci țări.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Ce schimbă „din Europa” în întrebare?
 
@@ -61,7 +61,7 @@ Descrierile vin de pe site-ul fiecărei aplicații, verificate la 4 decembrie 20
 
 **Există o hartă de risc pentru orașul meu?** Există hărți publice gratuite pentru 13 orașe: Amsterdam, Barcelona, Berlin, Brașov, București, Budapesta, Copenhaga, Londra, Lyon, Milano, München, Paris și Viena. Le deschizi la [map.defensivepedal.com](https://map.defensivepedal.com/).
 
-**Ce costă aplicația în afară de rutarea gratuită?** Opțiunile plătite sunt rutarea pentru bicicleta electrică, navigarea offline, trasee salvate nelimitate și Cool Routing, care caută străzi umbrite în zilele călduroase.
+**Ce costă aplicația în afară de rutarea gratuită?** Opțiunile plătite sunt rutarea pentru bicicleta electrică, navigarea offline nelimitată, trasee salvate nelimitate și Cool Routing, care caută străzi umbrite în zilele călduroase.
 
 Defensive Pedal plănuiește trasee cu bicicleta care ocolesc străzile cu risc ridicat. Gratuit pe [iPhone și Android](https://smartlinkg.vercel.app/get).
 

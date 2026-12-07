@@ -2,7 +2,7 @@
 
 Para ir al trabajo cada día, el tiempo de más ronda un minuto a 15 km/h. Defensive Pedal, nuestra app, elige calles de menor riesgo, con rutas de media unos 250 metros más largas en 5 km. Calcular rutas es gratis, así que probarla cuesta ese minuto. Un extra merece la pena según tu bici y tu clima.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Qué significa «merecer la pena» si haces el mismo trayecto cada día?
 
@@ -24,7 +24,7 @@ Hay cuatro. Los nombramos sin precios y sin decirte que compres ninguno.
 
 - **Cool Routing** elige calles con sombra los días de calor. Importa si pedaleas en veranos calurosos.
 
-- **La navegación sin conexión** importa menos en el trayecto al trabajo que en un recorrido nuevo. Tras unos cuantos viajes, quizá ya conozcas el camino.
+- **La navegación sin conexión ilimitada** importa menos en el trayecto al trabajo que en un recorrido nuevo. Tras unos cuantos viajes, quizá ya conozcas el camino.
 
 - **Las rutas guardadas ilimitadas** importan si guardas muchas rutas. Ir al trabajo suele ser una ruta de ida y una de vuelta.
 

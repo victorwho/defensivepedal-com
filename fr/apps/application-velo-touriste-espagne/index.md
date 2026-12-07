@@ -2,7 +2,7 @@
 
 À Madrid, environ 12,6 % de la longueur des rues est classée à risque élevé selon notre mesure ; à Málaga, 5,6 %. Un touriste ne sait pas lesquelles, alors prenez une application qui évalue chaque rue et contourne les plus risquées. Defensive Pedal, notre application, le fait dans 31 pays européens, Espagne comprise, avec des itinéraires gratuits.
 
-Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## De quoi un touriste a-t-il besoin dans une application vélo ?
 
@@ -28,7 +28,7 @@ Le rang d'une ville résume toutes ses rues, et quelques jours à vélo n'en emp
 
 C'est la même application dans 31 pays européens : tous les États membres de l'UE, plus le Royaume-Uni, la Suisse, la Norvège et l'Islande. Elle est sur l'App Store et Google Play. Vous créez un compte gratuit à la première ouverture, et vous n'avez pas besoin de carte de paiement pour l'installer. Le calcul d'itinéraire est gratuit, sans limite de trajets. Defensive Pedal est une application de navigation virage par virage, et vous choisissez jusqu'où vous êtes prêt à vous détourner pour une rue plus calme, de l'itinéraire le moins risqué à un compromis avec la vitesse.
 
-La navigation hors ligne est une option payante, en dehors du calcul d'itinéraire gratuit. Pensez-y si vous n'aurez pas de données mobiles à l'étranger.
+La navigation hors ligne est limitée dans l'application gratuite et illimitée en Premium. Sans données mobiles à l'étranger, l'application gratuite permet déjà de naviguer hors ligne, et Premium lève la limite.
 
 La couverture est la plus complète dans les grandes villes européennes, et le détail des notes dépend des données OpenStreetMap locales.
 

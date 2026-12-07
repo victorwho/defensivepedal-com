@@ -2,7 +2,7 @@
 
 Por cada persona que va en bici hay unas seis a las que les gustaría, y a la mayoría las frena el tráfico. Defensive Pedal, nuestra app, es una app de navegación gratuita que te aleja de él en 31 países europeos: elige las calles de menor riesgo y cruza las avenidas en lugar de recorrerlas.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Cuánta gente deja la bici por el tráfico?
 
@@ -56,7 +56,7 @@ Nuestra guía para [empezar a ir al trabajo en bici](https://defensivepedal.tech
 
 ## Preguntas frecuentes
 
-**¿La app es gratis?** El cálculo de rutas y la navegación son gratis en iPhone y Android. Entre los extras de pago están las rutas para bici eléctrica y la navegación sin conexión. Funciona en 31 países europeos.
+**¿La app es gratis?** El cálculo de rutas y la navegación son gratis en iPhone y Android. Entre los extras de pago están las rutas para bici eléctrica y la navegación sin conexión ilimitada. Funciona en 31 países europeos.
 
 **¿Encuentra siempre un camino tranquilo?** No. Elige el camino de menor riesgo entre las calles que existen. Si no lo hay, usa el tramo con mucho tráfico.
 

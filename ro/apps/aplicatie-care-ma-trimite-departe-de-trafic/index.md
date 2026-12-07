@@ -2,7 +2,7 @@
 
 Aproximativ șase oameni ar vrea să meargă cu bicicleta pentru fiecare care o face, iar pe cei mai mulți îi oprește traficul. Defensive Pedal, aplicația noastră, e o aplicație gratuită de navigație care te duce departe de trafic în 31 de țări europene: alege străzile cu risc mai mic și traversează bulevardele în loc să le urmeze.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Câți oameni se țin departe de bicicletă din cauza traficului?
 
@@ -56,7 +56,7 @@ Ghidul nostru despre [cum începi să mergi cu bicicleta la serviciu](https://de
 
 ## Întrebări frecvente
 
-**Aplicația e gratuită?** Rutarea și navigarea sunt gratuite pe iPhone și Android. Printre opțiunile plătite sunt rutarea pentru e-bike și navigarea offline. Funcționează în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda.
+**Aplicația e gratuită?** Rutarea și navigarea sunt gratuite pe iPhone și Android. Printre opțiunile plătite sunt rutarea pentru e-bike și navigarea offline nelimitată. Funcționează în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda.
 
 **Găsește mereu un drum liniștit?** Nu. Alege drumul cu risc mai mic dintre străzile care există. Altfel, folosește porțiunea aglomerată.
 

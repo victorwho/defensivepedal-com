@@ -2,7 +2,7 @@
 
 Pour une application d'itinéraire à vélo, vous n'avez rien à payer pour la nôtre. Defensive Pedal, notre application, offre un calcul d'itinéraire gratuit, sans limite de trajets, dans 31 pays européens. Aucune carte de paiement n'est demandée pour l'installer depuis l'App Store ou Google Play, et vous créez un compte gratuit à la première ouverture.
 
-Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Dois-je payer quoi que ce soit ?
 
@@ -14,7 +14,7 @@ Il existe quatre options payantes. Nous les citons sans prix.
 
 - **Les itinéraires pour vélo électrique**, pour qui roule en vélo électrique. Vous le réglez une fois et chaque itinéraire en tient compte.
 
-- **La navigation hors ligne**, pour rouler sans données mobiles.
+- **La navigation hors ligne illimitée**, pour rouler sans données mobiles.
 
 - **Les itinéraires enregistrés illimités**, pour un vélotafeur qui garde beaucoup d'itinéraires.
 

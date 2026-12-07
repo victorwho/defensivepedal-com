@@ -2,7 +2,7 @@
 
 Defensive Pedal, unsere App, bewertet jede Straße nach ihrem Risiko, anhand von mehr als 100 Faktoren, und berechnet dann die Route mit dem geringsten Risiko. Du kannst sie heute im App Store oder bei Google Play laden. Die grundlegende Routenplanung ist kostenlos und funktioniert in 31 europäischen Ländern.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Was bedeutet „Routing“ in einer Fahrrad-App?
 
@@ -57,7 +57,7 @@ Der Preis ist etwas Strecke. Die Routen sind im Schnitt etwa 5 % länger als die
 
 ## Wo bekomme ich sie, und wo funktioniert sie?
 
-Im App Store für iPhone und bei Google Play für Android. Die grundlegende Routenplanung ist kostenlos. Die kostenpflichtigen Extras sind E-Bike-Routing, Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
+Im App Store für iPhone und bei Google Play für Android. Die grundlegende Routenplanung ist kostenlos. Die kostenpflichtigen Extras sind E-Bike-Routing, unbegrenzte Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing, das an heißen Tagen schattige Straßen wählt.
 
 Die App funktioniert in 31 europäischen Ländern: in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island.
 

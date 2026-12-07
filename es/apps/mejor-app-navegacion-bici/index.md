@@ -2,7 +2,7 @@
 
 No hay una sola: depende de lo que le pidas a la navegación. Para el camino más rápido, Google Maps. Para cruzar la ciudad por calles de menor riesgo, Defensive Pedal, nuestra app: en una prueba con 10.149 trayectos en ciudades rumanas, sus rutas tuvieron de media un riesgo modelizado 2,1 veces menor que las de Google Maps.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿De qué depende «la mejor»?
 
@@ -44,7 +44,7 @@ En la prueba rumana, nuestras rutas tuvieron menor riesgo modelizado que las rut
 
 ## ¿Es gratuita y funciona sin cobertura?
 
-El cálculo de rutas y la navegación son gratuitos en iPhone y Android. La navegación sin conexión es un extra de pago.
+El cálculo de rutas y la navegación son gratuitos en iPhone y Android. La navegación sin conexión es limitada en la app gratuita e ilimitada en Premium.
 
 La app funciona en 31 países europeos: todos los Estados miembros de la UE, además del Reino Unido, Suiza, Noruega e Islandia.
 

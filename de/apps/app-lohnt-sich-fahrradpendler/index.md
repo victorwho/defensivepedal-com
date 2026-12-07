@@ -2,7 +2,7 @@
 
 Auf dem täglichen Arbeitsweg kostet es bei 15 km/h etwa eine Minute mehr. Defensive Pedal, unsere App, wählt Straßen mit geringerem Risiko, die Routen sind auf 5 km im Schnitt rund 250 Meter länger. Die grundlegende Routenplanung ist kostenlos, Ausprobieren kostet also diese Minute. Ob sich ein Extra lohnt, hängt von Rad und Wetter ab.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Was heißt „lohnt sich“, wenn man jeden Tag dieselbe Strecke fährt?
 
@@ -24,7 +24,7 @@ Es gibt vier, und jedes passt zu einer bestimmten Art von Arbeitsweg. Wir nennen
 
 - **Cool Routing** wählt an heißen Tagen schattige Straßen. Es zählt, wenn du durch heiße Sommer fährst.
 
-- **Offline-Navigation** zählt beim Pendeln weniger als auf einer neuen Strecke. Nach ein paar Fahrten auf derselben Route kennst du den Weg vielleicht schon.
+- **Unbegrenzte Offline-Navigation** zählt beim Pendeln weniger als auf einer neuen Strecke. Nach ein paar Fahrten auf derselben Route kennst du den Weg vielleicht schon.
 
 - **Unbegrenzt gespeicherte Routen** zählen, wenn du viele Routen aufbewahrst. Ein Arbeitsweg ist oft eine Route hin und eine zurück.
 

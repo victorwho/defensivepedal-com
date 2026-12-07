@@ -2,7 +2,7 @@
 
 Pour un trajet quotidien, le temps en plus est d'environ une minute à 15 km/h. Defensive Pedal, notre application, choisit des rues moins risquées, avec des itinéraires en moyenne 250 mètres plus longs sur 5 km. Le calcul d'itinéraire de base est gratuit : l'essayer coûte cette minute. Une option payante vaut le coup selon votre vélo et votre météo.
 
-Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Que veut dire « valoir le coup » quand on fait le même trajet chaque jour ?
 
@@ -24,7 +24,7 @@ Il y en a quatre. Nous les citons sans prix, sans vous dire d'en acheter.
 
 - **Cool Routing** choisit des rues ombragées les jours de chaleur. Il compte si vous roulez pendant des étés chauds.
 
-- **La navigation hors ligne** compte moins pour le vélotaf que pour un trajet inconnu. Après quelques passages, vous connaîtrez peut-être le chemin.
+- **La navigation hors ligne illimitée** compte moins pour le vélotaf que pour un trajet inconnu. Après quelques passages, vous connaîtrez peut-être le chemin.
 
 - **Les itinéraires enregistrés illimités** comptent si vous gardez beaucoup d'itinéraires. Un vélotaf, c'est souvent un aller et un retour.
 

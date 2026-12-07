@@ -2,7 +2,7 @@
 
 Für eine mehrtägige Tour passt ein Tourenplaner wie Komoot, Ride with GPS, Bikemap oder Outdooractive besser als Defensive Pedal, unsere App für den Alltag in der Stadt. Sie hilft an den Tagen, an denen du in eine Stadt hinein, durch sie hindurch oder aus ihr heraus fährst: Sie bewertet jede Straße nach Risiko, und der Index umfasst 35 spanische Städte.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Brauche ich einen Tourenplaner oder eine App für die Stadt?
 
@@ -32,7 +32,7 @@ Unsere Routen sind im Schnitt etwa 5 % länger als die kürzeste: rund 250 Meter
 
 ## Wie steht es mit Offline-Karten und dem Akku an langen Tagen?
 
-Offline-Navigation ist bei Defensive Pedal ein kostenpflichtiges Extra. OsmAnd beschreibt sich als Offline-Karten und Navigation; getestet haben wir es nicht.
+Offline-Navigation ist bei Defensive Pedal in der kostenlosen App begrenzt und in Premium unbegrenzt. OsmAnd beschreibt sich als Offline-Karten und Navigation; getestet haben wir es nicht.
 
 Der Akkuverbrauch von Defensive Pedal liegt im Rahmen anderer GPS-Navi-Apps. Bei Fahrten über etwa zwei Stunden hilft eine Powerbank oder ein Ladegerät am Lenker, wie bei jeder App mit Navigation Abbiegung für Abbiegung.
 
@@ -58,7 +58,7 @@ Nein. Unser Routing-Test umfasste 10.149 Fahrten zwischen zufälligen Punkten in
 
 **Funktioniert Defensive Pedal in Spanien?** Ja. Es funktioniert in 31 europäischen Ländern, darunter alle EU-Mitgliedstaaten.
 
-**Ist es kostenlos?** Das Routing ist kostenlos, ohne Begrenzung der Fahrten, und für die Installation brauchst du keine Zahlungskarte. E-Bike-Routing, Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing sind kostenpflichtige Extras.
+**Ist es kostenlos?** Das Routing ist kostenlos, ohne Begrenzung der Fahrten, und für die Installation brauchst du keine Zahlungskarte. E-Bike-Routing, unbegrenzte Offline-Navigation, unbegrenzt gespeicherte Routen und Cool Routing sind kostenpflichtige Extras.
 
 Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kostenlos für [iPhone und Android](https://smartlinkg.vercel.app/get).
 

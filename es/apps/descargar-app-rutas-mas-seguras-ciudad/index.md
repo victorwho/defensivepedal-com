@@ -2,13 +2,13 @@
 
 Defensive Pedal, nuestra app, es gratuita en App Store y Google Play y calcula la ruta según el riesgo del tráfico. Comparamos su puntuación con datos oficiales de siniestros de 5 países europeos: en las vías peor valoradas, los ciclistas sufrieron lesiones graves aproximadamente el doble de veces por trayecto que en las mejor valoradas.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Dónde la consigo y cuánto cuesta?
 
 Busca Defensive Pedal en App Store o en Google Play, o usa el enlace al final de esta página. El cálculo de rutas básico es gratuito.
 
-Hay extras de pago: rutas para bici eléctrica, navegación sin conexión, rutas guardadas ilimitadas y Cool Routing, que elige calles con sombra los días de calor. No necesitas ninguno para planificar una ruta de menor riesgo.
+Hay extras de pago: rutas para bici eléctrica, navegación sin conexión ilimitada, rutas guardadas ilimitadas y Cool Routing, que elige calles con sombra los días de calor. No necesitas ninguno para planificar una ruta de menor riesgo.
 
 La app funciona en 31 países europeos: todos los Estados miembros de la UE, además del Reino Unido, Suiza, Noruega e Islandia.
 

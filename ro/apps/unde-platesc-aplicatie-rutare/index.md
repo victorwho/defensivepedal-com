@@ -2,7 +2,7 @@
 
 Dacă e vorba de o aplicație de rutare pe bicicletă, pentru a noastră nu plătești nimic. Defensive Pedal, aplicația noastră, oferă rutare gratuită, fără limită de drumuri, în 31 de țări europene. Nu ai nevoie de card de plată ca s-o instalezi din App Store sau Google Play și îți faci un cont gratuit când o deschizi prima dată.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## Trebuie să plătesc ceva?
 
@@ -14,7 +14,7 @@ Există patru opțiuni plătite. Le numim fără prețuri.
 
 - **Rutarea pentru e-bike**, pentru cine merge cu bicicleta electrică. O setezi o dată și fiecare traseu ține cont de ea.
 
-- **Navigarea offline**, pentru drumuri fără date mobile.
+- **Navigarea offline nelimitată**, pentru drumuri fără date mobile.
 
 - **Traseele salvate nelimitate**, pentru un navetist care ține multe trasee.
 

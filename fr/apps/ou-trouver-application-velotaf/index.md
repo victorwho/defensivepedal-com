@@ -2,11 +2,11 @@
 
 Sur l'App Store et Google Play, et l'essayer prend quelques minutes. Defensive Pedal, notre application, s'y télécharge gratuitement et fonctionne dans 31 pays européens. Elle prépare votre trajet vers le travail en contournant les rues qu'elle évalue à risque élevé. Installez-la ce soir et préparez le trajet domicile-travail avant de le faire.
 
-Mis à jour le 4 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Où télécharger une application de vélotaf ?
 
-Dans la boutique d'applications de votre téléphone. Defensive Pedal est sur l'App Store pour iPhone et sur Google Play pour Android. Le calcul d'itinéraire de base est gratuit. Les options payantes sont les itinéraires pour vélo électrique, la navigation hors ligne, les itinéraires enregistrés illimités, et Cool Routing, qui choisit des rues ombragées les jours de chaleur.
+Dans la boutique d'applications de votre téléphone. Defensive Pedal est sur l'App Store pour iPhone et sur Google Play pour Android. Le calcul d'itinéraire de base est gratuit. Les options payantes sont les itinéraires pour vélo électrique, la navigation hors ligne illimitée, les itinéraires enregistrés illimités, et Cool Routing, qui choisit des rues ombragées les jours de chaleur.
 
 Dans 13 villes, dont Paris, Lyon et Berlin, vous pouvez regarder avant d'installer : nos [cartes de risque](https://map.defensivepedal.com/), rue par rue, s'ouvrent gratuitement dans un navigateur.
 
@@ -34,7 +34,7 @@ Notre guide pour [se mettre au vélotaf](https://defensivepedal.tech/fr/guides/c
 
 **De combien est-il plus long ?** Les itinéraires de Defensive Pedal sont en moyenne environ 5 % plus longs que le plus court. Sur un trajet de 5 km, cela fait à peu près 250 mètres, soit environ une minute à 15 km/h. Lors d'un test sur 10 149 trajets dans des villes roumaines, ces itinéraires présentaient un risque modélisé plus faible que les itinéraires vélo de Google Maps 99 fois sur 100, et 2,1 fois plus faible en moyenne. Google Maps est conçu pour trouver le trajet le plus rapide. La comparaison montre donc ce pour quoi chaque application a été pensée.
 
-**Fonctionne-t-elle sans réseau ?** La navigation hors ligne est une option payante de Defensive Pedal, hors du calcul d'itinéraire gratuit. Gardez-le en tête si votre trajet traverse une zone sans réseau.
+**Fonctionne-t-elle sans réseau ?** Dans Defensive Pedal, la navigation hors ligne est limitée dans l'application gratuite et illimitée en Premium. Si votre trajet traverse une zone sans réseau, vérifiez que la limite de l'application gratuite vous suffit ; Premium la supprime.
 
 ## L'évaluation du risque correspond-elle à ce qui se passe dans la rue ?
 

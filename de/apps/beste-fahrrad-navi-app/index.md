@@ -2,7 +2,7 @@
 
 Das hängt davon ab, was die Navigation tun soll. Für den schnellsten Weg Google Maps. Für den Weg durch die Stadt über Straßen mit geringerem Risiko Defensive Pedal, unsere App: In einem Test mit 10.149 Fahrten in rumänischen Städten hatten ihre Routen im Schnitt ein 2,1-mal geringeres modelliertes Risiko als die von Google Maps.
 
-Aktualisiert am 6. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
+Aktualisiert am 7. Dezember 2026 · Victor Rotariu · [So wird der Score berechnet](https://defensivepedal.tech/methodology) (auf Englisch)
 
 ## Wovon hängt „die beste“ ab?
 
@@ -44,7 +44,7 @@ Im rumänischen Test hatten unsere Routen bei 99 von 100 Fahrten ein geringeres 
 
 ## Ist sie kostenlos, und funktioniert sie ohne Netz?
 
-Routenplanung und Navigation sind auf iPhone und Android kostenlos. Offline-Navigation ist ein kostenpflichtiges Extra.
+Routenplanung und Navigation sind auf iPhone und Android kostenlos. Offline-Navigation ist in der kostenlosen App begrenzt und in Premium unbegrenzt.
 
 Die App funktioniert in 31 europäischen Ländern: in allen EU-Mitgliedstaaten sowie im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island.
 

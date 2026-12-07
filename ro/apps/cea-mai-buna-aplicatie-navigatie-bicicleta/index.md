@@ -2,7 +2,7 @@
 
 Nu există una singură: depinde ce îi ceri navigației. Pentru drumul cel mai rapid, Google Maps. Pentru a traversa orașul pe străzi cu risc mai mic, Defensive Pedal, aplicația noastră: într-un test cu 10.149 de trasee în orașe din România, traseele ei au avut în medie un risc modelat de 2,1 ori mai mic decât cele din Google Maps.
 
-Actualizat pe 6 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
+Actualizat pe 7 decembrie 2026 · Victor Rotariu · [Cum se calculează scorul](https://defensivepedal.tech/ro/methodology)
 
 ## De ce depinde „cea mai bună”?
 
@@ -44,7 +44,7 @@ Puțin. Traseele noastre sunt în medie cu aproximativ 5% mai lungi decât cel m
 
 ## E gratuită și merge fără semnal?
 
-Rutarea și navigarea sunt gratuite pe iPhone și Android. Navigarea offline e o opțiune plătită.
+Rutarea și navigarea sunt gratuite pe iPhone și Android. Navigarea offline este limitată în aplicația gratuită și nelimitată în Premium.
 
 Aplicația funcționează în 31 de țări europene: toate statele membre UE, plus Regatul Unit, Elveția, Norvegia și Islanda.
 

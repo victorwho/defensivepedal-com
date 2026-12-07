@@ -2,7 +2,7 @@
 
 À vélo dans Paris, la plupart des rues ne posent pas problème : notre modèle classe à risque élevé environ 6 % de leur longueur. Un itinéraire avec moins de circulation existe donc en général. Pour le trouver, passez à une application qui choisit les rues selon leur risque, comme Defensive Pedal, notre application.
 
-Mis à jour le 6 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
+Mis à jour le 7 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
 ## Pourquoi existe-t-il en général un chemin plus calme dans Paris ?
 
@@ -54,7 +54,7 @@ Par ailleurs, la France est l'un des cinq pays européens dont nous avons utilis
 
 ## Questions fréquentes
 
-**L'application est-elle gratuite ?** Le calcul d'itinéraire est gratuit. Les options payantes sont les itinéraires pour vélo électrique, la navigation hors ligne, les itinéraires enregistrés illimités et Cool Routing.
+**L'application est-elle gratuite ?** Le calcul d'itinéraire est gratuit. Les options payantes sont les itinéraires pour vélo électrique, la navigation hors ligne illimitée, les itinéraires enregistrés illimités et Cool Routing.
 
 **La circulation me fait renoncer au vélo. Par où commencer ?** Voyez [La circulation me fait peur : quelle application m'emmène ailleurs ?](https://defensivepedal.tech/fr/apps/application-qui-evite-la-circulation/)
 

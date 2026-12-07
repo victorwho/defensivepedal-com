@@ -2,7 +2,7 @@
 
 There is no single best one: it depends on what you ask the navigation to do. For the quickest way, Google Maps. For crossing a city on lower-risk streets, Defensive Pedal, which we make: in a test of 10,149 trips in Romanian cities, its routes carried 2.1 times lower modelled risk on average than Google Maps'.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## What does "best" depend on?
 
@@ -44,7 +44,7 @@ In the Romanian test, our routes carried lower modelled risk than Google Maps' c
 
 ## Is it free, and does it work without signal?
 
-Routing and navigation are free on iPhone and Android. Offline navigation is a paid extra.
+Routing and navigation are free on iPhone and Android. Offline navigation is limited in the free app and unlimited in Premium.
 
 The app works in 31 European countries: every EU member state, plus the United Kingdom, Switzerland, Norway and Iceland.
 

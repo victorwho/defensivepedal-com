@@ -2,7 +2,7 @@
 
 Para una app de rutas en bici, en la nuestra no tienes que pagar. Defensive Pedal, nuestra app, ofrece cálculo de rutas gratuito, sin límite de trayectos, en 31 países europeos. No necesitas tarjeta de pago para instalarla desde la App Store o Google Play, y creas una cuenta gratuita al abrirla por primera vez.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Tengo que pagar algo?
 
@@ -14,7 +14,7 @@ Hay cuatro extras de pago. Los nombramos sin precios.
 
 - **Las rutas para bici eléctrica**, para quien va en bici eléctrica. Lo ajustas una vez y cada ruta lo sigue.
 
-- **La navegación sin conexión**, para circular sin datos móviles.
+- **La navegación sin conexión ilimitada**, para circular sin datos móviles.
 
 - **Las rutas guardadas ilimitadas**, para quien va al trabajo en bici y guarda muchas rutas.
 

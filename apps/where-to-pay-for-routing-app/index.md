@@ -2,7 +2,7 @@
 
 For a bike routing app, you don't have to pay for ours. Defensive Pedal, which we make, gives free routing with no limit on rides in 31 European countries. You need no payment card to install it from the App Store or Google Play, and you create a free account when you first open it.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Do I have to pay at all?
 
@@ -14,7 +14,7 @@ Four paid extras exist. We name them without prices.
 
 - **E-bike routing**, for an e-bike rider. You set it once and every route follows it.
 
-- **Offline navigation**, for riding without mobile data.
+- **Unlimited offline navigation**, for riding without mobile data.
 
 - **Unlimited saved routes**, for a commuter who keeps many routes.
 

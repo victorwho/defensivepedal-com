@@ -2,7 +2,7 @@
 
 This page answers the question for getting around by bike. Before you travel, check whether your destination is one of 13 European cities with a free public risk map, then let one app route you the same way everywhere. Defensive Pedal, which we make, rates every street for risk in 31 European countries.
 
-Updated 6 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
+Updated 7 December 2026 · Victor Rotariu · [How the score works](https://defensivepedal.tech/methodology)
 
 ## Why is a city I don't know harder on a bike?
 
@@ -18,7 +18,7 @@ You set your preferences once: how far you will detour for a calmer street, and 
 
 Coverage is strongest in major European cities. How detailed the ratings are depends on local OpenStreetMap data, which improves as riders report hazards with a tap.
 
-Abroad you may be riding without mobile data. That is our reasoning too. Offline navigation exists as a paid extra.
+Abroad you may be riding without mobile data. That is our reasoning too. Offline navigation is limited in the free app and unlimited in Premium.
 
 ## Can I look at a city before I arrive?
 

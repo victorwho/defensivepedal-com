@@ -2,7 +2,7 @@
 
 En tres sitios. En un iPhone, en la App Store; en un móvil Android, en Google Play. En las dos está Defensive Pedal, nuestra app, con cálculo de rutas básico gratuito en 31 países europeos. Sin instalar nada, un navegador abre nuestros mapas de riesgo gratuitos, calle por calle, de 13 ciudades en map.defensivepedal.com.
 
-Actualizado el 6 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
+Actualizado el 7 de diciembre de 2026 · Victor Rotariu · [Cómo se calcula la puntuación](https://defensivepedal.tech/methodology) (en inglés)
 
 ## ¿Qué consigo en un iPhone y en un móvil Android?
 
@@ -14,7 +14,7 @@ Todo lo que cuenta esta página describe la app en su conjunto. No señalamos ni
 
 ## ¿Qué miro en la ficha de la tienda antes de instalar?
 
-Mira el nombre de la app y el desarrollador, si la versión del sistema de tu móvil es compatible y cuánto cuesta. El cálculo de rutas básico de Defensive Pedal es gratuito. Los extras de pago son las rutas para bici eléctrica, la navegación sin conexión, las rutas guardadas ilimitadas y Cool Routing, que elige calles con sombra en los días de calor.
+Mira el nombre de la app y el desarrollador, si la versión del sistema de tu móvil es compatible y cuánto cuesta. El cálculo de rutas básico de Defensive Pedal es gratuito. Los extras de pago son las rutas para bici eléctrica, la navegación sin conexión ilimitada, las rutas guardadas ilimitadas y Cool Routing, que elige calles con sombra en los días de calor.
 
 La ficha de la tienda no te dice cómo elige la ruta una app. Dos apps de rutas pueden parecerse en la tienda y aun así mandarte por calles distintas, porque cada una optimiza algo diferente. Defensive Pedal valora cada calle con más de 100 factores y te guía por el camino de menor riesgo. Nuestra página sobre [dónde encontrar una app de cálculo de rutas](https://defensivepedal.tech/es/apps/donde-encontrar-app-calculo-rutas-bici/) explica qué hace un calculador de rutas.
 
