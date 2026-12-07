@@ -1,5 +1,6 @@
 # Build inputs and tooling: kept in the repo, not served.
 scripts/
+functions/
 content/
 .assetsignore
 .gitignore
