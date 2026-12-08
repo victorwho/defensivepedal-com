@@ -10,7 +10,7 @@ One question per page, answered first.
 
 ## [I can't find good routes in Barcelona. Which app should I get?](https://defensivepedal.tech/apps/app-for-bike-routes-in-barcelona/)
 
-For bike routes, Barcelona ranks well in our Pedalability Index: 16th of 300 European cities, with a score of 93.1 (higher score means lower assessed risk). To find its lower-risk streets one trip at a time, get an app that rates every street for risk, such as Defensive Pedal, which we make.
+For bike routes, Barcelona ranks well in our Pedalability Index: 17th of 300 European cities, with a score of 91.8 (higher score means lower assessed risk). To find its lower-risk streets one trip at a time, get an app that rates every street for risk, such as Defensive Pedal, which we make.
 
 ## [Which app would you recommend for a bike tour through Spain?](https://defensivepedal.tech/apps/app-for-bike-tour-in-spain/)
 
@@ -50,7 +50,7 @@ This page answers the question for riding a bike in London. We can't tell why yo
 
 ## [Why does my app send me down bad back streets in London?](https://defensivepedal.tech/apps/app-sends-me-down-bad-back-streets-london/)
 
-We don't know which app you use. On a bike in London, an app that routes by risk can trade a main road for quieter side streets, and those don't always join up: London ranks 221st of 300 European cities for reaching daily life on connected calm streets. Defensive Pedal, which we make, routes this way.
+We don't know which app you use. On a bike in London, an app that routes by risk can trade a main road for quieter side streets, and those don't always join up: London ranks 263rd of 300 European cities for reaching daily life on connected calm streets. Defensive Pedal, which we make, routes this way.
 
 ## [Traffic scares me. Which app sends me somewhere else?](https://defensivepedal.tech/apps/app-that-routes-away-from-traffic/)
 
@@ -126,7 +126,7 @@ For a daily commute, the best app is the one that picks streets you're willing t
 
 ## [Which app suits me for cycling in Spain?](https://defensivepedal.tech/apps/cycling-app-for-spain/)
 
-Our Pedalability Index covers 35 Spanish cities, and they differ widely: Barcelona ranks 16th of 300 European cities, Madrid 139th. If you ride a Spanish city most days, pick an app that rates each street for risk and routes you along the lower-rated ones. Defensive Pedal, which we make, does that, and routing is free.
+Our Pedalability Index covers 35 Spanish cities, and they differ widely: Barcelona ranks 17th of 300 European cities, Madrid 153rd. If you ride a Spanish city most days, pick an app that rates each street for risk and routes you along the lower-rated ones. Defensive Pedal, which we make, does that, and routing is free.
 
 ## [For a tourist in Spain, which cycling app works?](https://defensivepedal.tech/apps/cycling-app-for-tourists-in-spain/)
 
@@ -190,7 +190,7 @@ Answered for riding a bike out of London: a turn-by-turn app gives you each turn
 
 ## [Which map makes it easiest to find my way around Paris's neighbourhoods?](https://defensivepedal.tech/apps/map-for-paris-neighbourhoods/)
 
-This answers it for riding a bike. For short trips around Paris's neighbourhoods, use a map that rates every street for risk. Paris ranks 6th of 300 European cities for reaching daily life on connected calm streets, and Defensive Pedal, which we make, publishes a free Paris map showing which streets rate lower, typical or high risk.
+This answers it for riding a bike. For short trips around Paris's neighbourhoods, use a map that rates every street for risk. Paris ranks 9th of 300 European cities for reaching daily life on connected calm streets, and Defensive Pedal, which we make, publishes a free Paris map showing which streets rate lower, typical or high risk.
 
 ## [On which map can I see calmer routes through London?](https://defensivepedal.tech/apps/map-of-calmer-routes-london/)
 

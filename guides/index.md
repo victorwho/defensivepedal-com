@@ -18,7 +18,7 @@ In the risk model behind Defensive Pedal, the app we make, which rates streets o
 
 ## [Are Dutch cities really the best for cycling?](https://defensivepedal.tech/guides/are-dutch-cities-the-best-for-cycling/)
 
-Dutch cities rank near the top on street risk, but they do not hold the top spot alone. The 15 Dutch cities in the Pedalability Index 2026, from Defensive Pedal, which we make, average 86.7 out of 100, against 54.9 for all 300 European cities. Stockholm ranks first and Amsterdam second. Higher score means lower assessed risk.
+Dutch cities rank near the top on street risk, but they do not hold the top spot alone. The 15 Dutch cities in the Pedalability Index 2026, from Defensive Pedal, which we make, average 86.3 out of 100, against 50.8 for all 300 European cities. Stockholm ranks first and Amsterdam second. Higher score means lower assessed risk.
 
 ## [Are painted bike lanes safer than no bike lane?](https://defensivepedal.tech/guides/are-painted-bike-lanes-safer/)
 
@@ -30,19 +30,19 @@ For riding a bike, our data can't say whether a roundabout carries more risk tha
 
 ## [Which country in Europe is best for cycling?](https://defensivepedal.tech/guides/best-country-in-europe-for-cycling/)
 
-On street risk, Finland's six ranked cities average 91.3 out of 100 in the Pedalability Index 2026, the highest country average, with the Netherlands next at 86.7 across 15 cities. Higher score means lower assessed risk. Which country is best depends on what you need, and the index, from Defensive Pedal, which we make, measures risk only.
+On street risk, Finland's six ranked cities average 91.7 out of 100 in the Pedalability Index 2026, the highest country average, with the Netherlands next at 86.3 across 15 cities. Higher score means lower assessed risk. Which country is best depends on what you need, and the index, from Defensive Pedal, which we make, measures risk only.
 
 ## [Which European city is best for cycling?](https://defensivepedal.tech/guides/best-european-city-for-cycling/)
 
-Measured by the risk of its streets, Stockholm comes first of 300 cities in the Pedalability Index 2026, with a score of 98.9. Defensive Pedal, which we make, publishes the index. Amsterdam, Helsinki, The Hague and Antwerp follow within about a point, and their likely ranks overlap with Stockholm's, so read the top five as a group.
+Measured by the risk of its streets, Stockholm comes first of 300 cities in the Pedalability Index 2026, with a score of 98.9. Defensive Pedal, which we make, publishes the index. Amsterdam, Helsinki, Antwerp and The Hague follow within about a point, and their likely ranks overlap with Stockholm's, so read the top five as a group.
 
 ## [Which German city is best for cycling?](https://defensivepedal.tech/guides/best-german-city-for-cycling/)
 
-No single German city wins outright. In the Pedalability Index 2026 from Defensive Pedal, which we make, Hanover scores highest at 89.0 out of 100 (21st of 300 European cities). Munich, Bremen, Braunschweig and Lübeck sit within four points of it, and their likely ranks overlap. Higher score means lower assessed risk.
+No single German city wins outright. In the Pedalability Index 2026 from Defensive Pedal, which we make, Hanover scores highest at 88.4 out of 100 (21st of 300 European cities). Munich, Bremen, Braunschweig and Lübeck sit within six points of it, and their likely ranks overlap. Higher score means lower assessed risk.
 
 ## [Which Romanian city is best for cycling?](https://defensivepedal.tech/guides/best-romanian-city-for-cycling/)
 
-In the Pedalability Index 2026, from Defensive Pedal, which we make, Cluj-Napoca has the highest score of 20 Romanian cities: 35.5 out of 100, where higher means lower assessed risk. Its likely rank overlaps Satu Mare's and Oradea's, so first place isn't settled. All 20 rank 246th or lower of 300 European cities.
+In the Pedalability Index 2026, from Defensive Pedal, which we make, Cluj-Napoca has the highest score of 20 Romanian cities: 31.7 out of 100, where higher means lower assessed risk. Its likely rank overlaps Arad's, Satu Mare's and Oradea's, so first place isn't settled. All 20 rank 243rd or lower of 300 European cities.
 
 ## [Do busy roads cause more crashes, or worse ones?](https://defensivepedal.tech/guides/busy-roads-more-crashes-or-worse-ones/)
 
@@ -118,7 +118,7 @@ Nobody can promise you a safe route, in any city. What you can find is a lower-r
 
 ## [Is Copenhagen still the best city for cycling?](https://defensivepedal.tech/guides/is-copenhagen-still-the-best-city-for-cycling/)
 
-On street risk, Copenhagen sits near the top but not first. It ranks 10th of 300 European cities in the Pedalability Index 2026, from Defensive Pedal, which we make, with a score of 95.0 (higher means lower assessed risk). Its likely rank runs from 4th to 22nd.
+On street risk, Copenhagen sits near the top but not first. It ranks 14th of 300 European cities in the Pedalability Index 2026, from Defensive Pedal, which we make, with a score of 93.7 (higher means lower assessed risk). Its likely rank runs from 6th to 22nd.
 
 ## [Is a road risky if it has a separate bike lane next to it?](https://defensivepedal.tech/guides/road-with-separate-bike-lane-next-to-it/)
 
@@ -134,7 +134,7 @@ No route is the safest in an absolute sense, but between two points one usually 
 
 ## [Which UK city is the safest for cycling?](https://defensivepedal.tech/guides/safest-uk-city-for-cycling/)
 
-Nobody can promise a "safest" city, but on our measure Milton Keynes comes top in the UK, with a score of 70.7 out of 100 in the Pedalability Index 2026, from Defensive Pedal, which we make. Higher means lower assessed risk. Its likely rank range, 12th to 98th of 300, overlaps those of Bedford, Edinburgh and Peterborough.
+Nobody can promise a "safest" city, but on our measure Milton Keynes comes top in the UK, with a score of 69.4 out of 100 in the Pedalability Index 2026, from Defensive Pedal, which we make. Higher means lower assessed risk. Its likely rank range, 12th to 79th of 300, overlaps no other UK city's.
 
 ## [Side streets or bike lanes on main roads: which is lower-risk?](https://defensivepedal.tech/guides/side-streets-or-main-road-bike-lanes/)
 

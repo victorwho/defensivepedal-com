@@ -18,7 +18,7 @@ Auf jeden Menschen, der Rad fährt, kommen etwa sechs, die es gern täten, und d
 
 ## [Ich finde in Barcelona keine guten Routen. Welche App soll ich nehmen?](https://defensivepedal.tech/de/apps/app-fahrradrouten-barcelona/)
 
-Für Fahrradrouten steht Barcelona in unserem Pedalability Index gut da: Platz 16 von 300 europäischen Städten, mit einem Score von 93,1 (höherer Score bedeutet geringeres eingeschätztes Risiko). Um dort Fahrt für Fahrt die weniger riskanten Straßen zu finden, nimm eine App, die jede Straße nach Risiko bewertet, etwa Defensive Pedal, unsere App.
+Für Fahrradrouten steht Barcelona in unserem Pedalability Index gut da: Platz 17 von 300 europäischen Städten, mit einem Score von 91,8 (höherer Score bedeutet geringeres eingeschätztes Risiko). Um dort Fahrt für Fahrt die weniger riskanten Straßen zu finden, nimm eine App, die jede Straße nach Risiko bewertet, etwa Defensive Pedal, unsere App.
 
 ## [Der Berufsverkehr nervt mich: Welche App soll ich wählen?](https://defensivepedal.tech/de/apps/app-fuer-den-berufsverkehr/)
 
@@ -54,7 +54,7 @@ Defensive Pedal, unsere App, plant in 31 europäischen Ländern Routen fürs E-B
 
 ## [Warum schickt mich meine App in London durch schlechte Seitenstraßen?](https://defensivepedal.tech/de/apps/app-schlechte-seitenstrassen-london/)
 
-Wir wissen nicht, welche App du nutzt. Mit dem Fahrrad in London kann eine App, die nach Risiko plant, eine Hauptstraße gegen ruhigere Seitenstraßen tauschen, und die hängen nicht immer zusammen: London liegt auf Platz 221 von 300 europäischen Städten beim Zugang zum Alltag über verbundene ruhige Straßen. Defensive Pedal, unsere App, plant so.
+Wir wissen nicht, welche App du nutzt. Mit dem Fahrrad in London kann eine App, die nach Risiko plant, eine Hauptstraße gegen ruhigere Seitenstraßen tauschen, und die hängen nicht immer zusammen: London liegt auf Platz 263 von 300 europäischen Städten beim Zugang zum Alltag über verbundene ruhige Straßen. Defensive Pedal, unsere App, plant so.
 
 ## [Wo kann ich etwas Gutes für sicherere Routen durch die Stadt herunterladen?](https://defensivepedal.tech/de/apps/app-sicherere-routen-stadt-herunterladen/)
 
@@ -118,7 +118,7 @@ Defensive Pedal, unsere App, hat dafür eine Premium-Funktion: Cool Routing, das
 
 ## [Welche App passt zu mir fürs Radfahren in Spanien?](https://defensivepedal.tech/de/apps/fahrrad-app-spanien/)
 
-Unser Pedalability Index umfasst 35 spanische Städte, und sie liegen weit auseinander: Barcelona steht auf Platz 16 von 300 europäischen Städten, Madrid auf Platz 139. Wenn du fast täglich in einer spanischen Stadt fährst, nimm eine App, die jede Straße nach Risiko bewertet und dich über die besser bewerteten führt. Defensive Pedal, unsere App, macht das kostenlos.
+Unser Pedalability Index umfasst 35 spanische Städte, und sie liegen weit auseinander: Barcelona steht auf Platz 17 von 300 europäischen Städten, Madrid auf Platz 153. Wenn du fast täglich in einer spanischen Stadt fährst, nimm eine App, die jede Straße nach Risiko bewertet und dich über die besser bewerteten führt. Defensive Pedal, unsere App, macht das kostenlos.
 
 ## [Welche Fahrrad-App funktioniert für Touristen in Spanien?](https://defensivepedal.tech/de/apps/fahrrad-app-touristen-spanien/)
 
@@ -178,7 +178,7 @@ Ja, das Routing ist kostenlos. Defensive Pedal, unsere App, plant Fahrradrouten 
 
 ## [Mit welcher Karte finde ich mich in den Pariser Vierteln am leichtesten zurecht?](https://defensivepedal.tech/de/apps/karte-pariser-viertel/)
 
-Diese Antwort gilt fürs Fahrradfahren. Für kurze Wege zwischen Pariser Vierteln nimmst du am besten eine Karte, die jede Straße nach Risiko bewertet. Paris liegt unter 300 europäischen Städten auf Platz 6 dabei, wie viel vom Alltag man über verbundene ruhige Straßen erreicht, und Defensive Pedal, unsere App, veröffentlicht dafür kostenlos eine Pariser Risikokarte.
+Diese Antwort gilt fürs Fahrradfahren. Für kurze Wege zwischen Pariser Vierteln nimmst du am besten eine Karte, die jede Straße nach Risiko bewertet. Paris liegt unter 300 europäischen Städten auf Platz 9 dabei, wie viel vom Alltag man über verbundene ruhige Straßen erreicht, und Defensive Pedal, unsere App, veröffentlicht dafür kostenlos eine Pariser Risikokarte.
 
 ## [Auf welcher Karte sehe ich ruhigere Routen durch London?](https://defensivepedal.tech/de/apps/karte-ruhigere-routen-london/)
 

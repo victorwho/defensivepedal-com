@@ -42,7 +42,7 @@ No. El Pedalability Index, de Defensive Pedal, nuestra app, clasifica 300 ciudad
 
 ## [¿Cuál es la ciudad más segura del Reino Unido para ir en bici?](https://defensivepedal.tech/es/guides/ciudad-mas-segura-del-reino-unido-para-ir-en-bici/)
 
-Nadie puede prometer la ciudad «más segura», pero según nuestra medida Milton Keynes encabeza el Reino Unido, con una puntuación de 70,7 sobre 100 en el Pedalability Index 2026, de Defensive Pedal, nuestra app. Mayor puntuación significa menor riesgo estimado. Su puesto probable, del 12 al 98 de 300, se solapa con los de Bedford, Edimburgo y Peterborough.
+Nadie puede prometer la ciudad «más segura», pero según nuestra medida Milton Keynes encabeza el Reino Unido, con una puntuación de 69,4 sobre 100 en el Pedalability Index 2026, de Defensive Pedal, nuestra app. Mayor puntuación significa menor riesgo estimado. Su puesto probable, del 12 al 79 de 300, no se solapa con el de ninguna otra ciudad británica.
 
 ## [¿Los coches aparcados hacen más arriesgado un carril bici?](https://defensivepedal.tech/es/guides/coches-aparcados-carril-bici-mas-riesgo/)
 
@@ -90,19 +90,19 @@ Nadie puede prometer que una ciudad no tenga riesgo para quien va en bici. En el
 
 ## [¿Cuál es la mejor ciudad de Alemania para ir en bici?](https://defensivepedal.tech/es/guides/mejor-ciudad-alemana-para-ir-en-bici/)
 
-Ninguna ciudad alemana gana con claridad. En el Pedalability Index 2026 de Defensive Pedal, nuestra app, Hannover tiene la puntuación más alta, 89,0 sobre 100 (puesto 21 de 300 ciudades europeas). Múnich, Bremen, Brunswick y Lübeck quedan a cuatro puntos o menos, y sus rangos probables de puestos se solapan. Mayor puntuación significa menor riesgo estimado.
+Ninguna ciudad alemana gana con claridad. En el Pedalability Index 2026 de Defensive Pedal, nuestra app, Hannover tiene la puntuación más alta, 88,4 sobre 100 (puesto 21 de 300 ciudades europeas). Múnich, Bremen, Brunswick y Lübeck quedan a seis puntos o menos, y sus rangos probables de puestos se solapan. Mayor puntuación significa menor riesgo estimado.
 
 ## [¿Cuál es la mejor ciudad de Rumanía para ir en bici?](https://defensivepedal.tech/es/guides/mejor-ciudad-de-rumania-para-ir-en-bici/)
 
-En el Pedalability Index 2026, de Defensive Pedal, nuestra app, Cluj-Napoca tiene la puntuación más alta de las 20 ciudades rumanas: 35,5 sobre 100 (más puntuación significa menos riesgo evaluado). El primer puesto no está decidido: los rangos de Satu Mare y Oradea se solapan con el suyo. Las 20 ocupan del puesto 246 al 299 de 300.
+En el Pedalability Index 2026, de Defensive Pedal, nuestra app, Cluj-Napoca tiene la puntuación más alta de las 20 ciudades rumanas: 31,7 sobre 100 (más puntuación significa menos riesgo evaluado). El primer puesto no está decidido: los rangos de Arad, Satu Mare y Oradea se solapan con el suyo. Las 20 ocupan del puesto 243 al 300.
 
 ## [¿Cuál es la mejor ciudad de Europa para ir en bici?](https://defensivepedal.tech/es/guides/mejor-ciudad-europea-para-ir-en-bici/)
 
-Por el riesgo de sus calles, Estocolmo es primera de 300 ciudades en el Pedalability Index 2026, con 98,9. El índice lo publica Defensive Pedal, nuestra app. Ámsterdam, Helsinki, La Haya y Amberes la siguen a cerca de un punto, y sus puestos probables se solapan con el suyo: las cinco primeras forman un grupo.
+Por el riesgo de sus calles, Estocolmo es primera de 300 ciudades en el Pedalability Index 2026, con 98,9. El índice lo publica Defensive Pedal, nuestra app. Ámsterdam, Helsinki, Amberes y La Haya la siguen a cerca de un punto, y sus puestos probables se solapan con el suyo: las cinco primeras forman un grupo.
 
 ## [¿Cuál es el mejor país de Europa para ir en bici?](https://defensivepedal.tech/es/guides/mejor-pais-de-europa-para-ir-en-bici/)
 
-Las seis ciudades clasificadas de Finlandia promedian 91,3 sobre 100 en el Pedalability Index 2026, la media más alta por país, por delante de los Países Bajos, con 86,7 en 15 ciudades. Mayor puntuación significa menor riesgo estimado. El mejor país depende de lo que necesites, y el índice, de Defensive Pedal, nuestra app, solo mide el riesgo.
+Las seis ciudades clasificadas de Finlandia promedian 91,7 sobre 100 en el Pedalability Index 2026, la media más alta por país, por delante de los Países Bajos, con 86,3 en 15 ciudades. Mayor puntuación significa menor riesgo estimado. El mejor país depende de lo que necesites, y el índice, de Defensive Pedal, nuestra app, solo mide el riesgo.
 
 ## [¿Por qué no se puede medir la seguridad en bici solo contando accidentes?](https://defensivepedal.tech/es/guides/por-que-contar-accidentes-no-mide-la-seguridad-en-bici/)
 
@@ -146,11 +146,11 @@ Ninguna ruta es la más segura en sentido absoluto, pero entre dos puntos suele 
 
 ## [¿Sigue siendo Copenhague la mejor ciudad para ir en bici?](https://defensivepedal.tech/es/guides/sigue-siendo-copenhague-la-mejor-ciudad-para-ir-en-bici/)
 
-Por el riesgo de sus calles, Copenhague está cerca de lo más alto, pero no en primer lugar. Es 10.ª de 300 ciudades europeas en el Pedalability Index 2026, de Defensive Pedal, nuestra app, con una puntuación de 95,0 (mayor puntuación significa menor riesgo estimado). Su puesto probable va del 4.º al 22.º.
+Por el riesgo de sus calles, Copenhague está cerca de lo más alto, pero no en primer lugar. Es 14.ª de 300 ciudades europeas en el Pedalability Index 2026, de Defensive Pedal, nuestra app, con una puntuación de 93,7 (mayor puntuación significa menor riesgo estimado). Su puesto probable va del 6.º al 22.º.
 
 ## [¿Son de verdad las ciudades holandesas las mejores para ir en bici?](https://defensivepedal.tech/es/guides/son-las-ciudades-holandesas-las-mejores-para-la-bici/)
 
-Las ciudades neerlandesas están cerca de la cima por el riesgo de sus calles, pero no están solas allí. Las 15 ciudades neerlandesas del Pedalability Index 2026, de Defensive Pedal, nuestra app, promedian 86,7 sobre 100, frente a 54,9 de las 300 ciudades europeas. Estocolmo es la primera y Ámsterdam la segunda. Mayor puntuación significa menor riesgo estimado.
+Las ciudades neerlandesas están cerca de la cima por el riesgo de sus calles, pero no están solas allí. Las 15 ciudades neerlandesas del Pedalability Index 2026, de Defensive Pedal, nuestra app, promedian 86,3 sobre 100, frente a 50,8 de las 300 ciudades europeas. Estocolmo es la primera y Ámsterdam la segunda. Mayor puntuación significa menor riesgo estimado.
 
 ## [¿Son más seguros los carriles bici pintados que no tener carril bici?](https://defensivepedal.tech/es/guides/son-mas-seguros-los-carriles-bici-pintados/)
 

@@ -38,7 +38,7 @@ Montrez-leur l'itinéraire plutôt que de débattre du vélo en général. Prép
 
 ## [Copenhague est-elle toujours la meilleure ville pour le vélo ?](https://defensivepedal.tech/fr/guides/copenhague-est-elle-toujours-la-meilleure-ville-pour-le-velo/)
 
-Sur le risque des rues, Copenhague est près du sommet, mais pas en tête. Elle est 10e sur 300 villes européennes dans le Pedalability Index 2026, de Defensive Pedal, notre application, avec un score de 95,0 (un score plus élevé signifie un risque évalué plus faible). Son rang probable va de la 4e à la 22e place.
+Sur le risque des rues, Copenhague est près du sommet, mais pas en tête. Elle est 14e sur 300 villes européennes dans le Pedalability Index 2026, de Defensive Pedal, notre application, avec un score de 93,7 (un score plus élevé signifie un risque évalué plus faible). Son rang probable va de la 6e à la 22e place.
 
 ## [FAQ complète sur la navigation à vélo sûre en Europe](https://defensivepedal.tech/fr/guides/faq-navigation-velo-sure-en-europe/)
 
@@ -70,23 +70,23 @@ Dans le modèle de risque de Defensive Pedal, notre application, qui note les ru
 
 ## [Les villes des Pays-Bas sont-elles vraiment les meilleures pour le vélo ?](https://defensivepedal.tech/fr/guides/les-villes-neerlandaises-sont-elles-les-meilleures-a-velo/)
 
-Les villes néerlandaises sont proches du sommet pour le risque de leurs rues, mais elles n'y sont pas seules. Les 15 villes néerlandaises du Pedalability Index 2026, de Defensive Pedal, notre application, ont une moyenne de 86,7 sur 100, contre 54,9 pour les 300 villes. Stockholm est 1re, Amsterdam 2e. Un score plus élevé signifie un risque évalué plus faible.
+Les villes néerlandaises sont proches du sommet pour le risque de leurs rues, mais elles n'y sont pas seules. Les 15 villes néerlandaises du Pedalability Index 2026, de Defensive Pedal, notre application, ont une moyenne de 86,3 sur 100, contre 50,8 pour les 300 villes. Stockholm est 1re, Amsterdam 2e. Un score plus élevé signifie un risque évalué plus faible.
 
 ## [Quel est le meilleur pays d'Europe pour faire du vélo ?](https://defensivepedal.tech/fr/guides/meilleur-pays-d-europe-pour-le-velo/)
 
-Les six villes classées de Finlande ont une moyenne de 91,3 sur 100 dans le Pedalability Index 2026, la plus haute par pays, devant les Pays-Bas à 86,7 sur 15 villes. Un score plus élevé signifie un risque évalué plus faible. Le meilleur pays dépend de vos besoins, et l'index, de Defensive Pedal, notre application, ne mesure que le risque.
+Les six villes classées de Finlande ont une moyenne de 91,7 sur 100 dans le Pedalability Index 2026, la plus haute par pays, devant les Pays-Bas à 86,3 sur 15 villes. Un score plus élevé signifie un risque évalué plus faible. Le meilleur pays dépend de vos besoins, et l'index, de Defensive Pedal, notre application, ne mesure que le risque.
 
 ## [Quelle est la meilleure ville d'Allemagne pour faire du vélo ?](https://defensivepedal.tech/fr/guides/meilleure-ville-allemande-pour-le-velo/)
 
-Aucune ville allemande ne gagne nettement. Dans le Pedalability Index 2026 de Defensive Pedal, notre application, Hanovre obtient le meilleur score, 89,0 sur 100 (21e sur 300 villes européennes). Munich, Brême, Brunswick et Lübeck sont à quatre points ou moins, et leurs fourchettes de rang probable se chevauchent. Un score plus élevé signifie un risque évalué plus faible.
+Aucune ville allemande ne gagne nettement. Dans le Pedalability Index 2026 de Defensive Pedal, notre application, Hanovre obtient le meilleur score, 88,4 sur 100 (21e sur 300 villes européennes). Munich, Brême, Brunswick et Lübeck sont à six points ou moins, et leurs fourchettes de rang probable se chevauchent. Un score plus élevé signifie un risque évalué plus faible.
 
 ## [Quelle est la meilleure ville d'Europe pour le vélo ?](https://defensivepedal.tech/fr/guides/meilleure-ville-europeenne-pour-le-velo/)
 
-Si l'on juge sur le risque de ses rues, Stockholm arrive 1re sur 300 villes dans le Pedalability Index 2026, avec un score de 98,9. L'index est publié par Defensive Pedal, notre application. Amsterdam, Helsinki, La Haye et Anvers suivent à environ un point, et leurs rangs probables chevauchent celui de Stockholm : lisez les cinq premières comme un groupe.
+Si l'on juge sur le risque de ses rues, Stockholm arrive 1re sur 300 villes dans le Pedalability Index 2026, avec un score de 98,9. L'index est publié par Defensive Pedal, notre application. Amsterdam, Helsinki, Anvers et La Haye suivent à environ un point, et leurs rangs probables chevauchent celui de Stockholm : lisez les cinq premières comme un groupe.
 
 ## [Quelle est la meilleure ville de Roumanie pour faire du vélo ?](https://defensivepedal.tech/fr/guides/meilleure-ville-roumaine-pour-le-velo/)
 
-Dans le Pedalability Index 2026, de Defensive Pedal, notre application, Cluj-Napoca obtient le meilleur score des 20 villes roumaines : 35,5 sur 100 (un score plus élevé signifie un risque évalué plus faible). La première place n'est pas tranchée : Satu Mare et Oradea peuvent la lui disputer. Les 20 sont toutes au 246e rang ou plus bas, sur 300.
+Dans le Pedalability Index 2026, de Defensive Pedal, notre application, Cluj-Napoca obtient le meilleur score des 20 villes roumaines : 31,7 sur 100 (un score plus élevé signifie un risque évalué plus faible). La première place n'est pas tranchée : Arad, Satu Mare et Oradea peuvent la lui disputer. Les 20 sont au 243e rang ou plus bas, sur 300.
 
 ## [Petites rues ou bandes cyclables sur les grands axes : qu'est-ce qui est le moins risqué ?](https://defensivepedal.tech/fr/guides/petites-rues-ou-bandes-cyclables-sur-grands-axes/)
 
@@ -166,7 +166,7 @@ Non. Le Pedalability Index, de Defensive Pedal, notre application, classe 300 vi
 
 ## [Quelle est la ville la plus sûre du Royaume-Uni pour le vélo ?](https://defensivepedal.tech/fr/guides/ville-du-royaume-uni-la-plus-sure-a-velo/)
 
-Personne ne peut garantir la ville « la plus sûre », mais selon notre mesure Milton Keynes arrive en tête au Royaume-Uni : 70,7 sur 100 dans le Pedalability Index 2026 de Defensive Pedal, notre application (score élevé = risque évalué faible). Son rang probable, 12e à 98e sur 300, chevauche ceux de Bedford, Édimbourg et Peterborough.
+Personne ne peut garantir la ville « la plus sûre », mais selon notre mesure Milton Keynes arrive en tête au Royaume-Uni : 69,4 sur 100 dans le Pedalability Index 2026 de Defensive Pedal, notre application (score élevé = risque évalué faible). Son rang probable, 12e à 79e sur 300, ne chevauche celui d'aucune autre ville britannique.
 
 ## [Les voitures garées rendent-elles une bande cyclable plus risquée ?](https://defensivepedal.tech/fr/guides/voitures-garees-bande-cyclable-plus-risquee/)
 

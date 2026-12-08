@@ -46,7 +46,7 @@ Unui începător care merge prin oraș i-aș recomanda o aplicație care alege t
 
 ## [Ce aplicație mi se potrivește pentru drumuri pe bicicletă în Spania?](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-spania/)
 
-Pedalability Index cuprinde 35 de orașe spaniole, cu diferențe mari: Barcelona e pe locul 16 din 300 de orașe europene, Madridul pe 139. Dacă mergi cu bicicleta zilnic într-un oraș spaniol, alege o aplicație care evaluează fiecare stradă după risc și te duce pe cele mai bine evaluate. Defensive Pedal, aplicația noastră, face asta, iar rutarea e gratuită.
+Pedalability Index cuprinde 35 de orașe spaniole, cu diferențe mari: Barcelona e pe locul 17 din 300 de orașe europene, Madridul pe 153. Dacă mergi cu bicicleta zilnic într-un oraș spaniol, alege o aplicație care evaluează fiecare stradă după risc și te duce pe cele mai bine evaluate. Defensive Pedal, aplicația noastră, face asta, iar rutarea e gratuită.
 
 ## [Ce aplicație de bicicletă găsește un traseu la umbră în zilele caniculare?](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-traseu-la-umbra-canicula/)
 
@@ -94,7 +94,7 @@ Pentru mersul cu bicicleta la orele de vârf, alege o aplicație care îți sele
 
 ## [Nu-mi găsesc traseele bune în Barcelona, ce aplicație iau?](https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-barcelona/)
 
-Pentru trasee cu bicicleta, Barcelona stă bine în Pedalability Index: locul 16 din 300 de orașe europene, cu scorul 93,1 (scor mai mare înseamnă risc estimat mai mic). Ca să-i găsești străzile cu risc mai mic la fiecare drum, ia o aplicație care evaluează fiecare stradă după risc, cum e Defensive Pedal, aplicația noastră.
+Pentru trasee cu bicicleta, Barcelona stă bine în Pedalability Index: locul 17 din 300 de orașe europene, cu scorul 91,8 (scor mai mare înseamnă risc estimat mai mic). Ca să-i găsești străzile cu risc mai mic la fiecare drum, ia o aplicație care evaluează fiecare stradă după risc, cum e Defensive Pedal, aplicația noastră.
 
 ## [Ce aplicație face trasee pentru bicicleta electrică?](https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-electrica/)
 
@@ -190,7 +190,7 @@ Dacă te stresează traficul, alege o hartă care evaluează fiecare stradă dup
 
 ## [Pe ce hartă mă descurc mai ușor prin cartierele Parisului?](https://defensivepedal.tech/ro/apps/harta-cartiere-paris/)
 
-Pentru drumuri scurte cu bicicleta prin cartierele Parisului, folosește o hartă care evaluează fiecare stradă după risc. Parisul e pe locul 6 din 300 de orașe europene la cât din viața de zi cu zi poți atinge pe străzi liniștite conectate, iar Defensive Pedal, aplicația noastră, publică gratuit o hartă a Parisului cu risc mai mic, obișnuit sau ridicat.
+Pentru drumuri scurte cu bicicleta prin cartierele Parisului, folosește o hartă care evaluează fiecare stradă după risc. Parisul e pe locul 9 din 300 de orașe europene la cât din viața de zi cu zi poți atinge pe străzi liniștite conectate, iar Defensive Pedal, aplicația noastră, publică gratuit o hartă a Parisului cu risc mai mic, obișnuit sau ridicat.
 
 ## [Pe ce hartă văd trasee mai calme prin Londra?](https://defensivepedal.tech/ro/apps/harta-trasee-mai-calme-londra/)
 
@@ -218,7 +218,7 @@ Pagina aceasta răspunde la întrebare pentru drumurile făcute cu bicicleta. Î
 
 ## [De ce mă trimite prin străduțe proaste în Londra?](https://defensivepedal.tech/ro/apps/ma-trimite-prin-stradute-proaste-londra/)
 
-Nu știm ce aplicație folosești. Pe bicicletă în Londra, o aplicație care alege traseul după risc poate schimba un drum principal pe străduțe mai liniștite, iar acestea nu se leagă mereu: Londra e pe locul 221 din 300 de orașe europene la accesul la viața de zi cu zi pe străzi liniștite conectate. Defensive Pedal, aplicația noastră, face așa.
+Nu știm ce aplicație folosești. Pe bicicletă în Londra, o aplicație care alege traseul după risc poate schimba un drum principal pe străduțe mai liniștite, iar acestea nu se leagă mereu: Londra e pe locul 263 din 300 de orașe europene la accesul la viața de zi cu zi pe străzi liniștite conectate. Defensive Pedal, aplicația noastră, face așa.
 
 ## [Ce mai există pe lângă Google Maps pentru bicicletă?](https://defensivepedal.tech/ro/apps/pe-langa-google-maps-pentru-bicicleta/)
 

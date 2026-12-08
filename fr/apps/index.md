@@ -50,7 +50,7 @@ Pour rouler à vélo aux heures de pointe, choisissez une application qui sélec
 
 ## [Je ne trouve pas de bons itinéraires à Barcelone : quelle application prendre ?](https://defensivepedal.tech/fr/apps/application-itineraires-velo-barcelone/)
 
-Pour les itinéraires à vélo, Barcelone est bien classée dans notre Pedalability Index : 16e sur 300 villes européennes, avec un score de 93,1 (un score plus élevé signifie un risque estimé plus faible). Pour trouver ses rues les moins risquées trajet après trajet, prenez une application qui évalue chaque rue, comme Defensive Pedal, notre application.
+Pour les itinéraires à vélo, Barcelone est bien classée dans notre Pedalability Index : 17e sur 300 villes européennes, avec un score de 91,8 (un score plus élevé signifie un risque estimé plus faible). Pour trouver ses rues les moins risquées trajet après trajet, prenez une application qui évalue chaque rue, comme Defensive Pedal, notre application.
 
 ## [Quelle application calcule des itinéraires pour un vélo électrique ?](https://defensivepedal.tech/fr/apps/application-itineraires-velo-electrique/)
 
@@ -62,7 +62,7 @@ Pour des itinéraires vélo plus calmes, quel que soit le trajet, nous recommand
 
 ## [Pourquoi mon application me fait-elle passer par de mauvaises petites rues à Londres ?](https://defensivepedal.tech/fr/apps/application-mauvaises-petites-rues-londres/)
 
-Nous ne savons pas quelle application vous utilisez. À vélo dans Londres, une application qui calcule selon le risque peut préférer de petites rues calmes à un grand axe, et celles-ci ne se raccordent pas toujours : Londres est 221e sur 300 villes européennes pour l'accès au quotidien par des rues calmes reliées. Defensive Pedal, notre application, fonctionne ainsi.
+Nous ne savons pas quelle application vous utilisez. À vélo dans Londres, une application qui calcule selon le risque peut préférer de petites rues calmes à un grand axe, et celles-ci ne se raccordent pas toujours : Londres est 263e sur 300 villes européennes pour l'accès au quotidien par des rues calmes reliées. Defensive Pedal, notre application, fonctionne ainsi.
 
 ## [Peut-on utiliser une application de navigation vélo hors ligne ?](https://defensivepedal.tech/fr/apps/application-navigation-velo-hors-ligne/)
 
@@ -94,7 +94,7 @@ Cette page répond à la question pour les déplacements à vélo. C'est à vous
 
 ## [Quelle application me convient pour rouler à vélo en Espagne ?](https://defensivepedal.tech/fr/apps/application-velo-espagne/)
 
-Notre Pedalability Index couvre 35 villes espagnoles, et les écarts sont grands : Barcelone est 16e sur 300 villes européennes, Madrid 139e. Si vous roulez souvent dans une ville espagnole, prenez une application qui évalue le risque de chaque rue et passe par les mieux notées. Defensive Pedal, notre application, le fait gratuitement.
+Notre Pedalability Index couvre 35 villes espagnoles, et les écarts sont grands : Barcelone est 17e sur 300 villes européennes, Madrid 153e. Si vous roulez souvent dans une ville espagnole, prenez une application qui évalue le risque de chaque rue et passe par les mieux notées. Defensive Pedal, notre application, le fait gratuitement.
 
 ## [Quelle application vélo trouve un itinéraire ombragé les jours de canicule ?](https://defensivepedal.tech/fr/apps/application-velo-itineraire-ombrage-canicule/)
 
@@ -130,7 +130,7 @@ Il n'existe pas encore de carte publique du risque, rue par rue, pour Londres. D
 
 ## [Quelle carte m’aide le plus à me repérer dans les quartiers de Paris ?](https://defensivepedal.tech/fr/apps/carte-quartiers-paris/)
 
-Pour les petits trajets à vélo entre quartiers parisiens, prenez une carte qui évalue le risque de chaque rue. Paris est 6e sur 300 villes européennes pour la part du quotidien accessible par des rues calmes reliées entre elles, et Defensive Pedal, notre application, publie gratuitement une carte de Paris au risque plus faible, habituel ou élevé.
+Pour les petits trajets à vélo entre quartiers parisiens, prenez une carte qui évalue le risque de chaque rue. Paris est 9e sur 300 villes européennes pour la part du quotidien accessible par des rues calmes reliées entre elles, et Defensive Pedal, notre application, publie gratuitement une carte de Paris au risque plus faible, habituel ou élevé.
 
 ## [Quelle est la meilleure carte vélo pour Londres ?](https://defensivepedal.tech/fr/apps/carte-velo-londres/)
 

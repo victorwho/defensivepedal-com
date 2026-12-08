@@ -38,7 +38,7 @@ Scorul de risc din Defensive Pedal, aplicația noastră, prezice cât de grav se
 
 ## [Care este cea mai bună țară din Europa pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cea-mai-buna-tara-din-europa-pentru-bicicleta/)
 
-Cele șase orașe clasate ale Finlandei au o medie de 91,3 din 100 în Pedalability Index 2026, cea mai mare medie pe țară, apoi vin Țările de Jos, cu 86,7 în 15 orașe. Scor mai mare înseamnă risc evaluat mai mic. Răspunsul depinde de ce cauți: indexul, de la Defensive Pedal, aplicația noastră, măsoară doar riscul.
+Cele șase orașe clasate ale Finlandei au o medie de 91,7 din 100 în Pedalability Index 2026, cea mai mare medie pe țară, apoi vin Țările de Jos, cu 86,3 în 15 orașe. Scor mai mare înseamnă risc evaluat mai mic. Răspunsul depinde de ce cauți: indexul, de la Defensive Pedal, aplicația noastră, măsoară doar riscul.
 
 ## [Care e cea mai sigură rută cu bicicleta?](https://defensivepedal.tech/ro/guides/cea-mai-sigura-ruta-cu-bicicleta/)
 
@@ -46,19 +46,19 @@ Nicio rută nu e cea mai sigură în sens absolut, dar între două puncte exist
 
 ## [Care este cel mai bun oraș din Germania pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-germania-pentru-bicicleta/)
 
-Niciun oraș german nu câștigă detașat. În Pedalability Index 2026 de la Defensive Pedal, aplicația noastră, Hanovra are cel mai mare scor, 89,0 din 100 (locul 21 din 300 de orașe europene). München, Bremen, Braunschweig și Lübeck sunt la cel mult patru puncte distanță, iar intervalele lor probabile se suprapun. Un scor mai mare înseamnă risc evaluat mai mic.
+Niciun oraș german nu câștigă detașat. În Pedalability Index 2026 de la Defensive Pedal, aplicația noastră, Hanovra are cel mai mare scor, 88,4 din 100 (locul 21 din 300 de orașe europene). München, Bremen, Braunschweig și Lübeck sunt la cel mult șase puncte distanță, iar intervalele lor probabile se suprapun. Un scor mai mare înseamnă risc evaluat mai mic.
 
 ## [Care este cel mai bun oraș din România pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-romania-pentru-bicicleta/)
 
-În Pedalability Index 2026, de la Defensive Pedal, aplicația noastră, Cluj-Napoca are cel mai mare scor dintre cele 20 de orașe românești: 35,5 din 100 (scor mai mare înseamnă risc evaluat mai mic). Primul loc nu e tranșat: Satu Mare și Oradea au intervale probabile care îl ating. Toate cele 20 sunt pe locul 246 sau mai jos din 300.
+În Pedalability Index 2026, de la Defensive Pedal, aplicația noastră, Cluj-Napoca are cel mai mare scor dintre cele 20 de orașe românești: 31,7 din 100 (scor mai mare înseamnă risc evaluat mai mic). Primul loc nu e tranșat: Arad, Satu Mare și Oradea îl pot disputa. Toate cele 20 sunt pe locul 243 sau mai jos din 300.
 
 ## [Care este cel mai bun oraș din Europa pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-european-pentru-bicicleta/)
 
-Judecat după riscul străzilor, Stockholm e primul din 300 de orașe în Pedalability Index 2026, cu un scor de 98,9. Indexul e publicat de Defensive Pedal, aplicația noastră. Amsterdam, Helsinki, Haga și Anvers urmează la aproximativ un punct, iar locurile lor probabile se suprapun cu ale Stockholmului, așa că primele cinci se citesc ca un grup.
+Judecat după riscul străzilor, Stockholm e primul din 300 de orașe în Pedalability Index 2026, cu un scor de 98,9. Indexul e publicat de Defensive Pedal, aplicația noastră. Amsterdam, Helsinki, Anvers și Haga urmează la aproximativ un punct, iar locurile lor probabile se suprapun cu ale Stockholmului, așa că primele cinci se citesc ca un grup.
 
 ## [Care este cel mai sigur oraș din Marea Britanie pentru bicicletă?](https://defensivepedal.tech/ro/guides/cel-mai-sigur-oras-din-marea-britanie-pentru-bicicleta/)
 
-Nimeni nu poate garanta „cel mai sigur” oraș, dar după măsura noastră Milton Keynes e primul din Regatul Unit, cu un scor de 70,7 din 100 în Pedalability Index 2026, de la Defensive Pedal, aplicația noastră. Scor mai mare înseamnă risc evaluat mai mic. Intervalul lui probabil, locurile 12–98 din 300, se suprapune cu cele ale Bedfordului, Edinburghului și Peterboroughului.
+Nimeni nu poate garanta „cel mai sigur” oraș, dar după măsura noastră Milton Keynes e primul din Regatul Unit, cu un scor de 69,4 din 100 în Pedalability Index 2026, de la Defensive Pedal, aplicația noastră. Scor mai mare înseamnă risc evaluat mai mic. Intervalul lui probabil, locurile 12–79 din 300, nu se suprapune cu al niciunui alt oraș britanic.
 
 ## [Cu cât e mai lung un traseu de bicicletă cu risc mai mic?](https://defensivepedal.tech/ro/guides/cu-cat-e-mai-lung-un-traseu-cu-risc-mai-mic/)
 
@@ -110,7 +110,7 @@ Nimeni nu poate promite o navigație sigură cu bicicleta, nici în Europa, nici
 
 ## [Mai este Copenhaga cel mai bun oraș pentru bicicletă?](https://defensivepedal.tech/ro/guides/mai-este-copenhaga-cel-mai-bun-oras-pentru-bicicleta/)
 
-După riscul străzilor, Copenhaga e aproape de vârf, dar nu pe primul loc. E pe locul 10 din 300 de orașe europene în Pedalability Index 2026, de la Defensive Pedal, aplicația noastră, cu un scor de 95,0 (scor mai mare înseamnă risc evaluat mai mic). Locul ei probabil e între 4 și 22.
+După riscul străzilor, Copenhaga e aproape de vârf, dar nu pe primul loc. E pe locul 14 din 300 de orașe europene în Pedalability Index 2026, de la Defensive Pedal, aplicația noastră, cu un scor de 93,7 (scor mai mare înseamnă risc evaluat mai mic). Locul ei probabil e între 6 și 22.
 
 ## [Mașinile parcate fac pista de biciclete mai riscantă?](https://defensivepedal.tech/ro/guides/masinile-parcate-pista-de-biciclete-mai-riscanta/)
 
@@ -154,7 +154,7 @@ Nimeni nu îți poate promite că o bandă pictată e mai sigură, pentru că r�
 
 ## [Sunt orașele din Olanda chiar cele mai bune pentru bicicletă?](https://defensivepedal.tech/ro/guides/sunt-orasele-din-olanda-cele-mai-bune-pentru-bicicleta/)
 
-Orașele olandeze stau aproape de vârf la riscul străzilor, dar nu sunt singure acolo. Cele 15 orașe olandeze din Pedalability Index 2026, de la Defensive Pedal, aplicația noastră, au o medie de 86,7 din 100, față de 54,9 pentru toate cele 300 de orașe europene. Stockholm e primul, Amsterdam al doilea. Scor mai mare înseamnă risc evaluat mai mic.
+Orașele olandeze stau aproape de vârf la riscul străzilor, dar nu sunt singure acolo. Cele 15 orașe olandeze din Pedalability Index 2026, de la Defensive Pedal, aplicația noastră, au o medie de 86,3 din 100, față de 50,8 pentru toate cele 300 de orașe europene. Stockholm e primul, Amsterdam al doilea. Scor mai mare înseamnă risc evaluat mai mic.
 
 ## [Sunt străzile cu 30 km/h mai bune pentru bicicliști?](https://defensivepedal.tech/ro/guides/sunt-strazile-cu-30-kmh-mai-bune-pentru-biciclisti/)
 

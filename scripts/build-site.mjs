@@ -53,6 +53,7 @@ const HAND = [
       itemListElement: [['Home', '/'], ['Pedalability Index', '/pedalability-index/'], ['The study', '/pedalability-index/report/']]
         .map(([name, href], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${href}` })),
     }] },
+  { file: 'pedalability-index/report/erratum/index.html', url: '/pedalability-index/report/erratum/', lang: 'en', key: 'index/erratum' },
   // Not public pages: they get the Organization block only.
   { file: '404.html', url: '/404', lang: 'en', key: '404', hidden: true },
   { file: 'pitch.html', url: '/pitch', lang: 'en', key: 'pitch', hidden: true },

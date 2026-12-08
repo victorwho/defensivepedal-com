@@ -10,19 +10,19 @@ Eine Frage pro Seite, die Antwort zuerst.
 
 ## [Welche ist die beste deutsche Stadt zum Radfahren?](https://defensivepedal.tech/de/guides/beste-deutsche-stadt-zum-radfahren/)
 
-Keine deutsche Stadt gewinnt klar. Im Pedalability Index 2026 von Defensive Pedal, unserer App, hat Hannover den höchsten Score, 89,0 von 100 (Platz 21 von 300 europäischen Städten). München, Bremen, Braunschweig und Lübeck liegen höchstens vier Punkte dahinter, und ihre wahrscheinlichen Rangspannen überschneiden sich. Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko.
+Keine deutsche Stadt gewinnt klar. Im Pedalability Index 2026 von Defensive Pedal, unserer App, hat Hannover den höchsten Score, 88,4 von 100 (Platz 21 von 300 europäischen Städten). München, Bremen, Braunschweig und Lübeck liegen höchstens sechs Punkte dahinter, und ihre wahrscheinlichen Rangspannen überschneiden sich. Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko.
 
 ## [Welche Stadt in Europa ist am besten zum Radfahren?](https://defensivepedal.tech/de/guides/beste-fahrradstadt-europas/)
 
-Gemessen am Risiko ihrer Straßen liegt Stockholm im Pedalability Index 2026 auf Platz 1 von 300 Städten, mit einem Score von 98,9. Den Index veröffentlicht Defensive Pedal, unsere App. Amsterdam, Helsinki, Den Haag und Antwerpen folgen mit etwa einem Punkt Abstand, und ihre wahrscheinlichen Ränge überschneiden sich mit dem von Stockholm. Die ersten fünf sind also als Gruppe zu lesen.
+Gemessen am Risiko ihrer Straßen liegt Stockholm im Pedalability Index 2026 auf Platz 1 von 300 Städten, mit einem Score von 98,9. Den Index veröffentlicht Defensive Pedal, unsere App. Amsterdam, Helsinki, Antwerpen und Den Haag folgen mit etwa einem Punkt Abstand, und ihre wahrscheinlichen Ränge überschneiden sich mit dem von Stockholm. Die ersten fünf sind also als Gruppe zu lesen.
 
 ## [Welche Stadt in Rumänien ist am besten zum Radfahren?](https://defensivepedal.tech/de/guides/beste-stadt-in-rumaenien-zum-radfahren/)
 
-Im Pedalability Index 2026 von Defensive Pedal, unserer App, hat Cluj-Napoca den höchsten Score der 20 rumänischen Städte: 35,5 von 100 (ein höherer Score bedeutet ein geringeres bewertetes Risiko). Platz eins ist nicht entschieden: Die Spannen von Satu Mare und Oradea überschneiden sich mit seiner. Alle 20 liegen auf Platz 246 oder darunter, von 300.
+Im Pedalability Index 2026 von Defensive Pedal, unserer App, hat Cluj-Napoca den höchsten Score der 20 rumänischen Städte: 31,7 von 100 (ein höherer Score bedeutet ein geringeres bewertetes Risiko). Platz eins ist nicht entschieden: Die Spannen von Arad, Satu Mare und Oradea überschneiden sich mit seiner. Alle 20 liegen auf Platz 243 oder darunter, von 300.
 
 ## [Welches Land in Europa ist am besten zum Radfahren?](https://defensivepedal.tech/de/guides/bestes-land-in-europa-zum-radfahren/)
 
-Beim Straßenrisiko kommen die sechs bewerteten Städte Finnlands im Pedalability Index 2026 im Schnitt auf 91,3 von 100, der höchste Durchschnitt aller Länder, vor den Niederlanden mit 86,7 über 15 Städte. Ein höherer Score bedeutet geringeres eingeschätztes Risiko. Welches Land am besten ist, hängt davon ab, was du brauchst; der Index von Defensive Pedal, unserer App, misst nur das Risiko.
+Beim Straßenrisiko kommen die sechs bewerteten Städte Finnlands im Pedalability Index 2026 im Schnitt auf 91,7 von 100, der höchste Durchschnitt aller Länder, vor den Niederlanden mit 86,3 über 15 Städte. Ein höherer Score bedeutet geringeres eingeschätztes Risiko. Welches Land am besten ist, hängt davon ab, was du brauchst; der Index von Defensive Pedal, unserer App, misst nur das Risiko.
 
 ## [Wie überzeuge ich meine Familie, dass es okay ist, mit dem Rad zur Arbeit zu fahren?](https://defensivepedal.tech/de/guides/familie-ueberzeugen-rad-zur-arbeit/)
 
@@ -42,7 +42,7 @@ Niemand kann versprechen, dass eine Stadt für Radfahrende ohne Risiko ist. Im P
 
 ## [Ist Kopenhagen noch die beste Fahrradstadt?](https://defensivepedal.tech/de/guides/ist-kopenhagen-noch-die-beste-fahrradstadt/)
 
-Beim Straßenrisiko liegt Kopenhagen weit vorn, aber nicht auf Platz 1. Im Pedalability Index 2026 von Defensive Pedal, unserer App, steht es auf Platz 10 von 300 europäischen Städten, mit einem Score von 95,0 (ein höherer Score bedeutet geringeres eingeschätztes Risiko). Sein wahrscheinlicher Rang liegt zwischen 4 und 22.
+Beim Straßenrisiko liegt Kopenhagen weit vorn, aber nicht auf Platz 1. Im Pedalability Index 2026 von Defensive Pedal, unserer App, steht es auf Platz 14 von 300 europäischen Städten, mit einem Score von 93,7 (ein höherer Score bedeutet geringeres eingeschätztes Risiko). Sein wahrscheinlicher Rang liegt zwischen 6 und 22.
 
 ## [Sind Kreisverkehre für Radfahrer riskant?](https://defensivepedal.tech/de/guides/kreisverkehr-mit-dem-fahrrad/)
 
@@ -90,7 +90,7 @@ Keine Route ist im absoluten Sinn die sicherste, aber zwischen zwei Punkten gibt
 
 ## [Welche Stadt in Großbritannien ist am sichersten zum Radfahren?](https://defensivepedal.tech/de/guides/sicherste-stadt-grossbritanniens-zum-radfahren/)
 
-Die „sicherste“ Stadt kann niemand versprechen, aber nach unserem Maßstab liegt Milton Keynes im Vereinigten Königreich vorn, mit einem Score von 70,7 von 100 im Pedalability Index 2026 von Defensive Pedal, unserer App. Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko. Sein wahrscheinlicher Rang, Platz 12 bis 98 von 300, überschneidet sich mit denen von Bedford, Edinburgh und Peterborough.
+Die „sicherste“ Stadt kann niemand versprechen, aber nach unserem Maßstab liegt Milton Keynes im Vereinigten Königreich vorn, mit einem Score von 69,4 von 100 im Pedalability Index 2026 von Defensive Pedal, unserer App. Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko. Sein wahrscheinlicher Rang, Platz 12 bis 79 von 300, überschneidet sich mit keiner anderen britischen Stadt.
 
 ## [Sind Fahrradstraßen für Radfahrer weniger riskant?](https://defensivepedal.tech/de/guides/sind-fahrradstrassen-weniger-riskant/)
 
@@ -102,7 +102,7 @@ Niemand kann versprechen, dass ein aufgemalter Streifen sicherer ist, denn die A
 
 ## [Sind niederländische Städte wirklich die besten zum Radfahren?](https://defensivepedal.tech/de/guides/sind-niederlaendische-staedte-die-besten-zum-radfahren/)
 
-Niederländische Städte liegen beim Risiko ihrer Straßen weit vorn, aber nicht allein. Die 15 niederländischen Städte im Pedalability Index 2026 von Defensive Pedal, unserer App, kommen im Schnitt auf 86,7 von 100, gegenüber 54,9 für alle 300 europäischen Städte. Stockholm liegt auf Platz 1, Amsterdam auf Platz 2. Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko.
+Niederländische Städte liegen beim Risiko ihrer Straßen weit vorn, aber nicht allein. Die 15 niederländischen Städte im Pedalability Index 2026 von Defensive Pedal, unserer App, kommen im Schnitt auf 86,3 von 100, gegenüber 50,8 für alle 300 europäischen Städte. Stockholm liegt auf Platz 1, Amsterdam auf Platz 2. Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko.
 
 ## [Sind Tempo-30-Straßen besser zum Radfahren?](https://defensivepedal.tech/de/guides/sind-tempo-30-strassen-besser-zum-radfahren/)
 

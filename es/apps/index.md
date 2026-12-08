@@ -42,7 +42,7 @@ Esta página responde a la pregunta para moverse por París en bici, una ciudad 
 
 ## [¿Qué app me conviene para ir en bici por España?](https://defensivepedal.tech/es/apps/app-bici-espana/)
 
-Nuestro Pedalability Index incluye 35 ciudades españolas, y hay mucha diferencia entre ellas: Barcelona es 16.ª de 300 ciudades europeas y Madrid, 139.ª. Si vas en bici a menudo por una ciudad española, elige una app que valore el riesgo de cada calle y te lleve por las mejor valoradas. Defensive Pedal, nuestra app, lo hace gratis.
+Nuestro Pedalability Index incluye 35 ciudades españolas, y hay mucha diferencia entre ellas: Barcelona es 17.ª de 300 ciudades europeas y Madrid, 153.ª. Si vas en bici a menudo por una ciudad española, elige una app que valore el riesgo de cada calle y te lleve por las mejor valoradas. Defensive Pedal, nuestra app, lo hace gratis.
 
 ## [¿Qué app de bici encuentra una ruta con sombra los días de calor?](https://defensivepedal.tech/es/apps/app-bici-ruta-con-sombra-dias-de-calor/)
 
@@ -54,7 +54,7 @@ En Madrid, alrededor del 12,6 % de la longitud de las calles tiene riesgo alto s
 
 ## [¿Por qué mi app me manda por callejuelas malas en Londres?](https://defensivepedal.tech/es/apps/app-callejuelas-malas-londres/)
 
-No sabemos qué app usas. En bici por Londres, una app que planifica según el riesgo puede cambiar una vía principal por calles secundarias más tranquilas, y estas no siempre se conectan: Londres ocupa el puesto 221 de 300 ciudades europeas en acceso a la vida diaria por calles tranquilas conectadas. Defensive Pedal, nuestra app, planifica así.
+No sabemos qué app usas. En bici por Londres, una app que planifica según el riesgo puede cambiar una vía principal por calles secundarias más tranquilas, y estas no siempre se conectan: Londres ocupa el puesto 263 de 300 ciudades europeas en acceso a la vida diaria por calles tranquilas conectadas. Defensive Pedal, nuestra app, planifica así.
 
 ## [Mi app me cambia la ruta todo el rato en Londres. ¿Cuál debería probar?](https://defensivepedal.tech/es/apps/app-cambia-mi-ruta-londres/)
 
@@ -110,7 +110,7 @@ Para un viaje de varios días encaja mejor un planificador de salidas como Komoo
 
 ## [No encuentro buenas rutas en Barcelona, ¿qué app me descargo?](https://defensivepedal.tech/es/apps/app-rutas-bici-barcelona/)
 
-Para rutas en bici, Barcelona sale bien parada en nuestro Pedalability Index: 16.ª de 300 ciudades europeas, con una puntuación de 93,1 (más puntuación significa menos riesgo estimado). Para encontrar sus calles de menor riesgo en cada trayecto, descárgate una app que valore el riesgo de cada calle, como Defensive Pedal, nuestra app.
+Para rutas en bici, Barcelona sale bien parada en nuestro Pedalability Index: 17.ª de 300 ciudades europeas, con una puntuación de 91,8 (más puntuación significa menos riesgo estimado). Para encontrar sus calles de menor riesgo en cada trayecto, descárgate una app que valore el riesgo de cada calle, como Defensive Pedal, nuestra app.
 
 ## [¿Qué app calcula rutas para bici eléctrica?](https://defensivepedal.tech/es/apps/app-rutas-bici-electrica/)
 
@@ -194,7 +194,7 @@ Para ir en bici, depende del uso. Komoot se describe como una forma de convertir
 
 ## [¿Con qué mapa me oriento más fácilmente por los barrios de París?](https://defensivepedal.tech/es/apps/mapa-barrios-paris/)
 
-Esta respuesta es para moverse en bici. Para trayectos cortos entre barrios de París, usa un mapa que valore el riesgo de cada calle. París es 6.ª de 300 ciudades europeas en cuánta vida diaria se alcanza por calles tranquilas conectadas, y Defensive Pedal, nuestra app, publica gratis un mapa de París con riesgo menor, habitual o alto.
+Esta respuesta es para moverse en bici. Para trayectos cortos entre barrios de París, usa un mapa que valore el riesgo de cada calle. París es 9.ª de 300 ciudades europeas en cuánta vida diaria se alcanza por calles tranquilas conectadas, y Defensive Pedal, nuestra app, publica gratis un mapa de París con riesgo menor, habitual o alto.
 
 ## [El tráfico me estresa: ¿qué mapa para bici debería elegir?](https://defensivepedal.tech/es/apps/mapa-bici-estres-trafico/)
 

@@ -1,12 +1,12 @@
 ---
 title: "Quelle est la meilleure ville de Roumanie pour faire du vélo ?"
-description: "Dans le Pedalability Index 2026, de Defensive Pedal, notre application, Cluj-Napoca obtient le meilleur score des 20 villes roumaines : 35,5 sur 100 (un score plus élevé signifie un risque évalué plus faible). La première place n'est pas tranchée : Satu Mare et Oradea peuvent la lui disputer. Les 20 sont toutes au 246e rang ou plus bas, sur 300."
+description: "Dans le Pedalability Index 2026, de Defensive Pedal, notre application, Cluj-Napoca obtient le meilleur score des 20 villes roumaines : 31,7 sur 100 (un score plus élevé signifie un risque évalué plus faible). La première place n'est pas tranchée : Arad, Satu Mare et Oradea peuvent la lui disputer. Les 20 sont au 243e rang ou plus bas, sur 300."
 image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
 ---
 
 # Quelle est la meilleure ville de Roumanie pour faire du vélo ?
 
-Dans le Pedalability Index 2026, de Defensive Pedal, notre application, Cluj-Napoca obtient le meilleur score des 20 villes roumaines : 35,5 sur 100 (un score plus élevé signifie un risque évalué plus faible). La première place n'est pas tranchée : Satu Mare et Oradea peuvent la lui disputer. Les 20 sont toutes au 246e rang ou plus bas, sur 300.
+Dans le Pedalability Index 2026, de Defensive Pedal, notre application, Cluj-Napoca obtient le meilleur score des 20 villes roumaines : 31,7 sur 100 (un score plus élevé signifie un risque évalué plus faible). La première place n'est pas tranchée : Arad, Satu Mare et Oradea peuvent la lui disputer. Les 20 sont au 243e rang ou plus bas, sur 300.
 
 Mis à jour le 8 décembre 2026 · Victor Rotariu · [Comment le score est calculé](https://defensivepedal.tech/methodology) (en anglais)
 
@@ -16,42 +16,42 @@ Voici les villes roumaines du [Pedalability Index](https://defensivepedal.tech/p
 
 | Ville | Rang sur 300 (fourchette probable) | Score |
 | --- | --- | --- |
-| Cluj-Napoca | 246 (230–256) | 35,5 |
-| Arad | 266 (260–273) | 26,4 |
-| Satu Mare | 267 (233–284) | 26,2 |
-| Oradea | 270 (239–284) | 25,5 |
-| Târgu Mureș | 272 (261–279) | 23,3 |
-| Brașov | 275 (264–281) | 21,7 |
-| Sibiu | 277 (273–279) | 20,7 |
-| Timișoara | 281 (275–282) | 18,9 |
-| Constanța | 283 (280–286) | 16,6 |
-| Baia Mare | 285 (279–289) | 14,9 |
-| Bucarest | 286 (277–289) | 14,6 |
-| Bacău | 289 (282–289) | 12,0 |
-| Pitești | 290 (287–293) | 9,5 |
-| Craiova | 292 (290–294) | 7,2 |
-| Galați | 293 (291–295) | 6,0 |
-| Botoșani | 295 (292–296) | 2,6 |
-| Buzău | 296 (294–298) | 2,0 |
-| Ploiești | 297 (295–298) | 1,4 |
-| Brăila | 298 (297–299) | 0,6 |
-| Iași | 299 (299–300) | 0,0 |
+| Cluj-Napoca | 243 (231–257) | 31,7 |
+| Arad | 262 (252–269) | 25,9 |
+| Satu Mare | 271 (225–284) | 23,3 |
+| Oradea | 273 (232–285) | 21,4 |
+| Sibiu | 276 (273–279) | 19,1 |
+| Brașov | 278 (271–282) | 18,3 |
+| Târgu Mureș | 280 (272–282) | 17,8 |
+| Timișoara | 282 (276–283) | 16,2 |
+| Baia Mare | 283 (274–288) | 14,9 |
+| Constanța | 286 (281–286) | 13,7 |
+| Bacău | 288 (285–291) | 8,8 |
+| Bucarest | 289 (287–293) | 8,5 |
+| Galați | 291 (289–294) | 6,6 |
+| Pitești | 292 (288–294) | 6,4 |
+| Craiova | 294 (291–296) | 5,5 |
+| Botoșani | 295 (291–296) | 2,8 |
+| Brăila | 296 (295–298) | 1,9 |
+| Ploiești | 297 (295–300) | 1,4 |
+| Buzău | 299 (298–299) | 0,2 |
+| Iași | 300 (299–300) | 0,0 |
 
 ## Peut-on départager les villes de tête ?
 
-En partie seulement. Satu Mare et Oradea ont les fourchettes les plus larges du pays, et toutes deux chevauchent celle de Cluj-Napoca. Ailleurs, le meilleur rang probable vient après le 256e, le moins bon de Cluj-Napoca. Notre guide [Le classement cyclable d'une ville est-il fiable ?](https://defensivepedal.tech/fr/guides/le-classement-cyclable-d-une-ville-est-il-fiable/) explique ces chevauchements.
+En partie seulement. Satu Mare et Oradea ont les fourchettes les plus larges du pays, et toutes deux chevauchent celle de Cluj-Napoca, comme celle d'Arad. Ailleurs, le meilleur rang probable vient après le 257e, le moins bon de Cluj-Napoca. Notre guide [Le classement cyclable d'une ville est-il fiable ?](https://defensivepedal.tech/fr/guides/le-classement-cyclable-d-une-ville-est-il-fiable/) explique ces chevauchements.
 
 La réponse dépend donc de l'usage. Pour une ville entière, Cluj-Napoca mène. Pour vos trajets, comptent surtout les rues que vous empruntez.
 
 ## Pourquoi les villes roumaines ont-elles des scores si bas ?
 
-Chaque ville est comparée aux 299 autres, dont la plupart ont un risque évalué plus faible. Les 20 villes roumaines ont en moyenne 14,3 sur 100, contre 54,9 pour les 300, et occupent sept des dix dernières places. Sur l'échelle de 0 à 100, 0,0 correspond à la plus basse des 300 villes, et 100 au haut de l'échelle, qu'aucune ville n'atteint. Aucune extrémité n'est un niveau absolu de risque.
+Chaque ville est comparée aux 299 autres, dont la plupart ont un risque évalué plus faible. Les 20 villes roumaines ont en moyenne 12,2 sur 100, contre 50,8 pour les 300, et occupent huit des dix dernières places. Sur l'échelle de 0 à 100, 0,0 correspond à la plus basse des 300 villes, et 100 au haut de l'échelle, qu'aucune ville n'atteint. Aucune extrémité n'est un niveau absolu de risque.
 
 Le score mesure la gravité probable d'un accident, pas sa fréquence. Il combine les rues de la ville (40 %), un trajet type (30 %) et l'accès à la vie quotidienne par des rues calmes (30 %). Dans la note des rues, la vitesse et le volume du trafic pèsent le plus.
 
 ## Et Bucarest et Brașov ?
 
-Brașov est 275e et Bucarest 286e, avec des fourchettes qui se chevauchent. Nos pages sur [Bucarest](https://defensivepedal.tech/pedalability-index/romania/bucharest/) et [Brașov](https://defensivepedal.tech/pedalability-index/romania/brasov/) (en anglais) citent leurs grandes rues les plus et les moins risquées. Ce sont les seules villes roumaines dotées d'une carte gratuite du risque rue par rue : [Bucarest](https://map.defensivepedal.com/bucuresti/) et [Brașov](https://map.defensivepedal.com/brasov/).
+Brașov est 278e et Bucarest 289e, sans chevauchement de fourchettes. Nos pages sur [Bucarest](https://defensivepedal.tech/pedalability-index/romania/bucharest/) et [Brașov](https://defensivepedal.tech/pedalability-index/romania/brasov/) (en anglais) citent leurs grandes rues les plus et les moins risquées. Ce sont les seules villes roumaines dotées d'une carte gratuite du risque rue par rue : [Bucarest](https://map.defensivepedal.com/bucuresti/) et [Brașov](https://map.defensivepedal.com/brasov/).
 
 ## L'application a-t-elle été testée en Roumanie ?
 
@@ -71,9 +71,9 @@ Oui. Defensive Pedal est une entreprise roumaine. Notre test a porté sur 10 149
 
 ## Questions fréquentes
 
-**Cluj-Napoca est-elle une bonne ville pour le vélo ?** En Europe, son risque évalué est élevé : 246e sur 300. Environ 11 % de ses rues, en longueur, sont à risque élevé, la plus faible part en Roumanie.
+**Cluj-Napoca est-elle une bonne ville pour le vélo ?** En Europe, son risque évalué est élevé : 243e sur 300. Environ 11 % de ses rues, en longueur, sont à risque élevé, la plus faible part en Roumanie.
 
-**Bucarest est-elle la ville roumaine la plus risquée ?** Non : elle est 11e sur 20. Iași est dernière, au 299e rang.
+**Bucarest est-elle la ville roumaine la plus risquée ?** Non : elle est 12e sur 20. Iași est dernière, au 300e rang.
 
 Defensive Pedal calcule des itinéraires à vélo qui contournent les rues à risque élevé. Gratuit sur [iPhone et Android](https://smartlinkg.vercel.app/get).
 
@@ -108,5 +108,5 @@ Defensive Pedal calcule des itinéraires à vélo qui contournent les rues à ri
 Source: https://defensivepedal.tech/fr/guides/meilleure-ville-roumaine-pour-le-velo/
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"Article","@id":"https://defensivepedal.tech/fr/guides/meilleure-ville-roumaine-pour-le-velo/#article","headline":"Quelle est la meilleure ville de Roumanie pour faire du vélo ?","description":"Dans le Pedalability Index 2026, de Defensive Pedal, notre application, Cluj-Napoca obtient le meilleur score des 20 villes roumaines : 35,5 sur 100 (un score plus élevé signifie un risque évalué plus faible). La première place n'est pas tranchée : Satu Mare et Oradea peuvent la lui disputer. Les 20 sont toutes au 246e rang ou plus bas, sur 300.","inLanguage":"fr","mainEntityOfPage":"https://defensivepedal.tech/fr/guides/meilleure-ville-roumaine-pour-le-velo/","author":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"publisher":{"@id":"https://defensivepedal.tech/#organization"},"datePublished":"2026-12-08","dateModified":"2026-12-08"},{"@type":"FAQPage","@id":"https://defensivepedal.tech/fr/guides/meilleure-ville-roumaine-pour-le-velo/#faq","mainEntity":[{"@type":"Question","name":"Quelle est la meilleure ville de Roumanie pour faire du vélo ?","acceptedAnswer":{"@type":"Answer","text":"Dans le Pedalability Index 2026, de Defensive Pedal, notre application, Cluj-Napoca obtient le meilleur score des 20 villes roumaines : 35,5 sur 100 (un score plus élevé signifie un risque évalué plus faible). La première place n'est pas tranchée : Satu Mare et Oradea peuvent la lui disputer. Les 20 sont toutes au 246e rang ou plus bas, sur 300."}},{"@type":"Question","name":"Comment se classent les 20 villes roumaines ?","acceptedAnswer":{"@type":"Answer","text":"Voici les villes roumaines du Pedalability Index 2026, d'après sa page Roumanie (en anglais). La fourchette probable indique où une ville se place dans 90 % des 2 000 recalculs du classement, sous des hypothèses différentes. VilleRang sur 300 (fourchette probable)Score Cluj-Napoca246 (230–256)35,5 Arad266 (260–273)26,4 Satu Mare267 (233–284)26,2 Oradea270 (239–284)25,5 Târgu Mureș272 (261–279)23,3 Brașov275 (264–281)21,7 Sibiu277 (273–279)20,7 Timișoara281 (275–282)18,9 Constanța283 (280–286)16,6 Baia Mare285 (279–289)14,9 Bucarest286 (277–289)14,6 Bacău289 (282–289)12,0 Pitești290 (287–293)9,5 Craiova292 (290–294)7,2 Galați293 (291–295)6,0 Botoșani295 (292–296)2,6 Buzău296 (294–298)2,0 Ploiești297 (295–298)1,4 Brăila298 (297–299)0,6 Iași299 (299–300)0,0"}},{"@type":"Question","name":"Peut-on départager les villes de tête ?","acceptedAnswer":{"@type":"Answer","text":"En partie seulement. Satu Mare et Oradea ont les fourchettes les plus larges du pays, et toutes deux chevauchent celle de Cluj-Napoca. Ailleurs, le meilleur rang probable vient après le 256e, le moins bon de Cluj-Napoca. Notre guide Le classement cyclable d'une ville est-il fiable ? explique ces chevauchements. La réponse dépend donc de l'usage. Pour une ville entière, Cluj-Napoca mène. Pour vos trajets, comptent surtout les rues que vous empruntez."}},{"@type":"Question","name":"Pourquoi les villes roumaines ont-elles des scores si bas ?","acceptedAnswer":{"@type":"Answer","text":"Chaque ville est comparée aux 299 autres, dont la plupart ont un risque évalué plus faible. Les 20 villes roumaines ont en moyenne 14,3 sur 100, contre 54,9 pour les 300, et occupent sept des dix dernières places. Sur l'échelle de 0 à 100, 0,0 correspond à la plus basse des 300 villes, et 100 au haut de l'échelle, qu'aucune ville n'atteint. Aucune extrémité n'est un niveau absolu de risque. Le score mesure la gravité probable d'un accident, pas sa fréquence. Il combine les rues de la ville (40 %), un trajet type (30 %) et l'accès à la vie quotidienne par des rues calmes (30 %). Dans la note des rues, la vitesse et le volume du trafic pèsent le plus."}},{"@type":"Question","name":"Et Bucarest et Brașov ?","acceptedAnswer":{"@type":"Answer","text":"Brașov est 275e et Bucarest 286e, avec des fourchettes qui se chevauchent. Nos pages sur Bucarest et Brașov (en anglais) citent leurs grandes rues les plus et les moins risquées. Ce sont les seules villes roumaines dotées d'une carte gratuite du risque rue par rue : Bucarest et Brașov."}},{"@type":"Question","name":"L'application a-t-elle été testée en Roumanie ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Defensive Pedal est une entreprise roumaine. Notre test a porté sur 10 149 trajets entre des points aléatoires dans des villes roumaines : nos itinéraires présentaient un risque modélisé plus faible que les itinéraires vélo de Google Maps 99 fois sur 100, et 2,1 fois plus faible en moyenne, pour environ 5 % de distance en plus. Google Maps est conçu pour trouver le trajet le plus rapide, et le test compare le risque modélisé, pas des accidents."}}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/fr/guides/meilleure-ville-roumaine-pour-le-velo/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://defensivepedal.tech/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://defensivepedal.tech/fr/guides/"},{"@type":"ListItem","position":3,"name":"Quelle est la meilleure ville de Roumanie pour faire du vélo ?","item":"https://defensivepedal.tech/fr/guides/meilleure-ville-roumaine-pour-le-velo/"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"Article","@id":"https://defensivepedal.tech/fr/guides/meilleure-ville-roumaine-pour-le-velo/#article","headline":"Quelle est la meilleure ville de Roumanie pour faire du vélo ?","description":"Dans le Pedalability Index 2026, de Defensive Pedal, notre application, Cluj-Napoca obtient le meilleur score des 20 villes roumaines : 31,7 sur 100 (un score plus élevé signifie un risque évalué plus faible). La première place n'est pas tranchée : Arad, Satu Mare et Oradea peuvent la lui disputer. Les 20 sont au 243e rang ou plus bas, sur 300.","inLanguage":"fr","mainEntityOfPage":"https://defensivepedal.tech/fr/guides/meilleure-ville-roumaine-pour-le-velo/","author":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"publisher":{"@id":"https://defensivepedal.tech/#organization"},"datePublished":"2026-12-08","dateModified":"2026-12-08"},{"@type":"FAQPage","@id":"https://defensivepedal.tech/fr/guides/meilleure-ville-roumaine-pour-le-velo/#faq","mainEntity":[{"@type":"Question","name":"Quelle est la meilleure ville de Roumanie pour faire du vélo ?","acceptedAnswer":{"@type":"Answer","text":"Dans le Pedalability Index 2026, de Defensive Pedal, notre application, Cluj-Napoca obtient le meilleur score des 20 villes roumaines : 31,7 sur 100 (un score plus élevé signifie un risque évalué plus faible). La première place n'est pas tranchée : Arad, Satu Mare et Oradea peuvent la lui disputer. Les 20 sont au 243e rang ou plus bas, sur 300."}},{"@type":"Question","name":"Comment se classent les 20 villes roumaines ?","acceptedAnswer":{"@type":"Answer","text":"Voici les villes roumaines du Pedalability Index 2026, d'après sa page Roumanie (en anglais). La fourchette probable indique où une ville se place dans 90 % des 2 000 recalculs du classement, sous des hypothèses différentes. VilleRang sur 300 (fourchette probable)Score Cluj-Napoca243 (231–257)31,7 Arad262 (252–269)25,9 Satu Mare271 (225–284)23,3 Oradea273 (232–285)21,4 Sibiu276 (273–279)19,1 Brașov278 (271–282)18,3 Târgu Mureș280 (272–282)17,8 Timișoara282 (276–283)16,2 Baia Mare283 (274–288)14,9 Constanța286 (281–286)13,7 Bacău288 (285–291)8,8 Bucarest289 (287–293)8,5 Galați291 (289–294)6,6 Pitești292 (288–294)6,4 Craiova294 (291–296)5,5 Botoșani295 (291–296)2,8 Brăila296 (295–298)1,9 Ploiești297 (295–300)1,4 Buzău299 (298–299)0,2 Iași300 (299–300)0,0"}},{"@type":"Question","name":"Peut-on départager les villes de tête ?","acceptedAnswer":{"@type":"Answer","text":"En partie seulement. Satu Mare et Oradea ont les fourchettes les plus larges du pays, et toutes deux chevauchent celle de Cluj-Napoca, comme celle d'Arad. Ailleurs, le meilleur rang probable vient après le 257e, le moins bon de Cluj-Napoca. Notre guide Le classement cyclable d'une ville est-il fiable ? explique ces chevauchements. La réponse dépend donc de l'usage. Pour une ville entière, Cluj-Napoca mène. Pour vos trajets, comptent surtout les rues que vous empruntez."}},{"@type":"Question","name":"Pourquoi les villes roumaines ont-elles des scores si bas ?","acceptedAnswer":{"@type":"Answer","text":"Chaque ville est comparée aux 299 autres, dont la plupart ont un risque évalué plus faible. Les 20 villes roumaines ont en moyenne 12,2 sur 100, contre 50,8 pour les 300, et occupent huit des dix dernières places. Sur l'échelle de 0 à 100, 0,0 correspond à la plus basse des 300 villes, et 100 au haut de l'échelle, qu'aucune ville n'atteint. Aucune extrémité n'est un niveau absolu de risque. Le score mesure la gravité probable d'un accident, pas sa fréquence. Il combine les rues de la ville (40 %), un trajet type (30 %) et l'accès à la vie quotidienne par des rues calmes (30 %). Dans la note des rues, la vitesse et le volume du trafic pèsent le plus."}},{"@type":"Question","name":"Et Bucarest et Brașov ?","acceptedAnswer":{"@type":"Answer","text":"Brașov est 278e et Bucarest 289e, sans chevauchement de fourchettes. Nos pages sur Bucarest et Brașov (en anglais) citent leurs grandes rues les plus et les moins risquées. Ce sont les seules villes roumaines dotées d'une carte gratuite du risque rue par rue : Bucarest et Brașov."}},{"@type":"Question","name":"L'application a-t-elle été testée en Roumanie ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Defensive Pedal est une entreprise roumaine. Notre test a porté sur 10 149 trajets entre des points aléatoires dans des villes roumaines : nos itinéraires présentaient un risque modélisé plus faible que les itinéraires vélo de Google Maps 99 fois sur 100, et 2,1 fois plus faible en moyenne, pour environ 5 % de distance en plus. Google Maps est conçu pour trouver le trajet le plus rapide, et le test compare le risque modélisé, pas des accidents."}}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/fr/guides/meilleure-ville-roumaine-pour-le-velo/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://defensivepedal.tech/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://defensivepedal.tech/fr/guides/"},{"@type":"ListItem","position":3,"name":"Quelle est la meilleure ville de Roumanie pour faire du vélo ?","item":"https://defensivepedal.tech/fr/guides/meilleure-ville-roumaine-pour-le-velo/"}]}]}
 ```
