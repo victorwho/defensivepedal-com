@@ -68,7 +68,7 @@ Nu. Testul nostru de rutare a cuprins 10.149 de trasee între puncte aleatorii d
 
 ## Întrebări frecvente
 
-**Există o hartă de risc pentru orașul meu din Spania?** Deocamdată doar pentru Barcelona. Pentru drumurile prin Barcelona, vezi și [Nu-mi găsesc traseele bune în Barcelona, ce aplicație iau?](https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-barcelona/)
+**Există o hartă de risc pentru orașul meu din Spania?** Deocamdată doar pentru [Madrid](https://map.defensivepedal.com/madrid/). În rest în Spania, inclusiv în Barcelona, aplicația evaluează totuși străzile când plănuiește un traseu. Pentru drumurile prin Barcelona, vezi și [Nu-mi găsesc traseele bune în Barcelona, ce aplicație iau?](https://defensivepedal.tech/ro/apps/aplicatie-trasee-bicicleta-barcelona/)
 
 **Sunt la început cu bicicleta. De unde încep?** Vezi [Ce aplicație de bicicletă ai recomanda unui începător?](https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-incepatori/)
 

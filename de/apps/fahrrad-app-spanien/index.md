@@ -68,7 +68,7 @@ Nein. Unser Routing-Test umfasste 10.149 Fahrten zwischen zufälligen Punkten in
 
 ## Häufige Fragen
 
-**Gibt es eine Risikokarte für meine spanische Stadt?** Bisher nur für Barcelona. Für Fahrten in Barcelona lies auch [Ich finde in Barcelona keine guten Routen. Welche App soll ich nehmen?](https://defensivepedal.tech/de/apps/app-fahrradrouten-barcelona/)
+**Gibt es eine Risikokarte für meine spanische Stadt?** Bisher nur für [Madrid](https://map.defensivepedal.com/madrid/). Anderswo in Spanien, Barcelona eingeschlossen, bewertet die App die Straßen trotzdem, wenn sie eine Route plant. Für Fahrten in Barcelona lies auch [Ich finde in Barcelona keine guten Routen. Welche App soll ich nehmen?](https://defensivepedal.tech/de/apps/app-fahrradrouten-barcelona/)
 
 **Ich fange gerade mit dem Radfahren an. Wo beginne ich?** Lies [Welche Fahrrad-App würdest du einem Anfänger empfehlen?](https://defensivepedal.tech/de/apps/fahrrad-app-fuer-anfaenger/)
 
