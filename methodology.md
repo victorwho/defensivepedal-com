@@ -53,13 +53,13 @@ We tested the score against independent crash and bicycle-traffic data that was 
 | Bicycle counting sites | 2,034 |
 | Bicycle passages counted | About 4 billion |
 | Crashes in the panel | More than 10,000 |
-| Serious injuries | 1,169 |
+| Serious or fatal injuries | 1,169 |
 
 Three results matter most:
 
-- The serious-injury rate per passage rises with each risk level, a trend significant at p < 10 −5 .
+- The rate of serious or fatal injuries per passage rises with each risk level, a trend significant at p < 10 −5 .
 
-- A cyclist is 2.19 times as likely to be seriously injured per passage on the streets with the highest scores as on the safest ones.
+- A cyclist is 2.19 times as likely to be seriously injured or killed per passage on the streets with the highest scores as on the safest ones.
 
 - The score predicts how severe crashes are, and only weakly how many crashes happen. Its relationship to raw crash frequency was weak and inconsistent, while its relationship to severity held at every cut-point tested, survived controlling for road class, and was strongest between junctions rather than at them.
 
@@ -69,7 +69,7 @@ The analysis is published with open access as [Rotariu, V. (2026). Severity With
 
 - It compares streets with each other. It says nothing certain about any single trip, and a Safer street can still be dangerous on a given day.
 
-- Serious injuries are rare on every street in the panel; the score tells you where they are rarer still.
+- Serious or fatal injuries are rare on every street in the panel; the score tells you where they are rarer still.
 
 - Hazards reported by riders are shown before we verify them, and map, traffic and surface data can be out of date.
 
@@ -79,7 +79,7 @@ The analysis is published with open access as [Rotariu, V. (2026). Severity With
 
 ### Does a Safer rating mean a street is safe?
 
-It means the street scores lower on risk than most streets around it. In the validation panel, Safer streets had roughly half the serious-injury rate per passage of High risk streets, which is a difference in degree rather than a guarantee.
+It means the street scores lower on risk than most streets around it. In the validation panel, Safer streets had roughly half the rate of serious or fatal injuries per passage of High risk streets, which is a difference in degree rather than a guarantee.
 
 ### Was crash data used to build the model?
 
@@ -102,5 +102,5 @@ See also: [Home](https://defensivepedal.tech/) · [Methodology](https://defensiv
 Source: https://defensivepedal.tech/methodology
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"WebSite","@id":"https://defensivepedal.tech/#website","url":"https://defensivepedal.tech/","name":"Defensive Pedal","inLanguage":"en","publisher":{"@id":"https://defensivepedal.tech/#organization"}},{"@type":"WebPage","@id":"https://defensivepedal.tech/methodology#webpage","url":"https://defensivepedal.tech/methodology","name":"How Defensive Pedal scores street risk — Defensive Pedal","description":"The Defensive Pedal risk score rates every street segment for cyclists from 100+ traffic, infrastructure and road factors, and was validated against crash records at 2,034 sites in five countries. Here is how it works and what it can and cannot tell you.","inLanguage":"en","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"datePublished":"2026-10-12","dateModified":"2026-11-28","author":{"@id":"https://defensivepedal.tech/#founder"}},{"@type":"Article","@id":"https://defensivepedal.tech/methodology#article","headline":"How Defensive Pedal scores street risk","description":"The Defensive Pedal risk score rates every street segment for cyclists from 100+ traffic, infrastructure and road factors, and was validated against crash records at 2,034 sites in five countries. Here is how it works and what it can and cannot tell you.","inLanguage":"en","mainEntityOfPage":{"@id":"https://defensivepedal.tech/methodology#webpage"},"author":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","jobTitle":"Founder","worksFor":{"@id":"https://defensivepedal.tech/#organization"}},"publisher":{"@id":"https://defensivepedal.tech/#organization"},"datePublished":"2026-10-12","dateModified":"2026-11-28","citation":{"@type":"ScholarlyArticle","name":"Severity Without Frequency: A Multi-Country Validation of a Cycling Routing Risk Score","author":{"@type":"Person","name":"Victor Rotariu"},"datePublished":"2026-09-30","url":"https://doi.org/10.5281/zenodo.23051502","identifier":"https://doi.org/10.5281/zenodo.23051502","license":"https://creativecommons.org/licenses/by/4.0/"}}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"WebSite","@id":"https://defensivepedal.tech/#website","url":"https://defensivepedal.tech/","name":"Defensive Pedal","inLanguage":"en","publisher":{"@id":"https://defensivepedal.tech/#organization"}},{"@type":"WebPage","@id":"https://defensivepedal.tech/methodology#webpage","url":"https://defensivepedal.tech/methodology","name":"How Defensive Pedal scores street risk — Defensive Pedal","description":"The Defensive Pedal risk score rates every street segment for cyclists from 100+ traffic, infrastructure and road factors, and was validated against crash records at 2,034 sites in five countries. Here is how it works and what it can and cannot tell you.","inLanguage":"en","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"datePublished":"2026-10-12","dateModified":"2026-12-08","author":{"@id":"https://defensivepedal.tech/#founder"}},{"@type":"Article","@id":"https://defensivepedal.tech/methodology#article","headline":"How Defensive Pedal scores street risk","description":"The Defensive Pedal risk score rates every street segment for cyclists from 100+ traffic, infrastructure and road factors, and was validated against crash records at 2,034 sites in five countries. Here is how it works and what it can and cannot tell you.","inLanguage":"en","mainEntityOfPage":{"@id":"https://defensivepedal.tech/methodology#webpage"},"author":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","jobTitle":"Founder","worksFor":{"@id":"https://defensivepedal.tech/#organization"}},"publisher":{"@id":"https://defensivepedal.tech/#organization"},"datePublished":"2026-10-12","dateModified":"2026-12-08","citation":{"@type":"ScholarlyArticle","name":"Severity Without Frequency: A Multi-Country Validation of a Cycling Routing Risk Score","author":{"@type":"Person","name":"Victor Rotariu"},"datePublished":"2026-09-30","url":"https://doi.org/10.5281/zenodo.23051502","identifier":"https://doi.org/10.5281/zenodo.23051502","license":"https://creativecommons.org/licenses/by/4.0/"}}]}
 ```

@@ -62,13 +62,13 @@ Bicycle passages counted | About 4 billion
 
 Crashes in the panel | More than 10,000
 
-Serious injuries | 1,169
+Serious or fatal injuries | 1,169
 
 Three results matter most:
 
-- The serious-injury rate per passage rises with each risk level, a trend significant at p < 10−5.
+- The rate of serious or fatal injuries per passage rises with each risk level, a trend significant at p < 10−5.
 
-- A cyclist is 2.19 times as likely to be seriously injured per passage on the streets with the highest scores as on the safest ones.
+- A cyclist is 2.19 times as likely to be seriously injured or killed per passage on the streets with the highest scores as on the safest ones.
 
 - The score predicts how severe crashes are, and only weakly how many crashes happen. Its relationship to raw crash frequency was weak and inconsistent, while its relationship to severity held at every cut-point tested, survived controlling for road class, and was strongest between junctions rather than at them.
 
@@ -78,7 +78,7 @@ The analysis is published with open access as Rotariu, V. (2026). Severity Witho
 
 - It compares streets with each other. It says nothing certain about any single trip, and a Safer street can still be dangerous on a given day.
 
-- Serious injuries are rare on every street in the panel; the score tells you where they are rarer still.
+- Serious or fatal injuries are rare on every street in the panel; the score tells you where they are rarer still.
 
 - Hazards reported by riders are shown before we verify them, and map, traffic and surface data can be out of date.
 
@@ -88,7 +88,7 @@ The analysis is published with open access as Rotariu, V. (2026). Severity Witho
 
 ### Does a Safer rating mean a street is safe?
 
-It means the street scores lower on risk than most streets around it. In the validation panel, Safer streets had roughly half the serious-injury rate per passage of High risk streets, which is a difference in degree rather than a guarantee.
+It means the street scores lower on risk than most streets around it. In the validation panel, Safer streets had roughly half the rate of serious or fatal injuries per passage of High risk streets, which is a difference in degree rather than a guarantee.
 
 ### Was crash data used to build the model?
 
