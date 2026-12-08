@@ -38,7 +38,7 @@ The factors fall into seven families. The table lists the main inputs in each.
 
 - **Elevation data** comes from LiDAR where it is available and from the GEDTM30 bare-earth model elsewhere.
 
-- **Crash data** is used where national sources publish it.
+- **Crash data** is not part of the model. Official crash records were used only to test how well the score predicts serious injury.
 
 - **Riders** refine the score through reported hazards, how risky they say a street feels, and whether they follow or leave the suggested route.
 

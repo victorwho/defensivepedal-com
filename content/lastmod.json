@@ -15,7 +15,7 @@
   "published": "2026-12-07"
  },
  "/apps/": {
-  "hash": "4cb7ab2415d96db5",
+  "hash": "0fe0bcc69749261a",
   "modified": "2026-12-08",
   "published": "2026-12-04"
  },
@@ -84,6 +84,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/apps/apple-maps-or-google-maps-for-cycling/": {
+  "hash": "857c9df82b9c7914",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/apps/apps-alongside-google-maps-cycling/": {
   "hash": "6fd6f91e14b664c3",
   "modified": "2026-12-07",
@@ -128,6 +133,11 @@
   "hash": "2b7e3b7611cf144b",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/apps/bike-navigation-app-offline/": {
+  "hash": "a6640ae33c15171f",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/apps/bikemap-alternatives/": {
   "hash": "d13501456aaa0fdf",
@@ -178,6 +188,11 @@
   "hash": "39ea5b9312f74952",
   "modified": "2026-12-07",
   "published": "2026-12-04"
+ },
+ "/apps/evidence-defensive-pedal-routes-lower-risk/": {
+  "hash": "7058ccc29c9959ec",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/apps/friendly-app-if-i-get-lost-easily/": {
   "hash": "04ee9025ac892c2b",
@@ -330,7 +345,7 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "65a84bf561108962",
+  "hash": "395c13aa1c211515",
   "modified": "2026-12-08",
   "published": "2026-12-04"
  },
@@ -399,10 +414,20 @@
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
+ "/de/apps/apple-maps-oder-google-maps-fahrrad/": {
+  "hash": "32a3df51f5df1948",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/de/apps/auf-welcher-plattform-fahrrad-routing-app/": {
   "hash": "829dc9d931cae114",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/de/apps/belege-routen-defensive-pedal-geringeres-risiko/": {
+  "hash": "91e4a008c37f89cd",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/de/apps/beste-fahrrad-app-sicherere-routen/": {
   "hash": "6190a2771b1f083e",
@@ -468,6 +493,11 @@
   "hash": "f035e20de8613f06",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/de/apps/fahrrad-navi-app-offline/": {
+  "hash": "190cd250532ef3ee",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/de/apps/fahrradkarte-london/": {
   "hash": "a8a445ddc4e62d0f",
@@ -640,9 +670,29 @@
   "published": "2026-12-06"
  },
  "/de/guides/": {
-  "hash": "ae94012908048a2d",
+  "hash": "4460ac2ba30165b1",
   "modified": "2026-12-08",
   "published": "2026-12-06"
+ },
+ "/de/guides/beste-deutsche-stadt-zum-radfahren/": {
+  "hash": "0853b242cde53bd4",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/de/guides/beste-fahrradstadt-europas/": {
+  "hash": "164790a3512d677e",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/de/guides/beste-stadt-in-rumaenien-zum-radfahren/": {
+  "hash": "11bdf8f4337fbc6a",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/de/guides/bestes-land-in-europa-zum-radfahren/": {
+  "hash": "28daf16f7137e53e",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/de/guides/familie-ueberzeugen-rad-zur-arbeit/": {
   "hash": "57f1792f3726962c",
@@ -654,8 +704,18 @@
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },
+ "/de/guides/gefaehrliche-strassen-radverkehr-ohne-unfalldaten/": {
+  "hash": "9e41f5481f8c2b44",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/de/guides/hoeherer-pedalability-score-sicherere-stadt/": {
   "hash": "e71bef1ea8fa8e3d",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/de/guides/ist-kopenhagen-noch-die-beste-fahrradstadt/": {
+  "hash": "44fec7d06911fa1e",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -679,6 +739,21 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/de/guides/parkende-autos-radweg-riskanter/": {
+  "hash": "9791e9b69b9a8d36",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/de/guides/radfahren-auf-der-busspur/": {
+  "hash": "6dcc29c0667e1cbb",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/de/guides/radweg-gefaehrlicher-als-die-strasse/": {
+  "hash": "95ed55b09b870f66",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/de/guides/riskante-strasse-mit-getrenntem-radweg/": {
   "hash": "199af3eba791fe52",
   "modified": "2026-12-08",
@@ -699,18 +774,48 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/de/guides/sicherste-stadt-grossbritanniens-zum-radfahren/": {
+  "hash": "1a2f748145c2e21e",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/de/guides/sind-fahrradstrassen-weniger-riskant/": {
+  "hash": "be24ac454ebec0b1",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/de/guides/sind-gemalte-radstreifen-sicherer/": {
   "hash": "fec76b082936ecf9",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/de/guides/sind-niederlaendische-staedte-die-besten-zum-radfahren/": {
+  "hash": "aa3ee077d281e6e5",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/de/guides/sind-tempo-30-strassen-besser-zum-radfahren/": {
   "hash": "d02c277b2b429443",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/de/guides/stadt-weit-oben-weil-niemand-rad-faehrt/": {
+  "hash": "0934edd409488fe9",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/de/guides/stark-befahrene-strassen-mehr-unfaelle-oder-schwerere/": {
   "hash": "582b70092461908a",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/de/guides/strassenbelag-und-steigungen-verletzungsrisiko/": {
+  "hash": "fbf3ccb750470839",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/de/guides/verringern-radwege-schwere-verletzungen/": {
+  "hash": "679d7d5b8850867f",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -731,6 +836,11 @@
  },
  "/de/guides/was-ein-risikoscore-fuers-radfahren-nicht-misst/": {
   "hash": "e236bf26e0ef7e33",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/de/guides/was-ist-der-pedalability-index/": {
+  "hash": "15cc1cf6c5019b99",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -759,6 +869,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/de/guides/wie-viel-laenger-route-mit-geringerem-risiko/": {
+  "hash": "a81f1d27fcb91795",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/de/pedalability-index/austria/vienna/": {
   "hash": "ac93de6a3912170f",
   "modified": "2026-12-08",
@@ -770,7 +885,7 @@
   "published": "2026-12-07"
  },
  "/es/apps/": {
-  "hash": "ea314d5020eeb31f",
+  "hash": "de5fc6f064fc1fb7",
   "modified": "2026-12-08",
   "published": "2026-12-04"
  },
@@ -859,6 +974,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },
+ "/es/apps/app-navegacion-bici-sin-conexion/": {
+  "hash": "50b9c5459a1252b4",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/es/apps/app-para-ir-al-trabajo-en-bici/": {
   "hash": "99cfcb48d4bcd2fd",
   "modified": "2026-12-07",
@@ -908,6 +1028,11 @@
   "hash": "f94f14f8098c6e95",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/es/apps/apple-maps-o-google-maps-bici/": {
+  "hash": "afeeeb4979785dc9",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/es/apps/avisar-de-un-peligro/": {
   "hash": "083673ff04401cca",
@@ -1054,6 +1179,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/es/apps/pruebas-rutas-defensive-pedal-menor-riesgo/": {
+  "hash": "7fa0b48ad4abbd80",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/es/apps/que-es-defensive-pedal/": {
   "hash": "c7df66acc1e3f724",
   "modified": "2026-12-08",
@@ -1080,9 +1210,14 @@
   "published": "2026-12-07"
  },
  "/es/guides/": {
-  "hash": "5414c790305f3390",
+  "hash": "0c3a5df25a29987d",
   "modified": "2026-12-08",
   "published": "2026-12-06"
+ },
+ "/es/guides/bici-en-el-carril-bus/": {
+  "hash": "49ad06f913bc45c5",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/es/guides/calle-con-riesgo-y-carril-bici-separado/": {
   "hash": "c304cd200b5253e5",
@@ -1094,6 +1229,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/es/guides/calles-peligrosas-bici-sin-datos-de-accidentes/": {
+  "hash": "faa181299e0d3711",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/es/guides/calles-secundarias-o-carriles-bici-en-avenidas/": {
   "hash": "ef07e57e3c929fed",
   "modified": "2026-12-08",
@@ -1101,6 +1241,26 @@
  },
  "/es/guides/camiones-calle-mas-arriesgada-para-ciclistas/": {
   "hash": "41e1e80fa057e61f",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/es/guides/carril-bici-mas-peligroso-que-la-calzada/": {
+  "hash": "3924d18812bbf1ae",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/es/guides/ciudad-arriba-en-el-ranking-porque-nadie-va-en-bici/": {
+  "hash": "5c1d80b5aa8ca6f4",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/es/guides/ciudad-mas-segura-del-reino-unido-para-ir-en-bici/": {
+  "hash": "23841e7e0ec48e0e",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/es/guides/coches-aparcados-carril-bici-mas-riesgo/": {
+  "hash": "40cb23d79f9d04d1",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1119,6 +1279,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/es/guides/cuanto-mas-larga-ruta-bici-menor-riesgo/": {
+  "hash": "dd0eb4d7c043a0fc",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/es/guides/encontrar-rutas-seguras-en-bici-en-ciudades-europeas/": {
   "hash": "d3e3d272c7560441",
   "modified": "2026-12-07",
@@ -1126,6 +1291,11 @@
  },
  "/es/guides/es-fiable-el-ranking-ciclista-de-una-ciudad/": {
   "hash": "37cf21dc37db9caa",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/es/guides/firme-y-cuestas-riesgo-de-lesion-en-bici/": {
+  "hash": "c13cfaba98a951ae",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1141,6 +1311,26 @@
  },
  "/es/guides/mayor-puntuacion-pedalability-ciudad-mas-segura/": {
   "hash": "1e9b9d409ea4c991",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/es/guides/mejor-ciudad-alemana-para-ir-en-bici/": {
+  "hash": "a062ee038ef43cb6",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/es/guides/mejor-ciudad-de-rumania-para-ir-en-bici/": {
+  "hash": "3cf3a1f51db4ee5f",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/es/guides/mejor-ciudad-europea-para-ir-en-bici/": {
+  "hash": "9cb8b512758cf105",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/es/guides/mejor-pais-de-europa-para-ir-en-bici/": {
+  "hash": "7152f02e576d92a0",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1169,8 +1359,18 @@
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },
+ "/es/guides/que-es-el-pedalability-index/": {
+  "hash": "93c768e3c26cab70",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/es/guides/que-es-un-carril-bici-con-linea-discontinua/": {
   "hash": "033dde657b9c86dc",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/es/guides/reducen-los-carriles-bici-las-lesiones-graves/": {
+  "hash": "5baac1b154963106",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1184,6 +1384,16 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/es/guides/sigue-siendo-copenhague-la-mejor-ciudad-para-ir-en-bici/": {
+  "hash": "10998d64e4ef4cb8",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/es/guides/son-las-ciudades-holandesas-las-mejores-para-la-bici/": {
+  "hash": "a1a895420183de61",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/es/guides/son-mas-seguros-los-carriles-bici-pintados/": {
   "hash": "e6ff596d6327e49a",
   "modified": "2026-12-07",
@@ -1191,6 +1401,11 @@
  },
  "/es/guides/son-mejores-las-calles-a-30-kmh-para-ir-en-bici/": {
   "hash": "b207175dcd863e5a",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/es/guides/son-menos-arriesgadas-las-calles-ciclistas/": {
+  "hash": "fce84154aa9a29bc",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1205,7 +1420,7 @@
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "d73fac8a858dd9bf",
+  "hash": "dbe6cc396fbe5c08",
   "modified": "2026-12-08",
   "published": "2026-12-04"
  },
@@ -1244,6 +1459,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/fr/apps/apple-plans-ou-google-maps-velo/": {
+  "hash": "e6b491fa9a648299",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/fr/apps/application-change-mon-itineraire-londres/": {
   "hash": "757e41f8796ef39b",
   "modified": "2026-12-07",
@@ -1273,6 +1493,11 @@
   "hash": "595ba8c9f588916d",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/fr/apps/application-navigation-velo-hors-ligne/": {
+  "hash": "f5db60f5812fb9a9",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/fr/apps/application-pour-les-carrefours/": {
   "hash": "94b6bedcd28ff6a2",
@@ -1479,6 +1704,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/fr/apps/preuves-itineraires-defensive-pedal-moins-risques/": {
+  "hash": "b9abd60dfc56e23f",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/fr/apps/quest-ce-que-defensive-pedal/": {
   "hash": "3ed677a885e777c2",
   "modified": "2026-12-08",
@@ -1515,7 +1745,7 @@
   "published": "2026-12-06"
  },
  "/fr/guides/": {
-  "hash": "eece3e07671c06fe",
+  "hash": "99c9728ad81ae2e6",
   "modified": "2026-12-08",
   "published": "2026-11-28"
  },
@@ -1526,6 +1756,11 @@
  },
  "/fr/guides/ce-que-ne-mesure-pas-un-score-de-risque-velo/": {
   "hash": "b621f5e917af6df8",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/fr/guides/combien-plus-long-itineraire-velo-moins-risque/": {
+  "hash": "1c6a9c2eecc84504",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1549,6 +1784,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/fr/guides/copenhague-est-elle-toujours-la-meilleure-ville-pour-le-velo/": {
+  "hash": "3cd069de750a6759",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/fr/guides/faq-navigation-velo-sure-en-europe/": {
   "hash": "52f33a5a5ca0d698",
   "modified": "2026-12-07",
@@ -1569,13 +1809,53 @@
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },
+ "/fr/guides/les-pistes-cyclables-reduisent-elles-les-blessures-graves/": {
+  "hash": "bd8b7ca9ed9565bd",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/fr/guides/les-rues-a-30-kmh-sont-elles-meilleures-pour-le-velo/": {
   "hash": "a930860c0be5bdea",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/fr/guides/les-rues-cyclables-sont-elles-moins-risquees/": {
+  "hash": "a45f517759b32614",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/fr/guides/les-villes-neerlandaises-sont-elles-les-meilleures-a-velo/": {
+  "hash": "c7198658c413b70c",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/fr/guides/meilleur-pays-d-europe-pour-le-velo/": {
+  "hash": "3359f7743440b3eb",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/fr/guides/meilleure-ville-allemande-pour-le-velo/": {
+  "hash": "63f7cbaf1a2f5de0",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/fr/guides/meilleure-ville-europeenne-pour-le-velo/": {
+  "hash": "4bad03bab93284de",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/fr/guides/meilleure-ville-roumaine-pour-le-velo/": {
+  "hash": "f13928fc31231d61",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/fr/guides/petites-rues-ou-bandes-cyclables-sur-grands-axes/": {
   "hash": "faf2f6b66b1a8c01",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/fr/guides/piste-cyclable-plus-dangereuse-que-la-route/": {
+  "hash": "75c51cb937dce57e",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1609,8 +1889,18 @@
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },
+ "/fr/guides/quest-ce-que-le-pedalability-index/": {
+  "hash": "982fa173e05f933d",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/fr/guides/rails-de-tram-rue-plus-risquee/": {
   "hash": "e4cc9d29c37390b5",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/fr/guides/revetement-et-cotes-risque-de-blessure-a-velo/": {
+  "hash": "ecedc81b0329159e",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1629,6 +1919,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/fr/guides/rues-dangereuses-velo-sans-donnees-accidents/": {
+  "hash": "f3516ae012513dbb",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/fr/guides/score-pedalability-plus-eleve-ville-plus-sure/": {
   "hash": "424eb2b8cf4303d8",
   "modified": "2026-12-08",
@@ -1638,6 +1933,26 @@
   "hash": "1c8f6862cf397559",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/fr/guides/velo-dans-un-couloir-de-bus/": {
+  "hash": "f19d684cf589cf17",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/fr/guides/ville-bien-classee-parce-que-personne-ne-pedale/": {
+  "hash": "ed020ed25e32e53c",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/fr/guides/ville-du-royaume-uni-la-plus-sure-a-velo/": {
+  "hash": "0ad8710ceb48d478",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/fr/guides/voitures-garees-bande-cyclable-plus-risquee/": {
+  "hash": "b615627238b94a2c",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/fr/pedalability-index/france/lyon/": {
   "hash": "e26a546ea7003866",
@@ -1650,12 +1965,22 @@
   "published": "2026-11-28"
  },
  "/guides/": {
-  "hash": "684c275fba984a72",
+  "hash": "b6f9ee69ae04fc93",
   "modified": "2026-12-08",
   "published": "2026-11-27"
  },
  "/guides/are-30-kmh-streets-better-for-cycling/": {
   "hash": "027b3285d0311bc2",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/guides/are-bicycle-streets-lower-risk/": {
+  "hash": "e1da81de341d8356",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/guides/are-dutch-cities-the-best-for-cycling/": {
+  "hash": "aca7c69d26b4a200",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1669,8 +1994,33 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/guides/best-country-in-europe-for-cycling/": {
+  "hash": "31e5fa51403e89f9",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/guides/best-european-city-for-cycling/": {
+  "hash": "66fd275e8a83817e",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/guides/best-german-city-for-cycling/": {
+  "hash": "7ffb1b9f64dd43d9",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/guides/best-romanian-city-for-cycling/": {
+  "hash": "9a10d97f0b4ae02a",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/guides/busy-roads-more-crashes-or-worse-ones/": {
   "hash": "7f8b9949ee176cb7",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/guides/can-a-bike-lane-be-more-dangerous-than-the-road/": {
+  "hash": "8fd1f8c97496ef4a",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1679,8 +2029,23 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/guides/cycling-in-a-bus-lane/": {
+  "hash": "323489416c5bd42a",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/guides/do-lorries-make-a-road-riskier-for-cyclists/": {
   "hash": "261f2c6b82994a54",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/guides/do-parked-cars-make-a-bike-lane-riskier/": {
+  "hash": "9f603845991902f1",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/guides/do-road-surface-and-hills-affect-cycling-risk/": {
+  "hash": "971a76fddd77ad34",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1689,8 +2054,23 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/guides/does-a-city-rank-high-because-nobody-cycles/": {
+  "hash": "14b83ee49ad0ac5f",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/guides/does-a-higher-pedalability-score-mean-safer/": {
   "hash": "d843f766ff619d61",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/guides/does-cycle-infrastructure-reduce-serious-injuries/": {
+  "hash": "1b92e8e5a65a74f3",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/guides/find-dangerous-streets-for-cyclists-without-crash-data/": {
+  "hash": "65af339618038b9b",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1698,6 +2078,11 @@
   "hash": "f3b8b1b04d4f926f",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/guides/how-much-longer-is-a-lower-risk-bike-route/": {
+  "hash": "026d134fbd6686c7",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/guides/how-paris-became-safer-for-cycling/": {
   "hash": "d18d5d13af8bf806",
@@ -1719,6 +2104,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },
+ "/guides/is-copenhagen-still-the-best-city-for-cycling/": {
+  "hash": "431e1165e149ab22",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/guides/road-with-separate-bike-lane-next-to-it/": {
   "hash": "3d66114ed9e15e37",
   "modified": "2026-12-08",
@@ -1733,6 +2123,11 @@
   "hash": "78bc7ce73545e350",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/guides/safest-uk-city-for-cycling/": {
+  "hash": "b01959d9ce01c40a",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/guides/side-streets-or-main-road-bike-lanes/": {
   "hash": "a6ff3a15ec4945a3",
@@ -1751,6 +2146,11 @@
  },
  "/guides/what-is-an-advisory-cycle-lane/": {
   "hash": "734224232a208552",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/guides/what-is-the-pedalability-index/": {
+  "hash": "c843c71701b36c0f",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -1775,7 +2175,7 @@
   "published": "2026-12-08"
  },
  "/methodology": {
-  "hash": "d32f21dcfee3b5c1",
+  "hash": "38a22f6b8f73492c",
   "modified": "2026-12-08",
   "published": "2026-10-12"
  },
@@ -2260,7 +2660,7 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "f07c0ce4d54701d9",
+  "hash": "1dee6e2e337c2afd",
   "modified": "2026-12-08",
   "published": "2026-12-04"
  },
@@ -2344,6 +2744,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
+ "/ro/apps/aplicatie-navigatie-bicicleta-offline/": {
+  "hash": "49f087d64f0e37ff",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/ro/apps/aplicatie-orase-mai-linistite-bicicleta/": {
   "hash": "437c87ce308bc931",
   "modified": "2026-12-08",
@@ -2383,6 +2788,11 @@
   "hash": "17dbf19ab361ce3c",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/ro/apps/apple-maps-sau-google-maps-bicicleta/": {
+  "hash": "4c39dfdded72a84a",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/ro/apps/baterie-telefon-navigatie-bicicleta/": {
   "hash": "78255e3481aafc02",
@@ -2443,6 +2853,11 @@
   "hash": "376139e27b0c08bb",
   "modified": "2026-12-07",
   "published": "2026-12-04"
+ },
+ "/ro/apps/dovezi-trasee-defensive-pedal-risc-mai-mic/": {
+  "hash": "0dfeb3ee6ae5454d",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/ro/apps/drumuri-prea-scurte-paris/": {
   "hash": "c9ebbc5d40d42bde",
@@ -2570,9 +2985,14 @@
   "published": "2026-12-06"
  },
  "/ro/guides/": {
-  "hash": "0138a514a748a503",
+  "hash": "8fd3bcda9f5b3565",
   "modified": "2026-12-08",
   "published": "2026-12-06"
+ },
+ "/ro/guides/bicicleta-pe-banda-de-autobuz/": {
+  "hash": "d0d8f9d4b01ba07e",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/ro/guides/camioanele-fac-un-drum-mai-riscant-pentru-biciclisti/": {
   "hash": "451bb0efb4bcbe3a",
@@ -2594,8 +3014,18 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/ro/guides/ce-este-pedalability-index/": {
+  "hash": "d7106e3d06e23240",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/ro/guides/ce-nu-masoara-un-scor-de-risc-pentru-biciclisti/": {
   "hash": "77e6f998a3555f60",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/ro/guides/cea-mai-buna-tara-din-europa-pentru-bicicleta/": {
+  "hash": "8e4a5a8691461da0",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
@@ -2603,6 +3033,31 @@
   "hash": "81e5bc753aadb4c5",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/ro/guides/cel-mai-bun-oras-din-germania-pentru-bicicleta/": {
+  "hash": "98f021dfe9adbb3d",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/ro/guides/cel-mai-bun-oras-din-romania-pentru-bicicleta/": {
+  "hash": "71c3da4fa7518f3b",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/ro/guides/cel-mai-bun-oras-european-pentru-bicicleta/": {
+  "hash": "467173422b91f158",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/ro/guides/cel-mai-sigur-oras-din-marea-britanie-pentru-bicicleta/": {
+  "hash": "e8143d851b16ae42",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/ro/guides/cu-cat-e-mai-lung-un-traseu-cu-risc-mai-mic/": {
+  "hash": "34eb3fcba0b592d8",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/ro/guides/cum-a-devenit-parisul-mai-sigur-pentru-bicicleta/": {
   "hash": "ebc5fbb313d5d963",
@@ -2659,6 +3114,31 @@
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },
+ "/ro/guides/mai-este-copenhaga-cel-mai-bun-oras-pentru-bicicleta/": {
+  "hash": "4df694f50ab46b61",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/ro/guides/masinile-parcate-pista-de-biciclete-mai-riscanta/": {
+  "hash": "63558a40487bac2d",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/ro/guides/oras-sus-in-clasament-fiindca-nu-pedaleaza-nimeni/": {
+  "hash": "0ac63436484f7280",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/ro/guides/pista-de-biciclete-mai-periculoasa-decat-drumul/": {
+  "hash": "44198c2dc35dca16",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/ro/guides/reduc-pistele-de-biciclete-ranitii-grav/": {
+  "hash": "bbf671e3e0279d5d",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/ro/guides/scor-pedalability-mai-mare-oras-mai-sigur/": {
   "hash": "9ffb5be3097970e5",
   "modified": "2026-12-08",
@@ -2679,18 +3159,38 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/ro/guides/strazi-riscante-fara-date-despre-accidente/": {
+  "hash": "81a3173ad3e09028",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/ro/guides/sunt-benzile-pictate-pentru-biciclete-mai-sigure/": {
   "hash": "2971db36df321e75",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/ro/guides/sunt-orasele-din-olanda-cele-mai-bune-pentru-bicicleta/": {
+  "hash": "53ee8a9a37f6034f",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "/ro/guides/sunt-strazile-cu-30-kmh-mai-bune-pentru-biciclisti/": {
   "hash": "dc84a16551fb73ea",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/ro/guides/sunt-strazile-pentru-biciclete-mai-putin-riscante/": {
+  "hash": "858187bea162be8f",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
+ "/ro/guides/suprafata-drumului-si-panta-risc-pe-bicicleta/": {
+  "hash": "14afe8e1d6dab9a5",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "/ro/methodology": {
-  "hash": "793fa4c595ee3aa4",
+  "hash": "8932c0131b4f3c42",
   "modified": "2026-12-08",
   "published": "2026-10-12"
  },

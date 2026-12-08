@@ -38,7 +38,7 @@ Factorii se împart în șapte familii. Tabelul enumeră principalele date din f
 
 - **Datele de altitudine** vin din LiDAR acolo unde există și din modelul de teren GEDTM30 în rest.
 
-- **Datele despre accidente** sunt folosite acolo unde sursele naționale le publică.
+- **Datele despre accidente** nu fac parte din model. Datele oficiale despre accidente au fost folosite doar pentru a testa cât de bine prezice scorul vătămările grave.
 
 - **Bicicliștii** rafinează scorul prin pericolele raportate, prin cât de riscantă spun că li se pare o stradă și prin faptul că urmează sau părăsesc traseul sugerat.
 
