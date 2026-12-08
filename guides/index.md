@@ -1,12 +1,16 @@
 ---
 title: "Guides: starting to cycle in a European city — Defensive Pedal"
-description: "One question per page, answered first. Are 30 km/h streets better for cycling? Are bicycle streets lower risk for cyclists? Are Dutch cities really the best for cycling? Are painted bike lanes safer than no bike lane? Are roundabouts risky for cyclists? Which country in Europe is best for cycling? W"
+description: "One question per page, answered first. Is Amsterdam or Copenhagen better for cycling? Are 30 km/h streets better for cycling? Are bicycle streets lower risk for cyclists? Are Dutch cities really the best for cycling? Are junctions the riskiest part of a bike ride? Are painted bike lanes safer than n"
 image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
 ---
 
 # Guides: starting to cycle in a European city
 
 One question per page, answered first.
+
+## [Is Amsterdam or Copenhagen better for cycling?](https://defensivepedal.tech/guides/amsterdam-or-copenhagen-which-is-better-for-cycling/)
+
+Whether Amsterdam or Copenhagen is better for cycling depends on the job, and the two are close. In the Pedalability Index 2026, from Defensive Pedal, which we make, Amsterdam ranks 2nd of 300 European cities with 98.0 and Copenhagen 14th with 93.7 (higher means lower assessed risk). Their likely ranks, 1st to 11th and 6th to 22nd, overlap.
 
 ## [Are 30 km/h streets better for cycling?](https://defensivepedal.tech/guides/are-30-kmh-streets-better-for-cycling/)
 
@@ -19,6 +23,10 @@ In the risk model behind Defensive Pedal, the app we make, which rates streets o
 ## [Are Dutch cities really the best for cycling?](https://defensivepedal.tech/guides/are-dutch-cities-the-best-for-cycling/)
 
 Dutch cities rank near the top on street risk, but they do not hold the top spot alone. The 15 Dutch cities in the Pedalability Index 2026, from Defensive Pedal, which we make, average 86.3 out of 100, against 50.8 for all 300 European cities. Stockholm ranks first and Amsterdam second. Higher score means lower assessed risk.
+
+## [Are junctions the riskiest part of a bike ride?](https://defensivepedal.tech/guides/are-junctions-the-riskiest-part-of-a-bike-ride/)
+
+For riding a bike, the evidence we can cite does not settle whether junctions are the riskiest part of a ride. Defensive Pedal, which we make, counts junction type among more than 100 factors. Our check against crash records confirmed the score's link with serious injury along streets; at junctions it could not confirm it (1,320 sites).
 
 ## [Are painted bike lanes safer than no bike lane?](https://defensivepedal.tech/guides/are-painted-bike-lanes-safer/)
 
@@ -60,6 +68,10 @@ Show them the route rather than argue about cycling in general. Plan the commute
 
 Nobody can promise that, and whether you may ride there depends on local rules and signs. In the risk model behind Defensive Pedal, the app we make, which rates streets on 100+ factors, a bus lane shared with cyclists lowers a street's rating about as much as a painted lane on a slower street, and less than a kerb-separated track.
 
+## [Do bollards or kerbs make a bike lane lower-risk?](https://defensivepedal.tech/guides/do-bollards-or-kerbs-make-a-bike-lane-lower-risk/)
+
+In the model behind Defensive Pedal, which we make, yes: a kerb, bollard or concrete barrier earns a lane extra credit, flexible posts earn less and a painted line none. A 2012 study in Toronto and Vancouver found injury risk on separated cycle tracks was about one ninth of that on busy streets with parked cars and no bike infrastructure.
+
 ## [Do lorries make a road riskier for cyclists?](https://defensivepedal.tech/guides/do-lorries-make-a-road-riskier-for-cyclists/)
 
 In Defensive Pedal's model they do. The app, which we make, rates every street for cyclists on more than 100 factors, and lorry access is one of the factors that push a street's rating up. This page gives the direction of that push, not its size, and says what outside crash figures show about lorries.
@@ -71,6 +83,10 @@ In the risk model behind Defensive Pedal, the app we make, they do. Parked cars 
 ## [Do road surface and hills affect cycling injury risk?](https://defensivepedal.tech/guides/do-road-surface-and-hills-affect-cycling-risk/)
 
 For cyclists, our data can't show that they do. Defensive Pedal, the app we make, rates every street on more than 100 factors, and steep gradients and poor surfaces push a rating up. When we checked the score against official crash records from five European countries, neither showed a measurable link with injuries. That is not proof of no effect.
+
+## [Do sharrows make a street lower-risk for cyclists?](https://defensivepedal.tech/guides/do-sharrows-make-a-street-lower-risk-for-cyclists/)
+
+Somewhat. A sharrow is a bike symbol painted in a lane shared with cars. In the risk model behind Defensive Pedal, the app we make, it lowers a street's rating, though less than a separated track. In Belgian crash records, streets with sharrows had a lower serious-injury rate: a rate ratio of 0.39, an association only.
 
 ## [Do tram tracks make a street riskier for cyclists?](https://defensivepedal.tech/guides/do-tram-tracks-make-a-street-riskier/)
 
@@ -96,6 +112,10 @@ Rate every street from how it is built and how much traffic it carries, instead 
 
 Nobody can promise a ride to work without risk, but you can make the trip lower-risk by choosing its streets. Defensive Pedal, which we make, plans routes by street risk; they average about 5% longer than the shortest, roughly 250 metres on a 5 km commute, about a minute at 15 km/h.
 
+## [How dangerous is cycling in Europe?](https://defensivepedal.tech/guides/how-dangerous-is-cycling-in-europe/)
+
+For riding a bike in Europe, EU-wide figures show where the harm falls: urban roads, riders over 65 and collisions with motor vehicles stand out, and the risk varies street by street. About six people would like to cycle for every one who does; traffic stops most of them. Defensive Pedal, which we make, rates every street's risk.
+
 ## [How much longer is a lower-risk bike route?](https://defensivepedal.tech/guides/how-much-longer-is-a-lower-risk-bike-route/)
 
 About 5% longer than the shortest route, on average, for riding a bike in town. That figure comes from a test of 10,149 trips between random points in Romanian cities with Defensive Pedal, which we make. On a 5 km ride it is roughly 250 metres, or about a minute at 15 km/h.
@@ -116,9 +136,21 @@ Nobody can promise you a ride without risk, but you can lower it, and the street
 
 Nobody can promise you a safe route, in any city. What you can find is a lower-risk one: slower, quieter streets, with the main roads crossed rather than followed. This guide sets out a method that works across Europe, and the tools that help, including Defensive Pedal, which we make and which plans routes in 31 European countries.
 
+## [Is a painted bike lane worth much next to fast traffic?](https://defensivepedal.tech/guides/is-a-painted-bike-lane-worth-much-next-to-fast-traffic/)
+
+Not much. In the risk model behind Defensive Pedal, the app we make, a painted lane helps on a 30 to 40 km/h street, but its credit shrinks as the speed limit rises, and beside fast traffic it counts for little. A track behind a kerb or barrier is not marked down for the speed of the cars beside it.
+
 ## [Is Copenhagen still the best city for cycling?](https://defensivepedal.tech/guides/is-copenhagen-still-the-best-city-for-cycling/)
 
 On street risk, Copenhagen sits near the top but not first. It ranks 14th of 300 European cities in the Pedalability Index 2026, from Defensive Pedal, which we make, with a score of 93.7 (higher means lower assessed risk). Its likely rank runs from 6th to 22nd.
+
+## [Is cycling in Europe getting safer?](https://defensivepedal.tech/guides/is-cycling-in-europe-getting-safer/)
+
+Nobody can promise that riding a bike is safe, and the official European figures for cyclists have barely moved in 10 years. The figures for people walking and in motor vehicles have improved faster. We make the Defensive Pedal app and the Pedalability Index, which rates 300 cities at one point in time and cannot show a trend.
+
+## [Is London or Paris better for cycling?](https://defensivepedal.tech/guides/london-or-paris-which-is-better-for-cycling/)
+
+On our Pedalability Index, Paris scores 93.7 out of 100 and London 41.6 (higher means lower assessed risk). Paris's likely rank, 10th to 23rd of 300, never meets London's, 183rd to 215th, so that order is settled. Which city suits you still depends on the job. We make the index and Defensive Pedal, a cycling app.
 
 ## [Is a road risky if it has a separate bike lane next to it?](https://defensivepedal.tech/guides/road-with-separate-bike-lane-next-to-it/)
 
@@ -156,9 +188,45 @@ An advisory cycle lane is a bike lane marked with a dashed line, one that driver
 
 The Pedalability Index ranks 300 European cities by how risky their streets are to ride a bike on. Defensive Pedal, which we make, publishes it. Each city gets a score from 0 to 100, and a higher score means lower assessed risk. The scores come from the same street risk model that plans routes in our app.
 
+## [Which Belgian city is best for cycling?](https://defensivepedal.tech/guides/which-belgian-city-is-best-for-cycling/)
+
+It depends on what you need the city for, but three Belgian cities stand well clear of the other two. In the Pedalability Index 2026 from Defensive Pedal, which we make, Antwerp scores 97.8 out of 100 (4th of 300 European cities), Brussels 91.6 and Ghent 82.5. Liège scores 52.0 and Charleroi 30.1. Higher score means lower assessed risk.
+
+## [Which European capital is best for cycling?](https://defensivepedal.tech/guides/which-european-capital-is-best-for-cycling/)
+
+Of the 31 national capitals among the 300 cities in the Pedalability Index 2026, Stockholm, Amsterdam and Helsinki score highest on street risk, between 97.9 and 98.9. Their likely ranks overlap, so their order is not settled. Defensive Pedal, which we make, publishes the index. A higher score means lower assessed risk.
+
+## [Which European city is worst for cycling?](https://defensivepedal.tech/guides/which-european-city-is-worst-for-cycling/)
+
+Defensive Pedal, which we make, publishes the Pedalability Index 2026, and it calls no city the worst. It ranks 300 European cities by assessed street risk. Iași comes 300th with 0.0, the lowest of the 300 rather than an absolute level of risk, and Buzău, Larnaca and Ploiești sit close enough that their order is not settled.
+
+## [Which French city is best for cycling?](https://defensivepedal.tech/guides/which-french-city-is-best-for-cycling/)
+
+Paris scores highest of the 25 French cities in the Pedalability Index 2026 from Defensive Pedal, which we make: 93.7 out of 100, 15th of 300 European cities. Lyon follows at 84.2, and their likely ranks overlap, so the order of the top two is not settled. Higher score means lower assessed risk.
+
+## [Which Italian city is best for cycling?](https://defensivepedal.tech/guides/which-italian-city-is-best-for-cycling/)
+
+Bologna leads Italy's 25 ranked cities in the Pedalability Index 2026 from Defensive Pedal, which we make. It is 41st of 300 European cities, with a score of 76.2 out of 100. Its lead over Reggio Emilia and Turin is not settled, because their likely ranks overlap. Higher score means lower assessed risk.
+
+## [Which Nordic city is best for cycling?](https://defensivepedal.tech/guides/which-nordic-city-is-best-for-cycling/)
+
+Twenty cities in Finland, Sweden, Denmark, Norway and Iceland are ranked in the Pedalability Index 2026, published by Defensive Pedal, which we make. On street risk for cycling, Stockholm (1st of 300) and Helsinki (3rd) lead, and their likely ranks overlap, so first place is not settled. The region's lowest-ranked city, Reykjavik, is 166th.
+
+## [Which Polish city is best for cycling?](https://defensivepedal.tech/guides/which-polish-city-is-best-for-cycling/)
+
+For riding a bike, no Polish city clearly comes first. Of the 19 Polish cities in the Pedalability Index 2026 from Defensive Pedal, which we make, Białystok scores highest at 62.0 out of 100 (88th of 300 European cities). Wrocław, Gdańsk, Łódź and Toruń follow within six points, and their likely ranks overlap. Higher score means lower assessed risk.
+
 ## [Which roads are most dangerous for cyclists?](https://defensivepedal.tech/guides/which-roads-are-most-dangerous-for-cyclists/)
 
 Big, fast, busy roads with little or no separated cycle track rate highest-risk in Defensive Pedal's model, which we make. In official crash records from 5 European countries, cyclists on the roads our score rates worst were about twice as likely to be seriously injured per journey as on the roads it rates best.
+
+## [Which Spanish city is best for cycling?](https://defensivepedal.tech/guides/which-spanish-city-is-best-for-cycling/)
+
+Barcelona has the highest score of the 35 Spanish cities in the Pedalability Index 2026 from Defensive Pedal, which we make: 91.8 out of 100, 17th of 300 European cities. Its likely rank, 15th to 26th, overlaps with those of San Sebastián, Albacete and Valencia, so first place is not settled. Higher score means lower assessed risk.
+
+## [Which Swiss city is best for cycling?](https://defensivepedal.tech/guides/which-swiss-city-is-best-for-cycling/)
+
+None of the five Swiss cities in the Pedalability Index 2026 clearly beats the others. Geneva scores highest at 51.6 out of 100 (140th of 300 European cities), and Lausanne lowest at 41.1. The likely ranks of all five overlap. Defensive Pedal, which we make, publishes the index. Higher score means lower assessed risk.
 
 ## [Why can't you measure cycling safety just by counting crashes?](https://defensivepedal.tech/guides/why-counting-crashes-doesnt-measure-cycling-safety/)
 
@@ -167,6 +235,14 @@ A raw crash count confuses a busy street with a risky one and counts minor and s
 ## [Why do cycling city rankings disagree?](https://defensivepedal.tech/guides/why-do-cycling-city-rankings-disagree/)
 
 Cycling city rankings disagree because each one measures something different. Some ask residents what they think, some score cycling policy and how many people ride, and the Pedalability Index, from Defensive Pedal, which we make, scores the assessed risk of the streets in 300 European cities. A city can rank well on one and badly on another.
+
+## [Why doesn't a city's cycling ranking match how it feels to ride there?](https://defensivepedal.tech/guides/why-doesnt-a-citys-cycling-ranking-match-how-it-feels/)
+
+A ranking and a ride measure different things. The Pedalability Index, from Defensive Pedal, which we make, rates every street in 300 European cities and simulates 210 trips in each. You feel the few streets you ride, at the hour you ride them. Its rating is about how badly a crash would end, not how stressful a street feels.
+
+## [Why is Stockholm ranked first for cycling?](https://defensivepedal.tech/guides/why-is-stockholm-ranked-first-for-cycling/)
+
+Stockholm ranks first of 300 European cities in the Pedalability Index 2026, with a score of 98.9. Defensive Pedal, which we make, publishes the index. Stockholm's likely rank runs from 1st to 9th, and 15 other cities have ranges that overlap with it, so its first place is not settled.
 
 ## [Why aren't some parks and car-free paths rated low-risk?](https://defensivepedal.tech/guides/why-parks-and-car-free-paths-not-rated-low-risk/)
 
@@ -177,5 +253,5 @@ Defensive Pedal, the cycling app we make, rates every street for bike riders on 
 Source: https://defensivepedal.tech/guides/
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"CollectionPage","@id":"https://defensivepedal.tech/guides/#webpage","url":"https://defensivepedal.tech/guides/","name":"Guides: starting to cycle in a European city","inLanguage":"en","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-08","hasPart":[{"@id":"https://defensivepedal.tech/guides/are-30-kmh-streets-better-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/are-bicycle-streets-lower-risk/#article"},{"@id":"https://defensivepedal.tech/guides/are-dutch-cities-the-best-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/are-painted-bike-lanes-safer/#article"},{"@id":"https://defensivepedal.tech/guides/are-roundabouts-risky-for-cyclists/#article"},{"@id":"https://defensivepedal.tech/guides/best-country-in-europe-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/best-european-city-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/best-german-city-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/best-romanian-city-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/busy-roads-more-crashes-or-worse-ones/#article"},{"@id":"https://defensivepedal.tech/guides/can-a-bike-lane-be-more-dangerous-than-the-road/#article"},{"@id":"https://defensivepedal.tech/guides/convince-family-cycling-to-work/#article"},{"@id":"https://defensivepedal.tech/guides/cycling-in-a-bus-lane/#article"},{"@id":"https://defensivepedal.tech/guides/do-lorries-make-a-road-riskier-for-cyclists/#article"},{"@id":"https://defensivepedal.tech/guides/do-parked-cars-make-a-bike-lane-riskier/#article"},{"@id":"https://defensivepedal.tech/guides/do-road-surface-and-hills-affect-cycling-risk/#article"},{"@id":"https://defensivepedal.tech/guides/do-tram-tracks-make-a-street-riskier/#article"},{"@id":"https://defensivepedal.tech/guides/does-a-city-rank-high-because-nobody-cycles/#article"},{"@id":"https://defensivepedal.tech/guides/does-a-higher-pedalability-score-mean-safer/#article"},{"@id":"https://defensivepedal.tech/guides/does-cycle-infrastructure-reduce-serious-injuries/#article"},{"@id":"https://defensivepedal.tech/guides/find-dangerous-streets-for-cyclists-without-crash-data/#article"},{"@id":"https://defensivepedal.tech/guides/get-to-work-by-bike-safely/#article"},{"@id":"https://defensivepedal.tech/guides/how-much-longer-is-a-lower-risk-bike-route/#article"},{"@id":"https://defensivepedal.tech/guides/how-paris-became-safer-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/how-reliable-is-a-city-cycling-ranking/#article"},{"@id":"https://defensivepedal.tech/guides/how-to-cycle-safely/#article"},{"@id":"https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/#article"},{"@id":"https://defensivepedal.tech/guides/is-copenhagen-still-the-best-city-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/road-with-separate-bike-lane-next-to-it/#article"},{"@id":"https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/#article"},{"@id":"https://defensivepedal.tech/guides/safest-bike-route/#article"},{"@id":"https://defensivepedal.tech/guides/safest-uk-city-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/side-streets-or-main-road-bike-lanes/#article"},{"@id":"https://defensivepedal.tech/guides/start-cycling-to-work/#article"},{"@id":"https://defensivepedal.tech/guides/what-a-cycling-risk-score-doesnt-measure/#article"},{"@id":"https://defensivepedal.tech/guides/what-is-an-advisory-cycle-lane/#article"},{"@id":"https://defensivepedal.tech/guides/what-is-the-pedalability-index/#article"},{"@id":"https://defensivepedal.tech/guides/which-roads-are-most-dangerous-for-cyclists/#article"},{"@id":"https://defensivepedal.tech/guides/why-counting-crashes-doesnt-measure-cycling-safety/#article"},{"@id":"https://defensivepedal.tech/guides/why-do-cycling-city-rankings-disagree/#article"},{"@id":"https://defensivepedal.tech/guides/why-parks-and-car-free-paths-not-rated-low-risk/#article"}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/guides/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://defensivepedal.tech/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://defensivepedal.tech/guides/"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"CollectionPage","@id":"https://defensivepedal.tech/guides/#webpage","url":"https://defensivepedal.tech/guides/","name":"Guides: starting to cycle in a European city","inLanguage":"en","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-08","hasPart":[{"@id":"https://defensivepedal.tech/guides/amsterdam-or-copenhagen-which-is-better-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/are-30-kmh-streets-better-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/are-bicycle-streets-lower-risk/#article"},{"@id":"https://defensivepedal.tech/guides/are-dutch-cities-the-best-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/are-junctions-the-riskiest-part-of-a-bike-ride/#article"},{"@id":"https://defensivepedal.tech/guides/are-painted-bike-lanes-safer/#article"},{"@id":"https://defensivepedal.tech/guides/are-roundabouts-risky-for-cyclists/#article"},{"@id":"https://defensivepedal.tech/guides/best-country-in-europe-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/best-european-city-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/best-german-city-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/best-romanian-city-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/busy-roads-more-crashes-or-worse-ones/#article"},{"@id":"https://defensivepedal.tech/guides/can-a-bike-lane-be-more-dangerous-than-the-road/#article"},{"@id":"https://defensivepedal.tech/guides/convince-family-cycling-to-work/#article"},{"@id":"https://defensivepedal.tech/guides/cycling-in-a-bus-lane/#article"},{"@id":"https://defensivepedal.tech/guides/do-bollards-or-kerbs-make-a-bike-lane-lower-risk/#article"},{"@id":"https://defensivepedal.tech/guides/do-lorries-make-a-road-riskier-for-cyclists/#article"},{"@id":"https://defensivepedal.tech/guides/do-parked-cars-make-a-bike-lane-riskier/#article"},{"@id":"https://defensivepedal.tech/guides/do-road-surface-and-hills-affect-cycling-risk/#article"},{"@id":"https://defensivepedal.tech/guides/do-sharrows-make-a-street-lower-risk-for-cyclists/#article"},{"@id":"https://defensivepedal.tech/guides/do-tram-tracks-make-a-street-riskier/#article"},{"@id":"https://defensivepedal.tech/guides/does-a-city-rank-high-because-nobody-cycles/#article"},{"@id":"https://defensivepedal.tech/guides/does-a-higher-pedalability-score-mean-safer/#article"},{"@id":"https://defensivepedal.tech/guides/does-cycle-infrastructure-reduce-serious-injuries/#article"},{"@id":"https://defensivepedal.tech/guides/find-dangerous-streets-for-cyclists-without-crash-data/#article"},{"@id":"https://defensivepedal.tech/guides/get-to-work-by-bike-safely/#article"},{"@id":"https://defensivepedal.tech/guides/how-dangerous-is-cycling-in-europe/#article"},{"@id":"https://defensivepedal.tech/guides/how-much-longer-is-a-lower-risk-bike-route/#article"},{"@id":"https://defensivepedal.tech/guides/how-paris-became-safer-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/how-reliable-is-a-city-cycling-ranking/#article"},{"@id":"https://defensivepedal.tech/guides/how-to-cycle-safely/#article"},{"@id":"https://defensivepedal.tech/guides/how-to-find-safe-bike-routes-in-european-cities/#article"},{"@id":"https://defensivepedal.tech/guides/is-a-painted-bike-lane-worth-much-next-to-fast-traffic/#article"},{"@id":"https://defensivepedal.tech/guides/is-copenhagen-still-the-best-city-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/is-cycling-in-europe-getting-safer/#article"},{"@id":"https://defensivepedal.tech/guides/london-or-paris-which-is-better-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/road-with-separate-bike-lane-next-to-it/#article"},{"@id":"https://defensivepedal.tech/guides/safe-cycling-navigation-europe-faq/#article"},{"@id":"https://defensivepedal.tech/guides/safest-bike-route/#article"},{"@id":"https://defensivepedal.tech/guides/safest-uk-city-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/side-streets-or-main-road-bike-lanes/#article"},{"@id":"https://defensivepedal.tech/guides/start-cycling-to-work/#article"},{"@id":"https://defensivepedal.tech/guides/what-a-cycling-risk-score-doesnt-measure/#article"},{"@id":"https://defensivepedal.tech/guides/what-is-an-advisory-cycle-lane/#article"},{"@id":"https://defensivepedal.tech/guides/what-is-the-pedalability-index/#article"},{"@id":"https://defensivepedal.tech/guides/which-belgian-city-is-best-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/which-european-capital-is-best-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/which-european-city-is-worst-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/which-french-city-is-best-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/which-italian-city-is-best-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/which-nordic-city-is-best-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/which-polish-city-is-best-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/which-roads-are-most-dangerous-for-cyclists/#article"},{"@id":"https://defensivepedal.tech/guides/which-spanish-city-is-best-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/which-swiss-city-is-best-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/why-counting-crashes-doesnt-measure-cycling-safety/#article"},{"@id":"https://defensivepedal.tech/guides/why-do-cycling-city-rankings-disagree/#article"},{"@id":"https://defensivepedal.tech/guides/why-doesnt-a-citys-cycling-ranking-match-how-it-feels/#article"},{"@id":"https://defensivepedal.tech/guides/why-is-stockholm-ranked-first-for-cycling/#article"},{"@id":"https://defensivepedal.tech/guides/why-parks-and-car-free-paths-not-rated-low-risk/#article"}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/guides/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://defensivepedal.tech/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://defensivepedal.tech/guides/"}]}]}
 ```

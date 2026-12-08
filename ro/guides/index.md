@@ -1,12 +1,20 @@
 ---
 title: "Ghiduri: cum începi să mergi cu bicicleta într-un oraș european — Defensive Pedal"
-description: "O întrebare pe pagină, cu răspunsul la început. E periculos să merg cu bicicleta pe banda de autobuz? Camioanele fac un drum mai riscant pentru bicicliști? Care sunt cele mai periculoase drumuri pentru bicicliști? Cât de sigur e locul unui oraș în clasamentul pentru bicicletă? Ce este o bandă de bic"
+description: "O întrebare pe pagină, cu răspunsul la început. Amsterdam sau Copenhaga: unde se merge mai bine cu bicicleta? Mai contează o bandă de biciclete pictată lângă trafic rapid? E periculos să merg cu bicicleta pe banda de autobuz? Camioanele fac un drum mai riscant pentru bicicliști? Care sunt cele mai p"
 image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
 ---
 
 # Ghiduri: cum începi să mergi cu bicicleta într-un oraș european
 
 O întrebare pe pagină, cu răspunsul la început.
+
+## [Amsterdam sau Copenhaga: unde se merge mai bine cu bicicleta?](https://defensivepedal.tech/ro/guides/amsterdam-sau-copenhaga-unde-se-merge-mai-bine-cu-bicicleta/)
+
+Între Amsterdam și Copenhaga, alegerea pentru bicicletă depinde de ce ai nevoie, iar cele două sunt apropiate. În Pedalability Index 2026, de la Defensive Pedal, aplicația noastră, Amsterdamul e pe locul 2 din 300 de orașe europene (98,0), iar Copenhaga pe 14 (93,7); scor mai mare înseamnă risc evaluat mai mic. Locurile lor probabile, 1–11 și 6–22, se suprapun.
+
+## [Mai contează o bandă de biciclete pictată lângă trafic rapid?](https://defensivepedal.tech/ro/guides/banda-pictata-langa-trafic-rapid/)
+
+Nu prea mult. În modelul de risc din spatele Defensive Pedal, aplicația noastră, o bandă pictată ajută pe o stradă cu 30–40 km/h, dar creditul ei scade pe măsură ce crește limita de viteză, iar lângă trafic rapid contează puțin. O pistă din spatele unei borduri sau bariere nu e depunctată pentru viteza mașinilor de alături.
 
 ## [E periculos să merg cu bicicleta pe banda de autobuz?](https://defensivepedal.tech/ro/guides/bicicleta-pe-banda-de-autobuz/)
 
@@ -19,6 +27,10 @@ Nimeni nu îți poate garanta asta, iar dreptul de a circula pe ea ține de regu
 ## [Care sunt cele mai periculoase drumuri pentru bicicliști?](https://defensivepedal.tech/ro/guides/care-sunt-cele-mai-periculoase-drumuri-pentru-biciclisti/)
 
 Drumurile mari, rapide și aglomerate, cu puțină sau deloc pistă separată, au cel mai mare risc în modelul Defensive Pedal, aplicația noastră. În date oficiale despre accidente din 5 țări europene, bicicliștii de pe drumurile cu cel mai prost scor au fost răniți grav de aproximativ două ori mai des pe călătorie decât pe cele evaluate cel mai bine.
+
+## [Cât de periculos e mersul cu bicicleta în Europa?](https://defensivepedal.tech/ro/guides/cat-de-periculos-e-mersul-cu-bicicleta-in-europa/)
+
+Pentru bicicliștii din Europa, cifrele UE arată unde se produce răul: drumurile urbane, bicicliștii de peste 65 de ani și coliziunile cu vehicule cu motor ies în evidență, iar riscul diferă între străzi. La fiecare biciclist, cam șase oameni ar vrea să pedaleze; traficul îi oprește. Defensive Pedal, aplicația noastră, evaluează riscul fiecărei străzi.
 
 ## [Cât de sigur e locul unui oraș în clasamentul pentru bicicletă?](https://defensivepedal.tech/ro/guides/cat-de-precis-e-locul-unui-oras-in-clasament/)
 
@@ -36,6 +48,10 @@ Pedalability Index clasează 300 de orașe europene după cât de riscante sunt 
 
 Scorul de risc din Defensive Pedal, aplicația noastră, prezice cât de grav se termină un accident pe o stradă. Nu măsoară cât de des au loc accidentele, cum se simte o stradă sau cum mergi tu, iar la intersecții verificarea noastră cu datele despre accidente nu i-a putut confirma legătura cu rănirile grave (1.320 de locuri).
 
+## [Care capitală europeană e cea mai bună pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cea-mai-buna-capitala-europeana-pentru-bicicleta/)
+
+Dintre cele 31 de capitale naționale aflate printre cele 300 de orașe din Pedalability Index 2026, Stockholm, Amsterdam și Helsinki au cele mai mari scoruri la riscul străzilor, între 97,9 și 98,9. Locurile lor probabile se suprapun, deci ordinea lor nu e stabilită. Indexul e publicat de Defensive Pedal, aplicația noastră. Scor mai mare înseamnă risc evaluat mai mic.
+
 ## [Care este cea mai bună țară din Europa pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cea-mai-buna-tara-din-europa-pentru-bicicleta/)
 
 Cele șase orașe clasate ale Finlandei au o medie de 91,7 din 100 în Pedalability Index 2026, cea mai mare medie pe țară, apoi vin Țările de Jos, cu 86,3 în 15 orașe. Scor mai mare înseamnă risc evaluat mai mic. Răspunsul depinde de ce cauți: indexul, de la Defensive Pedal, aplicația noastră, măsoară doar riscul.
@@ -44,17 +60,49 @@ Cele șase orașe clasate ale Finlandei au o medie de 91,7 din 100 în Pedalabil
 
 Nicio rută nu e cea mai sigură în sens absolut, dar între două puncte există de obicei una cu risc mai mic decât celelalte. Într-un test cu 10.149 de trasee în orașe din România, traseele alese de Defensive Pedal, aplicația noastră, au avut un risc modelat mai mic decât cele din Google Maps la 99 din 100.
 
+## [Care e cel mai bun oraș din Belgia pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-belgia-pentru-bicicleta/)
+
+Depinde la ce îți trebuie orașul, dar trei orașe belgiene sunt mult înaintea celorlalte două. În Pedalability Index 2026 de la Defensive Pedal, aplicația noastră, Anvers are 97,8 din 100 (locul 4 din 300 de orașe europene), Bruxelles 91,6, iar Gent 82,5. Liège are 52,0, iar Charleroi 30,1. Un scor mai mare înseamnă risc evaluat mai mic.
+
+## [Care e cel mai bun oraș din Elveția pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-elvetia-pentru-bicicleta/)
+
+Niciun oraș elvețian din Pedalability Index 2026 nu le întrece clar pe celelalte patru. Geneva are cel mai mare scor, 51,6 din 100 (locul 140 din 300 de orașe europene), iar Lausanne cel mai mic, 41,1. Intervalele probabile ale tuturor celor cinci se suprapun. Indexul e al Defensive Pedal, aplicația noastră. Un scor mai mare înseamnă risc evaluat mai mic.
+
+## [Care e cel mai bun oraș din Franța pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-franta-pentru-bicicleta/)
+
+Parisul are cel mai mare scor dintre cele 25 de orașe franceze din Pedalability Index 2026 de la Defensive Pedal, aplicația noastră: 93,7 din 100, locul 15 din 300 de orașe europene. Urmează Lyonul cu 84,2, iar intervalele lor probabile se suprapun, așa că ordinea primelor două nu e stabilită. Un scor mai mare înseamnă risc evaluat mai mic.
+
 ## [Care este cel mai bun oraș din Germania pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-germania-pentru-bicicleta/)
 
 Niciun oraș german nu câștigă detașat. În Pedalability Index 2026 de la Defensive Pedal, aplicația noastră, Hanovra are cel mai mare scor, 88,4 din 100 (locul 21 din 300 de orașe europene). München, Bremen, Braunschweig și Lübeck sunt la cel mult șase puncte distanță, iar intervalele lor probabile se suprapun. Un scor mai mare înseamnă risc evaluat mai mic.
+
+## [Care e cel mai bun oraș din Italia pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-italia-pentru-bicicleta/)
+
+Bologna conduce cele 25 de orașe italiene din Pedalability Index 2026 de la Defensive Pedal, aplicația noastră. E pe locul 41 din 300 de orașe europene, cu un scor de 76,2 din 100. Avantajul ei față de Reggio Emilia și Torino nu e stabilit, pentru că intervalele lor probabile se suprapun. Un scor mai mare înseamnă risc evaluat mai mic.
+
+## [Care e cel mai bun oraș din Polonia pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-polonia-pentru-bicicleta/)
+
+Pe bicicletă, niciun oraș polonez nu e clar primul. Dintre cele 19 orașe poloneze din Pedalability Index 2026 de la Defensive Pedal, aplicația noastră, Białystok are cel mai mare scor, 62,0 din 100. Wrocław, Gdańsk, Łódź și Toruń sunt la cel mult șase puncte, iar intervalele lor probabile se suprapun. Un scor mai mare înseamnă risc evaluat mai mic.
 
 ## [Care este cel mai bun oraș din România pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-romania-pentru-bicicleta/)
 
 În Pedalability Index 2026, de la Defensive Pedal, aplicația noastră, Cluj-Napoca are cel mai mare scor dintre cele 20 de orașe românești: 31,7 din 100 (scor mai mare înseamnă risc evaluat mai mic). Primul loc nu e tranșat: Arad, Satu Mare și Oradea îl pot disputa. Toate cele 20 sunt pe locul 243 sau mai jos din 300.
 
+## [Care e cel mai bun oraș din Spania pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-spania-pentru-bicicleta/)
+
+Barcelona are cel mai mare scor dintre cele 35 de orașe spaniole din Pedalability Index 2026 de la Defensive Pedal, aplicația noastră: 91,8 din 100, locul 17 din 300 în Europa. Intervalul ei probabil, locurile 15–26, se suprapune cu ale San Sebastiánului, Albacetei și Valenciei, deci primul loc nu e stabilit. Un scor mai mare înseamnă risc evaluat mai mic.
+
 ## [Care este cel mai bun oraș din Europa pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-european-pentru-bicicleta/)
 
 Judecat după riscul străzilor, Stockholm e primul din 300 de orașe în Pedalability Index 2026, cu un scor de 98,9. Indexul e publicat de Defensive Pedal, aplicația noastră. Amsterdam, Helsinki, Anvers și Haga urmează la aproximativ un punct, iar locurile lor probabile se suprapun cu ale Stockholmului, așa că primele cinci se citesc ca un grup.
+
+## [Care e cel mai bun oraș nordic pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-nordic-pentru-bicicleta/)
+
+Douăzeci de orașe din Finlanda, Suedia, Danemarca, Norvegia și Islanda sunt clasate în Pedalability Index 2026, publicat de Defensive Pedal, aplicația noastră. După riscul străzilor pentru bicicletă, conduc Stockholm (locul 1 din 300) și Helsinki (locul 3), iar locurile lor probabile se suprapun, deci primul loc nu e stabilit. Ultimul oraș din regiune, Reykjavik, e pe 166.
+
+## [Care e cel mai rău oraș din Europa pentru mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/cel-mai-rau-oras-european-pentru-bicicleta/)
+
+Defensive Pedal, aplicația noastră, publică Pedalability Index 2026, iar indexul nu numește niciun oraș „cel mai rău”. Ordonează 300 de orașe europene după riscul evaluat al străzilor. Iașiul e pe locul 300, cu 0,0, cel mai slab dintre cele 300, nu un nivel absolut de risc, iar Buzău, Larnaca și Ploiești sunt prea aproape ca ordinea să fie stabilită.
 
 ## [Care este cel mai sigur oraș din Marea Britanie pentru bicicletă?](https://defensivepedal.tech/ro/guides/cel-mai-sigur-oras-din-marea-britanie-pentru-bicicleta/)
 
@@ -80,9 +128,17 @@ Nimeni nu îți poate promite un traseu sigur, în niciun oraș. Ce poți găsi 
 
 Nimeni nu îți poate promite un drum fără risc, dar îl poți reduce, iar cel mai mult contează strada aleasă. În date oficiale despre accidente din 5 țări europene, bicicliștii de pe drumurile evaluate cel mai prost de scorul nostru au fost răniți grav de aproximativ două ori mai des pe călătorie decât pe cele evaluate cel mai bine.
 
+## [De ce clasamentul unui oraș nu se potrivește cu ce simți când mergi cu bicicleta acolo?](https://defensivepedal.tech/ro/guides/de-ce-clasamentul-nu-se-potriveste-cu-ce-simti/)
+
+Un clasament și o tură pe bicicletă măsoară lucruri diferite. Pedalability Index, de la Defensive Pedal, aplicația noastră, evaluează fiecare stradă din 300 de orașe europene și simulează 210 trasee în fiecare. Simți cele câteva străzi pe care mergi, la ora ta. Evaluarea arată cât de grav s-ar termina un accident, nu cât de stresantă e o stradă.
+
 ## [De ce nu se potrivesc clasamentele orașelor bune pentru bicicletă?](https://defensivepedal.tech/ro/guides/de-ce-difera-clasamentele-oraselor-pentru-biciclete/)
 
 Clasamentele nu se potrivesc pentru că fiecare măsoară altceva. Unele îi întreabă pe locuitori ce cred, altele notează politicile pentru bicicletă și câți oameni pedalează, iar Pedalability Index, de la Defensive Pedal, aplicația noastră, notează riscul evaluat al străzilor din 300 de orașe europene. Un oraș poate sta bine într-unul și prost în altul.
+
+## [De ce e Stockholm pe primul loc la mersul cu bicicleta?](https://defensivepedal.tech/ro/guides/de-ce-e-stockholm-pe-primul-loc/)
+
+Stockholm e primul din 300 de orașe europene în Pedalability Index 2026, cu un scor de 98,9. Indexul e publicat de Defensive Pedal, aplicația noastră. Locul probabil al Stockholmului e între 1 și 9, iar alte 15 orașe au intervale care se suprapun cu al lui, așa că primul loc nu e tranșat.
 
 ## [De ce nu poți măsura siguranța pe bicicletă doar numărând accidentele?](https://defensivepedal.tech/ro/guides/de-ce-numararea-accidentelor-nu-masoara-siguranta/)
 
@@ -91,6 +147,10 @@ Un număr brut de accidente confundă o stradă aglomerată cu una riscantă și
 ## [De ce unele parcuri și alei fără mașini nu apar cu risc mic?](https://defensivepedal.tech/ro/guides/de-ce-parcurile-si-aleile-fara-masini-nu-apar-cu-risc-mic/)
 
 Defensive Pedal, aplicația noastră pentru bicicletă, evaluează fiecare stradă după peste 100 de factori. Aleile fără mașini și parcurile unde bicicleta e permisă scad evaluarea. O alee din parc poate apărea cu risc obișnuit sau ridicat dacă bicicleta e interzisă acolo, dacă e abruptă, dacă are suprafața proastă sau dacă harta nu arată că e închisă mașinilor.
+
+## [Devine mersul cu bicicleta mai sigur în Europa?](https://defensivepedal.tech/ro/guides/devine-mersul-cu-bicicleta-mai-sigur-in-europa/)
+
+Nimeni nu îți poate promite un drum pe bicicletă fără risc, iar cifrele oficiale europene pentru bicicliști abia s-au mișcat în 10 ani. Cele ale pietonilor și ale celor din vehicule cu motor s-au îmbunătățit mai repede. Noi facem aplicația Defensive Pedal și Pedalability Index, care evaluează 300 de orașe la un singur moment și nu arată tendințe.
 
 ## [Un drum e riscant dacă are o pistă de biciclete separată alături?](https://defensivepedal.tech/ro/guides/drum-riscant-cu-pista-separata/)
 
@@ -104,13 +164,25 @@ Pentru bicicliști, datele noastre răspund doar la a doua parte: cât de grave 
 
 Arată-le traseul în loc să te cerți despre bicicletă în general. Plănuiți împreună drumul într-o aplicație de rutare, uitați-vă pe ce străzi trece și de ce, apoi parcurge-l o dată într-un weekend. Defensive Pedal, aplicația noastră, alege traseele după riscul străzilor, iar traseele ei adaugă în medie în jur de 250 de metri la 5 km.
 
+## [Sunt intersecțiile cea mai riscantă parte a unui drum cu bicicleta?](https://defensivepedal.tech/ro/guides/intersectiile-pe-bicicleta/)
+
+Pe bicicletă, dovezile pe care le putem cita nu lămuresc dacă intersecțiile sunt partea cea mai riscantă a unui drum. Defensive Pedal, aplicația noastră, ia tipul intersecției în calcul printre peste 100 de factori. Verificarea noastră pe date despre accidente a confirmat legătura scorului cu rănirile grave de-a lungul străzilor; la intersecții nu a putut-o confirma (1.320 de locuri).
+
 ## [Întrebări frecvente despre navigația sigură cu bicicleta în Europa](https://defensivepedal.tech/ro/guides/intrebari-frecvente-navigatie-sigura-cu-bicicleta-in-europa/)
 
 Nimeni nu poate promite o navigație sigură cu bicicleta, nici în Europa, nici altundeva. Ce poate face o aplicație e să aleagă străzi cu risc mai mic. Pagina răspunde la 16 întrebări pe care le pun bicicliștii despre asta, cu cercetarea externă și testele noastre ținute separat. Defensive Pedal e aplicația noastră și funcționează în 31 de țări europene.
 
+## [Londra sau Paris: unde se merge mai bine cu bicicleta?](https://defensivepedal.tech/ro/guides/londra-sau-paris-pentru-bicicleta/)
+
+În Pedalability Index, Parisul are 93,7 din 100, iar Londra 41,6 (scor mai mare înseamnă risc evaluat mai mic). Locul probabil al Parisului, 10–23 din 300, nu se întâlnește cu al Londrei, 183–215, deci ordinea e stabilită. Care oraș ți se potrivește depinde totuși de ce ai de făcut. Noi facem indexul și Defensive Pedal, aplicația noastră.
+
 ## [Mai este Copenhaga cel mai bun oraș pentru bicicletă?](https://defensivepedal.tech/ro/guides/mai-este-copenhaga-cel-mai-bun-oras-pentru-bicicleta/)
 
 După riscul străzilor, Copenhaga e aproape de vârf, dar nu pe primul loc. E pe locul 14 din 300 de orașe europene în Pedalability Index 2026, de la Defensive Pedal, aplicația noastră, cu un scor de 93,7 (scor mai mare înseamnă risc evaluat mai mic). Locul ei probabil e între 6 și 22.
+
+## [Fac marcajele pentru biciclete de pe carosabil (sharrows) strada mai puțin riscantă?](https://defensivepedal.tech/ro/guides/marcajele-sharrow-reduc-riscul-strazii/)
+
+Într-o anumită măsură. Un marcaj sharrow e un simbol de bicicletă pictat pe o bandă folosită și de mașini. În modelul de risc al Defensive Pedal, aplicația noastră, scade nota străzii, mai puțin decât o pistă separată. În Belgia, străzile cu astfel de marcaje au avut mai puține răniri grave: raport al ratelor 0,39, o asociere.
 
 ## [Mașinile parcate fac pista de biciclete mai riscantă?](https://defensivepedal.tech/ro/guides/masinile-parcate-pista-de-biciclete-mai-riscanta/)
 
@@ -139,6 +211,10 @@ Pe bicicletă, datele noastre nu pot spune dacă un sens giratoriu are un risc m
 ## [Șinele de tramvai fac o stradă mai riscantă pentru bicicliști?](https://defensivepedal.tech/ro/guides/sinele-de-tramvai-fac-strada-mai-riscanta/)
 
 În modelul nostru, da. Defensive Pedal, aplicația noastră, evaluează fiecare stradă după peste 100 de factori, iar șinele de tren și de tramvai sunt unul dintre factorii care împing evaluarea în sus. Nu avem date proprii despre cum se petrec accidentele pe șine, așa că pagina arată ce face evaluarea cu șinele și ce lasă deoparte.
+
+## [Fac stâlpișorii sau bordurile o pistă de biciclete mai puțin riscantă?](https://defensivepedal.tech/ro/guides/stalpisori-borduri-pista-mai-putin-riscanta/)
+
+În modelul Defensive Pedal, aplicația noastră, da: bordura, stâlpișorii sau parapetul de beton aduc unei piste credit în plus, stâlpișorii flexibili mai puțin, o linie pictată deloc. Un studiu din 2012 la Toronto și Vancouver a găsit pe pistele separate un risc de rănire de circa o nouime față de străzile mari cu mașini parcate, fără infrastructură pentru biciclete.
 
 ## [Străzi lăturalnice sau benzi de bicicletă pe bulevard: care au risc mai mic?](https://defensivepedal.tech/ro/guides/strazi-laturalnice-sau-benzi-pe-bulevard/)
 
@@ -173,5 +249,5 @@ Pentru bicicliști, datele noastre nu pot arăta că ele contează pentru rănir
 Source: https://defensivepedal.tech/ro/guides/
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"CollectionPage","@id":"https://defensivepedal.tech/ro/guides/#webpage","url":"https://defensivepedal.tech/ro/guides/","name":"Ghiduri: cum începi să mergi cu bicicleta într-un oraș european","inLanguage":"ro","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-08","hasPart":[{"@id":"https://defensivepedal.tech/ro/guides/bicicleta-pe-banda-de-autobuz/#article"},{"@id":"https://defensivepedal.tech/ro/guides/camioanele-fac-un-drum-mai-riscant-pentru-biciclisti/#article"},{"@id":"https://defensivepedal.tech/ro/guides/care-sunt-cele-mai-periculoase-drumuri-pentru-biciclisti/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cat-de-precis-e-locul-unui-oras-in-clasament/#article"},{"@id":"https://defensivepedal.tech/ro/guides/ce-este-o-banda-de-biciclete-cu-linie-intrerupta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/ce-este-pedalability-index/#article"},{"@id":"https://defensivepedal.tech/ro/guides/ce-nu-masoara-un-scor-de-risc-pentru-biciclisti/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cea-mai-buna-tara-din-europa-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cea-mai-sigura-ruta-cu-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-germania-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-romania-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-european-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-sigur-oras-din-marea-britanie-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cu-cat-e-mai-lung-un-traseu-cu-risc-mai-mic/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cum-a-devenit-parisul-mai-sigur-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cum-ajung-cu-bicicleta-in-siguranta-la-munca/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cum-gasesti-trasee-sigure-de-bicicleta-in-orasele-europene/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cum-pedalez-in-siguranta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/de-ce-difera-clasamentele-oraselor-pentru-biciclete/#article"},{"@id":"https://defensivepedal.tech/ro/guides/de-ce-numararea-accidentelor-nu-masoara-siguranta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/de-ce-parcurile-si-aleile-fara-masini-nu-apar-cu-risc-mic/#article"},{"@id":"https://defensivepedal.tech/ro/guides/drum-riscant-cu-pista-separata/#article"},{"@id":"https://defensivepedal.tech/ro/guides/drumuri-aglomerate-mai-multe-accidente-sau-mai-grave/#article"},{"@id":"https://defensivepedal.tech/ro/guides/familia-bicicleta-la-munca/#article"},{"@id":"https://defensivepedal.tech/ro/guides/intrebari-frecvente-navigatie-sigura-cu-bicicleta-in-europa/#article"},{"@id":"https://defensivepedal.tech/ro/guides/mai-este-copenhaga-cel-mai-bun-oras-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/masinile-parcate-pista-de-biciclete-mai-riscanta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/oras-sus-in-clasament-fiindca-nu-pedaleaza-nimeni/#article"},{"@id":"https://defensivepedal.tech/ro/guides/pista-de-biciclete-mai-periculoasa-decat-drumul/#article"},{"@id":"https://defensivepedal.tech/ro/guides/reduc-pistele-de-biciclete-ranitii-grav/#article"},{"@id":"https://defensivepedal.tech/ro/guides/scor-pedalability-mai-mare-oras-mai-sigur/#article"},{"@id":"https://defensivepedal.tech/ro/guides/sensuri-giratorii-pe-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/sinele-de-tramvai-fac-strada-mai-riscanta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/strazi-laturalnice-sau-benzi-pe-bulevard/#article"},{"@id":"https://defensivepedal.tech/ro/guides/strazi-riscante-fara-date-despre-accidente/#article"},{"@id":"https://defensivepedal.tech/ro/guides/sunt-benzile-pictate-pentru-biciclete-mai-sigure/#article"},{"@id":"https://defensivepedal.tech/ro/guides/sunt-orasele-din-olanda-cele-mai-bune-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/sunt-strazile-cu-30-kmh-mai-bune-pentru-biciclisti/#article"},{"@id":"https://defensivepedal.tech/ro/guides/sunt-strazile-pentru-biciclete-mai-putin-riscante/#article"},{"@id":"https://defensivepedal.tech/ro/guides/suprafata-drumului-si-panta-risc-pe-bicicleta/#article"}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/ro/guides/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://defensivepedal.tech/ro/"},{"@type":"ListItem","position":2,"name":"Ghiduri","item":"https://defensivepedal.tech/ro/guides/"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"CollectionPage","@id":"https://defensivepedal.tech/ro/guides/#webpage","url":"https://defensivepedal.tech/ro/guides/","name":"Ghiduri: cum începi să mergi cu bicicleta într-un oraș european","inLanguage":"ro","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-08","hasPart":[{"@id":"https://defensivepedal.tech/ro/guides/amsterdam-sau-copenhaga-unde-se-merge-mai-bine-cu-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/banda-pictata-langa-trafic-rapid/#article"},{"@id":"https://defensivepedal.tech/ro/guides/bicicleta-pe-banda-de-autobuz/#article"},{"@id":"https://defensivepedal.tech/ro/guides/camioanele-fac-un-drum-mai-riscant-pentru-biciclisti/#article"},{"@id":"https://defensivepedal.tech/ro/guides/care-sunt-cele-mai-periculoase-drumuri-pentru-biciclisti/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cat-de-periculos-e-mersul-cu-bicicleta-in-europa/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cat-de-precis-e-locul-unui-oras-in-clasament/#article"},{"@id":"https://defensivepedal.tech/ro/guides/ce-este-o-banda-de-biciclete-cu-linie-intrerupta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/ce-este-pedalability-index/#article"},{"@id":"https://defensivepedal.tech/ro/guides/ce-nu-masoara-un-scor-de-risc-pentru-biciclisti/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cea-mai-buna-capitala-europeana-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cea-mai-buna-tara-din-europa-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cea-mai-sigura-ruta-cu-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-belgia-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-elvetia-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-franta-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-germania-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-italia-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-polonia-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-romania-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-din-spania-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-european-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-bun-oras-nordic-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-rau-oras-european-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cel-mai-sigur-oras-din-marea-britanie-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cu-cat-e-mai-lung-un-traseu-cu-risc-mai-mic/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cum-a-devenit-parisul-mai-sigur-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cum-ajung-cu-bicicleta-in-siguranta-la-munca/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cum-gasesti-trasee-sigure-de-bicicleta-in-orasele-europene/#article"},{"@id":"https://defensivepedal.tech/ro/guides/cum-pedalez-in-siguranta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/de-ce-clasamentul-nu-se-potriveste-cu-ce-simti/#article"},{"@id":"https://defensivepedal.tech/ro/guides/de-ce-difera-clasamentele-oraselor-pentru-biciclete/#article"},{"@id":"https://defensivepedal.tech/ro/guides/de-ce-e-stockholm-pe-primul-loc/#article"},{"@id":"https://defensivepedal.tech/ro/guides/de-ce-numararea-accidentelor-nu-masoara-siguranta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/de-ce-parcurile-si-aleile-fara-masini-nu-apar-cu-risc-mic/#article"},{"@id":"https://defensivepedal.tech/ro/guides/devine-mersul-cu-bicicleta-mai-sigur-in-europa/#article"},{"@id":"https://defensivepedal.tech/ro/guides/drum-riscant-cu-pista-separata/#article"},{"@id":"https://defensivepedal.tech/ro/guides/drumuri-aglomerate-mai-multe-accidente-sau-mai-grave/#article"},{"@id":"https://defensivepedal.tech/ro/guides/familia-bicicleta-la-munca/#article"},{"@id":"https://defensivepedal.tech/ro/guides/intersectiile-pe-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/intrebari-frecvente-navigatie-sigura-cu-bicicleta-in-europa/#article"},{"@id":"https://defensivepedal.tech/ro/guides/londra-sau-paris-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/mai-este-copenhaga-cel-mai-bun-oras-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/marcajele-sharrow-reduc-riscul-strazii/#article"},{"@id":"https://defensivepedal.tech/ro/guides/masinile-parcate-pista-de-biciclete-mai-riscanta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/oras-sus-in-clasament-fiindca-nu-pedaleaza-nimeni/#article"},{"@id":"https://defensivepedal.tech/ro/guides/pista-de-biciclete-mai-periculoasa-decat-drumul/#article"},{"@id":"https://defensivepedal.tech/ro/guides/reduc-pistele-de-biciclete-ranitii-grav/#article"},{"@id":"https://defensivepedal.tech/ro/guides/scor-pedalability-mai-mare-oras-mai-sigur/#article"},{"@id":"https://defensivepedal.tech/ro/guides/sensuri-giratorii-pe-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/sinele-de-tramvai-fac-strada-mai-riscanta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/stalpisori-borduri-pista-mai-putin-riscanta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/strazi-laturalnice-sau-benzi-pe-bulevard/#article"},{"@id":"https://defensivepedal.tech/ro/guides/strazi-riscante-fara-date-despre-accidente/#article"},{"@id":"https://defensivepedal.tech/ro/guides/sunt-benzile-pictate-pentru-biciclete-mai-sigure/#article"},{"@id":"https://defensivepedal.tech/ro/guides/sunt-orasele-din-olanda-cele-mai-bune-pentru-bicicleta/#article"},{"@id":"https://defensivepedal.tech/ro/guides/sunt-strazile-cu-30-kmh-mai-bune-pentru-biciclisti/#article"},{"@id":"https://defensivepedal.tech/ro/guides/sunt-strazile-pentru-biciclete-mai-putin-riscante/#article"},{"@id":"https://defensivepedal.tech/ro/guides/suprafata-drumului-si-panta-risc-pe-bicicleta/#article"}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/ro/guides/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://defensivepedal.tech/ro/"},{"@type":"ListItem","position":2,"name":"Ghiduri","item":"https://defensivepedal.tech/ro/guides/"}]}]}
 ```
