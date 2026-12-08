@@ -1,6 +1,6 @@
 ---
 title: "Guías: empezar a ir en bici en una ciudad europea — Defensive Pedal"
-description: "Una pregunta por página, con la respuesta primero. ¿Cómo voy en bici con seguridad? Cómo encontrar rutas seguras en bici en ciudades europeas ¿Cómo voy al trabajo en bici con seguridad? ¿Por qué no se puede medir la seguridad en bici solo contando accidentes? ¿Por qué no coinciden los rankings de ci"
+description: "Una pregunta por página, con la respuesta primero. ¿Es arriesgada una calle si tiene al lado un carril bici separado? ¿Las calles con mucho tráfico provocan más accidentes o accidentes más graves? ¿Calles secundarias o carriles bici en las avenidas: qué tiene menos riesgo? ¿Los camiones hacen que un"
 image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
 ---
 
@@ -8,17 +8,53 @@ image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
 
 Una pregunta por página, con la respuesta primero.
 
+## [¿Es arriesgada una calle si tiene al lado un carril bici separado?](https://defensivepedal.tech/es/guides/calle-con-riesgo-y-carril-bici-separado/)
+
+Para ir en bici, la calle puede seguir teniendo riesgo alto, pero el carril de al lado normalmente no. En el modelo de riesgo de Defensive Pedal, nuestra app, un carril separado se valora aparte. En Barcelona, 15 de las 20 vías principales de mayor riesgo tienen un carril separado en al menos una cuarta parte de su longitud.
+
+## [¿Las calles con mucho tráfico provocan más accidentes o accidentes más graves?](https://defensivepedal.tech/es/guides/calles-con-mucho-trafico-mas-accidentes-o-mas-graves/)
+
+En bici, nuestros datos solo responden a la segunda parte: la gravedad de los siniestros. Defensive Pedal, nuestra app, da el mayor riesgo a las vías rápidas con mucho tráfico. Comprobamos su puntuación con más de 10.000 siniestros de registros oficiales de cinco países europeos, 1.169 graves o mortales. Predice la gravedad de un siniestro, no si llega a ocurrir.
+
+## [¿Calles secundarias o carriles bici en las avenidas: qué tiene menos riesgo?](https://defensivepedal.tech/es/guides/calles-secundarias-o-carriles-bici-en-avenidas/)
+
+Depende del tipo de carril y del tráfico de al lado. Defensive Pedal, nuestra app, valora cada calle con más de 100 factores. En nuestro modelo, un carril separado a lo largo de una avenida suele salir con riesgo bajo, mientras que un carril pintado junto a tráfico rápido cuenta poco, así que una calle secundaria tranquila puede salir mejor.
+
+## [¿Los camiones hacen que una calle sea más arriesgada para los ciclistas?](https://defensivepedal.tech/es/guides/camiones-calle-mas-arriesgada-para-ciclistas/)
+
+En el modelo de Defensive Pedal, sí. Nuestra app valora cada calle para ciclistas con más de 100 factores, y el acceso de camiones es uno de los factores que suben la valoración de una calle. Esta página explica en qué dirección empuja ese factor, no cuánto, y qué dicen las cifras externas sobre los camiones.
+
 ## [¿Cómo voy en bici con seguridad?](https://defensivepedal.tech/es/guides/como-ir-en-bici-con-seguridad/)
 
 Nadie puede prometerte un trayecto sin riesgo, pero puedes reducirlo, y lo que más cuenta es la calle que eliges. En datos oficiales de siniestros de 5 países europeos, los ciclistas sufrieron lesiones graves aproximadamente el doble de veces por trayecto en las vías que nuestra puntuación valora peor que en las que valora mejor.
+
+## [¿Cómo se ha vuelto París más segura para ir en bici?](https://defensivepedal.tech/es/guides/como-paris-se-ha-vuelto-mas-segura-para-la-bici/)
+
+Nadie puede prometerte un trayecto sin riesgo, pero según nuestra medida París pasó de unos 17 sobre 100, en un 2006 modelizado, a 93,7 hoy (mayor puntuación significa menor riesgo estimado). Nuestro modelo atribuye la mayor parte de esa subida al límite de 30 km/h y a una red ciclista más grande. Nosotros hacemos Defensive Pedal y el Pedalability Index.
+
+## [¿Cómo convenzo a mi familia de que está bien ir en bici al trabajo?](https://defensivepedal.tech/es/guides/convencer-familia-bici-al-trabajo/)
+
+Enséñales la ruta en vez de discutir sobre la bici. Planificad juntos el trayecto en una app de rutas, mirad por qué calles pasa y por qué, y recórrelo una vez un fin de semana. Defensive Pedal, nuestra app, calcula las rutas según el riesgo de las calles, y sus rutas añaden de media unos 250 metros en 5 km.
 
 ## [Cómo encontrar rutas seguras en bici en ciudades europeas](https://defensivepedal.tech/es/guides/encontrar-rutas-seguras-en-bici-en-ciudades-europeas/)
 
 Nadie puede prometerte una ruta segura, en ninguna ciudad. Lo que sí puedes encontrar es una ruta de menor riesgo, por calles más lentas y tranquilas. Esta guía describe un método que funciona en cualquier ciudad europea y las herramientas que ayudan, entre ellas Defensive Pedal, nuestra app, que calcula rutas en 31 países.
 
+## [¿Es fiable el ranking ciclista de una ciudad?](https://defensivepedal.tech/es/guides/es-fiable-el-ranking-ciclista-de-una-ciudad/)
+
+El puesto de una ciudad en el Pedalability Index, de Defensive Pedal, nuestra app, es una estimación con margen. Recalculamos el ranking 2.000 veces con supuestos distintos, y cada ciudad recibe el rango de puestos en el que cae en el 90 % de esos cálculos, además de un rango de puntuación. Las ciudades con rangos solapados están empatadas.
+
 ## [¿Cómo voy al trabajo en bici con seguridad?](https://defensivepedal.tech/es/guides/ir-al-trabajo-en-bici-con-seguridad/)
 
 Nadie puede prometerte un trayecto al trabajo sin riesgo, pero puedes hacerlo de menor riesgo eligiendo sus calles. Defensive Pedal, nuestra app, calcula las rutas según el riesgo de las calles; son de media alrededor de un 5 % más largas que la más corta, unos 250 metros en 5 km, más o menos un minuto a 15 km/h.
+
+## [¿Qué no mide una puntuación de riesgo para ciclistas?](https://defensivepedal.tech/es/guides/lo-que-no-mide-una-puntuacion-de-riesgo-ciclista/)
+
+La puntuación de riesgo de Defensive Pedal, nuestra app, predice la gravedad de un siniestro en una calle. No mide con qué frecuencia ocurren los siniestros, cómo se siente una calle ni cómo circulas tú, y en los cruces nuestra comprobación con registros de siniestros no pudo confirmar su relación con las lesiones graves (1.320 lugares).
+
+## [¿Una puntuación Pedalability más alta significa que una ciudad es más segura?](https://defensivepedal.tech/es/guides/mayor-puntuacion-pedalability-ciudad-mas-segura/)
+
+Nadie puede prometer que una ciudad no tenga riesgo para quien va en bici. En el Pedalability Index, de Defensive Pedal, nuestra app, mayor puntuación significa menor riesgo estimado, en una escala fija de 0 a 100. Un 0,0 es la última de las 300 ciudades, y ninguna llega a 100; ningún extremo es un nivel absoluto de riesgo.
 
 ## [¿Por qué no se puede medir la seguridad en bici solo contando accidentes?](https://defensivepedal.tech/es/guides/por-que-contar-accidentes-no-mide-la-seguridad-en-bici/)
 
@@ -28,6 +64,10 @@ Un simple recuento de accidentes confunde una calle con mucho uso con una calle 
 
 Cada ranking de ciudades ciclistas mide algo distinto. Unos preguntan a los vecinos qué opinan, otros puntúan la política ciclista y cuánta gente va en bici, y el Pedalability Index, de Defensive Pedal, nuestra app, puntúa el riesgo estimado de las calles de 300 ciudades europeas. Una ciudad puede salir bien en uno y mal en otro.
 
+## [¿Por qué algunos parques y caminos sin coches no salen como de bajo riesgo?](https://defensivepedal.tech/es/guides/por-que-parques-y-caminos-sin-coches-no-son-bajo-riesgo/)
+
+Defensive Pedal, nuestra app de bici, valora cada calle según más de 100 factores. Los caminos sin coches y los parques con bici permitida bajan una valoración. Un camino de parque puede salir con riesgo normal o alto si se prohíbe la bici, si es empinado, si tiene mal firme o si el mapa no recoge el cierre a coches.
+
 ## [Preguntas frecuentes completas sobre la navegación segura en bici en Europa](https://defensivepedal.tech/es/guides/preguntas-frecuentes-navegacion-segura-en-bici-en-europa/)
 
 Nadie puede prometer una navegación segura en bici, ni en Europa ni en ningún otro sitio. Lo que sí puede hacer una app es elegir calles de menor riesgo. Estas preguntas frecuentes responden a 16 dudas de ciclistas sobre ello, separando la investigación externa de nuestras propias pruebas. Defensive Pedal es nuestra app y funciona en 31 países europeos.
@@ -35,6 +75,14 @@ Nadie puede prometer una navegación segura en bici, ni en Europa ni en ningún 
 ## [¿Qué calles son más peligrosas para los ciclistas?](https://defensivepedal.tech/es/guides/que-calles-son-mas-peligrosas-para-los-ciclistas/)
 
 Las vías grandes y rápidas, con mucho tráfico y poco o ningún carril segregado, tienen el riesgo más alto en el modelo de Defensive Pedal, nuestra app. En datos oficiales de siniestros de 5 países europeos, los ciclistas sufrieron lesiones graves aproximadamente el doble de veces por trayecto en las vías peor valoradas que en las mejor valoradas.
+
+## [¿Qué es un carril bici con línea discontinua y cuenta de verdad?](https://defensivepedal.tech/es/guides/que-es-un-carril-bici-con-linea-discontinua/)
+
+Un carril bici con línea discontinua es un carril marcado con una línea a trazos que los coches pueden usar. En el modelo de riesgo de Defensive Pedal, nuestra app, que valora cada calle con más de 100 factores, no cuenta: la calle se puntúa como una calzada normal, igual que si no hubiera carril.
+
+## [¿Son arriesgadas las rotondas para los ciclistas?](https://defensivepedal.tech/es/guides/rotondas-en-bici/)
+
+En bici, nuestros datos no pueden decir si una rotonda tiene más riesgo que otro tipo de cruce. Defensive Pedal, nuestra app, cuenta las rotondas entre más de 100 factores. Nuestra comprobación con datos de siniestros confirmó la relación de la puntuación con las lesiones graves a lo largo de las calles; en los cruces no pudo confirmarla (1.320 puntos).
 
 ## [¿Cuál es la ruta en bici más segura?](https://defensivepedal.tech/es/guides/ruta-en-bici-mas-segura/)
 
@@ -44,10 +92,18 @@ Ninguna ruta es la más segura en sentido absoluto, pero entre dos puntos suele 
 
 Nadie puede prometer que un carril pintado sea más seguro, porque depende del tráfico que pasa a su lado. En el modelo de riesgo de Defensive Pedal, nuestra app, un carril pintado ayuda en una calle de 30 a 40 km/h, pero cuenta poco junto a tráfico rápido. Un carril separado por bordillo o barrera recibe la mejor valoración.
 
+## [¿Son mejores las calles a 30 km/h para ir en bici?](https://defensivepedal.tech/es/guides/son-mejores-las-calles-a-30-kmh-para-ir-en-bici/)
+
+En el modelo de riesgo de Defensive Pedal, nuestra app, tienen menor riesgo: la velocidad del tráfico es lo que más pesa en la valoración de una calle. En nuestra reconstrucción del París de 2006, el límite de 30 km/h explica 42,5 de los 77 puntos ganados desde entonces. Es una estimación del modelo.
+
+## [¿Las vías de tranvía hacen una calle más arriesgada para los ciclistas?](https://defensivepedal.tech/es/guides/vias-de-tranvia-calle-mas-arriesgada/)
+
+En nuestro modelo, sí. Defensive Pedal, nuestra app, valora cada calle con más de 100 factores, y las vías de tren y de tranvía suben la valoración de una calle. No tenemos datos propios sobre cómo ocurren las caídas en las vías; esta página explica qué hace la valoración con ellas y qué deja fuera.
+
 © 2026 Antifragil SRL · [Inicio](https://defensivepedal.tech/) · [Pedalability Index](https://defensivepedal.tech/pedalability-index/) · [Guías](https://defensivepedal.tech/es/guides/) · [Apps](https://defensivepedal.tech/es/apps/) · [Metodología](https://defensivepedal.tech/methodology) · [Quiénes somos](https://defensivepedal.tech/about) · [Privacidad](https://defensivepedal.tech/privacy) · [Condiciones](https://defensivepedal.tech/terms) · [Novedades (RSS)](https://defensivepedal.tech/feed.xml) · [Deutsch](https://defensivepedal.tech/de/guides/) · [English](https://defensivepedal.tech/guides/) · [Français](https://defensivepedal.tech/fr/guides/) · [Română](https://defensivepedal.tech/ro/guides/)
 
 Source: https://defensivepedal.tech/es/guides/
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"CollectionPage","@id":"https://defensivepedal.tech/es/guides/#webpage","url":"https://defensivepedal.tech/es/guides/","name":"Guías: empezar a ir en bici en una ciudad europea","inLanguage":"es","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-07","hasPart":[{"@id":"https://defensivepedal.tech/es/guides/como-ir-en-bici-con-seguridad/#article"},{"@id":"https://defensivepedal.tech/es/guides/encontrar-rutas-seguras-en-bici-en-ciudades-europeas/#article"},{"@id":"https://defensivepedal.tech/es/guides/ir-al-trabajo-en-bici-con-seguridad/#article"},{"@id":"https://defensivepedal.tech/es/guides/por-que-contar-accidentes-no-mide-la-seguridad-en-bici/#article"},{"@id":"https://defensivepedal.tech/es/guides/por-que-no-coinciden-los-rankings-de-ciudades-ciclistas/#article"},{"@id":"https://defensivepedal.tech/es/guides/preguntas-frecuentes-navegacion-segura-en-bici-en-europa/#article"},{"@id":"https://defensivepedal.tech/es/guides/que-calles-son-mas-peligrosas-para-los-ciclistas/#article"},{"@id":"https://defensivepedal.tech/es/guides/ruta-en-bici-mas-segura/#article"},{"@id":"https://defensivepedal.tech/es/guides/son-mas-seguros-los-carriles-bici-pintados/#article"}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/es/guides/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://defensivepedal.tech/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://defensivepedal.tech/es/guides/"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"CollectionPage","@id":"https://defensivepedal.tech/es/guides/#webpage","url":"https://defensivepedal.tech/es/guides/","name":"Guías: empezar a ir en bici en una ciudad europea","inLanguage":"es","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-08","hasPart":[{"@id":"https://defensivepedal.tech/es/guides/calle-con-riesgo-y-carril-bici-separado/#article"},{"@id":"https://defensivepedal.tech/es/guides/calles-con-mucho-trafico-mas-accidentes-o-mas-graves/#article"},{"@id":"https://defensivepedal.tech/es/guides/calles-secundarias-o-carriles-bici-en-avenidas/#article"},{"@id":"https://defensivepedal.tech/es/guides/camiones-calle-mas-arriesgada-para-ciclistas/#article"},{"@id":"https://defensivepedal.tech/es/guides/como-ir-en-bici-con-seguridad/#article"},{"@id":"https://defensivepedal.tech/es/guides/como-paris-se-ha-vuelto-mas-segura-para-la-bici/#article"},{"@id":"https://defensivepedal.tech/es/guides/convencer-familia-bici-al-trabajo/#article"},{"@id":"https://defensivepedal.tech/es/guides/encontrar-rutas-seguras-en-bici-en-ciudades-europeas/#article"},{"@id":"https://defensivepedal.tech/es/guides/es-fiable-el-ranking-ciclista-de-una-ciudad/#article"},{"@id":"https://defensivepedal.tech/es/guides/ir-al-trabajo-en-bici-con-seguridad/#article"},{"@id":"https://defensivepedal.tech/es/guides/lo-que-no-mide-una-puntuacion-de-riesgo-ciclista/#article"},{"@id":"https://defensivepedal.tech/es/guides/mayor-puntuacion-pedalability-ciudad-mas-segura/#article"},{"@id":"https://defensivepedal.tech/es/guides/por-que-contar-accidentes-no-mide-la-seguridad-en-bici/#article"},{"@id":"https://defensivepedal.tech/es/guides/por-que-no-coinciden-los-rankings-de-ciudades-ciclistas/#article"},{"@id":"https://defensivepedal.tech/es/guides/por-que-parques-y-caminos-sin-coches-no-son-bajo-riesgo/#article"},{"@id":"https://defensivepedal.tech/es/guides/preguntas-frecuentes-navegacion-segura-en-bici-en-europa/#article"},{"@id":"https://defensivepedal.tech/es/guides/que-calles-son-mas-peligrosas-para-los-ciclistas/#article"},{"@id":"https://defensivepedal.tech/es/guides/que-es-un-carril-bici-con-linea-discontinua/#article"},{"@id":"https://defensivepedal.tech/es/guides/rotondas-en-bici/#article"},{"@id":"https://defensivepedal.tech/es/guides/ruta-en-bici-mas-segura/#article"},{"@id":"https://defensivepedal.tech/es/guides/son-mas-seguros-los-carriles-bici-pintados/#article"},{"@id":"https://defensivepedal.tech/es/guides/son-mejores-las-calles-a-30-kmh-para-ir-en-bici/#article"},{"@id":"https://defensivepedal.tech/es/guides/vias-de-tranvia-calle-mas-arriesgada/#article"}]},{"@type":"BreadcrumbList","@id":"https://defensivepedal.tech/es/guides/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://defensivepedal.tech/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://defensivepedal.tech/es/guides/"}]}]}
 ```

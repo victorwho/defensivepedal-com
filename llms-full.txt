@@ -117,7 +117,7 @@ A city's score is an average over its whole street network. Risk changes street 
 
 ## Pedalability Index 2026: all 300 cities
 
-The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.
+The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities; 100 is the top of the scale, and no city reaches it. Neither end is an absolute level of risk.
 
 Rank | City | Country | Score | Likely rank range | Tier
 1 | Stockholm | Sweden | 98.9 | 1–8 | 1

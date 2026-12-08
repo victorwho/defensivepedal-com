@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Victor Rotariu" />
+  <title>How reliable is a city's cycling ranking?</title>
+  <meta name="description" content="A city's place in the Pedalability Index, from Defensive Pedal, which we make, is an estimate with a margin. We recalculate the ranking 2,000 times under different assumptions, and each city gets the range of ranks it lands in on 90% of those runs, plus a score range. Cities whose ranges overlap can't be told apart." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://defensivepedal.tech/guides/how-reliable-is-a-city-cycling-ranking/" />
+  <link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/wie-verlaesslich-ist-das-fahrrad-ranking-einer-stadt/" />
+  <link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/how-reliable-is-a-city-cycling-ranking/" />
+  <link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/es-fiable-el-ranking-ciclista-de-una-ciudad/" />
+  <link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/le-classement-cyclable-d-une-ville-est-il-fiable/" />
+  <link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/cat-de-precis-e-locul-unui-oras-in-clasament/" />
+  <link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-reliable-is-a-city-cycling-ranking/" />
+  <link rel="alternate" type="application/rss+xml" title="Defensive Pedal updates" href="https://defensivepedal.tech/feed.xml" />
+  <link rel="icon" href="/app_icon_23Apr26_v1.png" type="image/png" />
+  <meta property="og:type" content="article" />
+  <meta property="article:modified_time" content="2026-12-08T00:00:00Z" />
+  <meta property="og:title" content="How reliable is a city's cycling ranking?" />
+  <meta property="og:description" content="A city's place in the Pedalability Index, from Defensive Pedal, which we make, is an estimate with a margin. We recalculate the ranking 2,000 times under different assumptions, and each city gets the range of ranks it lands in on 90% of those runs, plus a score range. Cities whose ranges overlap can't be told apart." />
+  <meta property="og:url" content="https://defensivepedal.tech/guides/how-reliable-is-a-city-cycling-ranking/" />
+  <meta property="og:image" content="https://defensivepedal.tech/feature%20graphic_8May26.png" />
+  <meta name="last-modified" content="2026-12-08" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <link rel="stylesheet" href="/answers.css?v=3" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://defensivepedal.tech/#organization",
+      "name": "Defensive Pedal",
+      "legalName": "Antifragil SRL",
+      "url": "https://defensivepedal.tech/",
+      "logo": "https://defensivepedal.tech/app_icon_23Apr26_v1.png",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://defensivepedal.tech/#founder",
+        "name": "Victor Rotariu",
+        "sameAs": [
+          "https://www.linkedin.com/in/victorrotariu/",
+          "https://github.com/victorwho"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/defensive-pedal/",
+        "https://www.instagram.com/defensive.pedal/",
+        "https://www.facebook.com/defensive.pedal/",
+        "https://play.google.com/store/apps/details?id=com.defensivepedal.mobile",
+        "https://apps.apple.com/ro/app/defensive-pedal/id6778694757"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://defensivepedal.tech/guides/how-reliable-is-a-city-cycling-ranking/#article",
+      "headline": "How reliable is a city's cycling ranking?",
+      "description": "A city's place in the Pedalability Index, from Defensive Pedal, which we make, is an estimate with a margin. We recalculate the ranking 2,000 times under different assumptions, and each city gets the range of ranks it lands in on 90% of those runs, plus a score range. Cities whose ranges overlap can't be told apart.",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://defensivepedal.tech/guides/how-reliable-is-a-city-cycling-ranking/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://defensivepedal.tech/#founder",
+        "name": "Victor Rotariu",
+        "sameAs": [
+          "https://www.linkedin.com/in/victorrotariu/",
+          "https://github.com/victorwho"
+        ]
+      },
+      "publisher": {
+        "@id": "https://defensivepedal.tech/#organization"
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://defensivepedal.tech/guides/how-reliable-is-a-city-cycling-ranking/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How reliable is a city's cycling ranking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A city's place in the Pedalability Index, from Defensive Pedal, which we make, is an estimate with a margin. We recalculate the ranking 2,000 times under different assumptions, and each city gets the range of ranks it lands in on 90% of those runs, plus a score range. Cities whose ranges overlap can't be told apart."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does a ranking need a range at all?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any ranking of cities rests on choices: which inputs count, how much each one weighs, where a city's edge falls. Change one choice and some cities move. The Pedalability Index 2026 tests how much they move by re-running its method 2,000 times with changed assumptions and recording where each of the 300 cities lands. The likely rank range is the band that holds 90% of those results. Each city page prints it next to the rank, along with a likely score range. When you compare two cities, read the ranges first and the single rank second."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a range look like for a real city?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the Pedalability Index 2026, Munich ranks 23rd of 300, with a score of 88.0. Its likely rank runs from 21st to 36th. The range is lopsided: Munich has little room to climb, and in some runs it drops more than ten places. Bucharest ranks 286th, with a score of 14.6, and its likely rank runs from 277th to 289th. These figures come from our city pages for Munich and Bucharest."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When can two cities be told apart?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When their ranges don't overlap. Munich's range overlaps with those of Hanover, Arnhem, Ghent, Bremen and Lyon, so read those six cities as a close group, whatever order the table prints them in. Paris, 13th, is clear of the group: its worst likely rank, 19th, is better than Munich's best. Near the bottom it works the same way. Bucharest's range overlaps with those of Brașov, Sibiu, Timișoara, Constanța, Baia Mare and Bacău. Cluj-Napoca and Arad rank above Bucharest, and their ranges don't touch its own. So a headline saying one city beats another by three places may mean nothing. Check both ranges. If they overlap, the index treats the two cities as tied."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a score of 0 mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The score sits on a fixed scale from 0 to 100, and a higher score means lower assessed risk. A score of 0.0 marks the lowest of the 300 cities. It is a position on the scale, not an absolute level of risk, and no score means a city is free of risk. The score range works like the rank range: it shows how far a city's score moved across the re-runs. Two scores a few points apart can sit inside each other's ranges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a reliable rank say anything about my own streets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not much. The rank describes the whole city, and you ride a handful of its streets. A city near the top can still have high-risk roads by your door, and a city near the bottom can have calm streets you could use. For 13 cities, Munich and Bucharest among them, you can check your own streets on the free map at map.defensivepedal.com. Other rankings measure other things, such as how many people ride. Our guide Why do cycling city rankings disagree? compares them."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://defensivepedal.tech/guides/how-reliable-is-a-city-cycling-ranking/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://defensivepedal.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://defensivepedal.tech/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How reliable is a city's cycling ranking?",
+          "item": "https://defensivepedal.tech/guides/how-reliable-is-a-city-cycling-ranking/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Umami analytics --><script defer src="https://cloud.umami.is/script.js" data-website-id="2201d96e-6770-41c0-a4e4-58438afda362"></script>
+</head>
+<body>
+  <header class="nav is-scrolled">
+    <div class="container nav__inner">
+      <a href="/" class="nav__logo" aria-label="Defensive Pedal">
+        <img src="/logo_yellow.png" alt="Defensive Pedal" width="160" height="40" />
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="/pedalability-index/" class="nav__index">Pedalability Index</a>
+        <a href="/guides/">Guides</a>
+        <a href="/apps/">Apps</a>
+        <a href="/methodology">Methodology</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="/" class="btn btn--install btn--sm">Get the app</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="answer">
+    <article class="answer-doc">
+      <nav class="answer-crumbs" aria-label="Breadcrumb"><a href="/guides/">Guides</a> › How reliable is a city's cycling ranking?</nav>
+      <h1>How reliable is a city's cycling ranking?</h1>
+      <p>A city's place in the Pedalability Index, from Defensive Pedal, which we make, is an estimate with a margin. We recalculate the ranking 2,000 times under different assumptions, and each city gets the range of ranks it lands in on 90% of those runs, plus a score range. Cities whose ranges overlap can't be told apart.</p>
+      <p class="meta">Updated <time datetime="2026-12-08">8 December 2026</time> · Victor Rotariu · <a href="/methodology">How the score works</a></p>
+
+      <h2>Why does a ranking need a range at all?</h2>
+      <p>Any ranking of cities rests on choices: which inputs count, how much each one weighs, where a city's edge falls. Change one choice and some cities move. The <a href="/pedalability-index/">Pedalability Index</a> 2026 tests how much they move by re-running its method 2,000 times with changed assumptions and recording where each of the 300 cities lands.</p>
+      <p>The likely rank range is the band that holds 90% of those results. Each city page prints it next to the rank, along with a likely score range. When you compare two cities, read the ranges first and the single rank second.</p>
+      <h2>What does a range look like for a real city?</h2>
+      <p>In the Pedalability Index 2026, Munich ranks 23rd of 300, with a score of 88.0. Its likely rank runs from 21st to 36th. The range is lopsided: Munich has little room to climb, and in some runs it drops more than ten places.</p>
+      <p>Bucharest ranks 286th, with a score of 14.6, and its likely rank runs from 277th to 289th.</p>
+      <p>These figures come from our city pages for <a href="/pedalability-index/germany/munich/">Munich</a> and <a href="/pedalability-index/romania/bucharest/">Bucharest</a>.</p>
+      <h2>When can two cities be told apart?</h2>
+      <p>When their ranges don't overlap. Munich's range overlaps with those of Hanover, Arnhem, Ghent, Bremen and Lyon, so read those six cities as a close group, whatever order the table prints them in. Paris, 13th, is clear of the group: its worst likely rank, 19th, is better than Munich's best.</p>
+      <p>Near the bottom it works the same way. Bucharest's range overlaps with those of Brașov, Sibiu, Timișoara, Constanța, Baia Mare and Bacău. Cluj-Napoca and Arad rank above Bucharest, and their ranges don't touch its own.</p>
+      <p>So a headline saying one city beats another by three places may mean nothing. Check both ranges. If they overlap, the index treats the two cities as tied.</p>
+      <h2>What does a score of 0 mean?</h2>
+      <p>The score sits on a fixed scale from 0 to 100, and a higher score means lower assessed risk. A score of 0.0 marks the lowest of the 300 cities. It is a position on the scale, not an absolute level of risk, and no score means a city is free of risk.</p>
+      <p>The score range works like the rank range: it shows how far a city's score moved across the re-runs. Two scores a few points apart can sit inside each other's ranges.</p>
+      <h2>Does a reliable rank say anything about my own streets?</h2>
+      <p>Not much. The rank describes the whole city, and you ride a handful of its streets. A city near the top can still have high-risk roads by your door, and a city near the bottom can have calm streets you could use. For 13 cities, Munich and Bucharest among them, you can check your own streets on the free map at <a href="https://map.defensivepedal.com/" target="_blank" rel="noopener">map.defensivepedal.com</a>.</p>
+      <p>Other rankings measure other things, such as how many people ride. Our guide <a href="/guides/why-do-cycling-city-rankings-disagree/">Why do cycling city rankings disagree?</a> compares them.</p>
+      <h2>What this doesn't tell you</h2>
+      <ul>
+        <li>We make Defensive Pedal and publish the index, so read it as the maker's view.</li>
+        <li>A high score compares cities with each other. It does not mean riding there is free of risk.</li>
+        <li>Our risk score predicts how badly a crash ends, not whether one happens, and these are associations, not causes. Our check against crash records confirmed its link with serious injury along streets; at junctions it could not confirm it (1,320 sites).</li>
+        <li>That check used crash records from Germany, Switzerland, Belgium, France and Spain. Elsewhere, Romania and the United Kingdom included, the score has not been checked against crash records.</li>
+        <li>The app's routing test ran in Romanian cities, against Google Maps only.</li>
+        <li>Helmets, lights and traffic rules are left out: they differ by country and we have no data of our own.</li>
+      </ul>
+      <h2>Frequently asked questions</h2>
+      <p><strong>Does a narrow range mean a city has lower risk?</strong> No. A narrow range means the rank barely moves when the assumptions change. Bucharest's range is 13 places wide and Munich's is 16, at opposite ends of the table.</p>
+      <p><strong>Two cities I'm choosing between overlap. What now?</strong> The index can't settle it. Look at the streets you would actually ride, on the map where one exists.</p>
+      <p>Defensive Pedal plans bike routes that steer around high-risk streets. Free on <a href="https://smartlinkg.vercel.app/get" target="_blank" rel="noopener">iPhone and Android</a>.</p>
+
+      <h2>Related questions</h2>
+      <ul>
+        <li><a href="/pedalability-index/">Pedalability Index 2026: 300 European cities ranked by cycling risk</a></li>
+        <li><a href="/pedalability-index/germany/munich/">Is it safe to cycle in Munich?</a></li>
+        <li><a href="/pedalability-index/romania/bucharest/">Is it safe to cycle in Bucharest?</a></li>
+        <li><a href="/guides/why-do-cycling-city-rankings-disagree/">Why do cycling city rankings disagree?</a></li>
+        <li><a href="/methodology">How Defensive Pedal scores street risk</a></li>
+      </ul>
+
+      <h2>Sources</h2>
+      <ul>
+        <li>Pedalability Index 2026, defensivepedal.tech/pedalability-index/ and its city pages (for example defensivepedal.tech/pedalability-index/germany/munich/), checked 7 December 2026</li>
+        <li>Pedalability Index 2026, city pages, defensivepedal.tech/pedalability-index/germany/munich/, checked 7 December 2026</li>
+        <li>Pedalability Index 2026, Munich: defensivepedal.tech/pedalability-index/germany/munich/</li>
+        <li>Pedalability Index 2026, Bucharest: defensivepedal.tech/pedalability-index/romania/bucharest/</li>
+        <li>Severity Without Frequency, DOI <a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">10.5281/zenodo.23051502</a> (validation across five countries; §3.8 on junctions)</li>
+        <li>How Defensive Pedal scores street risk (defensivepedal.tech/methodology) and Defensive Pedal risk maps (map.defensivepedal.com), checked 7 December 2026</li>
+      </ul>
+    </article>
+    <p class="answer-foot">© 2026 Antifragil SRL · <a href="/">Home</a> · <a href="/pedalability-index/">Pedalability Index</a> · <a href="/guides/">Guides</a> · <a href="/apps/">Apps</a> · <a href="/methodology">Methodology</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/feed.xml">Updates (RSS)</a> · <a href="/de/guides/wie-verlaesslich-ist-das-fahrrad-ranking-einer-stadt/" lang="de" hreflang="de">Deutsch</a> · <a href="/es/guides/es-fiable-el-ranking-ciclista-de-una-ciudad/" lang="es" hreflang="es">Español</a> · <a href="/fr/guides/le-classement-cyclable-d-une-ville-est-il-fiable/" lang="fr" hreflang="fr">Français</a> · <a href="/ro/guides/cat-de-precis-e-locul-unui-oras-in-clasament/" lang="ro" hreflang="ro">Română</a></p>
+  </main>
+</body>
+</html>

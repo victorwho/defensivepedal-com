@@ -40,7 +40,7 @@
           "Scorul unui oraș este o medie pe toată rețeaua lui de străzi. Riscul diferă de la o stradă la alta."
         ]
       },
-      "scale_note": "Indexul merge de la 0 la 100, pe o scală fixă. Scor mai mare înseamnă risc evaluat mai mic. Un scor de 0,0 înseamnă ultimul loc dintre cele 300 de orașe, iar 100 primul; niciunul nu este un nivel absolut de risc.",
+      "scale_note": "Indexul merge de la 0 la 100, pe o scală fixă. Scor mai mare înseamnă risc evaluat mai mic. Un scor de 0,0 înseamnă ultimul loc dintre cele 300 de orașe; 100 este capătul de sus al scalei și niciun oraș nu ajunge la el. Niciun capăt nu este un nivel absolut de risc.",
       "tiers": {
         "1": "Nivelul 1 (risc evaluat mai mic)",
         "2": "Nivelul 2 (mediu)",
@@ -141,7 +141,7 @@
           "Le score d’une ville est une moyenne sur l’ensemble de son réseau de rues. Le risque change d’une rue à l’autre."
         ]
       },
-      "scale_note": "L’indice va de 0 à 100 sur une échelle fixe. Plus le score est élevé, plus le risque évalué est faible. Un score de 0,0 correspond à la ville la moins bien classée des 300, et 100 à la mieux classée ; aucun des deux n’est un niveau de risque absolu.",
+      "scale_note": "L’indice va de 0 à 100 sur une échelle fixe. Plus le score est élevé, plus le risque évalué est faible. Un score de 0,0 correspond à la ville la moins bien classée des 300 ; 100 est le haut de l’échelle, et aucune ville ne l’atteint. Aucune des deux extrémités n’est un niveau de risque absolu.",
       "tiers": {
         "1": "Niveau 1 (risque évalué plus faible)",
         "2": "Niveau 2 (intermédiaire)",
@@ -232,7 +232,7 @@
           "Der Score einer Stadt ist ein Durchschnitt über ihr ganzes Straßennetz. Das Risiko ändert sich von Straße zu Straße."
         ]
       },
-      "scale_note": "Der Index reicht auf einer festen Skala von 0 bis 100. Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko. 0,0 steht für die am schlechtesten platzierte der 300 Städte, 100 für die am besten platzierte; keiner der beiden Werte ist ein absolutes Risikoniveau.",
+      "scale_note": "Der Index reicht auf einer festen Skala von 0 bis 100. Ein höherer Score bedeutet ein geringeres eingeschätztes Risiko. 0,0 steht für die am schlechtesten platzierte der 300 Städte; 100 ist das obere Ende der Skala, das keine Stadt erreicht. Keiner der beiden Werte ist ein absolutes Risikoniveau.",
       "tiers": {
         "1": "Stufe 1 (geringeres eingeschätztes Risiko)",
         "2": "Stufe 2 (mittel)",
@@ -375,7 +375,7 @@
       "A city's score is an average over its whole street network. Risk changes street by street."
     ]
   },
-  "scale_note": "The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities and a score of 100 the highest; neither is an absolute level of risk.",
+  "scale_note": "The index runs from 0 to 100 on a fixed scale. Higher score = lower assessed risk. A score of 0.0 means the lowest of the 300 cities; 100 is the top of the scale, and no city reaches it. Neither end is an absolute level of risk.",
   "tiers": {
     "1": "Tier 1 (lower assessed risk)",
     "2": "Tier 2 (middle)",
