@@ -1,12 +1,12 @@
 ---
 title: "Politica de confidențialitate — Defensive Pedal"
-description: "Politica de confidențialitate a aplicației Defensive Pedal și a site-ului defensivepedal.com: ce date colectează aplicația pentru rutare, analiticele opționale, drepturile GDPR, cookie-urile și cum contactezi Antifragil SRL, compania din spatele aplicației."
+description: "Politica de confidențialitate a aplicației Defensive Pedal și a site-ului defensivepedal.tech: ce date colectează aplicația pentru rutare, analiticele opționale, drepturile GDPR, cookie-urile și cum contactezi Antifragil SRL, compania din spatele aplicației."
 image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
 ---
 
 # Politica de confidențialitate
 
-Ultima actualizare: 12 octombrie 2026 · Se aplică aplicației Defensive Pedal (Android și iOS) și site-ului defensivepedal.com
+Ultima actualizare: 9 decembrie 2026 · Se aplică aplicației Defensive Pedal (Android și iOS) și site-ului defensivepedal.tech
 
 Defensive Pedal este o aplicație de ciclism care planifică trasee pentru bicicletă ocolind riscul din trafic. Pentru asta, aplicația trebuie să știe unde te afli în timp ce pedalezi. Această politică explică ce colectăm, de ce, cât timp păstrăm datele, cine le mai vede și ce drepturi ai în baza Regulamentului general privind protecția datelor (GDPR).
 
@@ -33,7 +33,7 @@ Nu prelucrăm intenționat categorii speciale de date (cum ar fi datele privind 
 
 ## 3. Site-ul web
 
-defensivepedal.com folosește **Umami**, un serviciu de analitice orientat spre confidențialitate, pentru a număra vizitele. Umami nu setează cookie-uri și nu stochează identificatori personali; înregistrează pagina vizitată, sursa de trafic, țara, browserul și tipul de dispozitiv. Site-ul este livrat prin Cloudflare, ale cărui servere înregistrează adresa IP din motive de securitate și păstrează aceste jurnale pentru scurt timp. Site-ul își încarcă fontul de la Google Fonts, ceea ce înseamnă că Google primește adresa ta IP când fontul este solicitat. Site-ul nu setează cookie-uri de publicitate sau de urmărire.
+defensivepedal.tech folosește **Umami**, un serviciu de analitice orientat spre confidențialitate, pentru a număra vizitele. Umami nu setează cookie-uri și nu stochează identificatori personali; înregistrează pagina vizitată, sursa de trafic, țara, browserul și tipul de dispozitiv. Site-ul este livrat prin Cloudflare, ale cărui servere înregistrează adresa IP din motive de securitate și păstrează aceste jurnale pentru scurt timp. Site-ul își încarcă fontul de la Google Fonts, ceea ce înseamnă că Google primește adresa ta IP când fontul este solicitat. Site-ul nu setează cookie-uri de publicitate sau de urmărire.
 
 ## 4. Cine mai primește datele tale?
 
@@ -106,5 +106,5 @@ Vezi și: [Acasă](https://defensivepedal.tech/ro/) · [Metodologie](https://def
 Source: https://defensivepedal.tech/ro/privacy
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"WebSite","@id":"https://defensivepedal.tech/#website","url":"https://defensivepedal.tech/","name":"Defensive Pedal","inLanguage":"ro","publisher":{"@id":"https://defensivepedal.tech/#organization"}},{"@type":"WebPage","@id":"https://defensivepedal.tech/ro/privacy#webpage","url":"https://defensivepedal.tech/ro/privacy","name":"Politica de confidențialitate — Defensive Pedal","description":"Politica de confidențialitate a aplicației Defensive Pedal și a site-ului defensivepedal.com: ce date colectează aplicația pentru rutare, analiticele opționale, drepturile GDPR, cookie-urile și cum contactezi Antifragil SRL, compania din spatele aplicației.","inLanguage":"ro","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-11-28"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"WebSite","@id":"https://defensivepedal.tech/#website","url":"https://defensivepedal.tech/","name":"Defensive Pedal","inLanguage":"ro","publisher":{"@id":"https://defensivepedal.tech/#organization"}},{"@type":"WebPage","@id":"https://defensivepedal.tech/ro/privacy#webpage","url":"https://defensivepedal.tech/ro/privacy","name":"Politica de confidențialitate — Defensive Pedal","description":"Politica de confidențialitate a aplicației Defensive Pedal și a site-ului defensivepedal.tech: ce date colectează aplicația pentru rutare, analiticele opționale, drepturile GDPR, cookie-urile și cum contactezi Antifragil SRL, compania din spatele aplicației.","inLanguage":"ro","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-09"}]}
 ```

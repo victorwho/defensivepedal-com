@@ -1,12 +1,12 @@
 ---
 title: "Privacy Policy — Defensive Pedal"
-description: "Privacy policy for the Defensive Pedal cycling app and defensivepedal.com: what the app collects for routing, opt-in analytics, GDPR rights, cookies and how to contact Antifragil SRL, the company behind the app."
+description: "Privacy policy for the Defensive Pedal cycling app and defensivepedal.tech: what the app collects for routing, opt-in analytics, GDPR rights, cookies and how to contact Antifragil SRL, the company behind the app."
 image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
 ---
 
 # Privacy Policy
 
-Last updated: 12 October 2026 · Applies to the Defensive Pedal app (Android and iOS) and defensivepedal.com
+Last updated: 9 December 2026 · Applies to the Defensive Pedal app (Android and iOS) and defensivepedal.tech
 
 Defensive Pedal is a cycling app that plans bike routes around traffic risk. To do that the app needs to know where you are while you ride. This policy explains what we collect, why, how long we keep it, who else sees it, and the rights you have under the General Data Protection Regulation (GDPR).
 
@@ -33,7 +33,7 @@ We do not process special categories of data (such as health data) on purpose. T
 
 ## 3. The website
 
-defensivepedal.com uses **Umami**, a privacy-focused analytics service, to count visits. Umami does not set cookies and does not store personal identifiers; it records the page viewed, the referrer, country, browser and device type. The site is served by Cloudflare, whose servers log your IP address for security and keep those logs briefly. The site loads its typeface from Google Fonts, which means Google receives your IP address when the font is requested. The site sets no advertising or tracking cookies.
+defensivepedal.tech uses **Umami**, a privacy-focused analytics service, to count visits. Umami does not set cookies and does not store personal identifiers; it records the page viewed, the referrer, country, browser and device type. The site is served by Cloudflare, whose servers log your IP address for security and keep those logs briefly. The site loads its typeface from Google Fonts, which means Google receives your IP address when the font is requested. The site sets no advertising or tracking cookies.
 
 ## 4. Who else receives your data?
 
@@ -106,5 +106,5 @@ See also: [Home](https://defensivepedal.tech/) · [Methodology](https://defensiv
 Source: https://defensivepedal.tech/privacy
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"WebSite","@id":"https://defensivepedal.tech/#website","url":"https://defensivepedal.tech/","name":"Defensive Pedal","inLanguage":"en","publisher":{"@id":"https://defensivepedal.tech/#organization"}},{"@type":"WebPage","@id":"https://defensivepedal.tech/privacy#webpage","url":"https://defensivepedal.tech/privacy","name":"Privacy Policy — Defensive Pedal","description":"Privacy policy for the Defensive Pedal cycling app and defensivepedal.com: what the app collects for routing, opt-in analytics, GDPR rights, cookies and how to contact Antifragil SRL, the company behind the app.","inLanguage":"en","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-11-28"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"WebSite","@id":"https://defensivepedal.tech/#website","url":"https://defensivepedal.tech/","name":"Defensive Pedal","inLanguage":"en","publisher":{"@id":"https://defensivepedal.tech/#organization"}},{"@type":"WebPage","@id":"https://defensivepedal.tech/privacy#webpage","url":"https://defensivepedal.tech/privacy","name":"Privacy Policy — Defensive Pedal","description":"Privacy policy for the Defensive Pedal cycling app and defensivepedal.tech: what the app collects for routing, opt-in analytics, GDPR rights, cookies and how to contact Antifragil SRL, the company behind the app.","inLanguage":"en","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-09"}]}
 ```
