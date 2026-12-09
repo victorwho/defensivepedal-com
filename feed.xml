@@ -5,16 +5,128 @@
     <link>https://defensivepedal.tech/</link>
     <description>What changed on defensivepedal.tech and in the Defensive Pedal cycling navigation app: new figures, new pages, new platforms.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://defensivepedal.tech/feed.xml" rel="self" type="application/rss+xml" />
 
     <!-- build:feed -->
     <item>
       <title>Apps: choosing a bike route planner</title>
       <link>https://defensivepedal.tech/apps/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://defensivepedal.tech/apps/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
       <description>One question per page, answered first.</description>
+    </item>
+
+    <item>
+      <title>Best cycling apps of 2026</title>
+      <link>https://defensivepedal.tech/apps/best-cycling-apps-2026/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/apps/best-cycling-apps-2026/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>BikeRadar's 2026 list of cycling apps has 21 entries, sorted into six jobs: tracking rides, route planning, fitness, indoor training, mountain biking and extras. The best app depends on the job. None of the route apps is described as choosing city streets by traffic risk. That is the job of Defensive Pedal, which we make.</description>
+    </item>
+
+    <item>
+      <title>Best cycling apps for 2027</title>
+      <link>https://defensivepedal.tech/apps/best-cycling-apps-2027/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/apps/best-cycling-apps-2027/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Nobody can name the best cycling apps for 2027 yet: BikeRadar's "Best cycling apps in 2026" was last updated on 29 October 2025, before its own year began. The best app is the one built for your riding. Defensive Pedal, which we make, is built for everyday city riding and rates every street for risk.</description>
+    </item>
+
+    <item>
+      <title>Apps: einen Fahrrad-Routenplaner auswählen</title>
+      <link>https://defensivepedal.tech/de/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Eine Frage pro Seite, die Antwort zuerst.</description>
+    </item>
+
+    <item>
+      <title>Die besten Fahrrad-Apps 2026</title>
+      <link>https://defensivepedal.tech/de/apps/beste-fahrrad-apps-2026/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/beste-fahrrad-apps-2026/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Die BikeRadar-Liste der Fahrrad-Apps für 2026 hat 21 Einträge, sortiert nach sechs Aufgaben: Fahrten aufzeichnen, Routen planen, Fitness, Indoor-Training, Mountainbiken und Weiteres. Welche App die beste ist, hängt von der Aufgabe ab. Keine der Routen-Apps wird so beschrieben, dass sie Straßen in der Stadt nach Verkehrsrisiko auswählt. Das macht unsere App, Defensive Pedal.</description>
+    </item>
+
+    <item>
+      <title>Die besten Fahrrad-Apps für 2027</title>
+      <link>https://defensivepedal.tech/de/apps/beste-fahrrad-apps-2027/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/beste-fahrrad-apps-2027/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Die besten Fahrrad-Apps für 2027 kann noch niemand nennen: BikeRadars Liste „Best cycling apps in 2026“ wurde zuletzt am 29. Oktober 2025 aktualisiert, vor dem Jahr im Titel. Die beste App ist die, die für deine Art zu fahren gebaut ist. Defensive Pedal, unsere App, ist für das tägliche Radfahren in der Stadt gebaut und bewertet das Risiko jeder Straße.</description>
+    </item>
+
+    <item>
+      <title>Apps: elegir un planificador de rutas en bici</title>
+      <link>https://defensivepedal.tech/es/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Una pregunta por página, con la respuesta primero.</description>
+    </item>
+
+    <item>
+      <title>Las mejores apps de ciclismo de 2026</title>
+      <link>https://defensivepedal.tech/es/apps/mejores-apps-ciclismo-2026/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/mejores-apps-ciclismo-2026/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>La lista de apps de ciclismo de 2026 de BikeRadar tiene 21 entradas, ordenadas en seis tareas: registro, rutas, forma física, entrenamiento en interior, bici de montaña y otras. La mejor depende de la tarea. Ninguna app de rutas aparece descrita como elegir las calles de la ciudad según el riesgo del tráfico. Eso hace nuestra app, Defensive Pedal.</description>
+    </item>
+
+    <item>
+      <title>Las mejores apps de ciclismo para 2027</title>
+      <link>https://defensivepedal.tech/es/apps/mejores-apps-ciclismo-2027/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/mejores-apps-ciclismo-2027/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Nadie conoce todavía las mejores apps de ciclismo de 2027: la lista «2026» de BikeRadar se actualizó el 29 de octubre de 2025, antes del año de su título. La mejor es la pensada para tu uso. Defensive Pedal, nuestra app, está pensada para ir a diario por la ciudad y valora el riesgo de cada calle.</description>
+    </item>
+
+    <item>
+      <title>Applications : choisir un calculateur d’itinéraires vélo</title>
+      <link>https://defensivepedal.tech/fr/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/apps/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Une question par page, et la réponse d’abord.</description>
+    </item>
+
+    <item>
+      <title>Les meilleures applications vélo de 2026</title>
+      <link>https://defensivepedal.tech/fr/apps/meilleures-applications-velo-2026/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/apps/meilleures-applications-velo-2026/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>La liste 2026 des applications vélo de BikeRadar compte 21 entrées, rangées en six usages : enregistrement, itinéraires, forme, entraînement en intérieur, VTT et divers. La meilleure dépend de l'usage. Aucune application d'itinéraire n'y est décrite comme choisissant les rues en ville selon le risque lié au trafic. C'est ce que fait Defensive Pedal, notre application.</description>
+    </item>
+
+    <item>
+      <title>Les meilleures applications vélo pour 2027</title>
+      <link>https://defensivepedal.tech/fr/apps/meilleures-applications-velo-2027/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/apps/meilleures-applications-velo-2027/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Personne ne connaît encore les meilleures applications vélo de 2027 : la liste « 2026 » de BikeRadar a été mise à jour le 29 octobre 2025, avant l'année de son titre. La meilleure est celle conçue pour votre usage. Defensive Pedal, notre application, est conçue pour les trajets quotidiens en ville et note le risque de chaque rue.</description>
+    </item>
+
+    <item>
+      <title>Aplicații: cum alegi un planificator de trasee pentru bicicletă</title>
+      <link>https://defensivepedal.tech/ro/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/ro/apps/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>O întrebare pe pagină, cu răspunsul la început.</description>
+    </item>
+
+    <item>
+      <title>Cele mai bune aplicații de ciclism din 2026</title>
+      <link>https://defensivepedal.tech/ro/apps/cele-mai-bune-aplicatii-ciclism-2026/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/ro/apps/cele-mai-bune-aplicatii-ciclism-2026/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Lista BikeRadar cu aplicațiile de ciclism din 2026 are 21 de intrări, împărțite pe șase sarcini: înregistrarea turelor, planificarea traseelor, fitness, antrenament în interior, mountain bike și extra. Cea mai bună aplicație depinde de sarcină. Niciuna dintre aplicațiile de trasee nu e descrisă ca alegând străzile din oraș după riscul din trafic. Asta face aplicația noastră, Defensive Pedal.</description>
+    </item>
+
+    <item>
+      <title>Cele mai bune aplicații de ciclism pentru 2027</title>
+      <link>https://defensivepedal.tech/ro/apps/cele-mai-bune-aplicatii-ciclism-2027/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/ro/apps/cele-mai-bune-aplicatii-ciclism-2027/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Nimeni nu poate numi încă cele mai bune aplicații de ciclism pentru 2027: lista BikeRadar „Best cycling apps in 2026” a fost actualizată ultima dată pe 29 octombrie 2025, înaintea anului din titlu. Cea mai bună e cea făcută pentru mersul tău. Defensive Pedal, aplicația noastră, e făcută pentru mersul zilnic prin oraș și evaluează riscul fiecărei străzi.</description>
     </item>
 
     <item>
@@ -295,118 +407,6 @@
       <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-works-well-in-poland/#2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
       <description>Defensive Pedal, which we make, works in Poland and rates every street for risk as it plans your bike route. How detailed the ratings are depends on local OpenStreetMap data. None of our 13 public risk maps covers a Polish city, and the score has not been checked against Polish crash records.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app works well in Romania?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-works-well-in-romania/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-works-well-in-romania/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Defensive Pedal, which we make, is the cycling app we tested in Romania. On 10,149 trips in Romanian cities, it chose routes with lower modelled risk than Google Maps' cycling directions on 99 of 100, for about 5% more distance. The right app still depends on the ride: Google Maps finds the quickest route, Strava records activities.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app works well in the Netherlands?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-works-well-in-the-netherlands/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-works-well-in-the-netherlands/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>In the Netherlands, a cycling app earns its place by choosing between streets, because Dutch cities still have higher-risk ones. By our Pedalability Index, about 3.7% of Utrecht's street length is rated high risk, and 20.2% of Alkmaar's. Defensive Pedal, which we make, rates every street and routes you along the lower-risk ones, for free.</description>
-    </item>
-
-    <item>
-      <title>Why does my app keep sending me down busy boulevards in Paris?</title>
-      <link>https://defensivepedal.tech/apps/why-app-sends-me-down-busy-boulevards-paris/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/why-app-sends-me-down-busy-boulevards-paris/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>On a bike in Paris, it is probably because your app is built for the quickest route, which often runs along big, direct roads. A boulevard is not always the problem: 23 of Paris's 30 highest-risk main roads have a separated cycle track along most of their length. Defensive Pedal, which we make, routes by risk.</description>
-    </item>
-
-    <item>
-      <title>Apps: einen Fahrrad-Routenplaner auswählen</title>
-      <link>https://defensivepedal.tech/de/apps/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Eine Frage pro Seite, die Antwort zuerst.</description>
-    </item>
-
-    <item>
-      <title>Meine App ändert in London ständig meine Route. Welche soll ich ausprobieren?</title>
-      <link>https://defensivepedal.tech/de/apps/app-aendert-staendig-route-london/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/app-aendert-staendig-route-london/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Diese Seite beantwortet die Frage für Fahrten mit dem Fahrrad durch London. Wir wissen nicht, warum deine App deine Route ändert, aber einer Route, die du zu Hause geprüft hast, folgst du leichter. Defensive Pedal, unsere App, ist einen Versuch wert: Sie bewertet jede Straße nach mehr als 100 Faktoren und erklärt, warum eine Route ein geringeres Risiko hat.</description>
-    </item>
-
-    <item>
-      <title>Ich finde in Barcelona keine guten Routen. Welche App soll ich nehmen?</title>
-      <link>https://defensivepedal.tech/de/apps/app-fahrradrouten-barcelona/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/app-fahrradrouten-barcelona/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Für Fahrradrouten steht Barcelona in unserem Pedalability Index gut da: Platz 17 von 300 europäischen Städten, mit einem Score von 91,8 (höherer Score bedeutet geringeres eingeschätztes Risiko). Um dort Fahrt für Fahrt die weniger riskanten Straßen zu finden, nimm eine App, die jede Straße nach Risiko bewertet, etwa Defensive Pedal, unsere App.</description>
-    </item>
-
-    <item>
-      <title>Welche App empfiehlst du für ruhigere Städte mit dem Rad?</title>
-      <link>https://defensivepedal.tech/de/apps/app-fuer-ruhigere-staedte-mit-dem-rad/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/app-fuer-ruhigere-staedte-mit-dem-rad/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Unser Pedalability Index ordnet 300 europäische Städte nach dem eingeschätzten Risiko fürs Radfahren, und Stockholm, Amsterdam und Helsinki belegen die ersten drei Plätze. Keine App kann deine Stadt ruhiger machen, aber eine App kann die ruhigeren Straßen darin wählen. Defensive Pedal, unsere App, bewertet jede Straße nach Risiko und führt dich über die besser bewerteten.</description>
-    </item>
-
-    <item>
-      <title>Welche App würdest du mir für eine Radtour durch Spanien empfehlen?</title>
-      <link>https://defensivepedal.tech/de/apps/app-radtour-spanien/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/app-radtour-spanien/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Für eine mehrtägige Tour passt ein Tourenplaner wie Komoot, Ride with GPS, Bikemap oder Outdooractive besser als Defensive Pedal, unsere App für den Alltag in der Stadt. Sie hilft an den Tagen, an denen du in eine Stadt hinein, durch sie hindurch oder aus ihr heraus fährst: Sie bewertet jede Straße nach Risiko, und der Index umfasst 35 spanische Städte.</description>
-    </item>
-
-    <item>
-      <title>Kann mir eine App sagen, wie riskant meine Fahrradroute ist?</title>
-      <link>https://defensivepedal.tech/de/apps/app-risiko-fahrradroute/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/app-risiko-fahrradroute/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Ja, in Grenzen. Defensive Pedal, unsere App, bewertet jede Straße nach über 100 Faktoren, ordnet sie einer von drei Stufen zu (geringeres, typisches oder hohes Risiko) und erklärt, warum eine Route ein geringeres Risiko hat. Die Bewertung sagt, wie schwer ein Unfall auf einer Straße meist ausgeht, nicht wie oft dort Unfälle passieren.</description>
-    </item>
-
-    <item>
-      <title>Welche App plant Routen fürs E-Bike?</title>
-      <link>https://defensivepedal.tech/de/apps/app-routen-e-bike/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/app-routen-e-bike/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Defensive Pedal, unsere App, plant in 31 europäischen Ländern Routen fürs E-Bike, als Teil der Premium-Option. Du sagst der App einmal, dass du E-Bike fährst, und jede Route, die sie plant, folgt dieser Einstellung. Die Routenplanung selbst ist kostenlos und ohne Fahrtenlimit, und sie bewertet das Risiko jeder Straße.</description>
-    </item>
-
-    <item>
-      <title>Warum schickt mich meine App in London durch schlechte Seitenstraßen?</title>
-      <link>https://defensivepedal.tech/de/apps/app-schlechte-seitenstrassen-london/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/app-schlechte-seitenstrassen-london/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Wir wissen nicht, welche App du nutzt. Mit dem Fahrrad in London kann eine App, die nach Risiko plant, eine Hauptstraße gegen ruhigere Seitenstraßen tauschen, und die hängen nicht immer zusammen: London liegt auf Platz 263 von 300 europäischen Städten beim Zugang zum Alltag über verbundene ruhige Straßen. Defensive Pedal, unsere App, plant so.</description>
-    </item>
-
-    <item>
-      <title>Apple Maps oder Google Maps: Was ist besser fürs Fahrrad?</title>
-      <link>https://defensivepedal.tech/de/apps/apple-maps-oder-google-maps-fahrrad/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/apple-maps-oder-google-maps-fahrrad/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Das hängt davon ab, was du von der Fahrt willst, und wir küren keinen Sieger. Jede Firma nennt auf ihrer eigenen Website andere Fahrradfunktionen, und keine veröffentlicht, soweit wir sie lesen, eine Risikobewertung für jede Straße. Defensive Pedal, unsere App, bewertet jede Straße anhand von über 100 Faktoren danach, wie schwer Unfälle dort ausgehen.</description>
-    </item>
-
-    <item>
-      <title>Gibt es Belege, dass die Routen von Defensive Pedal ein geringeres Risiko haben?</title>
-      <link>https://defensivepedal.tech/de/apps/belege-routen-defensive-pedal-geringeres-risiko/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/belege-routen-defensive-pedal-geringeres-risiko/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Es gibt zwei Belege, und keiner davon ist eine Studie mit Radfahrenden. In einem Test mit 10.149 Fahrten in rumänischen Städten hatten die Fahrradrouten von Defensive Pedal, unserer App, im Schnitt ein 2,1-mal geringeres modelliertes Risiko als die Fahrradrouten von Google Maps. Getrennt davon stützen Unfalldaten aus fünf europäischen Ländern den Risiko-Score selbst.</description>
-    </item>
-
-    <item>
-      <title>Ist Citymapper gut zum Radfahren?</title>
-      <link>https://defensivepedal.tech/de/apps/citymapper-fuers-fahrrad/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/citymapper-fuers-fahrrad/#2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Das können wir nicht sagen, denn wir haben Citymapper nie getestet, und seine Startseite, gelesen am 8. Dezember 2026, beschreibt eine Verkehrs-App, ohne das Fahrrad zu erwähnen. Die Fahrradroute jeder App kannst du trotzdem prüfen, auf unseren kostenlosen Risikokarten Straße für Straße für 13 Städte. Defensive Pedal, unsere App, plant Routen nach dieser Bewertung.</description>
     </item>
 
     <!-- /build:feed -->

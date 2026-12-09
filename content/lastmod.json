@@ -15,8 +15,8 @@
   "published": "2026-12-07"
  },
  "/apps/": {
-  "hash": "5d92cf602484c63c",
-  "modified": "2026-12-08",
+  "hash": "6812de9c55e84181",
+  "modified": "2026-12-09",
   "published": "2026-12-04"
  },
  "/apps/app-for-bike-routes-in-barcelona/": {
@@ -103,6 +103,16 @@
   "hash": "2eeb639206bc61f1",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/apps/best-cycling-apps-2026/": {
+  "hash": "7d4590c621ab0b42",
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/apps/best-cycling-apps-2027/": {
+  "hash": "2e6b2d481a9d0422",
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/apps/best-cycling-navigation-app-europe/": {
   "hash": "252968e164e0f65c",
@@ -400,8 +410,8 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "89a599738366538d",
-  "modified": "2026-12-08",
+  "hash": "1796a282195beb95",
+  "modified": "2026-12-09",
   "published": "2026-12-04"
  },
  "/de/apps/app-aendert-staendig-route-london/": {
@@ -493,6 +503,16 @@
   "hash": "6190a2771b1f083e",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/de/apps/beste-fahrrad-apps-2026/": {
+  "hash": "ce085690140fc607",
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/de/apps/beste-fahrrad-apps-2027/": {
+  "hash": "ca4dc049095c53b7",
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/de/apps/beste-fahrrad-navi-app-europa/": {
   "hash": "c4171bf26a6bacd0",
@@ -1090,8 +1110,8 @@
   "published": "2026-12-07"
  },
  "/es/apps/": {
-  "hash": "28d9e166ecb2494d",
-  "modified": "2026-12-08",
+  "hash": "9f177d9dae17cd27",
+  "modified": "2026-12-09",
   "published": "2026-12-04"
  },
  "/es/apps/ademas-de-google-maps-para-la-bici/": {
@@ -1418,6 +1438,16 @@
   "hash": "31dec0dbefd206f9",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/es/apps/mejores-apps-ciclismo-2026/": {
+  "hash": "24169667eb44b501",
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/es/apps/mejores-apps-ciclismo-2027/": {
+  "hash": "b9ec702d8961e484",
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/es/apps/osmand-o-defensive-pedal/": {
   "hash": "06ef3e7d4b7fb3cc",
@@ -1775,8 +1805,8 @@
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "f15b6238b3f6d193",
-  "modified": "2026-12-08",
+  "hash": "7445268df921fd97",
+  "modified": "2026-12-09",
   "published": "2026-12-04"
  },
  "/fr/apps/alternatives-bikemap/": {
@@ -2078,6 +2108,16 @@
   "hash": "35e77f9dbc34d779",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/fr/apps/meilleures-applications-velo-2026/": {
+  "hash": "df7881c237fa2f0b",
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/fr/apps/meilleures-applications-velo-2027/": {
+  "hash": "e9d2f2f4b5939f58",
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/fr/apps/osmand-ou-defensive-pedal/": {
   "hash": "860f06de5f886a50",
@@ -3265,8 +3305,8 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "c055b0891ba9755b",
-  "modified": "2026-12-08",
+  "hash": "9929dd8f01ed800c",
+  "modified": "2026-12-09",
   "published": "2026-12-04"
  },
  "/ro/apps/alternative-bikemap/": {
@@ -3463,6 +3503,16 @@
   "hash": "5dba9a28b9e1a0f1",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/ro/apps/cele-mai-bune-aplicatii-ciclism-2026/": {
+  "hash": "3b53647f6f9dd22d",
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
+ "/ro/apps/cele-mai-bune-aplicatii-ciclism-2027/": {
+  "hash": "aad03a930ef77a5e",
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
  },
  "/ro/apps/citymapper-pentru-bicicleta/": {
   "hash": "926dd1a46d356200",
