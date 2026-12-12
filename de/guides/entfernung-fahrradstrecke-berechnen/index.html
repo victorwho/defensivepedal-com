@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Victor Rotariu" />
+  <title>Wie berechne ich die Entfernung einer Fahrradstrecke?</title>
+  <meta name="description" content="Plane die Strecke in einem Routenplaner und lies die Länge der Route ab, die er dir vorschlägt, nicht die Luftlinie zwischen den beiden Punkten. Die Zahl hängt davon ab, welche Straßen der Planer wählt. Auf einer Fahrt von 4 km ist die Route mit geringerem Risiko in Defensive Pedal, unserer App, etwa 200 Meter länger als die kürzeste." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://defensivepedal.tech/de/guides/entfernung-fahrradstrecke-berechnen/" />
+  <link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/entfernung-fahrradstrecke-berechnen/" />
+  <link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/bike-trip-distance/" />
+  <link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/calcular-distancia-trayecto-bici/" />
+  <link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/calculer-distance-trajet-velo/" />
+  <link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/distanta-traseu-bicicleta/" />
+  <link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/bike-trip-distance/" />
+  <link rel="alternate" type="application/rss+xml" title="Defensive Pedal updates" href="https://defensivepedal.tech/feed.xml" />
+  <link rel="icon" href="/app_icon_23Apr26_v1.png" type="image/png" />
+  <meta property="og:type" content="article" />
+  <meta property="article:modified_time" content="2026-12-12T00:00:00Z" />
+  <meta property="og:title" content="Wie berechne ich die Entfernung einer Fahrradstrecke?" />
+  <meta property="og:description" content="Plane die Strecke in einem Routenplaner und lies die Länge der Route ab, die er dir vorschlägt, nicht die Luftlinie zwischen den beiden Punkten. Die Zahl hängt davon ab, welche Straßen der Planer wählt. Auf einer Fahrt von 4 km ist die Route mit geringerem Risiko in Defensive Pedal, unserer App, etwa 200 Meter länger als die kürzeste." />
+  <meta property="og:url" content="https://defensivepedal.tech/de/guides/entfernung-fahrradstrecke-berechnen/" />
+  <meta property="og:image" content="https://defensivepedal.tech/feature%20graphic_8May26.png" />
+  <meta name="last-modified" content="2026-12-12" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <link rel="stylesheet" href="/answers.css?v=3" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://defensivepedal.tech/#organization",
+      "name": "Defensive Pedal",
+      "legalName": "Antifragil SRL",
+      "url": "https://defensivepedal.tech/",
+      "logo": "https://defensivepedal.tech/app_icon_23Apr26_v1.png",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://defensivepedal.tech/#founder",
+        "name": "Victor Rotariu",
+        "sameAs": [
+          "https://www.linkedin.com/in/victorrotariu/",
+          "https://github.com/victorwho"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/defensive-pedal/",
+        "https://www.instagram.com/defensive.pedal/",
+        "https://www.facebook.com/defensive.pedal/",
+        "https://play.google.com/store/apps/details?id=com.defensivepedal.mobile",
+        "https://apps.apple.com/ro/app/defensive-pedal/id6778694757"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://defensivepedal.tech/de/guides/entfernung-fahrradstrecke-berechnen/#article",
+      "headline": "Wie berechne ich die Entfernung einer Fahrradstrecke?",
+      "description": "Plane die Strecke in einem Routenplaner und lies die Länge der Route ab, die er dir vorschlägt, nicht die Luftlinie zwischen den beiden Punkten. Die Zahl hängt davon ab, welche Straßen der Planer wählt. Auf einer Fahrt von 4 km ist die Route mit geringerem Risiko in Defensive Pedal, unserer App, etwa 200 Meter länger als die kürzeste.",
+      "inLanguage": "de",
+      "mainEntityOfPage": "https://defensivepedal.tech/de/guides/entfernung-fahrradstrecke-berechnen/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://defensivepedal.tech/#founder",
+        "name": "Victor Rotariu",
+        "sameAs": [
+          "https://www.linkedin.com/in/victorrotariu/",
+          "https://github.com/victorwho"
+        ]
+      },
+      "publisher": {
+        "@id": "https://defensivepedal.tech/#organization"
+      },
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://defensivepedal.tech/de/guides/entfernung-fahrradstrecke-berechnen/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie berechne ich die Entfernung einer Fahrradstrecke?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plane die Strecke in einem Routenplaner und lies die Länge der Route ab, die er dir vorschlägt, nicht die Luftlinie zwischen den beiden Punkten. Die Zahl hängt davon ab, welche Straßen der Planer wählt. Auf einer Fahrt von 4 km ist die Route mit geringerem Risiko in Defensive Pedal, unserer App, etwa 200 Meter länger als die kürzeste."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum ist die Luftlinie die falsche Zahl?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Du fährst auf Straßen, und Straßen führen selten geradeaus von deiner Haustür bis zum Ziel. Eine Linie auf der Karte ergibt eine kürzere Zahl als jede Route, die du tatsächlich fahren kannst. Wie viel kürzer, hängt vom Straßennetz zwischen deinen beiden Punkten ab, einen festen Faktor zum Umrechnen gibt es also nicht. Brauchbar ist die Länge einer echten Route."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum zeigen zwei Routenplaner für dieselbe Fahrt verschiedene Entfernungen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jeder wählt die Straßen nach seiner eigenen Regel, und andere Straßen ergeben eine andere Länge. Google Maps ist darauf ausgelegt, die schnellste Fahrradroute zu finden. Defensive Pedal summiert das Risiko der Straßen auf jedem möglichen Weg und führt dich über den mit der niedrigsten Summe. Der kürzeste Weg gewinnt nur, wenn auch seine Straßen das geringste Risiko haben. In einem Test mit 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten waren unsere Routen im Schnitt etwa 5 % länger als die kürzeste: rund 250 Meter auf 5 km. Unser Leitfaden dazu, wie viel länger eine Fahrradroute mit geringerem Risiko ist, schlüsselt die Zahl nach Streckenlänge auf."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie prüfe ich die Entfernung vor der Abfahrt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gib Start und Ziel in den Planer ein, dem du am Tag der Fahrt folgen wirst, und nimm die Entfernung der Route, die er vorschlägt. Planst du die Strecke in einer App und fährst sie mit einer anderen, wählt die zweite womöglich andere Straßen, und die Entfernung ändert sich mit. Bietet ein Planer mehrere Routen an, vergleiche ihre Längen und sieh dir an, über welche Straßen jede führt. Falls du noch keine App gewählt hast: Wo finde ich eine App für Fahrradrouten sortiert sie danach, wofür sie gebaut sind."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ändert eine ruhigere Route die Entfernung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Im Schnitt ein wenig. Du legst fest, wie weit du für eine ruhigere Straße ausweichst, von der Route mit dem geringsten Risiko bis zu einem Ausgleich mit der Geschwindigkeit, und kannst das jederzeit ändern. Wenn du der App sagst, dass du die direkte Route willst, gibt sie dem Risiko weniger Gewicht. Wie viel Strecke jede Einstellung hinzufügt oder spart, haben wir nicht veröffentlicht. Maßgeblich ist daher die Zahl, die der Planer für deine eigene Fahrt anzeigt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich die Entfernung in eine Fahrzeit umrechnen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Grob ja. Bei 15 km/h legt ein Fahrrad 250 Meter pro Minute zurück, eine Fahrt von 4 km dauert also etwa 16 Minuten, ohne Ampeln und Steigungen."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://defensivepedal.tech/de/guides/entfernung-fahrradstrecke-berechnen/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://defensivepedal.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ratgeber",
+          "item": "https://defensivepedal.tech/de/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Wie berechne ich die Entfernung einer Fahrradstrecke?",
+          "item": "https://defensivepedal.tech/de/guides/entfernung-fahrradstrecke-berechnen/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Umami analytics --><script defer src="https://cloud.umami.is/script.js" data-website-id="2201d96e-6770-41c0-a4e4-58438afda362"></script>
+</head>
+<body>
+  <header class="nav is-scrolled">
+    <div class="container nav__inner">
+      <a href="/" class="nav__logo" aria-label="Defensive Pedal">
+        <img src="/logo_yellow.png" alt="Defensive Pedal" width="160" height="40" />
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="/pedalability-index/" class="nav__index">Pedalability Index</a>
+        <a href="/de/guides/">Ratgeber</a>
+        <a href="/de/apps/">Apps</a>
+        <a href="/methodology">Methodik</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="/" class="btn btn--install btn--sm">App holen</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="answer">
+    <article class="answer-doc">
+      <nav class="answer-crumbs" aria-label="Breadcrumb"><a href="/de/guides/">Ratgeber</a> › Wie berechne ich die Entfernung einer Fahrradstrecke?</nav>
+      <h1>Wie berechne ich die Entfernung einer Fahrradstrecke?</h1>
+      <p>Plane die Strecke in einem Routenplaner und lies die Länge der Route ab, die er dir vorschlägt, nicht die Luftlinie zwischen den beiden Punkten. Die Zahl hängt davon ab, welche Straßen der Planer wählt. Auf einer Fahrt von 4 km ist die Route mit geringerem Risiko in Defensive Pedal, unserer App, etwa 200 Meter länger als die kürzeste.</p>
+      <p class="meta">Aktualisiert am <time datetime="2026-12-12">12. Dezember 2026</time> · Victor Rotariu · <a href="/methodology">So wird der Score berechnet</a> (auf Englisch)</p>
+
+      <h2>Warum ist die Luftlinie die falsche Zahl?</h2>
+      <p>Du fährst auf Straßen, und Straßen führen selten geradeaus von deiner Haustür bis zum Ziel. Eine Linie auf der Karte ergibt eine kürzere Zahl als jede Route, die du tatsächlich fahren kannst. Wie viel kürzer, hängt vom Straßennetz zwischen deinen beiden Punkten ab, einen festen Faktor zum Umrechnen gibt es also nicht. Brauchbar ist die Länge einer echten Route.</p>
+      <h2>Warum zeigen zwei Routenplaner für dieselbe Fahrt verschiedene Entfernungen?</h2>
+      <p>Jeder wählt die Straßen nach seiner eigenen Regel, und andere Straßen ergeben eine andere Länge. Google Maps ist darauf ausgelegt, die schnellste Fahrradroute zu finden. Defensive Pedal summiert das Risiko der Straßen auf jedem möglichen Weg und führt dich über den mit der niedrigsten Summe. Der kürzeste Weg gewinnt nur, wenn auch seine Straßen das geringste Risiko haben.</p>
+      <p>In einem Test mit 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten waren unsere Routen im Schnitt etwa 5 % länger als die kürzeste: rund 250 Meter auf 5 km. Unser Leitfaden dazu, <a href="/de/guides/wie-viel-laenger-route-mit-geringerem-risiko/">wie viel länger eine Fahrradroute mit geringerem Risiko ist</a>, schlüsselt die Zahl nach Streckenlänge auf.</p>
+      <h2>Wie prüfe ich die Entfernung vor der Abfahrt?</h2>
+      <p>Gib Start und Ziel in den Planer ein, dem du am Tag der Fahrt folgen wirst, und nimm die Entfernung der Route, die er vorschlägt. Planst du die Strecke in einer App und fährst sie mit einer anderen, wählt die zweite womöglich andere Straßen, und die Entfernung ändert sich mit. Bietet ein Planer mehrere Routen an, vergleiche ihre Längen und sieh dir an, über welche Straßen jede führt.</p>
+      <p>Falls du noch keine App gewählt hast: <a href="/de/apps/wo-finde-ich-fahrradrouten-app/">Wo finde ich eine App für Fahrradrouten</a> sortiert sie danach, wofür sie gebaut sind.</p>
+      <h2>Ändert eine ruhigere Route die Entfernung?</h2>
+      <p>Im Schnitt ein wenig. Du legst fest, wie weit du für eine ruhigere Straße ausweichst, von der Route mit dem geringsten Risiko bis zu einem Ausgleich mit der Geschwindigkeit, und kannst das jederzeit ändern. Wenn du der App sagst, dass du die direkte Route willst, gibt sie dem Risiko weniger Gewicht. Wie viel Strecke jede Einstellung hinzufügt oder spart, haben wir nicht veröffentlicht. Maßgeblich ist daher die Zahl, die der Planer für deine eigene Fahrt anzeigt.</p>
+      <h2>Kann ich die Entfernung in eine Fahrzeit umrechnen?</h2>
+      <p>Grob ja. Bei 15 km/h legt ein Fahrrad 250 Meter pro Minute zurück, eine Fahrt von 4 km dauert also etwa 16 Minuten, ohne Ampeln und Steigungen.</p>
+      <h2>Was diese Seite nicht sagt</h2>
+      <ul>
+        <li>Wir entwickeln Defensive Pedal. Lies die Seite also als Sicht des Herstellers.</li>
+        <li>Die 5 % und die 200 Meter stammen aus unserem Routing-Test, der in rumänischen Städten lief und ein modelliertes Risiko vergleicht. Getestet haben wir nur gegen Google Maps. In anderen Ländern haben wir den Umweg nicht gemessen.</li>
+        <li>Unser Risiko-Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert. Unsere Prüfung an Unfalldaten hat seinen Zusammenhang mit schweren Verletzungen entlang der Straßen bestätigt; an Kreuzungen konnte sie ihn nicht bestätigen (1.320 Orte). Die Art der Kreuzung fließt trotzdem in jede Bewertung ein.</li>
+        <li>Es handelt sich um Zusammenhänge, nicht um Ursachen. Bisher zeigt nichts, dass eine andere Route für eine einzelne Person etwas am Ausgang ändert.</li>
+      </ul>
+      <h2>Häufige Fragen</h2>
+      <p><strong>Kann sich die Entfernung während der Fahrt ändern?</strong> Ja, wenn sich die Route ändert. Defensive Pedal kann die Route während der Fahrt ändern; wann es das tut, haben wir nicht veröffentlicht.</p>
+      <p><strong>Ist die kürzeste Route auch die mit dem geringsten Risiko?</strong> Manchmal. Sie ist es, wenn ihre Straßen das geringste Risiko haben; sonst ist die Route mit geringerem Risiko etwas länger.</p>
+      <p><strong>Funktioniert Defensive Pedal dort, wo ich fahre?</strong> Die App funktioniert in 31 europäischen Ländern: in allen EU-Mitgliedstaaten, dazu im Vereinigten Königreich, in der Schweiz, in Norwegen und in Island.</p>
+      <p>Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kostenlos für <a href="https://smartlinkg.vercel.app/get" target="_blank" rel="noopener">iPhone und Android</a>.</p>
+
+      <h2>Verwandte Fragen</h2>
+      <ul>
+        <li><a href="/de/guides/wie-viel-laenger-route-mit-geringerem-risiko/">Wie viel länger ist eine Fahrradroute mit geringerem Risiko?</a></li>
+        <li><a href="/de/apps/wo-finde-ich-fahrradrouten-app/">Wo finde ich heute eine gute App für Fahrradrouten?</a></li>
+        <li><a href="/methodology">How Defensive Pedal scores street risk</a></li>
+      </ul>
+
+      <h2>Quellen</h2>
+      <ul>
+        <li>Startseite von Defensive Pedal, defensivepedal.tech</li>
+        <li>Routing-Test von Defensive Pedal: 10.149 Fahrten zwischen zufälligen Punkten in rumänischen Städten (defensivepedal.tech)</li>
+        <li>Rechnung bei 15 km/h, der auf defensivepedal.tech verwendeten Geschwindigkeit</li>
+        <li>Wie Defensive Pedal das Risiko von Straßen bewertet: defensivepedal.tech/methodology; Startseite von Defensive Pedal, defensivepedal.tech (abgerufen am 6. Dezember 2026)</li>
+        <li>Severity Without Frequency, DOI <a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">10.5281/zenodo.23051502</a> (Validierung in fünf Ländern; §3.8 zu Kreuzungen)</li>
+        <li>Beschreibung der App Defensive Pedal, defensivepedal.tech (abgerufen am 4. Dezember 2026)</li>
+        <li>Beschreibung der Fahrradrouten von Google Maps durch Defensive Pedal, wie auf defensivepedal.tech verwendet</li>
+      </ul>
+    </article>
+    <p class="answer-foot">© 2026 Antifragil SRL · <a href="/">Startseite</a> · <a href="/pedalability-index/">Pedalability Index</a> · <a href="/de/guides/">Ratgeber</a> · <a href="/de/apps/">Apps</a> · <a href="/methodology">Methodik</a> · <a href="/about">Über uns</a> · <a href="/privacy">Datenschutz</a> · <a href="/terms">Nutzungsbedingungen</a> · <a href="/feed.xml">Neuigkeiten (RSS)</a> · <a href="/guides/bike-trip-distance/" lang="en" hreflang="en">English</a> · <a href="/es/guides/calcular-distancia-trayecto-bici/" lang="es" hreflang="es">Español</a> · <a href="/fr/guides/calculer-distance-trajet-velo/" lang="fr" hreflang="fr">Français</a> · <a href="/ro/guides/distanta-traseu-bicicleta/" lang="ro" hreflang="ro">Română</a></p>
+  </main>
+</body>
+</html>

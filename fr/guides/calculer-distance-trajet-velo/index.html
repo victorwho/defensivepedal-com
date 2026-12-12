@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Victor Rotariu" />
+  <title>Comment calculer la distance d'un trajet à vélo ?</title>
+  <meta name="description" content="Pour calculer la distance d'un trajet à vélo, tracez-le dans un calculateur d'itinéraire et lisez la longueur de l'itinéraire proposé, pas la ligne droite entre les deux points. Ce chiffre dépend des rues choisies. Sur un trajet de 4 km, l'itinéraire moins risqué de Defensive Pedal, notre application, ajoute environ 200 mètres au plus court." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://defensivepedal.tech/fr/guides/calculer-distance-trajet-velo/" />
+  <link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/entfernung-fahrradstrecke-berechnen/" />
+  <link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/bike-trip-distance/" />
+  <link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/calcular-distancia-trayecto-bici/" />
+  <link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/calculer-distance-trajet-velo/" />
+  <link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/distanta-traseu-bicicleta/" />
+  <link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/bike-trip-distance/" />
+  <link rel="alternate" type="application/rss+xml" title="Defensive Pedal updates" href="https://defensivepedal.tech/feed.xml" />
+  <link rel="icon" href="/app_icon_23Apr26_v1.png" type="image/png" />
+  <meta property="og:type" content="article" />
+  <meta property="article:modified_time" content="2026-12-12T00:00:00Z" />
+  <meta property="og:title" content="Comment calculer la distance d'un trajet à vélo ?" />
+  <meta property="og:description" content="Pour calculer la distance d'un trajet à vélo, tracez-le dans un calculateur d'itinéraire et lisez la longueur de l'itinéraire proposé, pas la ligne droite entre les deux points. Ce chiffre dépend des rues choisies. Sur un trajet de 4 km, l'itinéraire moins risqué de Defensive Pedal, notre application, ajoute environ 200 mètres au plus court." />
+  <meta property="og:url" content="https://defensivepedal.tech/fr/guides/calculer-distance-trajet-velo/" />
+  <meta property="og:image" content="https://defensivepedal.tech/feature%20graphic_8May26.png" />
+  <meta name="last-modified" content="2026-12-12" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <link rel="stylesheet" href="/answers.css?v=3" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://defensivepedal.tech/#organization",
+      "name": "Defensive Pedal",
+      "legalName": "Antifragil SRL",
+      "url": "https://defensivepedal.tech/",
+      "logo": "https://defensivepedal.tech/app_icon_23Apr26_v1.png",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://defensivepedal.tech/#founder",
+        "name": "Victor Rotariu",
+        "sameAs": [
+          "https://www.linkedin.com/in/victorrotariu/",
+          "https://github.com/victorwho"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/defensive-pedal/",
+        "https://www.instagram.com/defensive.pedal/",
+        "https://www.facebook.com/defensive.pedal/",
+        "https://play.google.com/store/apps/details?id=com.defensivepedal.mobile",
+        "https://apps.apple.com/ro/app/defensive-pedal/id6778694757"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://defensivepedal.tech/fr/guides/calculer-distance-trajet-velo/#article",
+      "headline": "Comment calculer la distance d'un trajet à vélo ?",
+      "description": "Pour calculer la distance d'un trajet à vélo, tracez-le dans un calculateur d'itinéraire et lisez la longueur de l'itinéraire proposé, pas la ligne droite entre les deux points. Ce chiffre dépend des rues choisies. Sur un trajet de 4 km, l'itinéraire moins risqué de Defensive Pedal, notre application, ajoute environ 200 mètres au plus court.",
+      "inLanguage": "fr",
+      "mainEntityOfPage": "https://defensivepedal.tech/fr/guides/calculer-distance-trajet-velo/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://defensivepedal.tech/#founder",
+        "name": "Victor Rotariu",
+        "sameAs": [
+          "https://www.linkedin.com/in/victorrotariu/",
+          "https://github.com/victorwho"
+        ]
+      },
+      "publisher": {
+        "@id": "https://defensivepedal.tech/#organization"
+      },
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://defensivepedal.tech/fr/guides/calculer-distance-trajet-velo/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment calculer la distance d'un trajet à vélo ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pour calculer la distance d'un trajet à vélo, tracez-le dans un calculateur d'itinéraire et lisez la longueur de l'itinéraire proposé, pas la ligne droite entre les deux points. Ce chiffre dépend des rues choisies. Sur un trajet de 4 km, l'itinéraire moins risqué de Defensive Pedal, notre application, ajoute environ 200 mètres au plus court."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi la ligne droite donne-t-elle le mauvais chiffre ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vous roulez dans des rues, et les rues vont rarement tout droit de chez vous à votre destination. Une ligne tracée sur une carte donne un chiffre plus court que tout itinéraire réellement praticable. L'écart dépend du tracé des rues entre vos deux points : il n'existe pas de coefficient fixe à appliquer. Le chiffre utile est la longueur d'un vrai itinéraire."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi deux calculateurs donnent-ils des distances différentes pour le même trajet ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chacun choisit les rues selon sa propre règle, et d'autres rues donnent une autre longueur. Google Maps est conçu pour trouver l'itinéraire vélo le plus rapide. Defensive Pedal additionne le risque des rues de chaque trajet possible et vous guide sur celui au total le plus bas. Le trajet le plus court ne l'emporte que si ses rues présentent aussi le moins de risque. Dans un test sur 10 149 trajets entre des points aléatoires dans des villes roumaines, nos itinéraires étaient en moyenne environ 5 % plus longs que le plus court : à peu près 250 mètres sur 5 km. Notre guide de combien un itinéraire vélo moins risqué est-il plus long détaille ce chiffre selon la longueur du trajet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment vérifier la distance avant de partir ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Saisissez votre départ et votre arrivée dans l'application que vous suivrez le jour même, et retenez la distance de l'itinéraire qu'elle propose. Si vous préparez le trajet dans une application et le faites avec une autre, la seconde peut choisir d'autres rues, et la distance change avec elles. Quand un calculateur propose plusieurs itinéraires, comparez leurs longueurs et regardez quelles rues chacun emprunte. Si vous n'avez pas encore choisi d'application, où trouver une application d'itinéraires vélo les classe selon ce pour quoi elles sont conçues."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Choisir un itinéraire plus calme change-t-il la distance ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En moyenne, un peu. Vous choisissez le détour que vous acceptez pour une rue plus calme, de l'itinéraire le moins risqué à un équilibre avec la vitesse, et pouvez le changer à tout moment. Si vous indiquez à l'application que vous voulez l'itinéraire direct, elle donne moins de poids au risque. Nous n'avons pas publié la distance qu'ajoute ou fait gagner chaque réglage : le chiffre du calculateur pour votre propre trajet reste celui auquel se fier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on convertir la distance en temps ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "À peu près. À 15 km/h, un vélo parcourt 250 mètres par minute : un trajet de 4 km prend donc environ 16 minutes, sans compter les feux et les côtes."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://defensivepedal.tech/fr/guides/calculer-distance-trajet-velo/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://defensivepedal.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://defensivepedal.tech/fr/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Comment calculer la distance d'un trajet à vélo ?",
+          "item": "https://defensivepedal.tech/fr/guides/calculer-distance-trajet-velo/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Umami analytics --><script defer src="https://cloud.umami.is/script.js" data-website-id="2201d96e-6770-41c0-a4e4-58438afda362"></script>
+</head>
+<body>
+  <header class="nav is-scrolled">
+    <div class="container nav__inner">
+      <a href="/" class="nav__logo" aria-label="Defensive Pedal">
+        <img src="/logo_yellow.png" alt="Defensive Pedal" width="160" height="40" />
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="/pedalability-index/" class="nav__index">Pedalability Index</a>
+        <a href="/fr/guides/">Guides</a>
+        <a href="/fr/apps/">Applications</a>
+        <a href="/methodology">Méthodologie</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="/" class="btn btn--install btn--sm">Télécharger l’application</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="answer">
+    <article class="answer-doc">
+      <nav class="answer-crumbs" aria-label="Breadcrumb"><a href="/fr/guides/">Guides</a> › Comment calculer la distance d'un trajet à vélo ?</nav>
+      <h1>Comment calculer la distance d'un trajet à vélo ?</h1>
+      <p>Pour calculer la distance d'un trajet à vélo, tracez-le dans un calculateur d'itinéraire et lisez la longueur de l'itinéraire proposé, pas la ligne droite entre les deux points. Ce chiffre dépend des rues choisies. Sur un trajet de 4 km, l'itinéraire moins risqué de Defensive Pedal, notre application, ajoute environ 200 mètres au plus court.</p>
+      <p class="meta">Mis à jour le <time datetime="2026-12-12">12 décembre 2026</time> · Victor Rotariu · <a href="/methodology">Comment le score est calculé</a> (en anglais)</p>
+
+      <h2>Pourquoi la ligne droite donne-t-elle le mauvais chiffre ?</h2>
+      <p>Vous roulez dans des rues, et les rues vont rarement tout droit de chez vous à votre destination. Une ligne tracée sur une carte donne un chiffre plus court que tout itinéraire réellement praticable. L'écart dépend du tracé des rues entre vos deux points : il n'existe pas de coefficient fixe à appliquer. Le chiffre utile est la longueur d'un vrai itinéraire.</p>
+      <h2>Pourquoi deux calculateurs donnent-ils des distances différentes pour le même trajet ?</h2>
+      <p>Chacun choisit les rues selon sa propre règle, et d'autres rues donnent une autre longueur. Google Maps est conçu pour trouver l'itinéraire vélo le plus rapide. Defensive Pedal additionne le risque des rues de chaque trajet possible et vous guide sur celui au total le plus bas. Le trajet le plus court ne l'emporte que si ses rues présentent aussi le moins de risque.</p>
+      <p>Dans un test sur 10 149 trajets entre des points aléatoires dans des villes roumaines, nos itinéraires étaient en moyenne environ 5 % plus longs que le plus court : à peu près 250 mètres sur 5 km. Notre guide <a href="/fr/guides/combien-plus-long-itineraire-velo-moins-risque/">de combien un itinéraire vélo moins risqué est-il plus long</a> détaille ce chiffre selon la longueur du trajet.</p>
+      <h2>Comment vérifier la distance avant de partir ?</h2>
+      <p>Saisissez votre départ et votre arrivée dans l'application que vous suivrez le jour même, et retenez la distance de l'itinéraire qu'elle propose. Si vous préparez le trajet dans une application et le faites avec une autre, la seconde peut choisir d'autres rues, et la distance change avec elles. Quand un calculateur propose plusieurs itinéraires, comparez leurs longueurs et regardez quelles rues chacun emprunte.</p>
+      <p>Si vous n'avez pas encore choisi d'application, <a href="/fr/apps/ou-trouver-application-itineraires-velo/">où trouver une application d'itinéraires vélo</a> les classe selon ce pour quoi elles sont conçues.</p>
+      <h2>Choisir un itinéraire plus calme change-t-il la distance ?</h2>
+      <p>En moyenne, un peu. Vous choisissez le détour que vous acceptez pour une rue plus calme, de l'itinéraire le moins risqué à un équilibre avec la vitesse, et pouvez le changer à tout moment. Si vous indiquez à l'application que vous voulez l'itinéraire direct, elle donne moins de poids au risque. Nous n'avons pas publié la distance qu'ajoute ou fait gagner chaque réglage : le chiffre du calculateur pour votre propre trajet reste celui auquel se fier.</p>
+      <h2>Peut-on convertir la distance en temps ?</h2>
+      <p>À peu près. À 15 km/h, un vélo parcourt 250 mètres par minute : un trajet de 4 km prend donc environ 16 minutes, sans compter les feux et les côtes.</p>
+      <h2>Ce que cette page ne dit pas</h2>
+      <ul>
+        <li>Nous développons Defensive Pedal : lisez donc cette page comme l'avis de son éditeur.</li>
+        <li>Les 5 % et les 200 mètres viennent de notre test d'itinéraires, mené dans des villes roumaines, qui compare un risque modélisé. Nous n'avons testé que face à Google Maps. Nous n'avons pas mesuré le détour dans d'autres pays.</li>
+        <li>Notre score de risque prédit la gravité d'un accident, pas sa survenue. Notre vérification sur des données d'accidents a confirmé son lien avec les blessures graves le long des rues ; aux carrefours, elle n'a pas pu le confirmer (1 320 sites). Le type de carrefour entre tout de même dans chaque évaluation.</li>
+        <li>Ce sont des associations, pas des causes. Rien ne montre encore que changer l'itinéraire d'un cycliste change ce qui lui arrive.</li>
+      </ul>
+      <h2>Questions fréquentes</h2>
+      <p><strong>La distance peut-elle changer en cours de route ?</strong> Oui, si l'itinéraire change. Defensive Pedal peut modifier l'itinéraire pendant le trajet ; nous n'avons pas publié dans quels cas.</p>
+      <p><strong>L'itinéraire le plus court est-il aussi le moins risqué ?</strong> Parfois. Il l'est quand ses rues présentent le moins de risque ; sinon, l'itinéraire moins risqué est un peu plus long.</p>
+      <p><strong>Defensive Pedal fonctionne-t-il là où je roule ?</strong> Il fonctionne dans 31 pays européens : tous les États membres de l'UE, plus le Royaume-Uni, la Suisse, la Norvège et l'Islande.</p>
+      <p>Defensive Pedal calcule des itinéraires à vélo qui contournent les rues à risque élevé. Gratuit sur <a href="https://smartlinkg.vercel.app/get" target="_blank" rel="noopener">iPhone et Android</a>.</p>
+
+      <h2>Questions liées</h2>
+      <ul>
+        <li><a href="/fr/guides/combien-plus-long-itineraire-velo-moins-risque/">De combien un itinéraire vélo moins risqué est-il plus long ?</a></li>
+        <li><a href="/fr/apps/ou-trouver-application-itineraires-velo/">Où trouver aujourd'hui une bonne application d'itinéraires à vélo ?</a></li>
+        <li><a href="/methodology">How Defensive Pedal scores street risk</a></li>
+      </ul>
+
+      <h2>Sources</h2>
+      <ul>
+        <li>Page d'accueil de Defensive Pedal, defensivepedal.tech</li>
+        <li>Test d'itinéraires Defensive Pedal : 10 149 trajets entre des points aléatoires dans des villes roumaines (defensivepedal.tech)</li>
+        <li>Calcul à 15 km/h, la vitesse utilisée sur defensivepedal.tech</li>
+        <li>Comment Defensive Pedal évalue le risque des rues : defensivepedal.tech/methodology ; page d'accueil de Defensive Pedal, defensivepedal.tech (consultée le 6 décembre 2026)</li>
+        <li>Severity Without Frequency, DOI <a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">10.5281/zenodo.23051502</a> (validation dans cinq pays ; §3.8 sur les carrefours)</li>
+        <li>Description de l'application Defensive Pedal, defensivepedal.tech (consultée le 4 décembre 2026)</li>
+        <li>Description des itinéraires vélo de Google Maps par Defensive Pedal, telle qu'utilisée sur defensivepedal.tech</li>
+      </ul>
+    </article>
+    <p class="answer-foot">© 2026 Antifragil SRL · <a href="/">Accueil</a> · <a href="/pedalability-index/">Pedalability Index</a> · <a href="/fr/guides/">Guides</a> · <a href="/fr/apps/">Applications</a> · <a href="/methodology">Méthodologie</a> · <a href="/about">À propos</a> · <a href="/privacy">Confidentialité</a> · <a href="/terms">Conditions d’utilisation</a> · <a href="/feed.xml">Actualités (RSS)</a> · <a href="/de/guides/entfernung-fahrradstrecke-berechnen/" lang="de" hreflang="de">Deutsch</a> · <a href="/guides/bike-trip-distance/" lang="en" hreflang="en">English</a> · <a href="/es/guides/calcular-distancia-trayecto-bici/" lang="es" hreflang="es">Español</a> · <a href="/ro/guides/distanta-traseu-bicicleta/" lang="ro" hreflang="ro">Română</a></p>
+  </main>
+</body>
+</html>
