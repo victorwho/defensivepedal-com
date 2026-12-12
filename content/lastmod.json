@@ -25,8 +25,8 @@
   "published": "2026-12-12"
  },
  "/apps/app-for-bike-routes-in-barcelona/": {
-  "hash": "bbf9cac8a93b5ff4",
-  "modified": "2026-12-08",
+  "hash": "10eb8920ffee6133",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/apps/app-for-bike-tour-in-spain/": {
@@ -120,8 +120,8 @@
   "published": "2026-12-09"
  },
  "/apps/best-cycling-navigation-app-europe/": {
-  "hash": "252968e164e0f65c",
-  "modified": "2026-12-07",
+  "hash": "46660a93ed7b3490",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/apps/bike-app-shaded-route-hot-days/": {
@@ -155,8 +155,8 @@
   "published": "2026-12-08"
  },
  "/apps/bikemap-alternatives/": {
-  "hash": "d13501456aaa0fdf",
-  "modified": "2026-12-07",
+  "hash": "0b46d0c526fe2859",
+  "modified": "2026-12-12",
   "published": "2026-12-07"
  },
  "/apps/busy-streets-barcelona-what-to-do/": {
@@ -185,8 +185,8 @@
   "published": "2026-12-04"
  },
  "/apps/cycling-app-for-spain/": {
-  "hash": "a5805c97578a1231",
-  "modified": "2026-12-08",
+  "hash": "adf6e43f9dd6e563",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/apps/cycling-app-for-tourists-in-spain/": {
@@ -215,7 +215,7 @@
   "published": "2026-12-08"
  },
  "/apps/free-bike-route-planner/": {
-  "hash": "c9fb3b18ef17f265",
+  "hash": "7986625478c89e75",
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
@@ -275,8 +275,8 @@
   "published": "2026-12-06"
  },
  "/apps/komoot-alternatives/": {
-  "hash": "9209d9e5b8aa82ee",
-  "modified": "2026-12-07",
+  "hash": "5593888d19afc711",
+  "modified": "2026-12-12",
   "published": "2026-12-04"
  },
  "/apps/komoot-or-defensive-pedal/": {
@@ -385,13 +385,13 @@
   "published": "2026-12-08"
  },
  "/apps/which-cycling-app-works-well-in-france/": {
-  "hash": "dac9edc3df6ef712",
-  "modified": "2026-12-08",
+  "hash": "cef8336282d15c25",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/apps/which-cycling-app-works-well-in-germany/": {
-  "hash": "aaa18ecc6975eac6",
-  "modified": "2026-12-08",
+  "hash": "f0f6a4afcf1efae1",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/apps/which-cycling-app-works-well-in-italy/": {
@@ -400,18 +400,18 @@
   "published": "2026-12-08"
  },
  "/apps/which-cycling-app-works-well-in-poland/": {
-  "hash": "0f94147e14e071ac",
-  "modified": "2026-12-08",
+  "hash": "57e492e4f7ad69fe",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/apps/which-cycling-app-works-well-in-romania/": {
-  "hash": "28e9dae3a066b22a",
-  "modified": "2026-12-08",
+  "hash": "bf36ee77e6ee8c2e",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/apps/which-cycling-app-works-well-in-the-netherlands/": {
-  "hash": "d0242e6953483e88",
-  "modified": "2026-12-08",
+  "hash": "47a9c55b6c6cda9a",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/apps/which-platform-bike-routing-app/": {
@@ -450,8 +450,8 @@
   "published": "2026-12-06"
  },
  "/de/apps/app-fahrradrouten-barcelona/": {
-  "hash": "a48694434305e808",
-  "modified": "2026-12-08",
+  "hash": "b4f33dbd7d92f10b",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/de/apps/app-fuer-den-berufsverkehr/": {
@@ -540,8 +540,8 @@
   "published": "2026-12-09"
  },
  "/de/apps/beste-fahrrad-navi-app-europa/": {
-  "hash": "c4171bf26a6bacd0",
-  "modified": "2026-12-07",
+  "hash": "3b2851b9a0811db1",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/de/apps/beste-fahrrad-navi-app/": {
@@ -550,8 +550,8 @@
   "published": "2026-12-06"
  },
  "/de/apps/bikemap-alternativen/": {
-  "hash": "d29643049eda50e5",
-  "modified": "2026-12-07",
+  "hash": "0ab93fda61d9929c",
+  "modified": "2026-12-12",
   "published": "2026-12-07"
  },
  "/de/apps/citymapper-fuers-fahrrad/": {
@@ -575,13 +575,13 @@
   "published": "2026-12-07"
  },
  "/de/apps/fahrrad-app-deutschland/": {
-  "hash": "d7883f8ead5e1c9f",
-  "modified": "2026-12-08",
+  "hash": "3c1a69e1bb92b107",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/de/apps/fahrrad-app-frankreich/": {
-  "hash": "5458629418ce95a7",
-  "modified": "2026-12-08",
+  "hash": "1377e6a004dc706a",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/de/apps/fahrrad-app-fuer-anfaenger/": {
@@ -600,8 +600,8 @@
   "published": "2026-12-08"
  },
  "/de/apps/fahrrad-app-niederlande/": {
-  "hash": "a68ecd4c5433ac7a",
-  "modified": "2026-12-08",
+  "hash": "bf7cf79dcf7d4161",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/de/apps/fahrrad-app-pendeln-london/": {
@@ -610,13 +610,13 @@
   "published": "2026-12-07"
  },
  "/de/apps/fahrrad-app-polen/": {
-  "hash": "72d656ace328ec6b",
-  "modified": "2026-12-08",
+  "hash": "0a0873808f7b7eb9",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/de/apps/fahrrad-app-rumaenien/": {
-  "hash": "c7e2da961a7b673d",
-  "modified": "2026-12-08",
+  "hash": "ec7b6b5926637b60",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/de/apps/fahrrad-app-schattige-route-hitze/": {
@@ -625,8 +625,8 @@
   "published": "2026-12-07"
  },
  "/de/apps/fahrrad-app-spanien/": {
-  "hash": "aa31e0dfb74b671f",
-  "modified": "2026-12-08",
+  "hash": "fc7df1ba4f348a69",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/de/apps/fahrrad-app-touristen-spanien/": {
@@ -660,7 +660,7 @@
   "published": "2026-12-12"
  },
  "/de/apps/fahrradroute-kostenlos-planen/": {
-  "hash": "72f2df4705e23bbc",
+  "hash": "d4a1c4a00505c91f",
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
@@ -740,8 +740,8 @@
   "published": "2026-12-06"
  },
  "/de/apps/komoot-alternativen/": {
-  "hash": "7ffd28d1359e68e8",
-  "modified": "2026-12-07",
+  "hash": "b7cc167078f3d19a",
+  "modified": "2026-12-12",
   "published": "2026-12-04"
  },
  "/de/apps/komoot-oder-defensive-pedal/": {
@@ -1235,8 +1235,8 @@
   "published": "2026-12-12"
  },
  "/es/apps/alternativas-bikemap/": {
-  "hash": "0ba7dfc05d79c89d",
-  "modified": "2026-12-07",
+  "hash": "ff97e791a570f40e",
+  "modified": "2026-12-12",
   "published": "2026-12-07"
  },
  "/es/apps/alternativas-google-maps-bici/": {
@@ -1255,8 +1255,8 @@
   "published": "2026-12-06"
  },
  "/es/apps/alternativas-komoot/": {
-  "hash": "21da10355205bccb",
-  "modified": "2026-12-07",
+  "hash": "e9fa2c92b24ed3db",
+  "modified": "2026-12-12",
   "published": "2026-12-04"
  },
  "/es/apps/alternativas-strava-paris/": {
@@ -1270,18 +1270,18 @@
   "published": "2026-12-06"
  },
  "/es/apps/app-bici-alemania/": {
-  "hash": "3e80eb0bfb150063",
-  "modified": "2026-12-08",
+  "hash": "6dc702a66dc61772",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/es/apps/app-bici-espana/": {
-  "hash": "01180679641a2c12",
-  "modified": "2026-12-08",
+  "hash": "15c984b8b00068fe",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/es/apps/app-bici-francia/": {
-  "hash": "4f6d14b4dc0a9136",
-  "modified": "2026-12-08",
+  "hash": "2c38b65b69963ff9",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/es/apps/app-bici-italia/": {
@@ -1290,18 +1290,18 @@
   "published": "2026-12-08"
  },
  "/es/apps/app-bici-paises-bajos/": {
-  "hash": "1c7d73de08b37b34",
-  "modified": "2026-12-08",
+  "hash": "4c3da568a53692bd",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/es/apps/app-bici-polonia/": {
-  "hash": "27ed2b1914b20070",
-  "modified": "2026-12-08",
+  "hash": "f2b351ab20c7b4dd",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/es/apps/app-bici-rumania/": {
-  "hash": "54ba8a9f98614bd5",
-  "modified": "2026-12-08",
+  "hash": "a002927d8730ebf7",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/es/apps/app-bici-ruta-con-sombra-dias-de-calor/": {
@@ -1390,8 +1390,8 @@
   "published": "2026-12-06"
  },
  "/es/apps/app-rutas-bici-barcelona/": {
-  "hash": "cc011d99ddede517",
-  "modified": "2026-12-08",
+  "hash": "831c08ea8446b7c8",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/es/apps/app-rutas-bici-electrica/": {
@@ -1555,8 +1555,8 @@
   "published": "2026-12-07"
  },
  "/es/apps/mejor-app-navegacion-bici-europa/": {
-  "hash": "b4f4984de1c2e4a3",
-  "modified": "2026-12-07",
+  "hash": "efd07bb6b5cde7c8",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/es/apps/mejor-app-navegacion-bici/": {
@@ -1580,7 +1580,7 @@
   "published": "2026-12-08"
  },
  "/es/apps/planificar-ruta-bici-gratis/": {
-  "hash": "2ae92059d0d73ce5",
+  "hash": "aa1be646615fbe63",
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
@@ -2015,8 +2015,8 @@
   "published": "2026-12-12"
  },
  "/fr/apps/alternatives-bikemap/": {
-  "hash": "892169ad8437109f",
-  "modified": "2026-12-07",
+  "hash": "24eaf796a5adc290",
+  "modified": "2026-12-12",
   "published": "2026-12-07"
  },
  "/fr/apps/alternatives-google-maps-velo/": {
@@ -2035,8 +2035,8 @@
   "published": "2026-12-06"
  },
  "/fr/apps/alternatives-komoot/": {
-  "hash": "d47b2776550a218e",
-  "modified": "2026-12-07",
+  "hash": "503896fe77e00872",
+  "modified": "2026-12-12",
   "published": "2026-12-04"
  },
  "/fr/apps/alternatives-strava-paris/": {
@@ -2065,8 +2065,8 @@
   "published": "2026-12-06"
  },
  "/fr/apps/application-itineraires-velo-barcelone/": {
-  "hash": "641abef21b736767",
-  "modified": "2026-12-08",
+  "hash": "a14266899e621ae9",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/fr/apps/application-itineraires-velo-electrique/": {
@@ -2120,8 +2120,8 @@
   "published": "2026-12-06"
  },
  "/fr/apps/application-velo-allemagne/": {
-  "hash": "7dab73d7ca26badb",
-  "modified": "2026-12-08",
+  "hash": "d7a6b1b8ad261d3e",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/fr/apps/application-velo-debutant/": {
@@ -2130,13 +2130,13 @@
   "published": "2026-12-04"
  },
  "/fr/apps/application-velo-espagne/": {
-  "hash": "4d49bb059d111270",
-  "modified": "2026-12-08",
+  "hash": "b98b4035be408981",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/fr/apps/application-velo-france/": {
-  "hash": "8b9f4c99382f8361",
-  "modified": "2026-12-08",
+  "hash": "66e1ebd06cfa0997",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/fr/apps/application-velo-italie/": {
@@ -2150,18 +2150,18 @@
   "published": "2026-12-07"
  },
  "/fr/apps/application-velo-pays-bas/": {
-  "hash": "a8c4e6638c44ad3c",
-  "modified": "2026-12-08",
+  "hash": "6fc4ee8d523d9c5e",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/fr/apps/application-velo-pologne/": {
-  "hash": "36bb19413dfdc556",
-  "modified": "2026-12-08",
+  "hash": "d98ee0e392abbe57",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/fr/apps/application-velo-roumanie/": {
-  "hash": "a0ca0bb4f5cc6d3b",
-  "modified": "2026-12-08",
+  "hash": "21bc18817aab9c2d",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/fr/apps/application-velo-touriste-espagne/": {
@@ -2195,7 +2195,7 @@
   "published": "2026-12-06"
  },
  "/fr/apps/calcul-itineraire-velo-gratuit/": {
-  "hash": "54bc9bfce3988985",
+  "hash": "096cda3286c2d73f",
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
@@ -2315,8 +2315,8 @@
   "published": "2026-12-08"
  },
  "/fr/apps/meilleure-application-navigation-velo-europe/": {
-  "hash": "b1534a8bd10ce868",
-  "modified": "2026-12-07",
+  "hash": "b77c36eb94475811",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/fr/apps/meilleure-application-navigation-velo/": {
@@ -3670,8 +3670,8 @@
   "published": "2026-12-04"
  },
  "/ro/apps/alternative-bikemap/": {
-  "hash": "50be57dfcfeee44b",
-  "modified": "2026-12-07",
+  "hash": "bd147298c6dda37b",
+  "modified": "2026-12-12",
   "published": "2026-12-07"
  },
  "/ro/apps/alternative-google-maps-bicicleta/": {
@@ -3690,8 +3690,8 @@
   "published": "2026-12-06"
  },
  "/ro/apps/alternative-komoot/": {
-  "hash": "8ce83bbfb41033cc",
-  "modified": "2026-12-07",
+  "hash": "0b40fbcbc29c1891",
+  "modified": "2026-12-12",
   "published": "2026-12-04"
  },
  "/ro/apps/alternative-la-komoot/": {
@@ -3715,13 +3715,13 @@
   "published": "2026-12-06"
  },
  "/ro/apps/aplicatie-bicicleta-franta/": {
-  "hash": "c7d19546f9576409",
-  "modified": "2026-12-08",
+  "hash": "d477a55317433919",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/ro/apps/aplicatie-bicicleta-germania/": {
-  "hash": "2b622b98efc0692f",
-  "modified": "2026-12-08",
+  "hash": "1df2db8662cfe81b",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/ro/apps/aplicatie-bicicleta-incepatori/": {
@@ -3735,23 +3735,23 @@
   "published": "2026-12-08"
  },
  "/ro/apps/aplicatie-bicicleta-polonia/": {
-  "hash": "d4bde8e8333ac2c1",
-  "modified": "2026-12-08",
+  "hash": "a9ac0713fd272892",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/ro/apps/aplicatie-bicicleta-romania/": {
-  "hash": "2d6a844a5f294e47",
-  "modified": "2026-12-08",
+  "hash": "c36e33b4db4ebc60",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/ro/apps/aplicatie-bicicleta-spania/": {
-  "hash": "e42c02c1d1989f3f",
-  "modified": "2026-12-08",
+  "hash": "536a5a23445f622a",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/ro/apps/aplicatie-bicicleta-tarile-de-jos/": {
-  "hash": "4bdc0ff4859ac740",
-  "modified": "2026-12-08",
+  "hash": "4ae4774022f92b58",
+  "modified": "2026-12-12",
   "published": "2026-12-08"
  },
  "/ro/apps/aplicatie-bicicleta-traseu-la-umbra-canicula/": {
@@ -3815,8 +3815,8 @@
   "published": "2026-12-06"
  },
  "/ro/apps/aplicatie-trasee-bicicleta-barcelona/": {
-  "hash": "95b0939d31b6f6ae",
-  "modified": "2026-12-08",
+  "hash": "5e2f772e24d77eff",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/ro/apps/aplicatie-trasee-bicicleta-electrica/": {
@@ -3855,8 +3855,8 @@
   "published": "2026-12-07"
  },
  "/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta-europa/": {
-  "hash": "876585bcd9287244",
-  "modified": "2026-12-07",
+  "hash": "54a25b837bde1579",
+  "modified": "2026-12-12",
   "published": "2026-12-06"
  },
  "/ro/apps/cea-mai-buna-aplicatie-navigatie-bicicleta/": {
@@ -4045,7 +4045,7 @@
   "published": "2026-12-08"
  },
  "/ro/apps/traseu-bicicleta-gratuit/": {
-  "hash": "bf5dbd32875ee8b2",
+  "hash": "1d065368ffe19eeb",
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
