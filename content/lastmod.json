@@ -840,7 +840,7 @@
   "published": "2026-12-06"
  },
  "/de/guides/": {
-  "hash": "69094071a2c7279d",
+  "hash": "57c7d577b123d594",
   "modified": "2026-12-12",
   "published": "2026-12-06"
  },
@@ -848,6 +848,11 @@
   "hash": "806e202b4539490c",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/de/guides/bei-welchen-staedten-sind-sich-fahrrad-rankings-einig/": {
+  "hash": "02210cd6b5f064bc",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/de/guides/beste-belgische-stadt-zum-radfahren/": {
   "hash": "39ed0b94cf971965",
@@ -869,6 +874,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/de/guides/beste-grossstaedte-europas-zum-radfahren/": {
+  "hash": "fde88ca35ffed943",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/de/guides/beste-hauptstadt-europas-zum-radfahren/": {
   "hash": "5c5aa74668da85f0",
   "modified": "2026-12-08",
@@ -878,6 +888,11 @@
   "hash": "37db096fd1783bce",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/de/guides/beste-kleinere-staedte-europas-zum-radfahren/": {
+  "hash": "0a5a8f62d29c0468",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/de/guides/beste-nordische-fahrradstadt/": {
   "hash": "0839dc3ed1e156bf",
@@ -911,6 +926,16 @@
  },
  "/de/guides/defensives-radfahren/": {
   "hash": "0a5bb8d24deefe05",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/de/guides/die-30-besten-fahrradstaedte-europas/": {
+  "hash": "edee07eb25ca07fe",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/de/guides/die-50-besten-fahrradstaedte-europas/": {
+  "hash": "99204ddde434ccbd",
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
@@ -1059,6 +1084,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/de/guides/stadt-mit-vielen-radwegen-fahrradfreundlich/": {
+  "hash": "f4c29c30076b022b",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/de/guides/stadt-weit-oben-weil-niemand-rad-faehrt/": {
   "hash": "09a6aedd2f6869f0",
   "modified": "2026-12-08",
@@ -1073,6 +1103,11 @@
   "hash": "fbf3ccb750470839",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/de/guides/top-10-fahrradstaedte-in-europa/": {
+  "hash": "62326fbf67833868",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/de/guides/verringern-radwege-schwere-verletzungen/": {
   "hash": "679d7d5b8850867f",
@@ -1119,6 +1154,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/de/guides/was-macht-eine-stadt-fahrradfreundlich/": {
+  "hash": "089568ab2022bba6",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/de/guides/welche-strassen-sind-fuer-radfahrer-am-gefaehrlichsten/": {
   "hash": "f0ab7f4d6e5d7d26",
   "modified": "2026-12-07",
@@ -1128,6 +1168,11 @@
   "hash": "f18209538b8f90eb",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/de/guides/wie-fahrradfreundlich-ist-mein-viertel/": {
+  "hash": "25c01f496fc33e91",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/de/guides/wie-gefaehrlich-ist-radfahren-in-europa/": {
   "hash": "f0e4a9a354ae89cb",
@@ -1158,6 +1203,11 @@
   "hash": "ff9263fe891f2dd2",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/de/guides/woran-erkenne-ich-ob-meine-stadt-fahrradfreundlich-ist/": {
+  "hash": "6c784866fe1a6070",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/de/pedalability-index/austria/vienna/": {
   "hash": "79bc79d047dea174",
@@ -1580,9 +1630,14 @@
   "published": "2026-12-07"
  },
  "/es/guides/": {
-  "hash": "4c5eecc5b1ffa084",
+  "hash": "998cd1f7a3dd6e7e",
   "modified": "2026-12-12",
   "published": "2026-12-06"
+ },
+ "/es/guides/30-mejores-ciudades-de-europa-para-ir-en-bici/": {
+  "hash": "3fe558f3e4e04ab8",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/es/guides/amsterdam-o-copenhague-donde-es-mejor-ir-en-bici/": {
   "hash": "0ba27c10961b6222",
@@ -1649,6 +1704,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/es/guides/ciudad-con-muchos-carriles-bici-buena-para-la-bici/": {
+  "hash": "7ea66f21f7e0f474",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/es/guides/ciudad-mas-segura-del-reino-unido-para-ir-en-bici/": {
   "hash": "05d09bc4a790fb69",
   "modified": "2026-12-08",
@@ -1669,6 +1729,16 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/es/guides/como-saber-si-mi-barrio-es-bueno-para-la-bici/": {
+  "hash": "ae7144a25240bb2a",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/es/guides/como-saber-si-mi-ciudad-es-buena-para-ir-en-bici/": {
+  "hash": "d1cd47d9db3ca166",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/es/guides/convencer-familia-bici-al-trabajo/": {
   "hash": "f1253b73f07dbde3",
   "modified": "2026-12-08",
@@ -1686,6 +1756,11 @@
  },
  "/es/guides/cuanto-tarda-trayecto-en-bici/": {
   "hash": "3bea5277446ea0ae",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/es/guides/en-que-ciudades-coinciden-los-rankings-ciclistas/": {
+  "hash": "fd70232e70618523",
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
@@ -1723,6 +1798,16 @@
   "hash": "799d18c86f67603a",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/es/guides/las-10-mejores-ciudades-de-europa-para-ir-en-bici/": {
+  "hash": "fa54f0bf7bba38fb",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/es/guides/las-50-mejores-ciudades-de-europa-para-ir-en-bici/": {
+  "hash": "346d54e6398a9569",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/es/guides/lo-que-no-mide-una-puntuacion-de-riesgo-ciclista/": {
   "hash": "a57776b08190f949",
@@ -1799,6 +1884,16 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/es/guides/mejores-ciudades-pequenas-de-europa-para-ir-en-bici/": {
+  "hash": "deb5433da7ec6fe7",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/es/guides/mejores-grandes-ciudades-europeas-para-ir-en-bici/": {
+  "hash": "78a58318b023752b",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/es/guides/peor-ciudad-europea-para-ir-en-bici/": {
   "hash": "ed2826a22193b411",
   "modified": "2026-12-08",
@@ -1853,6 +1948,11 @@
   "hash": "033dde657b9c86dc",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/es/guides/que-hace-que-una-ciudad-sea-amigable-con-la-bicicleta/": {
+  "hash": "f33f68f43a7543c3",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/es/guides/reducen-los-carriles-bici-las-lesiones-graves/": {
   "hash": "5baac1b154963106",
@@ -2315,9 +2415,14 @@
   "published": "2026-12-06"
  },
  "/fr/guides/": {
-  "hash": "30fd16939c3704f9",
+  "hash": "2a6f6dc5aad1735c",
   "modified": "2026-12-12",
   "published": "2026-11-28"
+ },
+ "/fr/guides/30-meilleures-villes-cyclables-d-europe/": {
+  "hash": "517678bf91ed62a8",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/fr/guides/aller-au-travail-a-velo-en-securite/": {
   "hash": "dc5f8359d5e7c97e",
@@ -2378,6 +2483,11 @@
   "hash": "3f1375f0538b298d",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/fr/guides/comment-savoir-si-ma-ville-est-cyclable/": {
+  "hash": "a848f7e51f8cb787",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/fr/guides/convaincre-sa-famille-velotaf/": {
   "hash": "feccc7d3eace8843",
@@ -2514,6 +2624,21 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/fr/guides/meilleures-grandes-villes-europeennes-pour-le-velo/": {
+  "hash": "aae2b36fa99c524d",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/fr/guides/meilleures-petites-villes-d-europe-pour-le-velo/": {
+  "hash": "9a42e6b5292cbc04",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/fr/guides/mon-quartier-est-il-adapte-au-velo/": {
+  "hash": "744696f59e125a0d",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/fr/guides/petites-rues-ou-bandes-cyclables-sur-grands-axes/": {
   "hash": "faf2f6b66b1a8c01",
   "modified": "2026-12-08",
@@ -2564,6 +2689,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/fr/guides/qu-est-ce-qui-rend-une-ville-cyclable/": {
+  "hash": "3fe3a8ee6ba593b1",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/fr/guides/quelles-routes-sont-les-plus-dangereuses-pour-les-cyclistes/": {
   "hash": "23fae16907a60ee9",
   "modified": "2026-12-07",
@@ -2609,6 +2739,21 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/fr/guides/sur-quelles-villes-les-classements-velo-sont-d-accord/": {
+  "hash": "82e7e6a986051de4",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/fr/guides/top-10-des-villes-cyclables-d-europe/": {
+  "hash": "f28956d27a569a0d",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/fr/guides/top-50-des-villes-cyclables-d-europe/": {
+  "hash": "24ac5a1adbb8c16d",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/fr/guides/trouver-des-itineraires-velo-surs-dans-les-villes-europeennes/": {
   "hash": "d820984861078003",
   "modified": "2026-12-08",
@@ -2623,6 +2768,11 @@
   "hash": "f19d684cf589cf17",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/fr/guides/ville-avec-beaucoup-de-pistes-cyclables-ville-cyclable/": {
+  "hash": "c03645bffb83acd4",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/fr/guides/ville-bien-classee-parce-que-personne-ne-pedale/": {
   "hash": "490ffd7b007cbd5c",
@@ -2650,7 +2800,7 @@
   "published": "2026-11-28"
  },
  "/guides/": {
-  "hash": "ccdf0d5a36e9e200",
+  "hash": "3d26144adab18b67",
   "modified": "2026-12-12",
   "published": "2026-11-27"
  },
@@ -2819,6 +2969,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/guides/how-to-check-how-cycling-friendly-your-neighbourhood-is/": {
+  "hash": "3ca1845791c1a151",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/guides/how-to-cycle-safely/": {
   "hash": "61bc061bd2fe4cdf",
   "modified": "2026-12-07",
@@ -2828,6 +2983,16 @@
   "hash": "afecbb7f7456ca09",
   "modified": "2026-12-08",
   "published": "2026-12-07"
+ },
+ "/guides/how-to-tell-if-your-city-is-cycling-friendly/": {
+  "hash": "d0080332e52b14ac",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/guides/is-a-city-with-lots-of-bike-lanes-cycling-friendly/": {
+  "hash": "85d1bc464cae28a8",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/guides/is-a-painted-bike-lane-worth-much-next-to-fast-traffic/": {
   "hash": "7ce7df174487b9f3",
@@ -2879,6 +3044,21 @@
   "modified": "2026-12-08",
   "published": "2026-11-27"
  },
+ "/guides/top-10-cycling-cities-in-europe/": {
+  "hash": "d8713cb8875a0cde",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/guides/top-30-cycling-cities-in-europe/": {
+  "hash": "f9ff380220724dfd",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/guides/top-50-cycling-cities-in-europe/": {
+  "hash": "270b20d73e0c218d",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/guides/what-a-cycling-risk-score-doesnt-measure/": {
   "hash": "bda1587bae3697af",
   "modified": "2026-12-08",
@@ -2899,10 +3079,25 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/guides/what-makes-a-city-cycling-friendly/": {
+  "hash": "8c5cfd9bc33b7c7f",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/guides/which-belgian-city-is-best-for-cycling/": {
   "hash": "b4c5c45278162995",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/guides/which-big-european-cities-are-best-for-cycling/": {
+  "hash": "2719675ac97408b0",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/guides/which-cities-do-the-cycling-rankings-agree-on/": {
+  "hash": "a754745a5e6d7045",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/guides/which-european-capital-is-best-for-cycling/": {
   "hash": "f1dc6454e1499b8f",
@@ -2938,6 +3133,11 @@
   "hash": "e8c5d39b1253a424",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/guides/which-small-european-cities-are-best-for-cycling/": {
+  "hash": "efd2b130e17fce14",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/guides/which-spanish-city-is-best-for-cycling/": {
   "hash": "901573d27d605f87",
@@ -3875,7 +4075,7 @@
   "published": "2026-12-06"
  },
  "/ro/guides/": {
-  "hash": "faff812d799a03e9",
+  "hash": "453053bd1e4e46c9",
   "modified": "2026-12-12",
   "published": "2026-12-06"
  },
@@ -3883,6 +4083,11 @@
   "hash": "7bb66505f41f4fbd",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/ro/guides/asupra-caror-orase-cad-de-acord-clasamentele/": {
+  "hash": "f4d46150b7daa22e",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/ro/guides/banda-pictata-langa-trafic-rapid/": {
   "hash": "1acfb99b0250148f",
@@ -3914,6 +4119,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/ro/guides/cat-de-prietenos-cu-bicicleta-e-cartierul-meu/": {
+  "hash": "2221d03ca9c43647",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/ro/guides/cat-dureaza-drumul-cu-bicicleta/": {
   "hash": "8cd75117f0a4f306",
   "modified": "2026-12-12",
@@ -3928,6 +4138,11 @@
   "hash": "6f9c126d4f52f61b",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/ro/guides/ce-face-un-oras-prietenos-cu-bicicleta/": {
+  "hash": "ead7ffe1330c8305",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/ro/guides/ce-nu-masoara-un-scor-de-risc-pentru-biciclisti/": {
   "hash": "77e6f998a3555f60",
@@ -4009,6 +4224,16 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/ro/guides/cele-mai-bune-orase-mari-din-europa-pentru-bicicleta/": {
+  "hash": "f2cb076a14b2708f",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/ro/guides/cele-mai-bune-orase-mici-din-europa-pentru-bicicleta/": {
+  "hash": "b01eef3126419021",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/ro/guides/cu-cat-e-mai-lung-un-traseu-cu-risc-mai-mic/": {
   "hash": "34eb3fcba0b592d8",
   "modified": "2026-12-08",
@@ -4028,6 +4253,11 @@
   "hash": "e5d4145310a62c41",
   "modified": "2026-12-08",
   "published": "2026-12-07"
+ },
+ "/ro/guides/cum-imi-dau-seama-daca-orasul-meu-e-prietenos-cu-bicicleta/": {
+  "hash": "9c310c65be8848c9",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/ro/guides/cum-pedalez-in-siguranta/": {
   "hash": "ac449d7d1baa7130",
@@ -4119,6 +4349,11 @@
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
+ "/ro/guides/oras-cu-multe-piste-de-biciclete-prietenos-cu-bicicleta/": {
+  "hash": "4ee32a771fa432f0",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
  "/ro/guides/oras-sus-in-clasament-fiindca-nu-pedaleaza-nimeni/": {
   "hash": "cf55f2df81dfb2d6",
   "modified": "2026-12-08",
@@ -4188,6 +4423,21 @@
   "hash": "14afe8e1d6dab9a5",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/ro/guides/top-10-orase-pentru-bicicleta-din-europa/": {
+  "hash": "2aed704809c66b66",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/ro/guides/top-30-orase-pentru-bicicleta-din-europa/": {
+  "hash": "5ba99954fd481cf7",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
+ },
+ "/ro/guides/top-50-orase-pentru-bicicleta-din-europa/": {
+  "hash": "40c14f55957a1ed8",
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/ro/guides/traseu-bun-cu-bicicleta-spre-munca/": {
   "hash": "7bdf1ebc029ef5de",
