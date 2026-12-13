@@ -8,6 +8,11 @@ const HOME_LINK = '</llms.txt>; rel="describedby"; type="text/plain", </methodol
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // Plain http used to answer 200, so search engines indexed every page twice. Local dev stays on http.
+    if (url.protocol === 'http:' && url.hostname !== 'localhost' && url.hostname !== '127.0.0.1') {
+      url.protocol = 'https:';
+      return Response.redirect(url.toString(), 301);
+    }
     // Markdown only when the client ranks it above HTML; a crawler that merely lists it must still get the page.
     const accept = (request.headers.get('Accept') || '').toLowerCase();
     const q = (type) => {
