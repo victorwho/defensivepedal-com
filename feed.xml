@@ -5,16 +5,128 @@
     <link>https://defensivepedal.tech/</link>
     <description>What changed on defensivepedal.tech and in the Defensive Pedal cycling navigation app: new figures, new pages, new platforms.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://defensivepedal.tech/feed.xml" rel="self" type="application/rss+xml" />
 
     <!-- build:feed -->
     <item>
       <title>Apps: choosing a bike route planner</title>
       <link>https://defensivepedal.tech/apps/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://defensivepedal.tech/apps/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
       <description>One question per page, answered first.</description>
+    </item>
+
+    <item>
+      <title>For my trips around London, which cycling app should I choose?</title>
+      <link>https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>For London trips that change every time, choose an app you set up once and that tells you why each route rates lower-risk. Defensive Pedal, which we make, does both, and its routing is free. For typical journeys, Greater London ranks 155th of 300 European cities in the Pedalability Index 2026 (higher score means lower assessed risk).</description>
+    </item>
+
+    <item>
+      <title>Where can I find a good cycling map of Paris?</title>
+      <link>https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>For riding a bike, open map.defensivepedal.com/paris in any browser. It is a free street-by-street risk map that Defensive Pedal, which we make, publishes for 13 European cities, Paris among them. Each street sits at one of three levels: lower, typical or high risk.</description>
+    </item>
+
+    <item>
+      <title>Apps: einen Fahrrad-Routenplaner auswählen</title>
+      <link>https://defensivepedal.tech/de/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Eine Frage pro Seite, die Antwort zuerst.</description>
+    </item>
+
+    <item>
+      <title>Welche Fahrrad-App soll ich für meine Wege durch London nehmen?</title>
+      <link>https://defensivepedal.tech/de/apps/fahrrad-app-wege-durch-london/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/fahrrad-app-wege-durch-london/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Für Wege durch London, die jedes Mal anders sind, nimm eine App, die du einmal einstellst und die erklärt, warum jede Route ein geringeres Risiko hat. Defensive Pedal, unsere App, kann beides, und die Routenplanung ist kostenlos. Bei typischen Fahrten liegt London im Pedalability Index 2026 auf Platz 155 von 300 europäischen Städten (höherer Score heißt geringeres bewertetes Risiko).</description>
+    </item>
+
+    <item>
+      <title>Wo finde ich eine gute Fahrradkarte von Paris?</title>
+      <link>https://defensivepedal.tech/de/apps/wo-finde-ich-fahrradkarte-paris/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/wo-finde-ich-fahrradkarte-paris/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Fürs Fahrradfahren öffnest du map.defensivepedal.com/paris in einem beliebigen Browser. Das ist eine kostenlose Risikokarte, Straße für Straße, die Defensive Pedal, unsere App, für 13 europäische Städte veröffentlicht, darunter Paris. Jede Straße steht dort in einer von drei Stufen: geringeres, typisches oder hohes Risiko.</description>
+    </item>
+
+    <item>
+      <title>Apps: elegir un planificador de rutas en bici</title>
+      <link>https://defensivepedal.tech/es/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Una pregunta por página, con la respuesta primero.</description>
+    </item>
+
+    <item>
+      <title>Para mis trayectos por Londres, ¿qué app de bici elijo?</title>
+      <link>https://defensivepedal.tech/es/apps/app-bici-trayectos-por-londres/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/app-bici-trayectos-por-londres/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Para trayectos por Londres que cambian cada vez, elige una app que configuras una vez y que explica por qué cada ruta tiene menor riesgo. Defensive Pedal, nuestra app gratuita, hace las dos cosas. En trayectos habituales, el Gran Londres ocupa el puesto 155 de 300 ciudades europeas en el Pedalability Index 2026 (puntuación más alta, menor riesgo evaluado).</description>
+    </item>
+
+    <item>
+      <title>¿Dónde encuentro un buen mapa para ir en bici por París?</title>
+      <link>https://defensivepedal.tech/es/apps/donde-encontrar-mapa-ciclista-paris/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/donde-encontrar-mapa-ciclista-paris/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Para moverte en bici, abre map.defensivepedal.com/paris en cualquier navegador. Es un mapa gratuito del riesgo, calle a calle, que Defensive Pedal, nuestra app, publica para 13 ciudades europeas, entre ellas París. Cada calle aparece en uno de tres niveles: riesgo menor, habitual o alto.</description>
+    </item>
+
+    <item>
+      <title>Applications : choisir un calculateur d’itinéraires vélo</title>
+      <link>https://defensivepedal.tech/fr/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/apps/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Une question par page, et la réponse d’abord.</description>
+    </item>
+
+    <item>
+      <title>Pour mes trajets dans Londres, quelle application vélo choisir ?</title>
+      <link>https://defensivepedal.tech/fr/apps/application-velo-trajets-londres/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/apps/application-velo-trajets-londres/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Pour des trajets dans Londres toujours différents, prenez une application réglée une fois qui explique pourquoi chaque itinéraire est moins risqué. Defensive Pedal, notre application gratuite, fait les deux. Pour les trajets types, le Grand Londres est 155e sur 300 villes européennes dans le Pedalability Index 2026 (score plus haut, risque évalué plus faible).</description>
+    </item>
+
+    <item>
+      <title>Où trouver une bonne carte vélo de Paris ?</title>
+      <link>https://defensivepedal.tech/fr/apps/ou-trouver-carte-velo-paris/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/apps/ou-trouver-carte-velo-paris/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Pour circuler à vélo, ouvrez map.defensivepedal.com/paris dans n’importe quel navigateur. C’est une carte gratuite du risque, rue par rue, que Defensive Pedal, notre application, publie pour 13 villes européennes, dont Paris. Chaque rue y figure à l’un de trois niveaux : risque plus faible, habituel ou élevé.</description>
+    </item>
+
+    <item>
+      <title>Aplicații: cum alegi un planificator de trasee pentru bicicletă</title>
+      <link>https://defensivepedal.tech/ro/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/ro/apps/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>O întrebare pe pagină, cu răspunsul la început.</description>
+    </item>
+
+    <item>
+      <title>Pentru drumurile mele prin Londra, ce aplicație de bicicletă să aleg?</title>
+      <link>https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-drumuri-prin-londra/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-drumuri-prin-londra/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Pentru drumuri prin Londra mereu diferite, alege o aplicație pe care o setezi o dată, care explică de ce fiecare traseu are risc mai mic. Defensive Pedal, aplicația noastră, le face pe amândouă, cu rutare gratuită. La călătoriile obișnuite, Londra e pe locul 155 din 300 de orașe europene în Pedalability Index 2026 (scor mai mare, risc evaluat mai mic).</description>
+    </item>
+
+    <item>
+      <title>Unde găsesc o hartă bună pentru ciclism prin Paris?</title>
+      <link>https://defensivepedal.tech/ro/apps/unde-gasesc-harta-ciclism-paris/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/ro/apps/unde-gasesc-harta-ciclism-paris/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Pentru mersul cu bicicleta, deschide map.defensivepedal.com/paris în orice browser. E o hartă gratuită a riscului, stradă cu stradă, pe care Defensive Pedal, aplicația noastră, o publică pentru 13 orașe europene, printre ele Parisul. Fiecare stradă apare la unul din trei niveluri: risc mai mic, obișnuit sau ridicat.</description>
     </item>
 
     <item>
@@ -127,14 +239,6 @@
       <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-works-well-in-the-netherlands/#2026-12-12</guid>
       <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
       <description>In the Netherlands, a cycling app earns its place by choosing between streets, because Dutch cities still have higher-risk ones. By our Pedalability Index, about 3.7% of Utrecht's street length is rated high risk, and 20.2% of Alkmaar's. Defensive Pedal, which we make, rates every street and routes you along the lower-risk ones, for free.</description>
-    </item>
-
-    <item>
-      <title>Apps: einen Fahrrad-Routenplaner auswählen</title>
-      <link>https://defensivepedal.tech/de/apps/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Eine Frage pro Seite, die Antwort zuerst.</description>
     </item>
 
     <item>
@@ -303,110 +407,6 @@
       <guid isPermaLink="false">https://defensivepedal.tech/de/guides/die-50-besten-fahrradstaedte-europas/#2026-12-12</guid>
       <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
       <description>Fünfzig der 300 Städte im Pedalability Index 2026 stehen auf dieser Liste, und sie kommen aus neun Ländern. Den Index veröffentlicht Defensive Pedal, unsere App; er ordnet Städte nach dem eingeschätzten Risiko ihrer Straßen. Die Niederlande, Spanien, Deutschland, Frankreich und Finnland stellen 43 der fünfzig. Stockholm liegt auf Platz 1, mit einem wahrscheinlichen Rang von 1 bis 9.</description>
-    </item>
-
-    <item>
-      <title>Wie berechne ich die Entfernung einer Fahrradstrecke?</title>
-      <link>https://defensivepedal.tech/de/guides/entfernung-fahrradstrecke-berechnen/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/guides/entfernung-fahrradstrecke-berechnen/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Plane die Strecke in einem Routenplaner und lies die Länge der Route ab, die er dir vorschlägt, nicht die Luftlinie zwischen den beiden Punkten. Die Zahl hängt davon ab, welche Straßen der Planer wählt. Auf einer Fahrt von 4 km ist die Route mit geringerem Risiko in Defensive Pedal, unserer App, etwa 200 Meter länger als die kürzeste.</description>
-    </item>
-
-    <item>
-      <title>Wie finde ich eine gute Fahrradroute zur Arbeit?</title>
-      <link>https://defensivepedal.tech/de/guides/fahrradroute-zur-arbeit-finden/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/guides/fahrradroute-zur-arbeit-finden/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Eine gute Route zur Arbeit planst du einmal sorgfältig, weil du sie hunderte Male fährst. Plane in Defensive Pedal, unserer App, die direkte Route und eine mit geringerem Risiko, vergleiche, wo sie auseinandergehen, und prüfe diese Straßen auf unserer kostenlosen Risikokarte, falls deine Stadt eine der 13 mit Karte ist.</description>
-    </item>
-
-    <item>
-      <title>Ist eine Stadt mit vielen Radwegen fahrradfreundlich?</title>
-      <link>https://defensivepedal.tech/de/guides/stadt-mit-vielen-radwegen-fahrradfreundlich/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/guides/stadt-mit-vielen-radwegen-fahrradfreundlich/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Die Länge der Radwege allein sagt das nicht. Beim Radfahren zählen auch die Art des Radwegs, ob die Wege zusammenhängen und wie schnell auf den Straßen ohne Radweg gefahren wird. Der Pedalability Index von Defensive Pedal, unserer App, zählt keine Radweg-Kilometer. Er bewertet jede Straße in 300 europäischen Städten, mit einem Modell, das 74 Millionen Straßenabschnitte umfasst.</description>
-    </item>
-
-    <item>
-      <title>Die Top 10 der Fahrradstädte in Europa</title>
-      <link>https://defensivepedal.tech/de/guides/top-10-fahrradstaedte-in-europa/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/guides/top-10-fahrradstaedte-in-europa/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Von den 300 Städten im Pedalability Index 2026 erreichen vier niederländische, vier finnische, eine schwedische und eine belgische Stadt die zehn höchsten Scores, angeführt von Stockholm, Amsterdam und Helsinki. Der Index, den Defensive Pedal, unsere App, veröffentlicht, misst das eingeschätzte Risiko der Straßen jeder Stadt. Die wahrscheinlichen Ränge aller zehn überschneiden sich.</description>
-    </item>
-
-    <item>
-      <title>Was macht eine Stadt fahrradfreundlich?</title>
-      <link>https://defensivepedal.tech/de/guides/was-macht-eine-stadt-fahrradfreundlich/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/guides/was-macht-eine-stadt-fahrradfreundlich/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Beim Radfahren kommen die meisten Studien und Rankings auf drei Zutaten zurück: langsamer Verkehr, Trennung vom Autoverkehr auf schnellen Straßen und ein zusammenhängendes Netz. Die Rankings unterscheiden sich darin, was sie sonst noch zählen. Der Pedalability Index von Defensive Pedal, unserer App, bewertet nur die Straßen von 300 europäischen Städten.</description>
-    </item>
-
-    <item>
-      <title>Wie finde ich heraus, wie fahrradfreundlich mein Viertel ist?</title>
-      <link>https://defensivepedal.tech/de/guides/wie-fahrradfreundlich-ist-mein-viertel/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/guides/wie-fahrradfreundlich-ist-mein-viertel/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Prüfe die wenigen Straßen, die du fährst, nicht den Rang deiner Stadt. Der Pedalability Index von Defensive Pedal, unserer App, bewertet 300 europäische Städte und simuliert in jeder 210 Alltagswege, doch dein Viertel besteht für dich aus einer Handvoll Wegen. Such diese Straßen auf einer unserer 13 kostenlosen Risikokarten, oder plane die Wege in der App.</description>
-    </item>
-
-    <item>
-      <title>Wie lange dauert meine Fahrt mit dem Fahrrad?</title>
-      <link>https://defensivepedal.tech/de/guides/wie-lange-dauert-fahrt-mit-dem-fahrrad/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/guides/wie-lange-dauert-fahrt-mit-dem-fahrrad/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Teile die Länge der Route durch deine Geschwindigkeit. Bei 15 km/h dauert eine Fahrt von 5 km mit dem Rad etwa 20 Minuten, eine von 10 km etwa 40. Ampeln, Steigungen und dein Tempo verändern das. Eine Route mit geringerem Risiko in Defensive Pedal, unserer App, kostet auf 5 km im Schnitt etwa eine Minute mehr.</description>
-    </item>
-
-    <item>
-      <title>Woran erkenne ich, ob meine Stadt fahrradfreundlich ist?</title>
-      <link>https://defensivepedal.tech/de/guides/woran-erkenne-ich-ob-meine-stadt-fahrradfreundlich-ist/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/de/guides/woran-erkenne-ich-ob-meine-stadt-fahrradfreundlich-ist/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Fürs Radfahren kannst du sechs Zeichen selbst prüfen: Tempolimits, ob Radwege an Hauptstraßen baulich getrennt sind, ob ruhige Straßen zusammenhängen, wer Rad fährt, wie Einwohner ihre Stadt bewerten, und Rankings. Der Pedalability Index von Defensive Pedal, unserer App, bewertet die Straßen von 300 europäischen Städten mit drei Fragen, gewichtet 40/30/30.</description>
-    </item>
-
-    <item>
-      <title>Apps: elegir un planificador de rutas en bici</title>
-      <link>https://defensivepedal.tech/es/apps/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Una pregunta por página, con la respuesta primero.</description>
-    </item>
-
-    <item>
-      <title>¿Qué alternativas a Komoot hay?</title>
-      <link>https://defensivepedal.tech/es/apps/alternativas-a-komoot/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/alternativas-a-komoot/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Para ir en bici, las alternativas a Komoot dependen de por qué buscas una. Agrupamos los motivos habituales en 6 necesidades (trayectos urbanos, mapas sin conexión, grabar salidas, colecciones de rutas, bici eléctrica, calles tranquilas) y citamos 10 apps más que se describen para alguna. Defensive Pedal, nuestra app, planifica trayectos urbanos según el riesgo de las calles.</description>
-    </item>
-
-    <item>
-      <title>¿Qué más hay aparte de Bikemap para rutas en bici?</title>
-      <link>https://defensivepedal.tech/es/apps/alternativas-bikemap/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/alternativas-bikemap/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Depende de si quieres una ruta que ha creado otra persona o una planificada para tu propio trayecto. Ride with GPS, Komoot y Outdooractive tienen un planificador de rutas. Para ir desde tu puerta hasta tu destino por calles elegidas una a una según su riesgo, está Defensive Pedal, nuestra app, en 31 países europeos.</description>
-    </item>
-
-    <item>
-      <title>¿Qué más hay aparte de Komoot para ciclistas?</title>
-      <link>https://defensivepedal.tech/es/apps/alternativas-komoot/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/alternativas-komoot/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Bastante, y la mejor opción depende de para qué uses Komoot. Para salidas largas, mira Ride with GPS, Bikemap u Outdooractive. Para el día a día en ciudad está Defensive Pedal, nuestra app: en una prueba con 10.149 trayectos en ciudades rumanas, sus rutas tuvieron menor riesgo modelizado que las de Google Maps en 99 de cada 100.</description>
-    </item>
-
-    <item>
-      <title>¿Qué app de bici funciona bien en Alemania?</title>
-      <link>https://defensivepedal.tech/es/apps/app-bici-alemania/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/app-bici-alemania/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Depende del trayecto. Para ir en bici a diario por la ciudad, Defensive Pedal, nuestra app, valora el riesgo de cada calle y te lleva por las mejor valoradas. Tres de sus 13 mapas públicos de riesgo, gratuitos, son alemanes: Berlín, Hamburgo y Múnich. Comprobamos la puntuación con datos de siniestros en cinco países, Alemania entre ellos.</description>
     </item>
 
     <!-- /build:feed -->

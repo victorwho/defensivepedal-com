@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://defensivepedal.tech/apps/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -362,6 +362,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-tourists-in-spain/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/fahrrad-app-wege-durch-london/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-bici-trayectos-por-londres/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-trajets-londres/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-drumuri-prin-londra/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/defensive-pedal-100-risikofaktoren-vs-karten-apps/" />
@@ -712,6 +722,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/where-to-find-bike-routing-app/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/wo-finde-ich-fahrradkarte-paris/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/donde-encontrar-mapa-ciclista-paris/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/ou-trouver-carte-velo-paris/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/unde-gasesc-harta-ciclism-paris/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/apps/where-to-pay-for-routing-app/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/wo-bezahle-ich-routing-app/" />
@@ -823,7 +843,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/apps/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -1232,6 +1252,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-tourists-in-spain/" />
   </url>
   <url>
+    <loc>https://defensivepedal.tech/de/apps/fahrrad-app-wege-durch-london/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/fahrrad-app-wege-durch-london/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-bici-trayectos-por-londres/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-trajets-londres/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-drumuri-prin-londra/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/" />
+  </url>
+  <url>
     <loc>https://defensivepedal.tech/de/apps/fahrrad-navi-app-offline/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/fahrrad-navi-app-offline/" />
@@ -1620,6 +1650,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/ou-trouver-application-calcul-itineraire-velo/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-rutare-bicicleta/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/where-to-find-bike-routing-app/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/de/apps/wo-finde-ich-fahrradkarte-paris/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/wo-finde-ich-fahrradkarte-paris/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/donde-encontrar-mapa-ciclista-paris/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/ou-trouver-carte-velo-paris/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/unde-gasesc-harta-ciclism-paris/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/apps/wo-finde-ich-fahrradrouten-app/</loc>
@@ -2383,7 +2423,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/apps/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -2560,6 +2600,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-itineraire-ombrage-canicule/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-traseu-la-umbra-canicula/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/bike-app-shaded-route-hot-days/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/es/apps/app-bici-trayectos-por-londres/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/fahrrad-app-wege-durch-london/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-bici-trayectos-por-londres/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-trajets-londres/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-drumuri-prin-londra/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/apps/app-bici-turista-espana/</loc>
@@ -2880,6 +2930,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/ou-trouver-application-itineraires-velo/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-trasee-bicicleta/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/where-to-find-bike-route-app/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/es/apps/donde-encontrar-mapa-ciclista-paris/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/wo-finde-ich-fahrradkarte-paris/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/donde-encontrar-mapa-ciclista-paris/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/ou-trouver-carte-velo-paris/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/unde-gasesc-harta-ciclism-paris/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/apps/donde-pago-app-rutas/</loc>
@@ -3943,7 +4003,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -4270,6 +4330,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-touriste-espagne/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-turist-spania/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-tourists-in-spain/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/fr/apps/application-velo-trajets-londres/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/fahrrad-app-wege-durch-london/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-bici-trayectos-por-londres/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-trajets-londres/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-drumuri-prin-londra/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/application-velotaf-londres/</loc>
@@ -4660,6 +4730,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/ou-trouver-application-velotaf/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-naveta-bicicleta/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/where-to-find-bike-commuting-app/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/fr/apps/ou-trouver-carte-velo-paris/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/wo-finde-ich-fahrradkarte-paris/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/donde-encontrar-mapa-ciclista-paris/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/ou-trouver-carte-velo-paris/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/unde-gasesc-harta-ciclism-paris/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/pourquoi-application-grands-boulevards-paris/</loc>
@@ -6257,7 +6337,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/apps/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -6354,6 +6434,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-change-mon-itineraire-londres/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatia-imi-schimba-traseul-londra/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/app-keeps-changing-my-route-london/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-drumuri-prin-londra/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/fahrrad-app-wege-durch-london/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/app-bici-trayectos-por-londres/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-velo-trajets-londres/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-drumuri-prin-londra/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/cycling-app-for-trips-around-london/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/apps/aplicatie-bicicleta-franta/</loc>
@@ -7064,6 +7154,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/ou-trouver-application-itineraires-velo/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/unde-gasesc-aplicatie-trasee-bicicleta/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/where-to-find-bike-route-app/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/ro/apps/unde-gasesc-harta-ciclism-paris/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/wo-finde-ich-fahrradkarte-paris/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/donde-encontrar-mapa-ciclista-paris/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/ou-trouver-carte-velo-paris/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/unde-gasesc-harta-ciclism-paris/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/where-to-find-cycling-map-paris/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/apps/unde-platesc-aplicatie-rutare/</loc>

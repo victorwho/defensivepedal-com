@@ -15,8 +15,8 @@
   "published": "2026-12-07"
  },
  "/apps/": {
-  "hash": "e61936f1d5faf605",
-  "modified": "2026-12-12",
+  "hash": "b8890118c6e6daed",
+  "modified": "2026-12-14",
   "published": "2026-12-04"
  },
  "/apps/alternatives-to-komoot/": {
@@ -194,6 +194,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-06"
  },
+ "/apps/cycling-app-for-trips-around-london/": {
+  "hash": "caf126bf4e080d5f",
+  "modified": "2026-12-14",
+  "published": "2026-12-14"
+ },
  "/apps/defensive-pedal-100-risk-factors-vs-mapping-apps/": {
   "hash": "370f0a92a39cff34",
   "modified": "2026-12-07",
@@ -369,6 +374,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-04"
  },
+ "/apps/where-to-find-cycling-map-paris/": {
+  "hash": "9eebe10735485d68",
+  "modified": "2026-12-14",
+  "published": "2026-12-14"
+ },
  "/apps/where-to-pay-for-routing-app/": {
   "hash": "ce1faf04cb50ad9c",
   "modified": "2026-12-07",
@@ -430,8 +440,8 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "d3782312b03b9770",
-  "modified": "2026-12-12",
+  "hash": "8a604ac43222a793",
+  "modified": "2026-12-14",
   "published": "2026-12-04"
  },
  "/de/apps/alternativen-zu-komoot/": {
@@ -634,6 +644,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-06"
  },
+ "/de/apps/fahrrad-app-wege-durch-london/": {
+  "hash": "df1a770b4f14eccd",
+  "modified": "2026-12-14",
+  "published": "2026-12-14"
+ },
  "/de/apps/fahrrad-navi-app-offline/": {
   "hash": "190cd250532ef3ee",
   "modified": "2026-12-08",
@@ -828,6 +843,11 @@
   "hash": "e14ded57a5c14311",
   "modified": "2026-12-07",
   "published": "2026-12-04"
+ },
+ "/de/apps/wo-finde-ich-fahrradkarte-paris/": {
+  "hash": "882b91bbe4414760",
+  "modified": "2026-12-14",
+  "published": "2026-12-14"
  },
  "/de/apps/wo-finde-ich-fahrradrouten-app/": {
   "hash": "2c35b57bf16e7860",
@@ -1220,8 +1240,8 @@
   "published": "2026-12-07"
  },
  "/es/apps/": {
-  "hash": "d0d3038fd036d204",
-  "modified": "2026-12-12",
+  "hash": "32ee98268263440b",
+  "modified": "2026-12-14",
   "published": "2026-12-04"
  },
  "/es/apps/ademas-de-google-maps-para-la-bici/": {
@@ -1308,6 +1328,11 @@
   "hash": "a38df23b167a5a94",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/es/apps/app-bici-trayectos-por-londres/": {
+  "hash": "ffe9e13e37b2fbd7",
+  "modified": "2026-12-14",
+  "published": "2026-12-14"
  },
  "/es/apps/app-bici-turista-espana/": {
   "hash": "a072cb7e85bb60ab",
@@ -1468,6 +1493,11 @@
   "hash": "35f32f058452ad19",
   "modified": "2026-12-07",
   "published": "2026-12-04"
+ },
+ "/es/apps/donde-encontrar-mapa-ciclista-paris/": {
+  "hash": "89d1ce42ae5d7eb2",
+  "modified": "2026-12-14",
+  "published": "2026-12-14"
  },
  "/es/apps/donde-pago-app-rutas/": {
   "hash": "c2571ba4d13d781a",
@@ -2005,8 +2035,8 @@
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "5d8a1fbe124a26da",
-  "modified": "2026-12-12",
+  "hash": "05dcc61933df67fb",
+  "modified": "2026-12-14",
   "published": "2026-12-04"
  },
  "/fr/apps/alternatives-a-komoot/": {
@@ -2168,6 +2198,11 @@
   "hash": "cad16becabefc799",
   "modified": "2026-12-08",
   "published": "2026-12-06"
+ },
+ "/fr/apps/application-velo-trajets-londres/": {
+  "hash": "4ef2627f4e1a857b",
+  "modified": "2026-12-14",
+  "published": "2026-12-14"
  },
  "/fr/apps/application-velotaf-londres/": {
   "hash": "5d5149bae979400b",
@@ -2363,6 +2398,11 @@
   "hash": "d16d717db866fefd",
   "modified": "2026-12-07",
   "published": "2026-12-04"
+ },
+ "/fr/apps/ou-trouver-carte-velo-paris/": {
+  "hash": "87aa329ca08421d1",
+  "modified": "2026-12-14",
+  "published": "2026-12-14"
  },
  "/fr/apps/pourquoi-application-grands-boulevards-paris/": {
   "hash": "78c69e3da57804c1",
@@ -3665,8 +3705,8 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "9d235e5f3b5ed928",
-  "modified": "2026-12-12",
+  "hash": "57cf0c9b67e21510",
+  "modified": "2026-12-14",
   "published": "2026-12-04"
  },
  "/ro/apps/alternative-bikemap/": {
@@ -3713,6 +3753,11 @@
   "hash": "07bba53ea18f7c07",
   "modified": "2026-12-08",
   "published": "2026-12-06"
+ },
+ "/ro/apps/aplicatie-bicicleta-drumuri-prin-londra/": {
+  "hash": "22bbe95d90b748e5",
+  "modified": "2026-12-14",
+  "published": "2026-12-14"
  },
  "/ro/apps/aplicatie-bicicleta-franta/": {
   "hash": "d477a55317433919",
@@ -4068,6 +4113,11 @@
   "hash": "511d1c61514586fa",
   "modified": "2026-12-07",
   "published": "2026-12-04"
+ },
+ "/ro/apps/unde-gasesc-harta-ciclism-paris/": {
+  "hash": "dc83fc0cb1d8d206",
+  "modified": "2026-12-14",
+  "published": "2026-12-14"
  },
  "/ro/apps/unde-platesc-aplicatie-rutare/": {
   "hash": "12b761ff07b4df99",
