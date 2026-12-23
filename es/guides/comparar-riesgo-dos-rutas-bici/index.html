@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Victor Rotariu" />
+  <title>¿Cómo comparo el riesgo de dos rutas en bici?</title>
+  <meta name="description" content="Compara las calles que usa cada ruta, no su longitud ni cuántos carriles bici tiene. El riesgo de una ruta es el de sus calles, sumado a lo largo del recorrido. Defensive Pedal, nuestra app, sitúa cada calle en uno de tres niveles, y en 13 ciudades puedes revisar las dos rutas en un mapa gratuito." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://defensivepedal.tech/es/guides/comparar-riesgo-dos-rutas-bici/" />
+  <link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/zwei-fahrradrouten-nach-risiko-vergleichen/" />
+  <link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/how-to-compare-two-bike-routes-for-risk/" />
+  <link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/comparar-riesgo-dos-rutas-bici/" />
+  <link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/comparer-risque-deux-itineraires-velo/" />
+  <link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/cum-compar-riscul-a-doua-trasee/" />
+  <link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-to-compare-two-bike-routes-for-risk/" />
+  <link rel="alternate" type="application/rss+xml" title="Defensive Pedal updates" href="https://defensivepedal.tech/feed.xml" />
+  <link rel="icon" href="/app_icon_23Apr26_v1.png" type="image/png" />
+  <meta property="og:type" content="article" />
+  <meta property="article:modified_time" content="2026-12-23T00:00:00Z" />
+  <meta property="og:title" content="¿Cómo comparo el riesgo de dos rutas en bici?" />
+  <meta property="og:description" content="Compara las calles que usa cada ruta, no su longitud ni cuántos carriles bici tiene. El riesgo de una ruta es el de sus calles, sumado a lo largo del recorrido. Defensive Pedal, nuestra app, sitúa cada calle en uno de tres niveles, y en 13 ciudades puedes revisar las dos rutas en un mapa gratuito." />
+  <meta property="og:url" content="https://defensivepedal.tech/es/guides/comparar-riesgo-dos-rutas-bici/" />
+  <meta property="og:image" content="https://defensivepedal.tech/feature%20graphic_8May26.png" />
+  <meta name="last-modified" content="2026-12-23" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <link rel="stylesheet" href="/answers.css?v=3" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://defensivepedal.tech/#organization",
+      "name": "Defensive Pedal",
+      "legalName": "Antifragil SRL",
+      "url": "https://defensivepedal.tech/",
+      "logo": "https://defensivepedal.tech/app_icon_23Apr26_v1.png",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://defensivepedal.tech/#founder",
+        "name": "Victor Rotariu",
+        "sameAs": [
+          "https://www.linkedin.com/in/victorrotariu/",
+          "https://github.com/victorwho"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/defensive-pedal/",
+        "https://www.instagram.com/defensive.pedal/",
+        "https://www.facebook.com/defensive.pedal/",
+        "https://play.google.com/store/apps/details?id=com.defensivepedal.mobile",
+        "https://apps.apple.com/ro/app/defensive-pedal/id6778694757"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://defensivepedal.tech/es/guides/comparar-riesgo-dos-rutas-bici/#article",
+      "headline": "¿Cómo comparo el riesgo de dos rutas en bici?",
+      "description": "Compara las calles que usa cada ruta, no su longitud ni cuántos carriles bici tiene. El riesgo de una ruta es el de sus calles, sumado a lo largo del recorrido. Defensive Pedal, nuestra app, sitúa cada calle en uno de tres niveles, y en 13 ciudades puedes revisar las dos rutas en un mapa gratuito.",
+      "inLanguage": "es",
+      "mainEntityOfPage": "https://defensivepedal.tech/es/guides/comparar-riesgo-dos-rutas-bici/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://defensivepedal.tech/#founder",
+        "name": "Victor Rotariu",
+        "sameAs": [
+          "https://www.linkedin.com/in/victorrotariu/",
+          "https://github.com/victorwho"
+        ]
+      },
+      "publisher": {
+        "@id": "https://defensivepedal.tech/#organization"
+      },
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://defensivepedal.tech/es/guides/comparar-riesgo-dos-rutas-bici/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo comparo el riesgo de dos rutas en bici?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compara las calles que usa cada ruta, no su longitud ni cuántos carriles bici tiene. El riesgo de una ruta es el de sus calles, sumado a lo largo del recorrido. Defensive Pedal, nuestra app, sitúa cada calle en uno de tres niveles, y en 13 ciudades puedes revisar las dos rutas en un mapa gratuito."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué comparo entre las dos rutas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cuánto recorre cada una por calles de riesgo alto. En nuestro modelo, la velocidad y el volumen del tráfico son los que más pesan, y las calles que valora con más riesgo suelen tener un límite de 50 km/h o más, varios carriles, mucho tráfico y camiones. Una ruta que cruza una avenida pasa por ella unos pocos metros; una ruta que la sigue se queda en ella todo el tramo. Así que apunta, para cada ruta, los tramos por vías grandes y rápidas y cuánto mide cada uno, más o menos. Nuestra guía sobre cómo se suma el riesgo de una ruta explica la cuenta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Y si una ruta va por la avenida y la otra por un carril bici?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Entonces fíjate en qué tipo de vía es. Una vía ciclista separada de los coches por un bordillo o una barrera recibe el mayor crédito en nuestro modelo. Junto a una avenida, se valora aparte y suele tener riesgo bajo, aunque la calzada de al lado tenga riesgo alto; mira las calles con un carril bici separado al lado. Un carril pintado ayuda en una calle de 30 a 40 km/h, pero cuenta poco junto a tráfico rápido. Un camino sin coches, lejos de la calzada, también suele tener menor riesgo, aunque no siempre: las pendientes fuertes, un firme en mal estado o la prohibición de circular en bici lo suben, como explica nuestra guía sobre los caminos sin coches. Una ruta por un camino vuelve a salir a la calle en cada extremo, así que cuenta también esos tramos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo reviso las dos rutas calle a calle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En 13 ciudades, entre ellas Madrid, Berlín y París, abre el mapa gratuito de riesgo en map.defensivepedal.com. Sigue cada ruta y apunta por dónde pasa por calles de riesgo alto y durante cuánta distancia. En el resto, dale a la app, que funciona en 31 países europeos, el mismo origen y el mismo destino. Planifica su propia ruta y explica por qué tiene menor riesgo; compara las calles que elige con tus dos opciones. Tú decides cuánto rodeo aceptas por una calle más tranquila."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué no puede decirme la valoración sobre las dos rutas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo que cambia a lo largo del día. Nuestro modelo de tráfico no tiene en cuenta la hora, así que una calle tiene la misma valoración en hora punta que a medianoche. Los cruces son la otra laguna. El tipo de cruce entra en cada valoración, pero nuestra comprobación con datos de siniestros no pudo confirmar allí la relación de la puntuación con las lesiones graves (1.320 puntos). Esa comprobación usó datos oficiales de siniestros de Alemania, Suiza, Bélgica, Francia y España. En las vías que la puntuación peor valora, los ciclistas sufrieron lesiones graves aproximadamente el doble de veces por trayecto que en las que mejor valora. Fuera de esos cinco países, también en el Reino Unido, la puntuación no se ha comprobado con datos de siniestros."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://defensivepedal.tech/es/guides/comparar-riesgo-dos-rutas-bici/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://defensivepedal.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías",
+          "item": "https://defensivepedal.tech/es/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "¿Cómo comparo el riesgo de dos rutas en bici?",
+          "item": "https://defensivepedal.tech/es/guides/comparar-riesgo-dos-rutas-bici/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Umami analytics --><script defer src="https://cloud.umami.is/script.js" data-website-id="2201d96e-6770-41c0-a4e4-58438afda362"></script>
+</head>
+<body>
+  <header class="nav is-scrolled">
+    <div class="container nav__inner">
+      <a href="/" class="nav__logo" aria-label="Defensive Pedal">
+        <img src="/logo_yellow.png" alt="Defensive Pedal" width="160" height="40" />
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="/pedalability-index/" class="nav__index">Pedalability Index</a>
+        <a href="/es/guides/">Guías</a>
+        <a href="/es/apps/">Apps</a>
+        <a href="/methodology">Metodología</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="/" class="btn btn--install btn--sm">Descargar la app</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="answer">
+    <article class="answer-doc">
+      <nav class="answer-crumbs" aria-label="Breadcrumb"><a href="/es/guides/">Guías</a> › ¿Cómo comparo el riesgo de dos rutas en bici?</nav>
+      <h1>¿Cómo comparo el riesgo de dos rutas en bici?</h1>
+      <p>Compara las calles que usa cada ruta, no su longitud ni cuántos carriles bici tiene. El riesgo de una ruta es el de sus calles, sumado a lo largo del recorrido. Defensive Pedal, nuestra app, sitúa cada calle en uno de tres niveles, y en 13 ciudades puedes revisar las dos rutas en un mapa gratuito.</p>
+      <p class="meta">Actualizado el <time datetime="2026-12-23">23 de diciembre de 2026</time> · Victor Rotariu · <a href="/methodology">Cómo se calcula la puntuación</a> (en inglés)</p>
+
+      <h2>¿Qué comparo entre las dos rutas?</h2>
+      <p>Cuánto recorre cada una por calles de riesgo alto. En nuestro modelo, la velocidad y el volumen del tráfico son los que más pesan, y las calles que valora con más riesgo suelen tener un límite de 50 km/h o más, varios carriles, mucho tráfico y camiones.</p>
+      <p>Una ruta que cruza una avenida pasa por ella unos pocos metros; una ruta que la sigue se queda en ella todo el tramo. Así que apunta, para cada ruta, los tramos por vías grandes y rápidas y cuánto mide cada uno, más o menos. Nuestra guía sobre <a href="/es/guides/ruta-en-bici-mas-segura/">cómo se suma el riesgo de una ruta</a> explica la cuenta.</p>
+      <h2>¿Y si una ruta va por la avenida y la otra por un carril bici?</h2>
+      <p>Entonces fíjate en qué tipo de vía es. Una vía ciclista separada de los coches por un bordillo o una barrera recibe el mayor crédito en nuestro modelo. Junto a una avenida, se valora aparte y suele tener riesgo bajo, aunque la calzada de al lado tenga riesgo alto; mira <a href="/es/guides/calle-con-riesgo-y-carril-bici-separado/">las calles con un carril bici separado al lado</a>. Un carril pintado ayuda en una calle de 30 a 40 km/h, pero cuenta poco junto a tráfico rápido.</p>
+      <p>Un camino sin coches, lejos de la calzada, también suele tener menor riesgo, aunque no siempre: las pendientes fuertes, un firme en mal estado o la prohibición de circular en bici lo suben, como explica nuestra guía sobre <a href="/es/guides/por-que-parques-y-caminos-sin-coches-no-son-bajo-riesgo/">los caminos sin coches</a>. Una ruta por un camino vuelve a salir a la calle en cada extremo, así que cuenta también esos tramos.</p>
+      <h2>¿Cómo reviso las dos rutas calle a calle?</h2>
+      <p>En 13 ciudades, entre ellas Madrid, Berlín y París, abre el mapa gratuito de riesgo en <a href="https://map.defensivepedal.com/" target="_blank" rel="noopener">map.defensivepedal.com</a>. Sigue cada ruta y apunta por dónde pasa por calles de riesgo alto y durante cuánta distancia.</p>
+      <p>En el resto, dale a la app, que funciona en 31 países europeos, el mismo origen y el mismo destino. Planifica su propia ruta y explica por qué tiene menor riesgo; compara las calles que elige con tus dos opciones. Tú decides cuánto rodeo aceptas por una calle más tranquila.</p>
+      <h2>¿Qué no puede decirme la valoración sobre las dos rutas?</h2>
+      <p>Lo que cambia a lo largo del día. Nuestro modelo de tráfico no tiene en cuenta la hora, así que una calle tiene la misma valoración en hora punta que a medianoche.</p>
+      <p>Los cruces son la otra laguna. El tipo de cruce entra en cada valoración, pero nuestra comprobación con datos de siniestros no pudo confirmar allí la relación de la puntuación con las lesiones graves (1.320 puntos).</p>
+      <p>Esa comprobación usó datos oficiales de siniestros de Alemania, Suiza, Bélgica, Francia y España. En las vías que la puntuación peor valora, los ciclistas sufrieron lesiones graves aproximadamente el doble de veces por trayecto que en las que mejor valora. Fuera de esos cinco países, también en el Reino Unido, la puntuación no se ha comprobado con datos de siniestros.</p>
+      <h2>Lo que esta página no te dice</h2>
+      <ul>
+        <li>Nosotros hacemos Defensive Pedal, así que lee lo que dice sobre la app como la opinión de su creador.</li>
+        <li>Las notas sobre los tipos de carril describen cómo los puntúa nuestro modelo. No son efectos medidos.</li>
+        <li>Nuestra puntuación de riesgo predice la gravedad de un siniestro, no si llega a ocurrir. Nuestra comprobación con datos de siniestros confirmó su relación con las lesiones graves a lo largo de las calles; en los cruces no pudo confirmarla (1.320 puntos).</li>
+        <li>La prueba de rutas se hizo en ciudades rumanas y compara un riesgo modelizado. Solo la hicimos frente a Google Maps.</li>
+        <li>Son asociaciones, no causas. Nada demuestra todavía que cambiar la ruta de una persona cambie lo que le ocurre.</li>
+        <li>El casco, las luces y las normas de tráfico no se tratan aquí: las normas cambian de un país a otro y no tenemos datos propios sobre ellas.</li>
+      </ul>
+      <h2>Preguntas frecuentes</h2>
+      <p><strong>¿Podéis decirme cuál de dos rutas concretas de mi ciudad tiene menor riesgo?</strong> No hemos publicado comparaciones de rutas concretas. En las 13 ciudades con mapa público puedes comparar las calles tú mismo; para comparar ciudades enteras, consulta el <a href="/pedalability-index/">Pedalability Index</a> (en inglés), donde una puntuación más alta significa un riesgo evaluado menor.</p>
+      <p><strong>¿La ruta con más carriles bici es la de menor riesgo?</strong> No siempre. Depende del tipo de carril y del tráfico que tiene al lado.</p>
+      <p>Defensive Pedal calcula rutas en bici que evitan las calles de riesgo alto. Gratis en <a href="https://smartlinkg.vercel.app/get" target="_blank" rel="noopener">iPhone y Android</a>.</p>
+
+      <h2>Preguntas relacionadas</h2>
+      <ul>
+        <li><a href="/es/guides/ruta-en-bici-mas-segura/">¿Cuál es la ruta en bici más segura?</a></li>
+        <li><a href="/es/guides/calle-con-riesgo-y-carril-bici-separado/">¿Es arriesgada una calle si tiene al lado un carril bici separado?</a></li>
+        <li><a href="/es/guides/por-que-parques-y-caminos-sin-coches-no-son-bajo-riesgo/">¿Por qué algunos parques y caminos sin coches no salen como de bajo riesgo?</a></li>
+        <li><a href="/pedalability-index/">Pedalability Index 2026: 300 European cities ranked by cycling risk</a></li>
+        <li><a href="/methodology">How Defensive Pedal scores street risk</a></li>
+      </ul>
+
+      <h2>Fuentes</h2>
+      <ul>
+        <li>Cómo puntúa Defensive Pedal el riesgo de las calles: defensivepedal.tech/methodology (en inglés)</li>
+        <li>Prueba de rutas de Defensive Pedal: 10.149 trayectos entre puntos aleatorios de ciudades rumanas (defensivepedal.tech)</li>
+        <li>Rotariu V. (2026). Severity Without Frequency: A Multi-Country Validation of a Cycling Routing Risk Score. Zenodo. DOI <a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">10.5281/zenodo.23051502</a></li>
+        <li>Mapas de riesgo de Defensive Pedal (map.defensivepedal.com) y descripción de la app (defensivepedal.tech), comprobados el 7 de diciembre de 2026</li>
+      </ul>
+    </article>
+    <p class="answer-foot">© 2026 Antifragil SRL · <a href="/">Inicio</a> · <a href="/pedalability-index/">Pedalability Index</a> · <a href="/es/guides/">Guías</a> · <a href="/es/apps/">Apps</a> · <a href="/methodology">Metodología</a> · <a href="/about">Quiénes somos</a> · <a href="/privacy">Privacidad</a> · <a href="/terms">Condiciones</a> · <a href="/feed.xml">Novedades (RSS)</a> · <a href="/de/guides/zwei-fahrradrouten-nach-risiko-vergleichen/" lang="de" hreflang="de">Deutsch</a> · <a href="/guides/how-to-compare-two-bike-routes-for-risk/" lang="en" hreflang="en">English</a> · <a href="/fr/guides/comparer-risque-deux-itineraires-velo/" lang="fr" hreflang="fr">Français</a> · <a href="/ro/guides/cum-compar-riscul-a-doua-trasee/" lang="ro" hreflang="ro">Română</a></p>
+  </main>
+</body>
+</html>

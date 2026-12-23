@@ -15,9 +15,19 @@
   "published": "2026-12-07"
  },
  "/apps/": {
-  "hash": "b8890118c6e6daed",
-  "modified": "2026-12-14",
+  "hash": "bff1fdb656bf0bc5",
+  "modified": "2026-12-23",
   "published": "2026-12-04"
+ },
+ "/apps/alternatives-to-citymapper-for-cycling/": {
+  "hash": "eb86521346efe884",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/apps/alternatives-to-geovelo/": {
+  "hash": "ed74432239c43d32",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/apps/alternatives-to-komoot/": {
   "hash": "8448cde9ef7b59ec",
@@ -169,10 +179,20 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/apps/can-an-ai-assistant-plan-a-bike-route/": {
+  "hash": "65a34a13f971cfb6",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/apps/can-an-app-tell-me-how-risky-my-bike-route-is/": {
   "hash": "2e14a72bced7dce7",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/apps/citymapper-or-defensive-pedal/": {
+  "hash": "da3ca918c3aa3f81",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/apps/cycling-app-for-beginners/": {
   "hash": "61777f4383007477",
@@ -244,6 +264,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/apps/google-maps-or-defensive-pedal/": {
+  "hash": "9966d6ee1d3f3503",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/apps/how-to-plan-a-bike-route/": {
   "hash": "4c71df1c311c5125",
   "modified": "2026-12-12",
@@ -288,6 +313,11 @@
   "hash": "c5369cf2d6f3df47",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/apps/komoot-or-strava-for-bike-commuting/": {
+  "hash": "da26d8fff479d8ae",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/apps/lost-on-the-way-out-of-london/": {
   "hash": "c1e6b8084fd26996",
@@ -338,6 +368,11 @@
   "hash": "84cbc4cdf7311caa",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/apps/strava-or-defensive-pedal/": {
+  "hash": "edb68197505c72ad",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/apps/too-much-traffic-paris-which-app/": {
   "hash": "a7aa9978f8538dfd",
@@ -394,6 +429,66 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/apps/which-cycling-app-amsterdam/": {
+  "hash": "68e6c69b453e1ccd",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-bari/": {
+  "hash": "80f970b54243d39d",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-berlin/": {
+  "hash": "f17988916c1c5686",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-brasov/": {
+  "hash": "1470f7c8f24a9349",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-bucharest/": {
+  "hash": "aa5ff25457031334",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-budapest/": {
+  "hash": "213988e2ba9b12b5",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-hamburg/": {
+  "hash": "735453a176b1c512",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-madrid/": {
+  "hash": "ea20d5ccd9fa54b7",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-milan/": {
+  "hash": "3bef88a4cf3c61b0",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-munich/": {
+  "hash": "216bc1dffdb9d36d",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-riga/": {
+  "hash": "9aa56c4fe16059b9",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-stockholm/": {
+  "hash": "31a1b5230b61312a",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/apps/which-cycling-app-works-well-in-france/": {
   "hash": "cef8336282d15c25",
   "modified": "2026-12-12",
@@ -440,9 +535,19 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "8a604ac43222a793",
-  "modified": "2026-12-14",
+  "hash": "22b9ac1ae4118055",
+  "modified": "2026-12-23",
   "published": "2026-12-04"
+ },
+ "/de/apps/alternativen-zu-citymapper-fuers-fahrrad/": {
+  "hash": "30beee12d38fa29e",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/apps/alternativen-zu-geovelo/": {
+  "hash": "0874e2e68a446903",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/de/apps/alternativen-zu-komoot/": {
   "hash": "c9dc8b9eb6d48a0f",
@@ -568,6 +673,11 @@
   "hash": "a3586812cac1ac7e",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/de/apps/citymapper-oder-defensive-pedal/": {
+  "hash": "462e0fa000d4cddd",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/de/apps/defensive-pedal-100-risikofaktoren-vs-karten-apps/": {
   "hash": "694575c360ed7ff8",
@@ -714,6 +824,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/de/apps/google-maps-oder-defensive-pedal/": {
+  "hash": "b9353a2f7041a448",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/de/apps/handy-akku-fahrrad-navigation/": {
   "hash": "8a503468c3d57366",
   "modified": "2026-12-08",
@@ -744,6 +859,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-06"
  },
+ "/de/apps/ki-assistent-fahrradroute/": {
+  "hash": "5da71be77a982f9b",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/de/apps/komoot-alternativen-london/": {
   "hash": "0f2f1796885fe71f",
   "modified": "2026-12-08",
@@ -763,6 +883,11 @@
   "hash": "b934c91471dfb2b5",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/de/apps/komoot-oder-strava-zum-pendeln/": {
+  "hash": "1ae5720dbb4e2299",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/de/apps/kuerzere-route-paris-ohne-verfahren/": {
   "hash": "b085acffd924d910",
@@ -799,6 +924,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/de/apps/strava-oder-defensive-pedal/": {
+  "hash": "af73a64e0975ccc5",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/de/apps/verfahren-auf-dem-weg-aus-london/": {
   "hash": "2c0f59e7bfdb51ae",
   "modified": "2026-12-07",
@@ -828,6 +958,66 @@
   "hash": "49ab608ed1886a75",
   "modified": "2026-12-08",
   "published": "2026-12-07"
+ },
+ "/de/apps/welche-fahrrad-app-amsterdam/": {
+  "hash": "5d8a9f8801ee851e",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-bari/": {
+  "hash": "827f729b6b25232b",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-berlin/": {
+  "hash": "c53d1ea952174965",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-brasov/": {
+  "hash": "b56eb70e7e00c40d",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-budapest/": {
+  "hash": "2959117c6f711a44",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-bukarest/": {
+  "hash": "4a23431580473f07",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-hamburg/": {
+  "hash": "ddd695607fc7bb34",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-madrid/": {
+  "hash": "f8e04fec199e3fed",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-mailand/": {
+  "hash": "b79a7e4211a45a0e",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-muenchen/": {
+  "hash": "4d5c397f65e5e515",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-riga/": {
+  "hash": "7290679b4d725dce",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-stockholm/": {
+  "hash": "5ade5bf75f7864d2",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/de/apps/wo-bezahle-ich-routing-app/": {
   "hash": "d3e1c0bbd1315356",
@@ -860,14 +1050,29 @@
   "published": "2026-12-06"
  },
  "/de/guides/": {
-  "hash": "57c7d577b123d594",
-  "modified": "2026-12-12",
+  "hash": "98d31e96920aa0c2",
+  "modified": "2026-12-23",
   "published": "2026-12-06"
+ },
+ "/de/guides/10-km-mit-dem-rad-zur-arbeit/": {
+  "hash": "c556e9e6aad5ec4b",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/de/guides/amsterdam-oder-kopenhagen-wo-faehrt-man-besser-rad/": {
   "hash": "806e202b4539490c",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/de/guides/barcelona-mit-dem-fahrrad-tourist/": {
+  "hash": "ce6b368222a46b9d",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/bei-regen-mit-dem-rad-zur-arbeit/": {
+  "hash": "e7fc8bfa12688e1e",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/de/guides/bei-welchen-staedten-sind-sich-fahrrad-rankings-einig/": {
   "hash": "02210cd6b5f064bc",
@@ -984,10 +1189,25 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/de/guides/heute-mit-dem-rad-zur-arbeit/": {
+  "hash": "9013834cfd2895bb",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/de/guides/hoeherer-pedalability-score-sicherere-stadt/": {
   "hash": "61c9741dcd710056",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/de/guides/im-dunkeln-mit-dem-rad-nach-hause/": {
+  "hash": "dc898fcd03f52650",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/im-winter-mit-dem-rad-zur-arbeit/": {
+  "hash": "5672a1e59fc97c64",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/de/guides/ist-kopenhagen-noch-die-beste-fahrradstadt/": {
   "hash": "2ef500a533dbee00",
@@ -1004,6 +1224,16 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/de/guides/leihrad-paris-tourist/": {
+  "hash": "221885b52411aaa1",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/level-of-traffic-stress-oder-risikoscore/": {
+  "hash": "0cb3e698a45884eb",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/de/guides/london-oder-paris-zum-radfahren/": {
   "hash": "9a1001954c5d7621",
   "modified": "2026-12-08",
@@ -1018,6 +1248,16 @@
   "hash": "adfad2bdc86e288e",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/de/guides/mietrad-amsterdam-tourist/": {
+  "hash": "b13490e9ae02786a",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/mietrad-london-besucher/": {
+  "hash": "1f71ab7e51b61f98",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/de/guides/nebenstrassen-oder-radstreifen-an-hauptstrassen/": {
   "hash": "7041f22d03c461d5",
@@ -1049,10 +1289,25 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/de/guides/risikodaten-radverkehr-auf-strassenebene-europaeische-staedte/": {
+  "hash": "3a71b2ea8d675260",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/risikoscore-radverkehr-pruefen/": {
+  "hash": "676641f76d03bfe3",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/de/guides/riskante-strasse-mit-getrenntem-radweg/": {
   "hash": "199af3eba791fe52",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/de/guides/rom-mit-dem-fahrrad-tourist/": {
+  "hash": "e53245d125c10197",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/de/guides/schlechteste-fahrradstadt-europas/": {
   "hash": "95328f5385b9dd2f",
@@ -1119,6 +1374,36 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/de/guides/strassen-meiden-mit-dem-rad-in-amsterdam/": {
+  "hash": "7fd29afdba30b3da",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/strassen-meiden-mit-dem-rad-in-budapest/": {
+  "hash": "7b1841731de68746",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/strassen-meiden-mit-dem-rad-in-bukarest/": {
+  "hash": "067b8727614e0847",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/strassen-meiden-mit-dem-rad-in-london/": {
+  "hash": "dfd9b73e4f9e7419",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/strassen-meiden-mit-dem-rad-in-paris/": {
+  "hash": "413d29a0b26c2296",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/strassen-meiden-mit-dem-rad-in-wien/": {
+  "hash": "61bef4d190dddd5c",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/de/guides/strassenbelag-und-steigungen-verletzungsrisiko/": {
   "hash": "fbf3ccb750470839",
   "modified": "2026-12-08",
@@ -1128,6 +1413,26 @@
   "hash": "62326fbf67833868",
   "modified": "2026-12-12",
   "published": "2026-12-12"
+ },
+ "/de/guides/umzug-nach-amsterdam-ist-radfahren-einfach/": {
+  "hash": "174ba56d596e89cb",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/umzug-nach-berlin-mit-dem-rad-pendeln/": {
+  "hash": "942e19a7345284e2",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/umzug-nach-london-mit-dem-rad-pendeln/": {
+  "hash": "d60130208d90e08f",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/de/guides/umzug-nach-muenchen-fahrrad-statt-auto/": {
+  "hash": "5d902fc9ec4a4049",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/de/guides/verringern-radwege-schwere-verletzungen/": {
   "hash": "679d7d5b8850867f",
@@ -1224,10 +1529,20 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/de/guides/wo-eine-stadt-zuerst-radwege-bauen-sollte/": {
+  "hash": "557b3025c67503b4",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/de/guides/woran-erkenne-ich-ob-meine-stadt-fahrradfreundlich-ist/": {
   "hash": "6c784866fe1a6070",
   "modified": "2026-12-12",
   "published": "2026-12-12"
+ },
+ "/de/guides/zwei-fahrradrouten-nach-risiko-vergleichen/": {
+  "hash": "95aee43e162b364e",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/de/pedalability-index/austria/vienna/": {
   "hash": "79bc79d047dea174",
@@ -1240,14 +1555,24 @@
   "published": "2026-12-07"
  },
  "/es/apps/": {
-  "hash": "32ee98268263440b",
-  "modified": "2026-12-14",
+  "hash": "c6c7cd7898f31f8a",
+  "modified": "2026-12-23",
   "published": "2026-12-04"
  },
  "/es/apps/ademas-de-google-maps-para-la-bici/": {
   "hash": "3d5ceb9ce6b09396",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/es/apps/alternativas-a-citymapper-para-la-bici/": {
+  "hash": "0ea89288c49f41b5",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/apps/alternativas-a-geovelo/": {
+  "hash": "a30dea20b6690f76",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/es/apps/alternativas-a-komoot/": {
   "hash": "5c1750bfddde3aa5",
@@ -1434,6 +1759,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/es/apps/asistente-ia-ruta-bici/": {
+  "hash": "116229ea8faa7278",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/es/apps/avisar-de-un-peligro/": {
   "hash": "083673ff04401cca",
   "modified": "2026-12-08",
@@ -1453,6 +1783,11 @@
   "hash": "cc406544d35a2d6d",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/es/apps/citymapper-o-defensive-pedal/": {
+  "hash": "4502de2f8586969c",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/es/apps/citymapper-para-la-bici/": {
   "hash": "d683e4b22f29ae35",
@@ -1529,6 +1864,11 @@
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
+ "/es/apps/google-maps-o-defensive-pedal/": {
+  "hash": "9313e145cae95bf6",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/es/apps/google-maps-para-la-bici/": {
   "hash": "2b4e2b3214dff2ff",
   "modified": "2026-12-07",
@@ -1538,6 +1878,11 @@
   "hash": "6b68b9141c859500",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/es/apps/komoot-o-strava-para-ir-al-trabajo/": {
+  "hash": "34197dcc86e02a01",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/es/apps/mapa-barrios-paris/": {
   "hash": "0d4bc61ea5e07b5f",
@@ -1624,6 +1969,66 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/es/apps/que-app-bici-amsterdam/": {
+  "hash": "37f4bdbe626fbca7",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-bari/": {
+  "hash": "109f9b83a2686296",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-berlin/": {
+  "hash": "bb83b4918499a2df",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-brasov/": {
+  "hash": "77b1285ed2e2c54d",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-bucarest/": {
+  "hash": "72df426d22aff2de",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-budapest/": {
+  "hash": "453f20d292f1c55e",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-estocolmo/": {
+  "hash": "201297c164e0d376",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-hamburgo/": {
+  "hash": "a17af715ddbc0e72",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-madrid/": {
+  "hash": "bc15401c7669f74a",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-milan/": {
+  "hash": "7328a4dcf95c9acd",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-munich/": {
+  "hash": "eac2c45619a97c60",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-riga/": {
+  "hash": "01163d8e8b115bf2",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/es/apps/que-es-defensive-pedal/": {
   "hash": "c7df66acc1e3f724",
   "modified": "2026-12-08",
@@ -1649,6 +2054,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-06"
  },
+ "/es/apps/strava-o-defensive-pedal/": {
+  "hash": "b9ffbc821825dfe3",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/es/apps/strava-para-planificar-rutas-en-bici/": {
   "hash": "b7bcdeb661a14ff2",
   "modified": "2026-12-08",
@@ -1660,9 +2070,14 @@
   "published": "2026-12-07"
  },
  "/es/guides/": {
-  "hash": "998cd1f7a3dd6e7e",
-  "modified": "2026-12-12",
+  "hash": "40daf48a9a25dd20",
+  "modified": "2026-12-23",
   "published": "2026-12-06"
+ },
+ "/es/guides/10-km-en-bici-al-trabajo/": {
+  "hash": "9fc16291c0c5380d",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/es/guides/30-mejores-ciudades-de-europa-para-ir-en-bici/": {
   "hash": "3fe558f3e4e04ab8",
@@ -1673,6 +2088,26 @@
   "hash": "0ba27c10961b6222",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/es/guides/barcelona-en-bici-turista/": {
+  "hash": "c6e4fffd52858503",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/bici-compartida-paris-turista/": {
+  "hash": "f0ed4f676fa61c8d",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/bici-de-alquiler-amsterdam-turista/": {
+  "hash": "f5862d3ca3d83031",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/bici-de-alquiler-londres-visitante/": {
+  "hash": "5d5061577f29a52d",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/es/guides/bici-en-el-carril-bus/": {
   "hash": "49ad06f913bc45c5",
@@ -1703,6 +2138,36 @@
   "hash": "faa181299e0d3711",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/es/guides/calles-que-evitar-en-bici-en-amsterdam/": {
+  "hash": "5f2b82d8391bbdde",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/calles-que-evitar-en-bici-en-bucarest/": {
+  "hash": "a72aede0ff742973",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/calles-que-evitar-en-bici-en-budapest/": {
+  "hash": "a81f33dd5a9254c5",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/calles-que-evitar-en-bici-en-londres/": {
+  "hash": "9ce0f63b5ab193d9",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/calles-que-evitar-en-bici-en-paris/": {
+  "hash": "97732711610b80f1",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/calles-que-evitar-en-bici-en-viena/": {
+  "hash": "6e739abff20a2cea",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/es/guides/calles-secundarias-o-carriles-bici-en-avenidas/": {
   "hash": "ef07e57e3c929fed",
@@ -1769,6 +2234,16 @@
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
+ "/es/guides/comparar-riesgo-dos-rutas-bici/": {
+  "hash": "31c4e6403c316add",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/comprobar-una-puntuacion-de-riesgo-ciclista/": {
+  "hash": "84415188cbb38c97",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/es/guides/convencer-familia-bici-al-trabajo/": {
   "hash": "f1253b73f07dbde3",
   "modified": "2026-12-08",
@@ -1788,6 +2263,16 @@
   "hash": "3bea5277446ea0ae",
   "modified": "2026-12-12",
   "published": "2026-12-12"
+ },
+ "/es/guides/datos-de-riesgo-ciclista-calle-a-calle-ciudades-europeas/": {
+  "hash": "1a1e26179e026a00",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/donde-construir-primero-carriles-bici/": {
+  "hash": "5db1fed56f1f2078",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/es/guides/en-que-ciudades-coinciden-los-rankings-ciclistas/": {
   "hash": "fd70232e70618523",
@@ -1824,10 +2309,25 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/es/guides/hoy-voy-en-bici-al-trabajo/": {
+  "hash": "7c3f7998f54a794f",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/es/guides/ir-al-trabajo-en-bici-con-seguridad/": {
   "hash": "799d18c86f67603a",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/es/guides/ir-en-bici-al-trabajo-con-lluvia/": {
+  "hash": "7066d611c3925f70",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/ir-en-bici-al-trabajo-en-invierno/": {
+  "hash": "a442284eae6f71f6",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/es/guides/las-10-mejores-ciudades-de-europa-para-ir-en-bici/": {
   "hash": "fa54f0bf7bba38fb",
@@ -1924,6 +2424,31 @@
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
+ "/es/guides/mudarse-a-amsterdam-es-facil-ir-en-bici/": {
+  "hash": "f8ea504210e7c4ff",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/mudarse-a-berlin-ir-al-trabajo-en-bici/": {
+  "hash": "ff3a9d2b05e74f11",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/mudarse-a-londres-ir-al-trabajo-en-bici/": {
+  "hash": "9d631a33382692e4",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/mudarse-a-munich-bici-en-lugar-de-coche/": {
+  "hash": "6c599793523a1dc9",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/es/guides/nivel-de-estres-del-trafico-o-puntuacion-de-riesgo/": {
+  "hash": "b0c7fdb8a91ddd7c",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/es/guides/peor-ciudad-europea-para-ir-en-bici/": {
   "hash": "ed2826a22193b411",
   "modified": "2026-12-08",
@@ -1989,6 +2514,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/es/guides/roma-en-bici-turista/": {
+  "hash": "43d2e8790f959d05",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/es/guides/rotondas-en-bici/": {
   "hash": "19c239382fc9b2fe",
   "modified": "2026-12-08",
@@ -2029,15 +2559,30 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/es/guides/volver-a-casa-en-bici-de-noche/": {
+  "hash": "ab74f72b838d9698",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/fleets": {
   "hash": "b2c3407c88a4759b",
   "modified": "2026-11-24",
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "05dcc61933df67fb",
-  "modified": "2026-12-14",
+  "hash": "0edc5b41f74cbedb",
+  "modified": "2026-12-23",
   "published": "2026-12-04"
+ },
+ "/fr/apps/alternatives-a-citymapper-pour-le-velo/": {
+  "hash": "35f6d2cfdc2b4451",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/apps/alternatives-a-geovelo/": {
+  "hash": "b244cc865f668dbc",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/fr/apps/alternatives-a-komoot/": {
   "hash": "8abd1e39dd7cf950",
@@ -2224,6 +2769,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-06"
  },
+ "/fr/apps/assistant-ia-itineraire-velo/": {
+  "hash": "16cad9c529b24c1b",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/fr/apps/batterie-telephone-navigation-velo/": {
   "hash": "68bc19d981b7f12a",
   "modified": "2026-12-08",
@@ -2269,6 +2819,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },
+ "/fr/apps/citymapper-ou-defensive-pedal/": {
+  "hash": "f44eec38c2141af6",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/fr/apps/citymapper-pour-le-velo/": {
   "hash": "a6b1182805a8d66a",
   "modified": "2026-12-08",
@@ -2303,6 +2858,11 @@
   "hash": "18793b25f368a0e4",
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/fr/apps/google-maps-ou-defensive-pedal/": {
+  "hash": "e7d70d0afe85d0c9",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/fr/apps/google-maps-pour-le-velo/": {
   "hash": "4dc395e738be3050",
@@ -2348,6 +2908,11 @@
   "hash": "9612e697e29bfde1",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/fr/apps/komoot-ou-strava-pour-le-velotaf/": {
+  "hash": "0ac5b564b8274362",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/fr/apps/meilleure-application-navigation-velo-europe/": {
   "hash": "b77c36eb94475811",
@@ -2414,6 +2979,66 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/fr/apps/quelle-application-velo-amsterdam/": {
+  "hash": "ba08b7df3bf2205f",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-bari/": {
+  "hash": "7401b0b05d16316b",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-berlin/": {
+  "hash": "aa41679a26536239",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-brasov/": {
+  "hash": "66f17c94408a07e7",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-bucarest/": {
+  "hash": "a7856d54e470dc54",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-budapest/": {
+  "hash": "7c075d694a65c626",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-hambourg/": {
+  "hash": "fc8f7e2a4a48d56c",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-madrid/": {
+  "hash": "32393d9d79c93c9c",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-milan/": {
+  "hash": "dd4d3c77fca439ff",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-munich/": {
+  "hash": "fe3d3e205b437f31",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-riga/": {
+  "hash": "8bd0a8574cfbe56b",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-stockholm/": {
+  "hash": "b06fc23813be9870",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/fr/apps/quest-ce-que-defensive-pedal/": {
   "hash": "3ed677a885e777c2",
   "modified": "2026-12-08",
@@ -2433,6 +3058,11 @@
   "hash": "fe3a484f45f2e6e9",
   "modified": "2026-12-08",
   "published": "2026-12-07"
+ },
+ "/fr/apps/strava-ou-defensive-pedal/": {
+  "hash": "ad8ad39a6f9ed9f7",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/fr/apps/strava-pour-planifier-itineraires-velo/": {
   "hash": "c487bd7d44eed911",
@@ -2455,14 +3085,24 @@
   "published": "2026-12-06"
  },
  "/fr/guides/": {
-  "hash": "2a6f6dc5aad1735c",
-  "modified": "2026-12-12",
+  "hash": "b8286c1e605db842",
+  "modified": "2026-12-23",
   "published": "2026-11-28"
+ },
+ "/fr/guides/10-km-trop-loin-velo-travail/": {
+  "hash": "a3aed153113f9b76",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/fr/guides/30-meilleures-villes-cyclables-d-europe/": {
   "hash": "517678bf91ed62a8",
   "modified": "2026-12-12",
   "published": "2026-12-12"
+ },
+ "/fr/guides/aller-au-travail-a-velo-aujourd-hui/": {
+  "hash": "3ccd5d178d79467e",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/fr/guides/aller-au-travail-a-velo-en-securite/": {
   "hash": "dc5f8359d5e7c97e",
@@ -2478,6 +3118,11 @@
   "hash": "409b5aa5fe41332f",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/fr/guides/barcelone-a-velo-touriste/": {
+  "hash": "7ac3cdb0a53e855e",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/fr/guides/calculer-distance-trajet-velo/": {
   "hash": "3883c208b6a7b864",
@@ -2529,6 +3174,11 @@
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
+ "/fr/guides/comparer-risque-deux-itineraires-velo/": {
+  "hash": "3732963af018c5fd",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/fr/guides/convaincre-sa-famille-velotaf/": {
   "hash": "feccc7d3eace8843",
   "modified": "2026-12-08",
@@ -2543,6 +3193,31 @@
   "hash": "f6b6ed0268fa4e71",
   "modified": "2026-12-12",
   "published": "2026-12-12"
+ },
+ "/fr/guides/demenagement-a-amsterdam-le-velo-est-il-facile/": {
+  "hash": "d829b67770a3a8ef",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/demenagement-a-berlin-aller-au-travail-a-velo/": {
+  "hash": "51d28f7836dfc797",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/demenagement-a-londres-aller-au-travail-a-velo/": {
+  "hash": "7d84b3b16bfedd5f",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/demenagement-a-munich-velo-plutot-que-voiture/": {
+  "hash": "3e19f88598b022da",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/donnees-de-risque-velo-rue-par-rue-villes-europeennes/": {
+  "hash": "ef2e1eaf54698663",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/fr/guides/doubles-chevrons-velo-rue-moins-risquee/": {
   "hash": "6597bf5002eca802",
@@ -2679,6 +3354,16 @@
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
+ "/fr/guides/niveau-de-stress-lie-au-trafic-ou-score-de-risque/": {
+  "hash": "bd6b586057f3ca4c",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/ou-construire-les-pistes-cyclables-en-premier/": {
+  "hash": "8d496f6c93db3c7b",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/fr/guides/petites-rues-ou-bandes-cyclables-sur-grands-axes/": {
   "hash": "faf2f6b66b1a8c01",
   "modified": "2026-12-08",
@@ -2749,10 +3434,20 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/fr/guides/rentrer-a-velo-de-nuit/": {
+  "hash": "76c3e398f5912cfa",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/fr/guides/revetement-et-cotes-risque-de-blessure-a-velo/": {
   "hash": "ecedc81b0329159e",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/fr/guides/rome-a-velo-touriste/": {
+  "hash": "f56e590326469729",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/fr/guides/ronds-points-a-velo/": {
   "hash": "4f3634cbfdeb6743",
@@ -2768,6 +3463,36 @@
   "hash": "763e033f83ba54d6",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/fr/guides/rues-a-eviter-a-velo-a-amsterdam/": {
+  "hash": "8c16878b99dfac95",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/rues-a-eviter-a-velo-a-bucarest/": {
+  "hash": "92e86659fe72c0f4",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/rues-a-eviter-a-velo-a-budapest/": {
+  "hash": "a9ff8db682525853",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/rues-a-eviter-a-velo-a-londres/": {
+  "hash": "1cb3c28cb6e92e37",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/rues-a-eviter-a-velo-a-paris/": {
+  "hash": "db7bc4d0a31b24d2",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/rues-a-eviter-a-velo-a-vienne/": {
+  "hash": "47f23aad66cb8452",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/fr/guides/rues-dangereuses-velo-sans-donnees-accidents/": {
   "hash": "f3516ae012513dbb",
@@ -2809,6 +3534,36 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/fr/guides/velo-de-location-amsterdam-touriste/": {
+  "hash": "cea318b365235ddc",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/velo-de-location-londres-visiteur/": {
+  "hash": "fefe7ef2edf15cac",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/velo-en-libre-service-paris-touriste/": {
+  "hash": "b1d3467e75894248",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/velotaf-en-hiver/": {
+  "hash": "24be89305e3ade67",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/velotaf-sous-la-pluie/": {
+  "hash": "b528217fe45a1461",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/fr/guides/verifier-un-score-de-risque-velo/": {
+  "hash": "3115ab4f72079b20",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/fr/guides/ville-avec-beaucoup-de-pistes-cyclables-ville-cyclable/": {
   "hash": "c03645bffb83acd4",
   "modified": "2026-12-12",
@@ -2840,8 +3595,8 @@
   "published": "2026-11-28"
  },
  "/guides/": {
-  "hash": "3d26144adab18b67",
-  "modified": "2026-12-12",
+  "hash": "b1d4d4136e0924ec",
+  "modified": "2026-12-23",
   "published": "2026-11-27"
  },
  "/guides/amsterdam-or-copenhagen-which-is-better-for-cycling/": {
@@ -2914,15 +3669,40 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/guides/commute-by-bike-in-the-rain/": {
+  "hash": "9f036d94383bda74",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/guides/convince-family-cycling-to-work/": {
   "hash": "59d925e1d25a6859",
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/guides/cycling-home-in-the-dark/": {
+  "hash": "68c2fe5776dd5849",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/guides/cycling-in-a-bus-lane/": {
   "hash": "323489416c5bd42a",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/guides/cycling-in-barcelona-as-a-tourist/": {
+  "hash": "7c8e48ed4d1b04f9",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/cycling-in-rome-as-a-tourist/": {
+  "hash": "eb23464126cc853e",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/cycling-to-work-in-winter/": {
+  "hash": "887285446a5f1269",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/guides/do-bollards-or-kerbs-make-a-bike-lane-lower-risk/": {
   "hash": "b4fd33da9dc8bd7e",
@@ -2984,6 +3764,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/guides/hire-bike-in-london-as-a-visitor/": {
+  "hash": "869e4d6f24d4e655",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/guides/how-dangerous-is-cycling-in-europe/": {
   "hash": "196b204dc041cd14",
   "modified": "2026-12-08",
@@ -3009,10 +3794,20 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/guides/how-to-check-a-cycling-risk-score/": {
+  "hash": "a91bdbdd35c7d02f",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/guides/how-to-check-how-cycling-friendly-your-neighbourhood-is/": {
   "hash": "3ca1845791c1a151",
   "modified": "2026-12-12",
   "published": "2026-12-12"
+ },
+ "/guides/how-to-compare-two-bike-routes-for-risk/": {
+  "hash": "3d258af56d75ef21",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/guides/how-to-cycle-safely/": {
   "hash": "61bc061bd2fe4cdf",
@@ -3028,6 +3823,11 @@
   "hash": "d0080332e52b14ac",
   "modified": "2026-12-12",
   "published": "2026-12-12"
+ },
+ "/guides/is-10-km-too-far-to-cycle-to-work/": {
+  "hash": "e3da1b5e1b2c6f17",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/guides/is-a-city-with-lots-of-bike-lanes-cycling-friendly/": {
   "hash": "85d1bc464cae28a8",
@@ -3049,10 +3849,45 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/guides/is-today-a-day-to-cycle-to-work/": {
+  "hash": "ce5212bb9ff050c6",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/level-of-traffic-stress-vs-risk-score/": {
+  "hash": "1a9594a9a4d32b0c",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/guides/london-or-paris-which-is-better-for-cycling/": {
   "hash": "a77439ee359bfa65",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/guides/moving-to-amsterdam-is-cycling-easy/": {
+  "hash": "2983ba033b681599",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/moving-to-berlin-cycle-commute/": {
+  "hash": "fd3f998c62e41a49",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/moving-to-london-cycle-commute/": {
+  "hash": "f1f8129e4a98ba14",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/moving-to-munich-bike-instead-of-car/": {
+  "hash": "7a472290844f5a57",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/rental-bike-in-amsterdam-as-a-tourist/": {
+  "hash": "dae80540140c2faf",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/guides/road-with-separate-bike-lane-next-to-it/": {
   "hash": "3d66114ed9e15e37",
@@ -3074,6 +3909,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/guides/shared-bike-in-paris-as-a-tourist/": {
+  "hash": "8138831d6b1864f5",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/guides/side-streets-or-main-road-bike-lanes/": {
   "hash": "a6ff3a15ec4945a3",
   "modified": "2026-12-08",
@@ -3083,6 +3923,41 @@
   "hash": "cf308052f5c5d6d5",
   "modified": "2026-12-08",
   "published": "2026-11-27"
+ },
+ "/guides/street-level-cycling-risk-data-for-european-cities/": {
+  "hash": "8aeaf17ca5738a81",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/streets-to-avoid-cycling-in-amsterdam/": {
+  "hash": "b6b82dab50507e6e",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/streets-to-avoid-cycling-in-bucharest/": {
+  "hash": "c1f5b18a2a65989f",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/streets-to-avoid-cycling-in-budapest/": {
+  "hash": "0fdbaa1358093f7f",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/streets-to-avoid-cycling-in-london/": {
+  "hash": "46cf39551aa4eca0",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/streets-to-avoid-cycling-in-paris/": {
+  "hash": "4ad97ae97ff379e7",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/guides/streets-to-avoid-cycling-in-vienna/": {
+  "hash": "7a82635c5272db01",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/guides/top-10-cycling-cities-in-europe/": {
   "hash": "d8713cb8875a0cde",
@@ -3123,6 +3998,11 @@
   "hash": "8c5cfd9bc33b7c7f",
   "modified": "2026-12-12",
   "published": "2026-12-12"
+ },
+ "/guides/where-to-build-bike-lanes-first/": {
+  "hash": "6968972597ca4660",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/guides/which-belgian-city-is-best-for-cycling/": {
   "hash": "b4c5c45278162995",
@@ -3705,8 +4585,8 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "57cf0c9b67e21510",
-  "modified": "2026-12-14",
+  "hash": "34ce83139413a1e2",
+  "modified": "2026-12-23",
   "published": "2026-12-04"
  },
  "/ro/apps/alternative-bikemap/": {
@@ -3733,6 +4613,16 @@
   "hash": "0b40fbcbc29c1891",
   "modified": "2026-12-12",
   "published": "2026-12-04"
+ },
+ "/ro/apps/alternative-la-citymapper-pentru-bicicleta/": {
+  "hash": "3619bf1bded2390e",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/apps/alternative-la-geovelo/": {
+  "hash": "28da4d0889f1dee6",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/ro/apps/alternative-la-komoot/": {
   "hash": "8a56a3b54cb73b58",
@@ -3884,10 +4774,75 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/ro/apps/asistent-ai-traseu-bicicleta/": {
+  "hash": "b287f3c55e172b97",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/ro/apps/baterie-telefon-navigatie-bicicleta/": {
   "hash": "8d651ca690c1fcde",
   "modified": "2026-12-08",
   "published": "2026-12-06"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-amsterdam/": {
+  "hash": "a4524e24858eaadd",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-bari/": {
+  "hash": "71e45f796699d4f3",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-berlin/": {
+  "hash": "ed51fc0167a1e0d9",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-brasov/": {
+  "hash": "6909f1269736a7c7",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-bucuresti/": {
+  "hash": "f9674cbf2505caeb",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-budapesta/": {
+  "hash": "a894b45c42de5c63",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-hamburg/": {
+  "hash": "c00a26254796acf7",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-madrid/": {
+  "hash": "727e8bb0632bd464",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-milano/": {
+  "hash": "c1d7d1d5388a07d8",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-munchen/": {
+  "hash": "655d3564443ca7b8",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-riga/": {
+  "hash": "e26fd5a813f94a67",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-stockholm/": {
+  "hash": "f26f514c6c6cf197",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/ro/apps/ce-este-defensive-pedal/": {
   "hash": "798f4dae26ff06c8",
@@ -3928,6 +4883,11 @@
   "hash": "926dd1a46d356200",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/ro/apps/citymapper-sau-defensive-pedal/": {
+  "hash": "dd2cb6fc304402ba",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/ro/apps/cum-calculez-traseu-bicicleta/": {
   "hash": "b95ecf568d69af7d",
@@ -3989,6 +4949,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/ro/apps/google-maps-sau-defensive-pedal/": {
+  "hash": "94c1104b4c7f84b6",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/ro/apps/harta-bicicleta-londra/": {
   "hash": "f26868178f395ec8",
   "modified": "2026-12-08",
@@ -4028,6 +4993,11 @@
   "hash": "2e65d525d6db9e49",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/ro/apps/komoot-sau-strava-pentru-naveta/": {
+  "hash": "09aa3877498f0d69",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/ro/apps/ma-pierd-la-iesirile-din-londra/": {
   "hash": "5e491dd6ca8b99a1",
@@ -4079,6 +5049,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/ro/apps/strava-sau-defensive-pedal/": {
+  "hash": "f936457cb1e3af53",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/ro/apps/strazi-aglomerate-barcelona-ce-fac/": {
   "hash": "bf022de8fdb5e6d8",
   "modified": "2026-12-07",
@@ -4125,9 +5100,14 @@
   "published": "2026-12-06"
  },
  "/ro/guides/": {
-  "hash": "453053bd1e4e46c9",
-  "modified": "2026-12-12",
+  "hash": "e7b36d02ae56571e",
+  "modified": "2026-12-23",
   "published": "2026-12-06"
+ },
+ "/ro/guides/10-km-naveta-cu-bicicleta/": {
+  "hash": "0ec062603a2091ff",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/ro/guides/amsterdam-sau-copenhaga-unde-se-merge-mai-bine-cu-bicicleta/": {
   "hash": "7bb66505f41f4fbd",
@@ -4139,10 +5119,35 @@
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
+ "/ro/guides/azi-merg-cu-bicicleta-la-munca/": {
+  "hash": "cf6cd857e6fb3993",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/ro/guides/banda-pictata-langa-trafic-rapid/": {
   "hash": "1acfb99b0250148f",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/ro/guides/barcelona-pe-bicicleta-turist/": {
+  "hash": "8e0d1a4a8cf78dab",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/bicicleta-inchiriata-amsterdam-turist/": {
+  "hash": "29c03c88f0ca100f",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/bicicleta-inchiriata-londra-vizitator/": {
+  "hash": "a0421c3a5108ab23",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/bicicleta-partajata-paris-turist/": {
+  "hash": "2901d63e4a225ee5",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/ro/guides/bicicleta-pe-banda-de-autobuz/": {
   "hash": "d0d8f9d4b01ba07e",
@@ -4299,6 +5304,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-06"
  },
+ "/ro/guides/cum-compar-riscul-a-doua-trasee/": {
+  "hash": "edb21195858edaea",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/ro/guides/cum-gasesti-trasee-sigure-de-bicicleta-in-orasele-europene/": {
   "hash": "e5d4145310a62c41",
   "modified": "2026-12-08",
@@ -4313,6 +5323,16 @@
   "hash": "ac449d7d1baa7130",
   "modified": "2026-12-07",
   "published": "2026-12-06"
+ },
+ "/ro/guides/cum-verifici-un-scor-de-risc-pentru-biciclisti/": {
+  "hash": "1eb4dd6fc090ca65",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/date-de-risc-pentru-biciclisti-la-nivel-de-strada/": {
+  "hash": "2f26e4d7c4028ddf",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/ro/guides/de-ce-clasamentul-nu-se-potriveste-cu-ce-simti/": {
   "hash": "3e259f758ce10659",
@@ -4379,6 +5399,26 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/ro/guides/ma-mut-la-amsterdam-e-usor-cu-bicicleta/": {
+  "hash": "a78267f9a286e154",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/ma-mut-la-berlin-naveta-cu-bicicleta/": {
+  "hash": "33cbb76c3d49f814",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/ma-mut-la-londra-naveta-cu-bicicleta/": {
+  "hash": "e54508aafe4785a1",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/ma-mut-la-munchen-bicicleta-in-loc-de-masina/": {
+  "hash": "5509763395ca29cc",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/ro/guides/mai-este-copenhaga-cel-mai-bun-oras-pentru-bicicleta/": {
   "hash": "ebd23d8b15d01d98",
   "modified": "2026-12-08",
@@ -4398,6 +5438,21 @@
   "hash": "b2117bb18d190741",
   "modified": "2026-12-12",
   "published": "2026-12-12"
+ },
+ "/ro/guides/naveta-cu-bicicleta-iarna/": {
+  "hash": "62cbd4f699242dfa",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/naveta-cu-bicicleta-pe-ploaie/": {
+  "hash": "f4d30e20777dd927",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/nivel-de-stres-din-trafic-sau-scor-de-risc/": {
+  "hash": "e7cb221966ce6356",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/ro/guides/oras-cu-multe-piste-de-biciclete-prietenos-cu-bicicleta/": {
   "hash": "4ee32a771fa432f0",
@@ -4419,6 +5474,11 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/ro/guides/roma-pe-bicicleta-turist/": {
+  "hash": "eb8c5a4e6af8e115",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/ro/guides/scor-pedalability-mai-mare-oras-mai-sigur/": {
   "hash": "406aba45a11f1e73",
   "modified": "2026-12-08",
@@ -4438,6 +5498,36 @@
   "hash": "6422b87c93226e5e",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/ro/guides/strazi-de-evitat-cu-bicicleta-in-amsterdam/": {
+  "hash": "d89df2610d437534",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/strazi-de-evitat-cu-bicicleta-in-bucuresti/": {
+  "hash": "3e87ab3fe679f4e6",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/strazi-de-evitat-cu-bicicleta-in-budapesta/": {
+  "hash": "8a8cf9211fb77153",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/strazi-de-evitat-cu-bicicleta-in-londra/": {
+  "hash": "7e482ea1d5ba8733",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/strazi-de-evitat-cu-bicicleta-in-paris/": {
+  "hash": "70e25aee2cb647dd",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
+ "/ro/guides/strazi-de-evitat-cu-bicicleta-in-viena/": {
+  "hash": "88cdaa1fa9238175",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/ro/guides/strazi-laturalnice-sau-benzi-pe-bulevard/": {
   "hash": "c89e1d1609f75ae7",
@@ -4489,10 +5579,20 @@
   "modified": "2026-12-12",
   "published": "2026-12-12"
  },
+ "/ro/guides/traseu-bicicleta-pe-intuneric/": {
+  "hash": "80aad5c87bfb0741",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "/ro/guides/traseu-bun-cu-bicicleta-spre-munca/": {
   "hash": "7bdf1ebc029ef5de",
   "modified": "2026-12-12",
   "published": "2026-12-12"
+ },
+ "/ro/guides/unde-construieste-un-oras-mai-intai-piste-de-biciclete/": {
+  "hash": "c96cad67131b54b5",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
  },
  "/ro/methodology": {
   "hash": "8932c0131b4f3c42",

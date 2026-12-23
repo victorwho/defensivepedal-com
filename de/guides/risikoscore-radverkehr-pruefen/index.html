@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Victor Rotariu" />
+  <title>Wie kann eine Stadt prüfen, ob ein Risikoscore für den Radverkehr etwas taugt?</title>
+  <meta name="description" content="Indem sie ihn mit Schwerverletzten pro Fahrt vergleicht, nicht mit Unfallzahlen pro Straße: Dafür braucht es amtliche Unfalldaten und Radzählungen auf denselben Straßen. Wir haben das für den Score in Defensive Pedal, unserer App, gemacht, mit etwa 4 Milliarden Fahrten an 2.034 Zählstellen in fünf Ländern, und auch veröffentlicht, was nicht hielt." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://defensivepedal.tech/de/guides/risikoscore-radverkehr-pruefen/" />
+  <link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/risikoscore-radverkehr-pruefen/" />
+  <link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/how-to-check-a-cycling-risk-score/" />
+  <link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/comprobar-una-puntuacion-de-riesgo-ciclista/" />
+  <link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/verifier-un-score-de-risque-velo/" />
+  <link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/cum-verifici-un-scor-de-risc-pentru-biciclisti/" />
+  <link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-to-check-a-cycling-risk-score/" />
+  <link rel="alternate" type="application/rss+xml" title="Defensive Pedal updates" href="https://defensivepedal.tech/feed.xml" />
+  <link rel="icon" href="/app_icon_23Apr26_v1.png" type="image/png" />
+  <meta property="og:type" content="article" />
+  <meta property="article:modified_time" content="2026-12-23T00:00:00Z" />
+  <meta property="og:title" content="Wie kann eine Stadt prüfen, ob ein Risikoscore für den Radverkehr etwas taugt?" />
+  <meta property="og:description" content="Indem sie ihn mit Schwerverletzten pro Fahrt vergleicht, nicht mit Unfallzahlen pro Straße: Dafür braucht es amtliche Unfalldaten und Radzählungen auf denselben Straßen. Wir haben das für den Score in Defensive Pedal, unserer App, gemacht, mit etwa 4 Milliarden Fahrten an 2.034 Zählstellen in fünf Ländern, und auch veröffentlicht, was nicht hielt." />
+  <meta property="og:url" content="https://defensivepedal.tech/de/guides/risikoscore-radverkehr-pruefen/" />
+  <meta property="og:image" content="https://defensivepedal.tech/feature%20graphic_8May26.png" />
+  <meta name="last-modified" content="2026-12-23" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <link rel="stylesheet" href="/answers.css?v=3" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://defensivepedal.tech/#organization",
+      "name": "Defensive Pedal",
+      "legalName": "Antifragil SRL",
+      "url": "https://defensivepedal.tech/",
+      "logo": "https://defensivepedal.tech/app_icon_23Apr26_v1.png",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://defensivepedal.tech/#founder",
+        "name": "Victor Rotariu",
+        "sameAs": [
+          "https://www.linkedin.com/in/victorrotariu/",
+          "https://github.com/victorwho"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/defensive-pedal/",
+        "https://www.instagram.com/defensive.pedal/",
+        "https://www.facebook.com/defensive.pedal/",
+        "https://play.google.com/store/apps/details?id=com.defensivepedal.mobile",
+        "https://apps.apple.com/ro/app/defensive-pedal/id6778694757"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://defensivepedal.tech/de/guides/risikoscore-radverkehr-pruefen/#article",
+      "headline": "Wie kann eine Stadt prüfen, ob ein Risikoscore für den Radverkehr etwas taugt?",
+      "description": "Indem sie ihn mit Schwerverletzten pro Fahrt vergleicht, nicht mit Unfallzahlen pro Straße: Dafür braucht es amtliche Unfalldaten und Radzählungen auf denselben Straßen. Wir haben das für den Score in Defensive Pedal, unserer App, gemacht, mit etwa 4 Milliarden Fahrten an 2.034 Zählstellen in fünf Ländern, und auch veröffentlicht, was nicht hielt.",
+      "inLanguage": "de",
+      "mainEntityOfPage": "https://defensivepedal.tech/de/guides/risikoscore-radverkehr-pruefen/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://defensivepedal.tech/#founder",
+        "name": "Victor Rotariu",
+        "sameAs": [
+          "https://www.linkedin.com/in/victorrotariu/",
+          "https://github.com/victorwho"
+        ]
+      },
+      "publisher": {
+        "@id": "https://defensivepedal.tech/#organization"
+      },
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://defensivepedal.tech/de/guides/risikoscore-radverkehr-pruefen/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie kann eine Stadt prüfen, ob ein Risikoscore für den Radverkehr etwas taugt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Indem sie ihn mit Schwerverletzten pro Fahrt vergleicht, nicht mit Unfallzahlen pro Straße: Dafür braucht es amtliche Unfalldaten und Radzählungen auf denselben Straßen. Wir haben das für den Score in Defensive Pedal, unserer App, gemacht, mit etwa 4 Milliarden Fahrten an 2.034 Zählstellen in fünf Ländern, und auch veröffentlicht, was nicht hielt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum nicht einfach den Score mit einer Unfallkarte vergleichen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eine Unfallzahl pro Straße vermischt das Risiko mit der Zahl der Menschen, die dort fahren. Die Zahlen sind außerdem klein: In den von uns genutzten Daten wurden rund um 2.034 Zählstellen 1.169 Unfälle mit Schwerverletzten oder Toten erfasst, im Schnitt weniger als einer pro Zählstelle. Teile also durch die Exposition. Mit Radzählungen auf denselben Straßen kannst du die Schwerverletzten pro Fahrt auf Straßen, die ein Score mit hohem Risiko bewertet, mit denen auf Straßen mit niedrigem Risiko vergleichen. Unser Leitfaden, warum Unfallzahlen die Sicherheit beim Radfahren nicht messen, erklärt das Problem roher Zahlen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welches Ergebnis sollte die Prüfung nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Teste getrennt, wie oft Unfälle passieren und wie schwer sie ausgehen, denn ein Score kann den einen Test bestehen und den anderen nicht. Für unseren Score haben wir beides getestet. Er sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert. In amtlichen Daten aus Deutschland, der Schweiz, Belgien, Frankreich und Spanien wurden Radfahrende auf den am schlechtesten bewerteten Straßen pro Fahrt etwa doppelt so häufig schwer verletzt wie auf den am besten bewerteten (Severity Without Frequency, auf Englisch)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sollten Straßen und Kreuzungen getrennt geprüft werden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. In der EU starben 2023 33 % der getöteten Radfahrenden an Kreuzungen, gegenüber 17 % der übrigen Verkehrstoten, so das Faktenblatt der Europäischen Kommission zu Radfahrenden von 2025 (auf Englisch). Ein Score, der nur an einer Art von Ort getestet wurde, sagt wenig über die andere. Unsere Prüfung anhand von Unfalldaten hat den Zusammenhang des Scores mit schweren Verletzungen entlang von Straßen bestätigt; an Kreuzungen konnte sie ihn nicht bestätigen (1.320 Orte). Der Kreuzungstyp fließt trotzdem in jede Bewertung ein; die Grenze liegt also bei der Prüfung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Misst der Score mehr als die Größe der Straße?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prüfe ihn, nachdem der Straßentyp berücksichtigt ist: Große Straßen tragen schnellen Verkehr, und jeder Score, der sie hoch bewertet, wird gut aussehen. In Daten aus Deutschland und Belgien hatten Straßen, auf denen Radfahrende den Radweg benutzen müssen, mehr Schwerverletzte (Ratenverhältnisse 1,84 und 2,07), und der Unterschied verschwand, sobald der Straßentyp berücksichtigt war. Deutsche Straßen mit Radinfrastruktur jeder Art hatten etwa ein Drittel weniger Schwerverletzte oder Tote pro Radpassage (0,64), und dieses Ergebnis blieb nach derselben Kontrolle bestehen. Dann nimm die Faktoren einzeln. In unserem Modell erhöhen steile Steigungen und schlechte Oberflächen die Bewertung, aber die Prüfung fand keinen messbaren Zusammenhang mit Verletzungen, daher stellen wir sie nicht als bestätigt dar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was sollte eine Stadt fragen, bevor sie sich auf einen Score verlässt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Welches Ergebnis wurde getestet: wie oft Unfälle passieren, wie schwer sie ausgehen oder beides? Wurden die Ergebnisse pro Fahrt berechnet, mit Radzählungen? Wurden Straßen und Kreuzungen getrennt getestet? Hielt das Ergebnis, nachdem der Straßentyp berücksichtigt war? In welchen Ländern, mit welchen Daten? Werden Ergebnisse, die nicht hielten, neben denen veröffentlicht, die hielten? Unsere: fünf Länder, 13 Regionen, veröffentlicht mit einer DOI (10.5281/zenodo.23051502) und zusammengefasst auf unserer Methodikseite (auf Englisch). Unfalldaten sind nicht Teil unseres Modells, sie dienen also als unabhängiger Test."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://defensivepedal.tech/de/guides/risikoscore-radverkehr-pruefen/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://defensivepedal.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ratgeber",
+          "item": "https://defensivepedal.tech/de/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Wie kann eine Stadt prüfen, ob ein Risikoscore für den Radverkehr etwas taugt?",
+          "item": "https://defensivepedal.tech/de/guides/risikoscore-radverkehr-pruefen/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Umami analytics --><script defer src="https://cloud.umami.is/script.js" data-website-id="2201d96e-6770-41c0-a4e4-58438afda362"></script>
+</head>
+<body>
+  <header class="nav is-scrolled">
+    <div class="container nav__inner">
+      <a href="/" class="nav__logo" aria-label="Defensive Pedal">
+        <img src="/logo_yellow.png" alt="Defensive Pedal" width="160" height="40" />
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="/pedalability-index/" class="nav__index">Pedalability Index</a>
+        <a href="/de/guides/">Ratgeber</a>
+        <a href="/de/apps/">Apps</a>
+        <a href="/methodology">Methodik</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="/" class="btn btn--install btn--sm">App holen</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="answer">
+    <article class="answer-doc">
+      <nav class="answer-crumbs" aria-label="Breadcrumb"><a href="/de/guides/">Ratgeber</a> › Wie kann eine Stadt prüfen, ob ein Risikoscore für den Radverkehr etwas taugt?</nav>
+      <h1>Wie kann eine Stadt prüfen, ob ein Risikoscore für den Radverkehr etwas taugt?</h1>
+      <p>Indem sie ihn mit Schwerverletzten pro Fahrt vergleicht, nicht mit Unfallzahlen pro Straße: Dafür braucht es amtliche Unfalldaten und Radzählungen auf denselben Straßen. Wir haben das für den Score in Defensive Pedal, unserer App, gemacht, mit etwa 4 Milliarden Fahrten an 2.034 Zählstellen in fünf Ländern, und auch veröffentlicht, was nicht hielt.</p>
+      <p class="meta">Aktualisiert am <time datetime="2026-12-23">23. Dezember 2026</time> · Victor Rotariu · <a href="/methodology">So wird der Score berechnet</a> (auf Englisch)</p>
+
+      <h2>Warum nicht einfach den Score mit einer Unfallkarte vergleichen?</h2>
+      <p>Eine Unfallzahl pro Straße vermischt das Risiko mit der Zahl der Menschen, die dort fahren. Die Zahlen sind außerdem klein: In den von uns genutzten Daten wurden rund um 2.034 Zählstellen 1.169 Unfälle mit Schwerverletzten oder Toten erfasst, im Schnitt weniger als einer pro Zählstelle.</p>
+      <p>Teile also durch die Exposition. Mit Radzählungen auf denselben Straßen kannst du die Schwerverletzten pro Fahrt auf Straßen, die ein Score mit hohem Risiko bewertet, mit denen auf Straßen mit niedrigem Risiko vergleichen. Unser Leitfaden, <a href="/de/guides/warum-unfallzahlen-die-sicherheit-beim-radfahren-nicht-messen/">warum Unfallzahlen die Sicherheit beim Radfahren nicht messen</a>, erklärt das Problem roher Zahlen.</p>
+      <h2>Welches Ergebnis sollte die Prüfung nutzen?</h2>
+      <p>Teste getrennt, wie oft Unfälle passieren und wie schwer sie ausgehen, denn ein Score kann den einen Test bestehen und den anderen nicht.</p>
+      <p>Für unseren Score haben wir beides getestet. Er sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert. In amtlichen Daten aus Deutschland, der Schweiz, Belgien, Frankreich und Spanien wurden Radfahrende auf den am schlechtesten bewerteten Straßen pro Fahrt etwa doppelt so häufig schwer verletzt wie auf den am besten bewerteten (<a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">Severity Without Frequency</a>, auf Englisch).</p>
+      <h2>Sollten Straßen und Kreuzungen getrennt geprüft werden?</h2>
+      <p>Ja. In der EU starben 2023 33 % der getöteten Radfahrenden an Kreuzungen, gegenüber 17 % der übrigen Verkehrstoten, so das <a href="https://road-safety.transport.ec.europa.eu/document/download/b1bce0bf-0761-4083-ac84-206b7ee82362_en?filename=ff_cyclists_20251216.pdf" target="_blank" rel="noopener">Faktenblatt der Europäischen Kommission zu Radfahrenden von 2025</a> (auf Englisch). Ein Score, der nur an einer Art von Ort getestet wurde, sagt wenig über die andere.</p>
+      <p>Unsere Prüfung anhand von Unfalldaten hat den Zusammenhang des Scores mit schweren Verletzungen entlang von Straßen bestätigt; an Kreuzungen konnte sie ihn nicht bestätigen (1.320 Orte). Der Kreuzungstyp fließt trotzdem in jede Bewertung ein; die Grenze liegt also bei der Prüfung.</p>
+      <h2>Misst der Score mehr als die Größe der Straße?</h2>
+      <p>Prüfe ihn, nachdem der Straßentyp berücksichtigt ist: Große Straßen tragen schnellen Verkehr, und jeder Score, der sie hoch bewertet, wird gut aussehen. In Daten aus Deutschland und Belgien hatten Straßen, auf denen Radfahrende den Radweg benutzen müssen, mehr Schwerverletzte (Ratenverhältnisse 1,84 und 2,07), und der Unterschied verschwand, sobald der Straßentyp berücksichtigt war. Deutsche Straßen mit Radinfrastruktur jeder Art hatten etwa ein Drittel weniger Schwerverletzte oder Tote pro Radpassage (0,64), und dieses Ergebnis blieb nach derselben Kontrolle bestehen.</p>
+      <p>Dann nimm die Faktoren einzeln. In unserem Modell erhöhen steile Steigungen und schlechte Oberflächen die Bewertung, aber die Prüfung fand keinen messbaren Zusammenhang mit Verletzungen, daher stellen wir sie nicht als bestätigt dar.</p>
+      <h2>Was sollte eine Stadt fragen, bevor sie sich auf einen Score verlässt?</h2>
+      <ul>
+        <li>Welches Ergebnis wurde getestet: wie oft Unfälle passieren, wie schwer sie ausgehen oder beides?</li>
+        <li>Wurden die Ergebnisse pro Fahrt berechnet, mit Radzählungen?</li>
+        <li>Wurden Straßen und Kreuzungen getrennt getestet?</li>
+        <li>Hielt das Ergebnis, nachdem der Straßentyp berücksichtigt war?</li>
+        <li>In welchen Ländern, mit welchen Daten?</li>
+        <li>Werden Ergebnisse, die nicht hielten, neben denen veröffentlicht, die hielten?</li>
+      </ul>
+      <p>Unsere: fünf Länder, 13 Regionen, veröffentlicht mit einer DOI (10.5281/zenodo.23051502) und zusammengefasst auf unserer <a href="/methodology">Methodikseite</a> (auf Englisch). Unfalldaten sind nicht Teil unseres Modells, sie dienen also als unabhängiger Test.</p>
+      <h2>Was diese Seite nicht sagt</h2>
+      <ul>
+        <li>Wir entwickeln Defensive Pedal und verkaufen diese Arbeit an Städte. Lies die Abschnitte zu unserem Score also als Sicht des Herstellers.</li>
+        <li>Der Score sagt voraus, wie schwer ein Unfall ausgeht, nicht ob er passiert. Unsere Prüfung an Unfalldaten hat seinen Zusammenhang mit schweren Verletzungen entlang der Straßen bestätigt; an Kreuzungen konnte sie ihn nicht bestätigen (1.320 Orte).</li>
+        <li>Es handelt sich um Zusammenhänge, nicht um Ursachen. Bisher zeigt nichts, dass eine andere Route für eine einzelne Person oder der Umbau einer Straße etwas am Ausgang ändert.</li>
+        <li>Außerhalb der fünf Länder, auch im Vereinigten Königreich und in Rumänien, wurde der Score nicht an Unfalldaten geprüft.</li>
+        <li>Unser separater Routing-Test lief in rumänischen Städten, nur gegen Google Maps.</li>
+        <li>Helm, Licht, Verkehrsregeln und Vorfahrt lässt diese Seite aus: Die Regeln unterscheiden sich von Land zu Land, und wir haben dazu keine eigenen Daten.</li>
+      </ul>
+      <h2>Häufige Fragen</h2>
+      <p><strong>Was braucht eine Stadt für eine solche Prüfung?</strong> Zwei Dinge auf denselben Straßen: amtliche Unfalldaten, die festhalten, wie schwer jede Verletzung war, und Radzählungen.</p>
+      <p><strong>Zeigt ein validierter Score, dass ein neuer Radweg hilft?</strong> Nein. Eine Prüfung wie unsere zeigt Zusammenhänge, keine Ursachen.</p>
+      <p>Defensive Pedal plant Fahrradrouten, die Straßen mit hohem Risiko umgehen. Kostenlos für <a href="https://smartlinkg.vercel.app/get" target="_blank" rel="noopener">iPhone und Android</a>.</p>
+
+      <h2>Verwandte Fragen</h2>
+      <ul>
+        <li><a href="/de/guides/warum-unfallzahlen-die-sicherheit-beim-radfahren-nicht-messen/">Warum kann man die Sicherheit beim Radfahren nicht einfach an der Zahl der Unfälle messen?</a></li>
+        <li><a href="/methodology">How Defensive Pedal scores street risk</a></li>
+      </ul>
+
+      <h2>Quellen</h2>
+      <ul>
+        <li>Rotariu V. (2026). Severity Without Frequency: A Multi-Country Validation of a Cycling Routing Risk Score. Zenodo. DOI <a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">10.5281/zenodo.23051502</a>; Validierungstabelle auf defensivepedal.tech/methodology (auf Englisch)</li>
+        <li>Rotariu V. (2026). Severity Without Frequency, DOI <a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">10.5281/zenodo.23051502</a> (§3.8 zu Kreuzungen)</li>
+        <li>Severity Without Frequency, DOI <a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">10.5281/zenodo.23051502</a> (§3.9)</li>
+        <li>Severity Without Frequency, DOI <a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">10.5281/zenodo.23051502</a>; So bewertet Defensive Pedal das Risiko von Straßen: defensivepedal.tech/methodology (auf Englisch)</li>
+        <li>Europäische Kommission, European Road Safety Observatory, 'Facts and Figures: Cyclists', Ausgabe 2025 (Daten 2023), auf Englisch. road-safety.transport.ec.europa.eu</li>
+        <li>So bewertet Defensive Pedal das Risiko von Straßen: defensivepedal.tech/methodology (auf Englisch)</li>
+      </ul>
+    </article>
+    <p class="answer-foot">© 2026 Antifragil SRL · <a href="/">Startseite</a> · <a href="/pedalability-index/">Pedalability Index</a> · <a href="/de/guides/">Ratgeber</a> · <a href="/de/apps/">Apps</a> · <a href="/methodology">Methodik</a> · <a href="/about">Über uns</a> · <a href="/privacy">Datenschutz</a> · <a href="/terms">Nutzungsbedingungen</a> · <a href="/feed.xml">Neuigkeiten (RSS)</a> · <a href="/guides/how-to-check-a-cycling-risk-score/" lang="en" hreflang="en">English</a> · <a href="/es/guides/comprobar-una-puntuacion-de-riesgo-ciclista/" lang="es" hreflang="es">Español</a> · <a href="/fr/guides/verifier-un-score-de-risque-velo/" lang="fr" hreflang="fr">Français</a> · <a href="/ro/guides/cum-verifici-un-scor-de-risc-pentru-biciclisti/" lang="ro" hreflang="ro">Română</a></p>
+  </main>
+</body>
+</html>

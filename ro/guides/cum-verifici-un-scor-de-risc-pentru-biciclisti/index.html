@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Victor Rotariu" />
+  <title>Cum verifică un oraș dacă un scor de risc pentru bicicliști e de încredere?</title>
+  <meta name="description" content="Comparându-l cu rănirile grave pe călătorie, nu cu numărul de accidente pe stradă: e nevoie de date oficiale despre accidente și de numărători de bicicliști pe aceleași străzi. Am făcut asta pentru scorul din Defensive Pedal, aplicația noastră, cu aproximativ 4 miliarde de călătorii pe lângă 2.034 de puncte de numărare din cinci țări, publicând și ce n-a ieșit." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://defensivepedal.tech/ro/guides/cum-verifici-un-scor-de-risc-pentru-biciclisti/" />
+  <link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/guides/risikoscore-radverkehr-pruefen/" />
+  <link rel="alternate" hreflang="en" href="https://defensivepedal.tech/guides/how-to-check-a-cycling-risk-score/" />
+  <link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/guides/comprobar-una-puntuacion-de-riesgo-ciclista/" />
+  <link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/guides/verifier-un-score-de-risque-velo/" />
+  <link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/guides/cum-verifici-un-scor-de-risc-pentru-biciclisti/" />
+  <link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/guides/how-to-check-a-cycling-risk-score/" />
+  <link rel="alternate" type="application/rss+xml" title="Defensive Pedal updates" href="https://defensivepedal.tech/feed.xml" />
+  <link rel="icon" href="/app_icon_23Apr26_v1.png" type="image/png" />
+  <meta property="og:type" content="article" />
+  <meta property="article:modified_time" content="2026-12-23T00:00:00Z" />
+  <meta property="og:title" content="Cum verifică un oraș dacă un scor de risc pentru bicicliști e de încredere?" />
+  <meta property="og:description" content="Comparându-l cu rănirile grave pe călătorie, nu cu numărul de accidente pe stradă: e nevoie de date oficiale despre accidente și de numărători de bicicliști pe aceleași străzi. Am făcut asta pentru scorul din Defensive Pedal, aplicația noastră, cu aproximativ 4 miliarde de călătorii pe lângă 2.034 de puncte de numărare din cinci țări, publicând și ce n-a ieșit." />
+  <meta property="og:url" content="https://defensivepedal.tech/ro/guides/cum-verifici-un-scor-de-risc-pentru-biciclisti/" />
+  <meta property="og:image" content="https://defensivepedal.tech/feature%20graphic_8May26.png" />
+  <meta name="last-modified" content="2026-12-23" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <link rel="stylesheet" href="/answers.css?v=3" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://defensivepedal.tech/#organization",
+      "name": "Defensive Pedal",
+      "legalName": "Antifragil SRL",
+      "url": "https://defensivepedal.tech/",
+      "logo": "https://defensivepedal.tech/app_icon_23Apr26_v1.png",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://defensivepedal.tech/#founder",
+        "name": "Victor Rotariu",
+        "sameAs": [
+          "https://www.linkedin.com/in/victorrotariu/",
+          "https://github.com/victorwho"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/defensive-pedal/",
+        "https://www.instagram.com/defensive.pedal/",
+        "https://www.facebook.com/defensive.pedal/",
+        "https://play.google.com/store/apps/details?id=com.defensivepedal.mobile",
+        "https://apps.apple.com/ro/app/defensive-pedal/id6778694757"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://defensivepedal.tech/ro/guides/cum-verifici-un-scor-de-risc-pentru-biciclisti/#article",
+      "headline": "Cum verifică un oraș dacă un scor de risc pentru bicicliști e de încredere?",
+      "description": "Comparându-l cu rănirile grave pe călătorie, nu cu numărul de accidente pe stradă: e nevoie de date oficiale despre accidente și de numărători de bicicliști pe aceleași străzi. Am făcut asta pentru scorul din Defensive Pedal, aplicația noastră, cu aproximativ 4 miliarde de călătorii pe lângă 2.034 de puncte de numărare din cinci țări, publicând și ce n-a ieșit.",
+      "inLanguage": "ro",
+      "mainEntityOfPage": "https://defensivepedal.tech/ro/guides/cum-verifici-un-scor-de-risc-pentru-biciclisti/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://defensivepedal.tech/#founder",
+        "name": "Victor Rotariu",
+        "sameAs": [
+          "https://www.linkedin.com/in/victorrotariu/",
+          "https://github.com/victorwho"
+        ]
+      },
+      "publisher": {
+        "@id": "https://defensivepedal.tech/#organization"
+      },
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://defensivepedal.tech/ro/guides/cum-verifici-un-scor-de-risc-pentru-biciclisti/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Cum verifică un oraș dacă un scor de risc pentru bicicliști e de încredere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comparându-l cu rănirile grave pe călătorie, nu cu numărul de accidente pe stradă: e nevoie de date oficiale despre accidente și de numărători de bicicliști pe aceleași străzi. Am făcut asta pentru scorul din Defensive Pedal, aplicația noastră, cu aproximativ 4 miliarde de călătorii pe lângă 2.034 de puncte de numărare din cinci țări, publicând și ce n-a ieșit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "De ce nu compari scorul cu o hartă a accidentelor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Numărul de accidente pe stradă amestecă riscul cu numărul de oameni care merg pe acolo. Numerele sunt și mici: în datele folosite de noi, în jurul a 2.034 de puncte de numărare s-au înregistrat 1.169 de accidente cu răniri grave sau decese, mai puțin de unul pe punct, în medie. Așa că împarte la expunere. Cu numărători de bicicliști pe aceleași străzi, poți compara rănirile grave pe călătorie pe străzile pe care un scor le notează cu risc ridicat cu cele pe care le notează cu risc mic. Ghidul nostru despre numărarea accidentelor explică problema numărătorilor brute."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ce rezultat ar trebui să folosească verificarea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Testează separat cât de des se produc accidentele și cât de grav se termină, pentru că un scor poate trece un test și pica pe celălalt. Pentru scorul nostru le-am testat pe amândouă. El prezice cât de grav se termină un accident, nu dacă el are loc. În datele oficiale din Germania, Elveția, Belgia, Franța și Spania, pe drumurile pe care scorul le evaluează cel mai prost, bicicliștii au fost răniți grav de aproximativ două ori mai des pe călătorie decât pe cele pe care le evaluează cel mai bine (Severity Without Frequency, în engleză)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Trebuie verificate separat străzile și intersecțiile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Da. În UE, în 2023, 33% din bicicliștii decedați au murit la intersecții, față de 17% pentru ceilalți participanți la trafic, potrivit fișei Comisiei Europene despre bicicliști din 2025 (în engleză). Un scor testat pe un singur tip de loc spune puțin despre celălalt. Verificarea noastră cu datele despre accidente a confirmat legătura scorului cu rănirile grave de-a lungul străzilor; la intersecții nu a putut-o confirma (1.320 de locuri). Tipul intersecției intră totuși în fiecare evaluare, deci limita ține de verificare."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Măsoară scorul mai mult decât mărimea drumului?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Verifică-l după ce ții cont de tipul drumului: drumurile mari au trafic rapid, iar orice scor care le notează sus va arăta bine. Studiul nostru arată de ce. În datele din Germania și Belgia, drumurile pe care bicicliștii trebuie să folosească pista laterală au avut mai multe răniri grave (rapoarte ale ratelor 1,84 și 2,07), iar diferența a dispărut după ce am ținut cont de tipul drumului. Străzile din Germania cu infrastructură pentru biciclete de orice fel au avut cu aproximativ o treime mai puține răniri grave sau decese per trecere de biciclist (0,64), iar rezultatul s-a menținut după același control. Apoi ia factorii pe rând. În modelul nostru, pantele abrupte și suprafețele proaste cresc evaluarea, dar verificarea nu a găsit o legătură măsurabilă între ele și răniri, așa că nu le prezentăm ca fiind confirmate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ce ar trebui să întrebe un oraș înainte să se bazeze pe un scor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ce rezultat a fost testat: cât de des se produc accidentele, cât de grav se termină sau amândouă? Au fost rezultatele calculate pe călătorie, cu numărători de bicicliști? Au fost testate separat străzile și intersecțiile? S-a menținut rezultatul după ce s-a ținut cont de tipul drumului? În ce țări și pe ce date? Sunt publicate rezultatele care au picat alături de cele care au ținut? Ale noastre: cinci țări, 13 regiuni, publicate cu un DOI (10.5281/zenodo.23051502) și rezumate pe pagina noastră de metodologie. Datele despre accidente nu fac parte din modelul nostru, deci funcționează ca test independent."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://defensivepedal.tech/ro/guides/cum-verifici-un-scor-de-risc-pentru-biciclisti/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acasă",
+          "item": "https://defensivepedal.tech/ro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ghiduri",
+          "item": "https://defensivepedal.tech/ro/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cum verifică un oraș dacă un scor de risc pentru bicicliști e de încredere?",
+          "item": "https://defensivepedal.tech/ro/guides/cum-verifici-un-scor-de-risc-pentru-biciclisti/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Umami analytics --><script defer src="https://cloud.umami.is/script.js" data-website-id="2201d96e-6770-41c0-a4e4-58438afda362"></script>
+</head>
+<body>
+  <header class="nav is-scrolled">
+    <div class="container nav__inner">
+      <a href="/ro/" class="nav__logo" aria-label="Defensive Pedal">
+        <img src="/logo_yellow.png" alt="Defensive Pedal" width="160" height="40" />
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="/pedalability-index/" class="nav__index">Pedalability Index</a>
+        <a href="/ro/guides/">Ghiduri</a>
+        <a href="/ro/apps/">Aplicații</a>
+        <a href="/ro/methodology">Metodologie</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="/ro/" class="btn btn--install btn--sm">Instalează aplicația</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="answer">
+    <article class="answer-doc">
+      <nav class="answer-crumbs" aria-label="Breadcrumb"><a href="/ro/guides/">Ghiduri</a> › Cum verifică un oraș dacă un scor de risc pentru bicicliști e de încredere?</nav>
+      <h1>Cum verifică un oraș dacă un scor de risc pentru bicicliști e de încredere?</h1>
+      <p>Comparându-l cu rănirile grave pe călătorie, nu cu numărul de accidente pe stradă: e nevoie de date oficiale despre accidente și de numărători de bicicliști pe aceleași străzi. Am făcut asta pentru scorul din Defensive Pedal, aplicația noastră, cu aproximativ 4 miliarde de călătorii pe lângă 2.034 de puncte de numărare din cinci țări, publicând și ce n-a ieșit.</p>
+      <p class="meta">Actualizat pe <time datetime="2026-12-23">23 decembrie 2026</time> · Victor Rotariu · <a href="/ro/methodology">Cum se calculează scorul</a></p>
+
+      <h2>De ce nu compari scorul cu o hartă a accidentelor?</h2>
+      <p>Numărul de accidente pe stradă amestecă riscul cu numărul de oameni care merg pe acolo. Numerele sunt și mici: în datele folosite de noi, în jurul a 2.034 de puncte de numărare s-au înregistrat 1.169 de accidente cu răniri grave sau decese, mai puțin de unul pe punct, în medie.</p>
+      <p>Așa că împarte la expunere. Cu numărători de bicicliști pe aceleași străzi, poți compara rănirile grave pe călătorie pe străzile pe care un scor le notează cu risc ridicat cu cele pe care le notează cu risc mic. <a href="/ro/guides/de-ce-numararea-accidentelor-nu-masoara-siguranta/">Ghidul nostru despre numărarea accidentelor</a> explică problema numărătorilor brute.</p>
+      <h2>Ce rezultat ar trebui să folosească verificarea?</h2>
+      <p>Testează separat cât de des se produc accidentele și cât de grav se termină, pentru că un scor poate trece un test și pica pe celălalt.</p>
+      <p>Pentru scorul nostru le-am testat pe amândouă. El prezice cât de grav se termină un accident, nu dacă el are loc. În datele oficiale din Germania, Elveția, Belgia, Franța și Spania, pe drumurile pe care scorul le evaluează cel mai prost, bicicliștii au fost răniți grav de aproximativ două ori mai des pe călătorie decât pe cele pe care le evaluează cel mai bine (<a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">Severity Without Frequency</a>, în engleză).</p>
+      <h2>Trebuie verificate separat străzile și intersecțiile?</h2>
+      <p>Da. În UE, în 2023, 33% din bicicliștii decedați au murit la intersecții, față de 17% pentru ceilalți participanți la trafic, potrivit <a href="https://road-safety.transport.ec.europa.eu/document/download/b1bce0bf-0761-4083-ac84-206b7ee82362_en?filename=ff_cyclists_20251216.pdf" target="_blank" rel="noopener">fișei Comisiei Europene despre bicicliști din 2025</a> (în engleză). Un scor testat pe un singur tip de loc spune puțin despre celălalt.</p>
+      <p>Verificarea noastră cu datele despre accidente a confirmat legătura scorului cu rănirile grave de-a lungul străzilor; la intersecții nu a putut-o confirma (1.320 de locuri). Tipul intersecției intră totuși în fiecare evaluare, deci limita ține de verificare.</p>
+      <h2>Măsoară scorul mai mult decât mărimea drumului?</h2>
+      <p>Verifică-l după ce ții cont de tipul drumului: drumurile mari au trafic rapid, iar orice scor care le notează sus va arăta bine. Studiul nostru arată de ce. În datele din Germania și Belgia, drumurile pe care bicicliștii trebuie să folosească pista laterală au avut mai multe răniri grave (rapoarte ale ratelor 1,84 și 2,07), iar diferența a dispărut după ce am ținut cont de tipul drumului. Străzile din Germania cu infrastructură pentru biciclete de orice fel au avut cu aproximativ o treime mai puține răniri grave sau decese per trecere de biciclist (0,64), iar rezultatul s-a menținut după același control.</p>
+      <p>Apoi ia factorii pe rând. În modelul nostru, pantele abrupte și suprafețele proaste cresc evaluarea, dar verificarea nu a găsit o legătură măsurabilă între ele și răniri, așa că nu le prezentăm ca fiind confirmate.</p>
+      <h2>Ce ar trebui să întrebe un oraș înainte să se bazeze pe un scor?</h2>
+      <ul>
+        <li>Ce rezultat a fost testat: cât de des se produc accidentele, cât de grav se termină sau amândouă?</li>
+        <li>Au fost rezultatele calculate pe călătorie, cu numărători de bicicliști?</li>
+        <li>Au fost testate separat străzile și intersecțiile?</li>
+        <li>S-a menținut rezultatul după ce s-a ținut cont de tipul drumului?</li>
+        <li>În ce țări și pe ce date?</li>
+        <li>Sunt publicate rezultatele care au picat alături de cele care au ținut?</li>
+      </ul>
+      <p>Ale noastre: cinci țări, 13 regiuni, publicate cu un DOI (10.5281/zenodo.23051502) și rezumate pe <a href="/ro/methodology">pagina noastră de metodologie</a>. Datele despre accidente nu fac parte din modelul nostru, deci funcționează ca test independent.</p>
+      <h2>Ce nu îți spune această pagină</h2>
+      <ul>
+        <li>Noi facem Defensive Pedal și vindem această muncă orașelor, deci citește părțile despre scorul nostru ca pe părerea celui care l-a făcut.</li>
+        <li>Scorul prezice cât de grav se termină un accident, nu dacă el are loc. Verificarea noastră pe date despre accidente a confirmat legătura lui cu rănirile grave de-a lungul străzilor; la intersecții nu a putut-o confirma (1.320 de locuri).</li>
+        <li>Sunt asocieri, nu cauze. Nimic nu arată deocamdată că schimbarea traseului unui biciclist sau refacerea unei străzi schimbă ce se întâmplă.</li>
+        <li>În afara celor cinci țări, inclusiv în Regatul Unit și în România, scorul nu a fost verificat pe date despre accidente.</li>
+        <li>Testul nostru separat de rutare a fost făcut în orașe din România, doar față de Google Maps.</li>
+        <li>Casca, luminile, regulile de circulație și prioritatea sunt lăsate deoparte: regulile diferă de la țară la țară, iar noi nu avem date proprii despre ele.</li>
+      </ul>
+      <h2>Întrebări frecvente</h2>
+      <p><strong>De ce are nevoie un oraș ca să facă o astfel de verificare?</strong> De două lucruri pe aceleași străzi: date oficiale despre accidente care notează cât de gravă a fost fiecare rănire și numărători de bicicliști.</p>
+      <p><strong>Arată un scor validat că o pistă nouă va ajuta?</strong> Nu. O verificare ca a noastră arată asocieri, nu cauze.</p>
+      <p>Defensive Pedal plănuiește trasee cu bicicleta care ocolesc străzile cu risc ridicat. Gratuit pe <a href="https://smartlinkg.vercel.app/get" target="_blank" rel="noopener">iPhone și Android</a>.</p>
+
+      <h2>Întrebări înrudite</h2>
+      <ul>
+        <li><a href="/ro/guides/de-ce-numararea-accidentelor-nu-masoara-siguranta/">De ce nu poți măsura siguranța pe bicicletă doar numărând accidentele?</a></li>
+        <li><a href="/ro/methodology">Cum evaluează Defensive Pedal riscul străzilor</a></li>
+      </ul>
+
+      <h2>Surse</h2>
+      <ul>
+        <li>Rotariu V. (2026). Severity Without Frequency: A Multi-Country Validation of a Cycling Routing Risk Score. Zenodo. DOI <a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">10.5281/zenodo.23051502</a>; tabelul de validare la defensivepedal.tech/ro/methodology</li>
+        <li>Rotariu V. (2026). Severity Without Frequency, DOI <a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">10.5281/zenodo.23051502</a> (§3.8 despre intersecții)</li>
+        <li>Severity Without Frequency, DOI <a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">10.5281/zenodo.23051502</a> (§3.9)</li>
+        <li>Severity Without Frequency, DOI <a href="https://doi.org/10.5281/zenodo.23051502" target="_blank" rel="noopener">10.5281/zenodo.23051502</a>; Cum notează Defensive Pedal riscul străzilor: defensivepedal.tech/ro/methodology</li>
+        <li>Comisia Europeană, European Road Safety Observatory, 'Facts and Figures: Cyclists', ediția 2025 (date din 2023), în engleză. road-safety.transport.ec.europa.eu</li>
+        <li>Cum notează Defensive Pedal riscul străzilor: defensivepedal.tech/ro/methodology</li>
+      </ul>
+    </article>
+    <p class="answer-foot">© 2026 Antifragil SRL · <a href="/ro/">Acasă</a> · <a href="/pedalability-index/">Pedalability Index</a> · <a href="/ro/guides/">Ghiduri</a> · <a href="/ro/apps/">Aplicații</a> · <a href="/ro/methodology">Metodologie</a> · <a href="/about">Despre noi</a> · <a href="/ro/privacy">Confidențialitate</a> · <a href="/ro/terms">Termeni</a> · <a href="/feed.xml">Noutăți (RSS)</a> · <a href="/de/guides/risikoscore-radverkehr-pruefen/" lang="de" hreflang="de">Deutsch</a> · <a href="/guides/how-to-check-a-cycling-risk-score/" lang="en" hreflang="en">English</a> · <a href="/es/guides/comprobar-una-puntuacion-de-riesgo-ciclista/" lang="es" hreflang="es">Español</a> · <a href="/fr/guides/verifier-un-score-de-risque-velo/" lang="fr" hreflang="fr">Français</a></p>
+  </main>
+</body>
+</html>
