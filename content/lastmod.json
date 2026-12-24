@@ -15,8 +15,8 @@
   "published": "2026-12-07"
  },
  "/apps/": {
-  "hash": "bff1fdb656bf0bc5",
-  "modified": "2026-12-23",
+  "hash": "72af76efd5ebd07f",
+  "modified": "2026-12-24",
   "published": "2026-12-04"
  },
  "/apps/alternatives-to-citymapper-for-cycling/": {
@@ -430,13 +430,23 @@
   "published": "2026-12-08"
  },
  "/apps/which-cycling-app-amsterdam/": {
-  "hash": "68e6c69b453e1ccd",
-  "modified": "2026-12-23",
+  "hash": "9b17599a7358f500",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
+ "/apps/which-cycling-app-antwerp/": {
+  "hash": "8ce815d6f1f29d35",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-athens/": {
+  "hash": "065ccd1539b55feb",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/apps/which-cycling-app-bari/": {
-  "hash": "80f970b54243d39d",
-  "modified": "2026-12-23",
+  "hash": "b052a11ce826b4b5",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/apps/which-cycling-app-berlin/": {
@@ -444,10 +454,35 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/apps/which-cycling-app-birmingham/": {
+  "hash": "0d13fc7a8a19852e",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-bradford/": {
+  "hash": "2be2a14f58ac7ad1",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/apps/which-cycling-app-brasov/": {
   "hash": "1470f7c8f24a9349",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-bremen/": {
+  "hash": "d297066bf327d86e",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-bristol/": {
+  "hash": "fd8edcdedf5041b9",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-brussels/": {
+  "hash": "a99c1c2573363306",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/apps/which-cycling-app-bucharest/": {
   "hash": "aa5ff25457031334",
@@ -459,19 +494,114 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/apps/which-cycling-app-cologne/": {
+  "hash": "687189896f9d8818",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-copenhagen/": {
+  "hash": "6a2aa4ab1615677d",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-dortmund/": {
+  "hash": "93468bf83adfcae2",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-dublin/": {
+  "hash": "78525a25cbb4ec5f",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-dusseldorf/": {
+  "hash": "7ee1d0be579e0e64",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-edinburgh/": {
+  "hash": "9918249cfa6d8199",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-essen/": {
+  "hash": "2111688473e95e94",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-frankfurt/": {
+  "hash": "75e18d45e57797e6",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-genoa/": {
+  "hash": "561076710bbd0aac",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-glasgow/": {
+  "hash": "3d0a23821da437e1",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-gothenburg/": {
+  "hash": "83185a2888a03064",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/apps/which-cycling-app-hamburg/": {
   "hash": "735453a176b1c512",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-helsinki/": {
+  "hash": "5ec51458cbe26f88",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-krakow/": {
+  "hash": "7353d2e8e9882c24",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-leeds/": {
+  "hash": "a1b8326296ef2853",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-lodz/": {
+  "hash": "9add35d697acc1b8",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-lyon/": {
+  "hash": "6cf8d629a439e338",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/apps/which-cycling-app-madrid/": {
   "hash": "ea20d5ccd9fa54b7",
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/apps/which-cycling-app-malaga/": {
+  "hash": "25bf6022055335ec",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-manchester/": {
+  "hash": "6c21cc5b13b1e20c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-marseille/": {
+  "hash": "88d1c879f5e85415",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/apps/which-cycling-app-milan/": {
-  "hash": "3bef88a4cf3c61b0",
-  "modified": "2026-12-23",
+  "hash": "09988744d5a5c3d9",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/apps/which-cycling-app-munich/": {
@@ -479,15 +609,95 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/apps/which-cycling-app-murcia/": {
+  "hash": "4be934cfa97c7d74",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-naples/": {
+  "hash": "6508bbc5b412e99e",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-oslo/": {
+  "hash": "8b8330cf640c222f",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-palermo/": {
+  "hash": "44dc03b6c7f05db4",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-prague/": {
+  "hash": "4484eadddd3a3397",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/apps/which-cycling-app-riga/": {
   "hash": "9aa56c4fe16059b9",
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/apps/which-cycling-app-rome/": {
+  "hash": "1cd46f0082d67e1b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-rotterdam/": {
+  "hash": "8385c5c41a055408",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-seville/": {
+  "hash": "cffffd006106df81",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-sheffield/": {
+  "hash": "950040d32f6bdad5",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-sofia/": {
+  "hash": "1385126d268c6732",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/apps/which-cycling-app-stockholm/": {
   "hash": "31a1b5230b61312a",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/apps/which-cycling-app-stuttgart/": {
+  "hash": "18a8af00b83226cf",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-thessaloniki/": {
+  "hash": "c229d1eff317fe92",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-turin/": {
+  "hash": "245c9d773e9bb97b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-valencia/": {
+  "hash": "106d0b94934adb9d",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-vienna/": {
+  "hash": "d358bfec08ae783f",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-warsaw/": {
+  "hash": "b99ada900f8c570b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/apps/which-cycling-app-works-well-in-france/": {
   "hash": "cef8336282d15c25",
@@ -500,8 +710,8 @@
   "published": "2026-12-08"
  },
  "/apps/which-cycling-app-works-well-in-italy/": {
-  "hash": "6b6979cc623bf753",
-  "modified": "2026-12-08",
+  "hash": "6036ba1b362a8838",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/apps/which-cycling-app-works-well-in-poland/": {
@@ -515,9 +725,19 @@
   "published": "2026-12-08"
  },
  "/apps/which-cycling-app-works-well-in-the-netherlands/": {
-  "hash": "47a9c55b6c6cda9a",
-  "modified": "2026-12-12",
+  "hash": "396818311f96b05a",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
+ },
+ "/apps/which-cycling-app-wroclaw/": {
+  "hash": "1a86dfddc18415c7",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/apps/which-cycling-app-zaragoza/": {
+  "hash": "d175932c0385bf32",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/apps/which-platform-bike-routing-app/": {
   "hash": "5193d97c48fc4329",
@@ -535,8 +755,8 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "22b9ac1ae4118055",
-  "modified": "2026-12-23",
+  "hash": "b4d8765db25f6d29",
+  "modified": "2026-12-24",
   "published": "2026-12-04"
  },
  "/de/apps/alternativen-zu-citymapper-fuers-fahrrad/": {
@@ -715,13 +935,13 @@
   "published": "2026-12-04"
  },
  "/de/apps/fahrrad-app-italien/": {
-  "hash": "65fc3125c69b9ada",
-  "modified": "2026-12-08",
+  "hash": "3a235422b75ff864",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/de/apps/fahrrad-app-niederlande/": {
-  "hash": "bf7cf79dcf7d4161",
-  "modified": "2026-12-12",
+  "hash": "139c3ce1e9ed9b33",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/de/apps/fahrrad-app-pendeln-london/": {
@@ -960,13 +1180,23 @@
   "published": "2026-12-07"
  },
  "/de/apps/welche-fahrrad-app-amsterdam/": {
-  "hash": "5d8a9f8801ee851e",
-  "modified": "2026-12-23",
+  "hash": "4eb213c5d15581f6",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
+ "/de/apps/welche-fahrrad-app-antwerpen/": {
+  "hash": "79e107564d5030d7",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-athen/": {
+  "hash": "696d03b753eff822",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/de/apps/welche-fahrrad-app-bari/": {
-  "hash": "827f729b6b25232b",
-  "modified": "2026-12-23",
+  "hash": "c4174b5a37a76c3c",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/de/apps/welche-fahrrad-app-berlin/": {
@@ -974,10 +1204,35 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/de/apps/welche-fahrrad-app-birmingham/": {
+  "hash": "c17cbf157f5ab8b8",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-bradford/": {
+  "hash": "e5fc1b5239923261",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/de/apps/welche-fahrrad-app-brasov/": {
   "hash": "b56eb70e7e00c40d",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-bremen/": {
+  "hash": "a5199369970a6f46",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-bristol/": {
+  "hash": "70d29dbc977516f8",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-bruessel/": {
+  "hash": "a12134eb6e98324c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/de/apps/welche-fahrrad-app-budapest/": {
   "hash": "2959117c6f711a44",
@@ -989,10 +1244,90 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/de/apps/welche-fahrrad-app-dortmund/": {
+  "hash": "c38ea7944b36d658",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-dublin/": {
+  "hash": "8bf77e5736958261",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-duesseldorf/": {
+  "hash": "84da34b385a95f54",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-edinburgh/": {
+  "hash": "16f458d11511867c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-essen/": {
+  "hash": "c9d46fe75177e804",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-frankfurt/": {
+  "hash": "bf5c6043a2e976fc",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-genua/": {
+  "hash": "aea4fa28ee635043",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-glasgow/": {
+  "hash": "e0e894a9979b63d7",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-goeteborg/": {
+  "hash": "939b56cf82962d3c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/de/apps/welche-fahrrad-app-hamburg/": {
   "hash": "ddd695607fc7bb34",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-helsinki/": {
+  "hash": "9b60070749eb2be0",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-koeln/": {
+  "hash": "eb839551f9ba260b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-kopenhagen/": {
+  "hash": "2214df76be43e428",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-krakau/": {
+  "hash": "7b6dcad22539d69f",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-leeds/": {
+  "hash": "2d0e9672d2e37248",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-lodz/": {
+  "hash": "d38eb01c3601f535",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-lyon/": {
+  "hash": "2541b9cb2156a056",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/de/apps/welche-fahrrad-app-madrid/": {
   "hash": "f8e04fec199e3fed",
@@ -1000,24 +1335,129 @@
   "published": "2026-12-23"
  },
  "/de/apps/welche-fahrrad-app-mailand/": {
-  "hash": "b79a7e4211a45a0e",
-  "modified": "2026-12-23",
+  "hash": "2431442247f07367",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-malaga/": {
+  "hash": "fc384628fbd15a00",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-manchester/": {
+  "hash": "91858f6afd76bd06",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-marseille/": {
+  "hash": "ab7780b8a99c9956",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/de/apps/welche-fahrrad-app-muenchen/": {
   "hash": "4d5c397f65e5e515",
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/de/apps/welche-fahrrad-app-murcia/": {
+  "hash": "3f137321769a5e46",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-neapel/": {
+  "hash": "7b27cd4f69c03257",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-oslo/": {
+  "hash": "db9c33b7a540b31e",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-palermo/": {
+  "hash": "b330ac746075f53c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-prag/": {
+  "hash": "01a51d4fd658cd99",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/de/apps/welche-fahrrad-app-riga/": {
   "hash": "7290679b4d725dce",
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/de/apps/welche-fahrrad-app-rom/": {
+  "hash": "21caf7b7be154dda",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-rotterdam/": {
+  "hash": "0af52dfa476fdbcd",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-saragossa/": {
+  "hash": "0e76484ead89b8fe",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-sevilla/": {
+  "hash": "e8554d6c93f9450c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-sheffield/": {
+  "hash": "00f9c892c2a18aa9",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-sofia/": {
+  "hash": "bfb1bf7587eedc8a",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/de/apps/welche-fahrrad-app-stockholm/": {
   "hash": "5ade5bf75f7864d2",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/de/apps/welche-fahrrad-app-stuttgart/": {
+  "hash": "1f1ccb227e489151",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-thessaloniki/": {
+  "hash": "2a086bb443afad57",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-turin/": {
+  "hash": "968b43cf6c143d1c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-valencia/": {
+  "hash": "758a980de0c2d513",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-warschau/": {
+  "hash": "94195b240ba7b8dc",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-wien/": {
+  "hash": "49605666c1ddfd4b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/de/apps/welche-fahrrad-app-wroclaw/": {
+  "hash": "a0a16d19a09864b7",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/de/apps/wo-bezahle-ich-routing-app/": {
   "hash": "d3e1c0bbd1315356",
@@ -1050,8 +1490,8 @@
   "published": "2026-12-06"
  },
  "/de/guides/": {
-  "hash": "98d31e96920aa0c2",
-  "modified": "2026-12-23",
+  "hash": "7e4cebb44ef1b2d2",
+  "modified": "2026-12-24",
   "published": "2026-12-06"
  },
  "/de/guides/10-km-mit-dem-rad-zur-arbeit/": {
@@ -1060,8 +1500,8 @@
   "published": "2026-12-23"
  },
  "/de/guides/amsterdam-oder-kopenhagen-wo-faehrt-man-besser-rad/": {
-  "hash": "806e202b4539490c",
-  "modified": "2026-12-08",
+  "hash": "628f1e30f659bc19",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/de/guides/barcelona-mit-dem-fahrrad-tourist/": {
@@ -1110,8 +1550,8 @@
   "published": "2026-12-08"
  },
  "/de/guides/beste-italienische-stadt-zum-radfahren/": {
-  "hash": "37db096fd1783bce",
-  "modified": "2026-12-08",
+  "hash": "809212a5290ec010",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/de/guides/beste-kleinere-staedte-europas-zum-radfahren/": {
@@ -1250,8 +1690,8 @@
   "published": "2026-12-08"
  },
  "/de/guides/mietrad-amsterdam-tourist/": {
-  "hash": "b13490e9ae02786a",
-  "modified": "2026-12-23",
+  "hash": "e2977337173421e6",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/de/guides/mietrad-london-besucher/": {
@@ -1305,8 +1745,8 @@
   "published": "2026-12-08"
  },
  "/de/guides/rom-mit-dem-fahrrad-tourist/": {
-  "hash": "e53245d125c10197",
-  "modified": "2026-12-23",
+  "hash": "a13fd296a00570ec",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/de/guides/schlechteste-fahrradstadt-europas/": {
@@ -1350,8 +1790,8 @@
   "published": "2026-12-07"
  },
  "/de/guides/sind-niederlaendische-staedte-die-besten-zum-radfahren/": {
-  "hash": "ed13f54405ff9dbc",
-  "modified": "2026-12-08",
+  "hash": "beab06ff2d45fb47",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/de/guides/sind-tempo-30-strassen-besser-zum-radfahren/": {
@@ -1375,8 +1815,8 @@
   "published": "2026-12-08"
  },
  "/de/guides/strassen-meiden-mit-dem-rad-in-amsterdam/": {
-  "hash": "7fd29afdba30b3da",
-  "modified": "2026-12-23",
+  "hash": "eeaa26dac97adc7e",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/de/guides/strassen-meiden-mit-dem-rad-in-budapest/": {
@@ -1415,8 +1855,8 @@
   "published": "2026-12-12"
  },
  "/de/guides/umzug-nach-amsterdam-ist-radfahren-einfach/": {
-  "hash": "174ba56d596e89cb",
-  "modified": "2026-12-23",
+  "hash": "048c2034d5c65b6c",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/de/guides/umzug-nach-berlin-mit-dem-rad-pendeln/": {
@@ -1555,8 +1995,8 @@
   "published": "2026-12-07"
  },
  "/es/apps/": {
-  "hash": "c6c7cd7898f31f8a",
-  "modified": "2026-12-23",
+  "hash": "9c36e81f411f5406",
+  "modified": "2026-12-24",
   "published": "2026-12-04"
  },
  "/es/apps/ademas-de-google-maps-para-la-bici/": {
@@ -1630,13 +2070,13 @@
   "published": "2026-12-08"
  },
  "/es/apps/app-bici-italia/": {
-  "hash": "4896449e3e8aa010",
-  "modified": "2026-12-08",
+  "hash": "12aa24151e762891",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/es/apps/app-bici-paises-bajos/": {
-  "hash": "4c3da568a53692bd",
-  "modified": "2026-12-12",
+  "hash": "49524986e67b1097",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/es/apps/app-bici-polonia/": {
@@ -1969,14 +2409,24 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/es/apps/que-app-bici-amberes/": {
+  "hash": "3e903093ab7e1d94",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/es/apps/que-app-bici-amsterdam/": {
-  "hash": "37f4bdbe626fbca7",
-  "modified": "2026-12-23",
+  "hash": "7a22ad76f71486d2",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
+ "/es/apps/que-app-bici-atenas/": {
+  "hash": "f60a0ae4037ec174",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/es/apps/que-app-bici-bari/": {
-  "hash": "109f9b83a2686296",
-  "modified": "2026-12-23",
+  "hash": "2406bbbed4e6f24b",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/es/apps/que-app-bici-berlin/": {
@@ -1984,10 +2434,35 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/es/apps/que-app-bici-birmingham/": {
+  "hash": "85a91dfe5f532433",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-bradford/": {
+  "hash": "4db01feec0985d2d",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/es/apps/que-app-bici-brasov/": {
   "hash": "77b1285ed2e2c54d",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-bremen/": {
+  "hash": "c0a5791915e0275d",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-bristol/": {
+  "hash": "a6dea61d4e2f6b52",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-bruselas/": {
+  "hash": "32f2dff33f4cace2",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/es/apps/que-app-bici-bucarest/": {
   "hash": "72df426d22aff2de",
@@ -1999,24 +2474,119 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/es/apps/que-app-bici-colonia/": {
+  "hash": "c5db7b2b0dd83aa1",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-copenhague/": {
+  "hash": "b0a6104177190695",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-cracovia/": {
+  "hash": "116fb2442cf5c348",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-dortmund/": {
+  "hash": "93ccf8a09dc9ccd5",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-dublin/": {
+  "hash": "456afa79034ecdbe",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-dusseldorf/": {
+  "hash": "70649a92801adbd6",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-edimburgo/": {
+  "hash": "76843d69df1c0af0",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-essen/": {
+  "hash": "0a3a86c108a9b0ee",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/es/apps/que-app-bici-estocolmo/": {
   "hash": "201297c164e0d376",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-francfort/": {
+  "hash": "9ed80544a0e2db51",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-genova/": {
+  "hash": "d8ebc4d193024584",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-glasgow/": {
+  "hash": "893072f7dc264810",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-gotemburgo/": {
+  "hash": "61d728d5d6653330",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/es/apps/que-app-bici-hamburgo/": {
   "hash": "a17af715ddbc0e72",
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/es/apps/que-app-bici-helsinki/": {
+  "hash": "3218d5bc4a1e9083",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-leeds/": {
+  "hash": "9557029144465554",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-lodz/": {
+  "hash": "35aa12a4930ec774",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-lyon/": {
+  "hash": "8ebaba3b5c82a9bc",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/es/apps/que-app-bici-madrid/": {
   "hash": "bc15401c7669f74a",
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/es/apps/que-app-bici-malaga/": {
+  "hash": "066bd9f239ba14e7",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-manchester/": {
+  "hash": "7b3530ecc990e742",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-marsella/": {
+  "hash": "36ad23117f7d0b72",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/es/apps/que-app-bici-milan/": {
-  "hash": "7328a4dcf95c9acd",
-  "modified": "2026-12-23",
+  "hash": "be7659af4168d9c5",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/es/apps/que-app-bici-munich/": {
@@ -2024,10 +2594,100 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/es/apps/que-app-bici-murcia/": {
+  "hash": "40f35066e6f55330",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-napoles/": {
+  "hash": "e6025c7ceb1522ce",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-oslo/": {
+  "hash": "7cc167bcf81c57a5",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-palermo/": {
+  "hash": "e9325e506ccae3e3",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-praga/": {
+  "hash": "61a654c0321501f1",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/es/apps/que-app-bici-riga/": {
   "hash": "01163d8e8b115bf2",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/es/apps/que-app-bici-roma/": {
+  "hash": "6e22217a008dff8d",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-roterdam/": {
+  "hash": "0659c84cf70a43ec",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-sevilla/": {
+  "hash": "5cc5943c54bfad64",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-sheffield/": {
+  "hash": "1bd2625169dd0add",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-sofia/": {
+  "hash": "38b2a8a006ebf113",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-stuttgart/": {
+  "hash": "b60309e0ba4beba0",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-tesalonica/": {
+  "hash": "126e0a633c5c7c01",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-turin/": {
+  "hash": "f66182d4306f0271",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-valencia/": {
+  "hash": "4720b7612fa98c99",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-varsovia/": {
+  "hash": "2ad1f431f05a93ef",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-viena/": {
+  "hash": "e0290d08e8d05bed",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-wroclaw/": {
+  "hash": "e531e3c08e087063",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/es/apps/que-app-bici-zaragoza/": {
+  "hash": "ed2acd40d50cfbca",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/es/apps/que-es-defensive-pedal/": {
   "hash": "c7df66acc1e3f724",
@@ -2070,8 +2730,8 @@
   "published": "2026-12-07"
  },
  "/es/guides/": {
-  "hash": "40daf48a9a25dd20",
-  "modified": "2026-12-23",
+  "hash": "3ee53f9560b97a7f",
+  "modified": "2026-12-24",
   "published": "2026-12-06"
  },
  "/es/guides/10-km-en-bici-al-trabajo/": {
@@ -2085,8 +2745,8 @@
   "published": "2026-12-12"
  },
  "/es/guides/amsterdam-o-copenhague-donde-es-mejor-ir-en-bici/": {
-  "hash": "0ba27c10961b6222",
-  "modified": "2026-12-08",
+  "hash": "6960b192f62a2b40",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/es/guides/barcelona-en-bici-turista/": {
@@ -2100,8 +2760,8 @@
   "published": "2026-12-23"
  },
  "/es/guides/bici-de-alquiler-amsterdam-turista/": {
-  "hash": "f5862d3ca3d83031",
-  "modified": "2026-12-23",
+  "hash": "f349bf90365e3140",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/es/guides/bici-de-alquiler-londres-visitante/": {
@@ -2140,8 +2800,8 @@
   "published": "2026-12-08"
  },
  "/es/guides/calles-que-evitar-en-bici-en-amsterdam/": {
-  "hash": "5f2b82d8391bbdde",
-  "modified": "2026-12-23",
+  "hash": "3e2a31b0f1dc6dc0",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/es/guides/calles-que-evitar-en-bici-en-bucarest/": {
@@ -2390,8 +3050,8 @@
   "published": "2026-12-08"
  },
  "/es/guides/mejor-ciudad-italiana-para-ir-en-bici/": {
-  "hash": "54946fb7bd5c2a45",
-  "modified": "2026-12-08",
+  "hash": "eb3076f983cd68ca",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/es/guides/mejor-ciudad-nordica-para-ir-en-bici/": {
@@ -2425,8 +3085,8 @@
   "published": "2026-12-12"
  },
  "/es/guides/mudarse-a-amsterdam-es-facil-ir-en-bici/": {
-  "hash": "f8ea504210e7c4ff",
-  "modified": "2026-12-23",
+  "hash": "ad786751f79509f6",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/es/guides/mudarse-a-berlin-ir-al-trabajo-en-bici/": {
@@ -2515,8 +3175,8 @@
   "published": "2026-12-08"
  },
  "/es/guides/roma-en-bici-turista/": {
-  "hash": "43d2e8790f959d05",
-  "modified": "2026-12-23",
+  "hash": "3c3ff80169d23ace",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/es/guides/rotondas-en-bici/": {
@@ -2535,8 +3195,8 @@
   "published": "2026-12-08"
  },
  "/es/guides/son-las-ciudades-holandesas-las-mejores-para-la-bici/": {
-  "hash": "51943b62a5261f19",
-  "modified": "2026-12-08",
+  "hash": "a61c3d1a6b932cb3",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/es/guides/son-mas-seguros-los-carriles-bici-pintados/": {
@@ -2570,8 +3230,8 @@
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "0edc5b41f74cbedb",
-  "modified": "2026-12-23",
+  "hash": "609703077f944154",
+  "modified": "2026-12-24",
   "published": "2026-12-04"
  },
  "/fr/apps/alternatives-a-citymapper-pour-le-velo/": {
@@ -2715,8 +3375,8 @@
   "published": "2026-12-08"
  },
  "/fr/apps/application-velo-italie/": {
-  "hash": "f79c9ed3b83329c6",
-  "modified": "2026-12-08",
+  "hash": "3be504b839a2fc30",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/fr/apps/application-velo-itineraire-ombrage-canicule/": {
@@ -2725,8 +3385,8 @@
   "published": "2026-12-07"
  },
  "/fr/apps/application-velo-pays-bas/": {
-  "hash": "6fc4ee8d523d9c5e",
-  "modified": "2026-12-12",
+  "hash": "1302f2601e9b9db7",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/fr/apps/application-velo-pologne/": {
@@ -2980,13 +3640,23 @@
   "published": "2026-12-08"
  },
  "/fr/apps/quelle-application-velo-amsterdam/": {
-  "hash": "ba08b7df3bf2205f",
-  "modified": "2026-12-23",
+  "hash": "271ad3f5d33463f4",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
+ "/fr/apps/quelle-application-velo-anvers/": {
+  "hash": "b05a519a82dd1d4b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-athenes/": {
+  "hash": "e1e1457d7f56debc",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/fr/apps/quelle-application-velo-bari/": {
-  "hash": "7401b0b05d16316b",
-  "modified": "2026-12-23",
+  "hash": "fcab89c2e549c639",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/fr/apps/quelle-application-velo-berlin/": {
@@ -2994,10 +3664,35 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/fr/apps/quelle-application-velo-birmingham/": {
+  "hash": "7ba4a70da3be7276",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-bradford/": {
+  "hash": "7689824a579cf4bd",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/fr/apps/quelle-application-velo-brasov/": {
   "hash": "66f17c94408a07e7",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-breme/": {
+  "hash": "8450c805dd6a6a8c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-bristol/": {
+  "hash": "34c3c6a0b74e2ac6",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-bruxelles/": {
+  "hash": "62d4f4bc807981dd",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/fr/apps/quelle-application-velo-bucarest/": {
   "hash": "a7856d54e470dc54",
@@ -3009,19 +3704,114 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/fr/apps/quelle-application-velo-cologne/": {
+  "hash": "7c3064b73d95b944",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-copenhague/": {
+  "hash": "e59e06d6673957e8",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-cracovie/": {
+  "hash": "4817f9d7efca03ae",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-dortmund/": {
+  "hash": "ae8ceb904a068a71",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-dublin/": {
+  "hash": "1c2ae0030276f321",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-dusseldorf/": {
+  "hash": "6da910fb289f3527",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-edimbourg/": {
+  "hash": "e7da44507a4e776f",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-essen/": {
+  "hash": "cdc2e887cc806313",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-francfort/": {
+  "hash": "9384df0aacb2a490",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-genes/": {
+  "hash": "981761958905bd8c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-glasgow/": {
+  "hash": "420fb53e73b1d7f2",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-goteborg/": {
+  "hash": "9be14030485052af",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/fr/apps/quelle-application-velo-hambourg/": {
   "hash": "fc8f7e2a4a48d56c",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-helsinki/": {
+  "hash": "081aac507a04edb0",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-leeds/": {
+  "hash": "259dbfef915ed09d",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-lodz/": {
+  "hash": "35077fc840bbce19",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-lyon/": {
+  "hash": "26f8c2c0f22ff5e4",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/fr/apps/quelle-application-velo-madrid/": {
   "hash": "32393d9d79c93c9c",
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/fr/apps/quelle-application-velo-malaga/": {
+  "hash": "145efb722767ddc3",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-manchester/": {
+  "hash": "e128f30982ba900b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-marseille/": {
+  "hash": "0bfada51cf9d2111",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/fr/apps/quelle-application-velo-milan/": {
-  "hash": "dd4d3c77fca439ff",
-  "modified": "2026-12-23",
+  "hash": "7d317dde29685c2f",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/fr/apps/quelle-application-velo-munich/": {
@@ -3029,15 +3819,105 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/fr/apps/quelle-application-velo-murcie/": {
+  "hash": "4fc33a5617dc6933",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-naples/": {
+  "hash": "e099a1e2c3715ad1",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-oslo/": {
+  "hash": "1c059152a4b05697",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-palerme/": {
+  "hash": "38530697b4daca83",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-prague/": {
+  "hash": "eac9f2d25b557699",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/fr/apps/quelle-application-velo-riga/": {
   "hash": "8bd0a8574cfbe56b",
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/fr/apps/quelle-application-velo-rome/": {
+  "hash": "a38db2197420312d",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-rotterdam/": {
+  "hash": "c182971949577655",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-saragosse/": {
+  "hash": "1a91b9bcf5bba975",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-seville/": {
+  "hash": "a0b1f4f7e3ddeb6b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-sheffield/": {
+  "hash": "61db9eaf3062e870",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-sofia/": {
+  "hash": "6e84f0b8e25b47bb",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/fr/apps/quelle-application-velo-stockholm/": {
   "hash": "b06fc23813be9870",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/fr/apps/quelle-application-velo-stuttgart/": {
+  "hash": "fcd3433192f9abe9",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-thessalonique/": {
+  "hash": "b98d9a560c1542b6",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-turin/": {
+  "hash": "6a0f924fdd3d63e0",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-valence/": {
+  "hash": "37d9ed22364e998e",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-varsovie/": {
+  "hash": "02ce0abffe97db7d",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-vienne/": {
+  "hash": "1d6324fb8377a5ba",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/fr/apps/quelle-application-velo-wroclaw/": {
+  "hash": "b58b3dcafb79333f",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/fr/apps/quest-ce-que-defensive-pedal/": {
   "hash": "3ed677a885e777c2",
@@ -3085,8 +3965,8 @@
   "published": "2026-12-06"
  },
  "/fr/guides/": {
-  "hash": "b8286c1e605db842",
-  "modified": "2026-12-23",
+  "hash": "7f90f1fe39d24a93",
+  "modified": "2026-12-24",
   "published": "2026-11-28"
  },
  "/fr/guides/10-km-trop-loin-velo-travail/": {
@@ -3110,8 +3990,8 @@
   "published": "2026-12-06"
  },
  "/fr/guides/amsterdam-ou-copenhague-quelle-ville-pour-le-velo/": {
-  "hash": "503bdbd6dc2bbd58",
-  "modified": "2026-12-08",
+  "hash": "94aba728481e9643",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/fr/guides/bande-cyclable-peinte-et-circulation-rapide/": {
@@ -3195,8 +4075,8 @@
   "published": "2026-12-12"
  },
  "/fr/guides/demenagement-a-amsterdam-le-velo-est-il-facile/": {
-  "hash": "d829b67770a3a8ef",
-  "modified": "2026-12-23",
+  "hash": "23b5bc87a296e1ea",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/fr/guides/demenagement-a-berlin-aller-au-travail-a-velo/": {
@@ -3270,8 +4150,8 @@
   "published": "2026-12-08"
  },
  "/fr/guides/les-villes-neerlandaises-sont-elles-les-meilleures-a-velo/": {
-  "hash": "f470d21ac4d7e41b",
-  "modified": "2026-12-08",
+  "hash": "f7f4abc697100601",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/fr/guides/londres-ou-paris-a-velo/": {
@@ -3315,8 +4195,8 @@
   "published": "2026-12-08"
  },
  "/fr/guides/meilleure-ville-italienne-pour-le-velo/": {
-  "hash": "0b7aff6768a0092a",
-  "modified": "2026-12-08",
+  "hash": "e776eaf47d97def0",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/fr/guides/meilleure-ville-nordique-pour-le-velo/": {
@@ -3445,8 +4325,8 @@
   "published": "2026-12-08"
  },
  "/fr/guides/rome-a-velo-touriste/": {
-  "hash": "f56e590326469729",
-  "modified": "2026-12-23",
+  "hash": "fc3dcf22e2f8984c",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/fr/guides/ronds-points-a-velo/": {
@@ -3465,8 +4345,8 @@
   "published": "2026-12-08"
  },
  "/fr/guides/rues-a-eviter-a-velo-a-amsterdam/": {
-  "hash": "8c16878b99dfac95",
-  "modified": "2026-12-23",
+  "hash": "ca255dbdc1b2d3e0",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/fr/guides/rues-a-eviter-a-velo-a-bucarest/": {
@@ -3535,8 +4415,8 @@
   "published": "2026-12-08"
  },
  "/fr/guides/velo-de-location-amsterdam-touriste/": {
-  "hash": "cea318b365235ddc",
-  "modified": "2026-12-23",
+  "hash": "d6ea31f35c5400b0",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/fr/guides/velo-de-location-londres-visiteur/": {
@@ -3595,13 +4475,13 @@
   "published": "2026-11-28"
  },
  "/guides/": {
-  "hash": "b1d4d4136e0924ec",
-  "modified": "2026-12-23",
+  "hash": "d2a8808b87503e4d",
+  "modified": "2026-12-24",
   "published": "2026-11-27"
  },
  "/guides/amsterdam-or-copenhagen-which-is-better-for-cycling/": {
-  "hash": "ab936a435c20b075",
-  "modified": "2026-12-08",
+  "hash": "600bf6661f495ae4",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/guides/are-30-kmh-streets-better-for-cycling/": {
@@ -3615,8 +4495,8 @@
   "published": "2026-12-08"
  },
  "/guides/are-dutch-cities-the-best-for-cycling/": {
-  "hash": "69f331f08a66146c",
-  "modified": "2026-12-08",
+  "hash": "aa2f38db935dccaa",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/guides/are-junctions-the-riskiest-part-of-a-bike-ride/": {
@@ -3695,8 +4575,8 @@
   "published": "2026-12-23"
  },
  "/guides/cycling-in-rome-as-a-tourist/": {
-  "hash": "eb23464126cc853e",
-  "modified": "2026-12-23",
+  "hash": "2dde80f5939a4b9d",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/guides/cycling-to-work-in-winter/": {
@@ -3865,8 +4745,8 @@
   "published": "2026-12-08"
  },
  "/guides/moving-to-amsterdam-is-cycling-easy/": {
-  "hash": "2983ba033b681599",
-  "modified": "2026-12-23",
+  "hash": "394866c012b19bde",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/guides/moving-to-berlin-cycle-commute/": {
@@ -3885,8 +4765,8 @@
   "published": "2026-12-23"
  },
  "/guides/rental-bike-in-amsterdam-as-a-tourist/": {
-  "hash": "dae80540140c2faf",
-  "modified": "2026-12-23",
+  "hash": "a9db550e573e96f4",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/guides/road-with-separate-bike-lane-next-to-it/": {
@@ -3930,8 +4810,8 @@
   "published": "2026-12-23"
  },
  "/guides/streets-to-avoid-cycling-in-amsterdam/": {
-  "hash": "b6b82dab50507e6e",
-  "modified": "2026-12-23",
+  "hash": "2bd3ef63c9d2644d",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/guides/streets-to-avoid-cycling-in-bucharest/": {
@@ -4035,8 +4915,8 @@
   "published": "2026-12-08"
  },
  "/guides/which-italian-city-is-best-for-cycling/": {
-  "hash": "ce66aa3fd3cf4e46",
-  "modified": "2026-12-08",
+  "hash": "1395271142ef5e12",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/guides/which-nordic-city-is-best-for-cycling/": {
@@ -4094,10 +4974,130 @@
   "modified": "2026-12-08",
   "published": "2026-12-08"
  },
+ "/it/apps/": {
+  "hash": "e52b492754db9784",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/it/apps/app-bici-italia/": {
+  "hash": "8c75f61ad4dbb904",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/it/apps/quale-app-bici-bari/": {
+  "hash": "06067c058012e576",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/it/apps/quale-app-bici-genova/": {
+  "hash": "136ff123464f201b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/it/apps/quale-app-bici-milano/": {
+  "hash": "3c52ff07da510795",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/it/apps/quale-app-bici-napoli/": {
+  "hash": "243fea72dc0254f4",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/it/apps/quale-app-bici-palermo/": {
+  "hash": "3a0b7c4db290329b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/it/apps/quale-app-bici-roma/": {
+  "hash": "eb6b0c1656885d6d",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/it/apps/quale-app-bici-torino/": {
+  "hash": "3e4cc93c07f8fc79",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/it/guides/": {
+  "hash": "d4ae6ad0d707f7a9",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/it/guides/migliore-citta-italiana-per-la-bici/": {
+  "hash": "824f5c973de582e4",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/it/guides/roma-in-bici-turista/": {
+  "hash": "f219b488f957d74e",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/methodology": {
   "hash": "38a22f6b8f73492c",
   "modified": "2026-12-08",
   "published": "2026-10-12"
+ },
+ "/nl/apps/": {
+  "hash": "3d131d3b646543c3",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/nl/apps/fiets-app-nederland/": {
+  "hash": "73c2af8cb167fe3b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/nl/apps/welke-fiets-app-amsterdam/": {
+  "hash": "099008a101e43285",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/nl/apps/welke-fiets-app-antwerpen/": {
+  "hash": "c8cd0ddaa3aff96a",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/nl/apps/welke-fiets-app-brussel/": {
+  "hash": "3cf7bde2af92d502",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/nl/apps/welke-fiets-app-rotterdam/": {
+  "hash": "8f17a0269708f506",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/nl/guides/": {
+  "hash": "2bee490251269abf",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/nl/guides/amsterdam-of-kopenhagen-waar-fiets-je-beter/": {
+  "hash": "278244905ec0d87a",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/nl/guides/huurfiets-amsterdam-toerist/": {
+  "hash": "b12b4faca431b7ae",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/nl/guides/straten-vermijden-fietsen-amsterdam/": {
+  "hash": "d78c995b8273106f",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/nl/guides/verhuizen-naar-amsterdam-is-fietsen-makkelijk/": {
+  "hash": "8caf7f4503b6c960",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/nl/guides/zijn-nederlandse-steden-de-beste-om-te-fietsen/": {
+  "hash": "20a8293e176502f9",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/partners": {
   "hash": "25c1a92dc84950da",
@@ -4585,8 +5585,8 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "34ce83139413a1e2",
-  "modified": "2026-12-23",
+  "hash": "9e3c2810b5f2efd8",
+  "modified": "2026-12-24",
   "published": "2026-12-04"
  },
  "/ro/apps/alternative-bikemap/": {
@@ -4665,8 +5665,8 @@
   "published": "2026-12-04"
  },
  "/ro/apps/aplicatie-bicicleta-italia/": {
-  "hash": "ea2a7c3fe845d7d5",
-  "modified": "2026-12-08",
+  "hash": "6d9cebf9d05cdcca",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/ro/apps/aplicatie-bicicleta-polonia/": {
@@ -4685,8 +5685,8 @@
   "published": "2026-12-06"
  },
  "/ro/apps/aplicatie-bicicleta-tarile-de-jos/": {
-  "hash": "4ae4774022f92b58",
-  "modified": "2026-12-12",
+  "hash": "fad75b6bc32e250d",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/ro/apps/aplicatie-bicicleta-traseu-la-umbra-canicula/": {
@@ -4785,13 +5785,23 @@
   "published": "2026-12-06"
  },
  "/ro/apps/ce-aplicatie-bicicleta-amsterdam/": {
-  "hash": "a4524e24858eaadd",
-  "modified": "2026-12-23",
+  "hash": "f292bd109833ee52",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
+ "/ro/apps/ce-aplicatie-bicicleta-anvers/": {
+  "hash": "d5010b3190dcfa7c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-atena/": {
+  "hash": "d6af4d4a39fe4750",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/ro/apps/ce-aplicatie-bicicleta-bari/": {
-  "hash": "71e45f796699d4f3",
-  "modified": "2026-12-23",
+  "hash": "ec3895793f007fd2",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/ro/apps/ce-aplicatie-bicicleta-berlin/": {
@@ -4799,10 +5809,35 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/ro/apps/ce-aplicatie-bicicleta-birmingham/": {
+  "hash": "52ddaea23f7c2ed8",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-bradford/": {
+  "hash": "d15eb9aa69bcc81c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/ro/apps/ce-aplicatie-bicicleta-brasov/": {
   "hash": "6909f1269736a7c7",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-bremen/": {
+  "hash": "bdf7310d9618f8d0",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-bristol/": {
+  "hash": "8a63576096b5e853",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-bruxelles/": {
+  "hash": "c113262c55f937fb",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/ro/apps/ce-aplicatie-bicicleta-bucuresti/": {
   "hash": "f9674cbf2505caeb",
@@ -4814,19 +5849,114 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/ro/apps/ce-aplicatie-bicicleta-copenhaga/": {
+  "hash": "44f3afe6f72f6450",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-cracovia/": {
+  "hash": "5638ef4e65470906",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-dortmund/": {
+  "hash": "6258e75e563f6071",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-dublin/": {
+  "hash": "8e38eb2d41321a05",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-dusseldorf/": {
+  "hash": "365e3a581cf1b59d",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-edinburgh/": {
+  "hash": "0271f88d3c1d79a7",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-essen/": {
+  "hash": "157bc2ec2bb0f08b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-frankfurt/": {
+  "hash": "1d89c61eb3fbde18",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-genova/": {
+  "hash": "615df41b798f45a0",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-glasgow/": {
+  "hash": "bb1d04f245fa4e6a",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-goteborg/": {
+  "hash": "e4a4ffd9f16dc4f1",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/ro/apps/ce-aplicatie-bicicleta-hamburg/": {
   "hash": "c00a26254796acf7",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-helsinki/": {
+  "hash": "52e82424e9a651c1",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-koln/": {
+  "hash": "3c8aad830b925f16",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-leeds/": {
+  "hash": "cb186bc2ed008c34",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-lodz/": {
+  "hash": "7dcefeddc192be20",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-lyon/": {
+  "hash": "5be3495873ad166e",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/ro/apps/ce-aplicatie-bicicleta-madrid/": {
   "hash": "727e8bb0632bd464",
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/ro/apps/ce-aplicatie-bicicleta-malaga/": {
+  "hash": "34de3547f6e6bcf8",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-manchester/": {
+  "hash": "c74e2b07e1da5b89",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-marsilia/": {
+  "hash": "274f91a44ca010bc",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/ro/apps/ce-aplicatie-bicicleta-milano/": {
-  "hash": "c1d7d1d5388a07d8",
-  "modified": "2026-12-23",
+  "hash": "22d4f58494cf704a",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/ro/apps/ce-aplicatie-bicicleta-munchen/": {
@@ -4834,15 +5964,105 @@
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/ro/apps/ce-aplicatie-bicicleta-murcia/": {
+  "hash": "b212a83e86c47453",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-napoli/": {
+  "hash": "bd42439f336db1c6",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-oslo/": {
+  "hash": "acb62c26c74e4c83",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-palermo/": {
+  "hash": "fb8acbbc0ee2d0b3",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-praga/": {
+  "hash": "295b55ef8a50601c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/ro/apps/ce-aplicatie-bicicleta-riga/": {
   "hash": "e26fd5a813f94a67",
   "modified": "2026-12-23",
   "published": "2026-12-23"
  },
+ "/ro/apps/ce-aplicatie-bicicleta-roma/": {
+  "hash": "d2aae141f8a7de05",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-rotterdam/": {
+  "hash": "3b17f223fc28d6e2",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-salonic/": {
+  "hash": "b9ece8740bb77977",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-sevilla/": {
+  "hash": "efe3fcfdea13834a",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-sheffield/": {
+  "hash": "191acc85ce660c2f",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-sofia/": {
+  "hash": "6dbfcddc46b945aa",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "/ro/apps/ce-aplicatie-bicicleta-stockholm/": {
   "hash": "f26f514c6c6cf197",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-stuttgart/": {
+  "hash": "899ff775b4d5f8bf",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-torino/": {
+  "hash": "aae21e24ee7afea0",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-valencia/": {
+  "hash": "786c28412886e54b",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-varsovia/": {
+  "hash": "a9b1a6944fb232a6",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-viena/": {
+  "hash": "385a6536c6be858c",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-wroclaw/": {
+  "hash": "3defa6c0f966ea42",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
+ "/ro/apps/ce-aplicatie-bicicleta-zaragoza/": {
+  "hash": "3432d3e6e3abfb62",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/ro/apps/ce-este-defensive-pedal/": {
   "hash": "798f4dae26ff06c8",
@@ -5100,8 +6320,8 @@
   "published": "2026-12-06"
  },
  "/ro/guides/": {
-  "hash": "e7b36d02ae56571e",
-  "modified": "2026-12-23",
+  "hash": "2760e202de199394",
+  "modified": "2026-12-24",
   "published": "2026-12-06"
  },
  "/ro/guides/10-km-naveta-cu-bicicleta/": {
@@ -5110,8 +6330,8 @@
   "published": "2026-12-23"
  },
  "/ro/guides/amsterdam-sau-copenhaga-unde-se-merge-mai-bine-cu-bicicleta/": {
-  "hash": "7bb66505f41f4fbd",
-  "modified": "2026-12-08",
+  "hash": "814526641b3b2a03",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/ro/guides/asupra-caror-orase-cad-de-acord-clasamentele/": {
@@ -5135,8 +6355,8 @@
   "published": "2026-12-23"
  },
  "/ro/guides/bicicleta-inchiriata-amsterdam-turist/": {
-  "hash": "29c03c88f0ca100f",
-  "modified": "2026-12-23",
+  "hash": "c73fdeca4ebf0acb",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/ro/guides/bicicleta-inchiriata-londra-vizitator/": {
@@ -5240,8 +6460,8 @@
   "published": "2026-12-08"
  },
  "/ro/guides/cel-mai-bun-oras-din-italia-pentru-bicicleta/": {
-  "hash": "1029be62c445e356",
-  "modified": "2026-12-08",
+  "hash": "616d87bd75bd236d",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/ro/guides/cel-mai-bun-oras-din-polonia-pentru-bicicleta/": {
@@ -5400,8 +6620,8 @@
   "published": "2026-12-08"
  },
  "/ro/guides/ma-mut-la-amsterdam-e-usor-cu-bicicleta/": {
-  "hash": "a78267f9a286e154",
-  "modified": "2026-12-23",
+  "hash": "00128dc883c850f9",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/ro/guides/ma-mut-la-berlin-naveta-cu-bicicleta/": {
@@ -5475,8 +6695,8 @@
   "published": "2026-12-08"
  },
  "/ro/guides/roma-pe-bicicleta-turist/": {
-  "hash": "eb8c5a4e6af8e115",
-  "modified": "2026-12-23",
+  "hash": "1eedc7498deed548",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/ro/guides/scor-pedalability-mai-mare-oras-mai-sigur/": {
@@ -5500,8 +6720,8 @@
   "published": "2026-12-08"
  },
  "/ro/guides/strazi-de-evitat-cu-bicicleta-in-amsterdam/": {
-  "hash": "d89df2610d437534",
-  "modified": "2026-12-23",
+  "hash": "bc3adfdd6cf52e7d",
+  "modified": "2026-12-24",
   "published": "2026-12-23"
  },
  "/ro/guides/strazi-de-evitat-cu-bicicleta-in-bucuresti/": {
@@ -5545,8 +6765,8 @@
   "published": "2026-12-07"
  },
  "/ro/guides/sunt-orasele-din-olanda-cele-mai-bune-pentru-bicicleta/": {
-  "hash": "06f843b6fb512b62",
-  "modified": "2026-12-08",
+  "hash": "711579b244ea1c53",
+  "modified": "2026-12-24",
   "published": "2026-12-08"
  },
  "/ro/guides/sunt-strazile-cu-30-kmh-mai-bune-pentru-biciclisti/": {

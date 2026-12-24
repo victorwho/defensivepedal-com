@@ -12,7 +12,7 @@
     "feed": "Updates (RSS)"
   },
   "i18n": {
-    "_note": "Wording for translated pages, keyed by language (ro, de, fr, es), overlaid on the English strings above. A translated draft is built only when its language has an entry here with shell, sections and page. Each entry needs a native speaker's review.",
+    "_note": "Wording for translated pages, keyed by language (ro, de, fr, es, it, nl), overlaid on the English strings above. A translated draft is built only when its language has an entry here with shell, sections and page. Each entry needs a native speaker's review.",
     "ro": {
       "direction": "Scor mai mare înseamnă risc evaluat mai mic.",
       "city_names": {
@@ -363,6 +363,74 @@
         "updated": "Actualizado el {date} · Victor Rotariu · <a href=\"/methodology\">Cómo se calcula la puntuación</a> (en inglés)",
         "related_heading": "Preguntas relacionadas",
         "sources_heading": "Fuentes"
+      }
+    },
+    "it": {
+      "direction": "Punteggio più alto = rischio stimato più basso.",
+      "shell": {
+        "app_button": "Scarica l'app",
+        "home": "Home",
+        "methodology": "Metodologia",
+        "about": "Chi siamo",
+        "privacy": "Privacy",
+        "terms": "Termini",
+        "feed": "Aggiornamenti (RSS)"
+      },
+      "sections": {
+        "guides": {
+          "nav": "Guide",
+          "h1": "Guide: iniziare ad andare in bici in una città europea",
+          "intro": "Una domanda per pagina, con la risposta per prima."
+        },
+        "research": {
+          "nav": "Ricerca",
+          "h1": "Ricerca: cosa rende una strada a rischio per chi va in bici",
+          "intro": "Una domanda per pagina, con la risposta per prima e la fonte pubblicata."
+        },
+        "apps": {
+          "nav": "App",
+          "h1": "App: scegliere un pianificatore di percorsi in bici",
+          "intro": "Una domanda per pagina, con la risposta per prima."
+        }
+      },
+      "page": {
+        "updated": "Aggiornato il {date} · Victor Rotariu · <a href=\"/methodology\">Come funziona il punteggio</a> (in inglese)",
+        "related_heading": "Domande correlate",
+        "sources_heading": "Fonti"
+      }
+    },
+    "nl": {
+      "direction": "Hogere score = lager ingeschat risico.",
+      "shell": {
+        "app_button": "Download de app",
+        "home": "Home",
+        "methodology": "Methode",
+        "about": "Over ons",
+        "privacy": "Privacy",
+        "terms": "Voorwaarden",
+        "feed": "Updates (RSS)"
+      },
+      "sections": {
+        "guides": {
+          "nav": "Gidsen",
+          "h1": "Gidsen: beginnen met fietsen in een Europese stad",
+          "intro": "Eén vraag per pagina, met het antwoord eerst."
+        },
+        "research": {
+          "nav": "Onderzoek",
+          "h1": "Onderzoek: wat een straat riskant maakt om te fietsen",
+          "intro": "Eén vraag per pagina, met het antwoord eerst en de gepubliceerde bron."
+        },
+        "apps": {
+          "nav": "Apps",
+          "h1": "Apps: een fietsrouteplanner kiezen",
+          "intro": "Eén vraag per pagina, met het antwoord eerst."
+        }
+      },
+      "page": {
+        "updated": "Bijgewerkt op {date} · Victor Rotariu · <a href=\"/methodology\">Zo werkt de score</a> (in het Engels)",
+        "related_heading": "Verwante vragen",
+        "sources_heading": "Bronnen"
       }
     }
   },

@@ -43,7 +43,7 @@ export const ORG = {
   ],
 };
 
-export const LANG_NAMES = { en: 'English', ro: 'Română', de: 'Deutsch', fr: 'Français', es: 'Español' };
+export const LANG_NAMES = { en: 'English', ro: 'Română', de: 'Deutsch', fr: 'Français', es: 'Español', it: 'Italiano', nl: 'Nederlands' };
 
 // iso2 -> [name, slug, name as used after "in"]
 export const COUNTRIES = {
@@ -112,6 +112,8 @@ const MONTHS = {
   fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
   de: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
   es: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
+  it: ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'],
+  nl: ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'],
 };
 export function humanDate(iso, lang = 'en') {
   const [y, m, d] = iso.split('-').map(Number);
