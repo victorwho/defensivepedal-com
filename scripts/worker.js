@@ -5,6 +5,8 @@
 const HOME_LINK = '</llms.txt>; rel="describedby"; type="text/plain", </methodology>; rel="service-doc"; type="text/html", '
   + '</sitemap.xml>; rel="sitemap"; type="application/xml", </feed.xml>; rel="alternate"; type="application/rss+xml"';
 
+const MCP_UPSTREAM = 'https://defpedal-api-iq7tejwjta-lm.a.run.app/mcp';
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -13,6 +15,8 @@ export default {
       url.protocol = 'https:';
       return Response.redirect(url.toString(), 301);
     }
+    // The Claude connector runs in the app's API; this gives it an address on our own domain.
+    if (url.pathname === '/mcp') return fetch(new Request(MCP_UPSTREAM, request));
     // Markdown only when the client ranks it above HTML; a crawler that merely lists it must still get the page.
     const accept = (request.headers.get('Accept') || '').toLowerCase();
     const q = (type) => {
