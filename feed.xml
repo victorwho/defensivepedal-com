@@ -412,6 +412,14 @@
     <!-- /build:feed -->
 
     <item>
+      <title>Privacy policy now covers the connector for AI assistants</title>
+      <link>https://defensivepedal.tech/privacy</link>
+      <guid isPermaLink="false">defensivepedal-2026-12-27-privacy-connector</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The privacy policy has a new section on the Defensive Pedal connector for AI assistants such as Claude: what the assistant sends us when you ask for a route, what Mapbox receives, that the planned route is stored for the 30 days its link works and then deleted, and the legal basis. The Mapbox entry in the list of providers is updated to match. The Romanian policy carries the same change.</description>
+    </item>
+
+    <item>
       <title>An About page, and the legal company name on every page</title>
       <link>https://defensivepedal.tech/about</link>
       <guid isPermaLink="false">defensivepedal-2026-12-07-about-page</guid>

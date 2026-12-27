@@ -18,7 +18,7 @@
   <meta property="og:description" content="Privacy policy for the Defensive Pedal cycling app and defensivepedal.tech: what the app collects for routing, opt-in analytics, GDPR rights, cookies and how to contact Antifragil SRL, the company behind the app." />
   <meta property="og:url" content="https://defensivepedal.tech/privacy" />
   <meta property="og:image" content="https://defensivepedal.tech/feature%20graphic_8May26.png" />
-  <meta name="last-modified" content="2026-12-12" />
+  <meta name="last-modified" content="2026-12-27" />
   <link rel="stylesheet" href="styles.css" />
   <script type="application/ld+json">
 {
@@ -68,7 +68,7 @@
       "isPartOf": {
         "@id": "https://defensivepedal.tech/#website"
       },
-      "dateModified": "2026-12-12"
+      "dateModified": "2026-12-27"
     }
   ]
 }
@@ -105,7 +105,7 @@
   <main class="legal">
     <article class="legal-doc">
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: <time datetime="2026-12-09">9 December 2026</time> · Applies to the Defensive Pedal app (Android and iOS) and defensivepedal.tech</p>
+      <p class="meta">Last updated: <time datetime="2026-12-27">27 December 2026</time> · Applies to the Defensive Pedal app (Android and iOS) and defensivepedal.tech</p>
 
       <p>Defensive Pedal is a cycling app that plans bike routes around traffic risk. To do that the app needs to know where you are while you ride. This policy explains what we collect, why, how long we keep it, who else sees it, and the rights you have under the General Data Protection Regulation (GDPR).</p>
 
@@ -132,12 +132,19 @@
       <h2>3. The website</h2>
       <p>defensivepedal.tech uses <strong>Umami</strong>, a privacy-focused analytics service, to count visits. Umami does not set cookies and does not store personal identifiers; it records the page viewed, the referrer, country, browser and device type. The site is served by Cloudflare, whose servers log your IP address for security and keep those logs briefly. The site loads its typeface from Google Fonts, which means Google receives your IP address when the font is requested. The site sets no advertising or tracking cookies.</p>
 
+      <h3>The connector for AI assistants</h3>
+      <p>If you add the Defensive Pedal connector to an AI assistant such as Claude and ask it for a route, the assistant sends us the two places you named and any options you chose (avoid hills, avoid unpaved roads). The request reaches us from the assistant provider's servers. We do not receive your name, your account with that provider, your conversation or your IP address, and you need no Defensive Pedal account.</p>
+      <p>To answer, we look the places up with Mapbox and ask Mapbox for a comparison route, so Mapbox receives the place names and the start and end coordinates. We then store the planned route, including its start and end, so that the link in the answer works. The page behind the link does not show the first and last 200 metres of the route. The link works for 30 days. After that we delete the stored route within a day and keep only a record with no location in it: the link's code, its dates and how often it was opened.</p>
+      <p>If the assistant draws the route on a map in the chat, your device loads the map from OpenFreeMap and the map software from jsDelivr; both receive your IP address.</p>
+      <p>Questions about a city are answered from our published index and nothing is stored.</p>
+      <p>Our legal basis is our legitimate interest in answering the request you made (Art. 6(1)(f)). What the assistant itself does with your conversation is covered by its provider's privacy policy.</p>
+
       <h2>4. Who else receives your data?</h2>
       <p>We use a small number of service providers who process data on our behalf and only on our instructions, under data processing agreements. The app's backend and routing service run on servers we operate ourselves in the European Union, and we use no third-party analytics or crash-reporting kit inside the app:</p>
       <table>
         <thead><tr><th>Provider</th><th>What they do for us</th><th>What they receive</th><th>Where</th></tr></thead>
         <tbody>
-          <tr><td>Mapbox, Inc.</td><td>Renders the map in the app</td><td>Your device's IP address and the map areas requested</td><td>United States (EU–US Data Privacy Framework and standard contractual clauses)</td></tr>
+          <tr><td>Mapbox, Inc.</td><td>Renders the map in the app; finds places and supplies a comparison route for the connector</td><td>Your device's IP address and the map areas requested; for the connector, the place names and the start and end of the route</td><td>United States (EU–US Data Privacy Framework and standard contractual clauses)</td></tr>
           <tr><td>Supabase, Inc.</td><td>Hosts the app's database</td><td>Everything listed in section 2</td><td>European Union</td></tr>
           <tr><td>OpenWeather Ltd</td><td>Supplies weather for your location</td><td>Approximate coordinates of your position</td><td>United Kingdom (EU adequacy decision)</td></tr>
           <tr><td>Kit (kit.com)</td><td>Sends our emails to you</td><td>Your email address and the message</td><td>United States (standard contractual clauses)</td></tr>

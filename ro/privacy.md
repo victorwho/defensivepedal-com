@@ -6,7 +6,7 @@ image: "https://defensivepedal.tech/feature%20graphic_8May26.png"
 
 # Politica de confidențialitate
 
-Ultima actualizare: 9 decembrie 2026 · Se aplică aplicației Defensive Pedal (Android și iOS) și site-ului defensivepedal.tech
+Ultima actualizare: 27 decembrie 2026 · Se aplică aplicației Defensive Pedal (Android și iOS) și site-ului defensivepedal.tech
 
 Defensive Pedal este o aplicație de ciclism care planifică trasee pentru bicicletă ocolind riscul din trafic. Pentru asta, aplicația trebuie să știe unde te afli în timp ce pedalezi. Această politică explică ce colectăm, de ce, cât timp păstrăm datele, cine le mai vede și ce drepturi ai în baza Regulamentului general privind protecția datelor (GDPR).
 
@@ -35,13 +35,25 @@ Nu prelucrăm intenționat categorii speciale de date (cum ar fi datele privind 
 
 defensivepedal.tech folosește **Umami**, un serviciu de analitice orientat spre confidențialitate, pentru a număra vizitele. Umami nu setează cookie-uri și nu stochează identificatori personali; înregistrează pagina vizitată, sursa de trafic, țara, browserul și tipul de dispozitiv. Site-ul este livrat prin Cloudflare, ale cărui servere înregistrează adresa IP din motive de securitate și păstrează aceste jurnale pentru scurt timp. Site-ul își încarcă fontul de la Google Fonts, ceea ce înseamnă că Google primește adresa ta IP când fontul este solicitat. Site-ul nu setează cookie-uri de publicitate sau de urmărire.
 
+### Conectorul pentru asistenți AI
+
+Dacă adaugi conectorul Defensive Pedal într-un asistent AI precum Claude și îi ceri un traseu, asistentul ne trimite cele două locuri pe care le-ai numit și opțiunile alese (evitarea pantelor, evitarea drumurilor neasfaltate). Cererea ajunge la noi de pe serverele furnizorului asistentului. Nu primim numele tău, contul tău la acel furnizor, conversația sau adresa ta IP și nu ai nevoie de un cont Defensive Pedal.
+
+Ca să răspundem, căutăm locurile prin Mapbox și cerem de la Mapbox un traseu de comparație, așa că Mapbox primește numele locurilor și coordonatele de plecare și de sosire. Apoi stocăm traseul planificat, inclusiv plecarea și sosirea, pentru ca linkul din răspuns să funcționeze. Pagina din spatele linkului nu arată primii și ultimii 200 de metri ai traseului. Linkul funcționează 30 de zile. După aceea ștergem traseul stocat în cel mult o zi și păstrăm doar o înregistrare fără nicio locație: codul linkului, datele lui și de câte ori a fost deschis.
+
+Dacă asistentul desenează traseul pe o hartă în conversație, dispozitivul tău încarcă harta de la OpenFreeMap și programul de hartă de la jsDelivr; ambele primesc adresa ta IP.
+
+La întrebările despre un oraș răspundem din indexul nostru publicat și nu stocăm nimic.
+
+Temeiul nostru juridic este interesul nostru legitim de a răspunde la cererea pe care ai făcut-o (art. 6 alin. (1) lit. f)). Ce face asistentul cu conversația ta ține de politica de confidențialitate a furnizorului său.
+
 ## 4. Cine mai primește datele tale?
 
 Folosim un număr mic de furnizori de servicii care prelucrează date în numele nostru și doar la instrucțiunile noastre, în baza unor acorduri de prelucrare a datelor. Serverele aplicației și serviciul de rutare rulează pe servere operate de noi în Uniunea Europeană, iar în aplicație nu folosim niciun kit terț de analitice sau de raportare a erorilor:
 
 | Furnizor | Ce face pentru noi | Ce primește | Unde |
 | --- | --- | --- | --- |
-| Mapbox, Inc. | Afișează harta în aplicație | Adresa IP a dispozitivului și zonele de hartă solicitate | Statele Unite (Cadrul UE–SUA privind confidențialitatea datelor și clauze contractuale standard) |
+| Mapbox, Inc. | Afișează harta în aplicație; găsește locurile și furnizează un traseu de comparație pentru conector | Adresa IP a dispozitivului și zonele de hartă solicitate; pentru conector, numele locurilor și punctele de plecare și de sosire ale traseului | Statele Unite (Cadrul UE–SUA privind confidențialitatea datelor și clauze contractuale standard) |
 | Supabase, Inc. | Găzduiește baza de date a aplicației | Tot ce este enumerat în secțiunea 2 | Uniunea Europeană |
 | OpenWeather Ltd | Furnizează vremea pentru locația ta | Coordonatele aproximative ale poziției tale | Regatul Unit (decizie de adecvare a UE) |
 | Kit (kit.com) | Îți trimite e-mailurile noastre | Adresa de e-mail și mesajul | Statele Unite (clauze contractuale standard) |
@@ -106,5 +118,5 @@ Vezi și: [Acasă](https://defensivepedal.tech/ro/) · [Metodologie](https://def
 Source: https://defensivepedal.tech/ro/privacy
 
 ```json
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"WebSite","@id":"https://defensivepedal.tech/#website","url":"https://defensivepedal.tech/","name":"Defensive Pedal","inLanguage":"ro","publisher":{"@id":"https://defensivepedal.tech/#organization"}},{"@type":"WebPage","@id":"https://defensivepedal.tech/ro/privacy#webpage","url":"https://defensivepedal.tech/ro/privacy","name":"Politica de confidențialitate — Defensive Pedal","description":"Politica de confidențialitate a aplicației Defensive Pedal și a site-ului defensivepedal.tech: ce date colectează aplicația pentru rutare, analiticele opționale, drepturile GDPR, cookie-urile și cum contactezi Antifragil SRL, compania din spatele aplicației.","inLanguage":"ro","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-12"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defensivepedal.tech/#organization","name":"Defensive Pedal","legalName":"Antifragil SRL","url":"https://defensivepedal.tech/","logo":"https://defensivepedal.tech/app_icon_23Apr26_v1.png","founder":{"@type":"Person","@id":"https://defensivepedal.tech/#founder","name":"Victor Rotariu","sameAs":["https://www.linkedin.com/in/victorrotariu/","https://github.com/victorwho"]},"sameAs":["https://www.linkedin.com/company/defensive-pedal/","https://www.instagram.com/defensive.pedal/","https://www.facebook.com/defensive.pedal/","https://play.google.com/store/apps/details?id=com.defensivepedal.mobile","https://apps.apple.com/ro/app/defensive-pedal/id6778694757"]},{"@type":"WebSite","@id":"https://defensivepedal.tech/#website","url":"https://defensivepedal.tech/","name":"Defensive Pedal","inLanguage":"ro","publisher":{"@id":"https://defensivepedal.tech/#organization"}},{"@type":"WebPage","@id":"https://defensivepedal.tech/ro/privacy#webpage","url":"https://defensivepedal.tech/ro/privacy","name":"Politica de confidențialitate — Defensive Pedal","description":"Politica de confidențialitate a aplicației Defensive Pedal și a site-ului defensivepedal.tech: ce date colectează aplicația pentru rutare, analiticele opționale, drepturile GDPR, cookie-urile și cum contactezi Antifragil SRL, compania din spatele aplicației.","inLanguage":"ro","isPartOf":{"@id":"https://defensivepedal.tech/#website"},"dateModified":"2026-12-27"}]}
 ```
