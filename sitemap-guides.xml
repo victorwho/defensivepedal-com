@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://defensivepedal.tech/apps/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -335,7 +335,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/apps/can-an-ai-assistant-plan-a-bike-route/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/ki-assistent-fahrradroute/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/can-an-ai-assistant-plan-a-bike-route/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/asistente-ia-ruta-bici/" />
@@ -352,6 +352,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/application-risque-itineraire-velo/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/aplicatie-risc-traseu-bicicleta/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/can-an-app-tell-me-how-risky-my-bike-route-is/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/claude-fahrradroute/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/claude-ruta-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/claude-itineraire-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/claude-traseu-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/apps/citymapper-or-defensive-pedal/</loc>
@@ -1488,7 +1498,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/apps/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -1777,6 +1787,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/citymapper-ou-defensive-pedal/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/citymapper-sau-defensive-pedal/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/citymapper-or-defensive-pedal/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/de/apps/claude-fahrradroute/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/claude-fahrradroute/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/claude-ruta-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/claude-itineraire-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/claude-traseu-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/apps/defensive-pedal-100-risikofaktoren-vs-karten-apps/</loc>
@@ -2142,7 +2162,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/de/apps/ki-assistent-fahrradroute/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/ki-assistent-fahrradroute/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/can-an-ai-assistant-plan-a-bike-route/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/asistente-ia-ruta-bici/" />
@@ -3972,7 +3992,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/apps/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -4386,7 +4406,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/apps/asistente-ia-ruta-bici/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/ki-assistent-fahrradroute/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/can-an-ai-assistant-plan-a-bike-route/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/asistente-ia-ruta-bici/" />
@@ -4453,6 +4473,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/citymapper-pour-le-velo/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/citymapper-pentru-bicicleta/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/is-citymapper-good-for-cycling/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/es/apps/claude-ruta-bici/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/claude-fahrradroute/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/claude-ruta-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/claude-itineraire-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/claude-traseu-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/es/apps/defensive-pedal-100-factores-de-riesgo-vs-apps-de-mapas/</loc>
@@ -6456,7 +6486,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -6860,7 +6890,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/assistant-ia-itineraire-velo/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/ki-assistent-fahrradroute/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/can-an-ai-assistant-plan-a-bike-route/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/asistente-ia-ruta-bici/" />
@@ -6977,6 +7007,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/citymapper-pour-le-velo/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/citymapper-pentru-bicicleta/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/is-citymapper-good-for-cycling/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/fr/apps/claude-itineraire-velo/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/claude-fahrradroute/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/claude-ruta-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/claude-itineraire-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/claude-traseu-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/fr/apps/dans-quels-pays-fonctionne-defensive-pedal/</loc>
@@ -10221,7 +10261,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/apps/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/" />
@@ -10605,7 +10645,7 @@
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/apps/asistent-ai-traseu-bicicleta/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/ki-assistent-fahrradroute/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/can-an-ai-assistant-plan-a-bike-route/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/asistente-ia-ruta-bici/" />
@@ -11283,6 +11323,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/citymapper-ou-defensive-pedal/" />
     <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/citymapper-sau-defensive-pedal/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/citymapper-or-defensive-pedal/" />
+  </url>
+  <url>
+    <loc>https://defensivepedal.tech/ro/apps/claude-traseu-bicicleta/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://defensivepedal.tech/de/apps/claude-fahrradroute/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://defensivepedal.tech/es/apps/claude-ruta-bici/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://defensivepedal.tech/fr/apps/claude-itineraire-velo/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://defensivepedal.tech/ro/apps/claude-traseu-bicicleta/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/" />
   </url>
   <url>
     <loc>https://defensivepedal.tech/ro/apps/cum-calculez-traseu-bicicleta/</loc>

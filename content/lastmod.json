@@ -15,8 +15,8 @@
   "published": "2026-12-07"
  },
  "/apps/": {
-  "hash": "72af76efd5ebd07f",
-  "modified": "2026-12-24",
+  "hash": "784dd8341c18f316",
+  "modified": "2026-12-27",
   "published": "2026-12-04"
  },
  "/apps/alternatives-to-citymapper-for-cycling/": {
@@ -180,14 +180,19 @@
   "published": "2026-12-06"
  },
  "/apps/can-an-ai-assistant-plan-a-bike-route/": {
-  "hash": "65a34a13f971cfb6",
-  "modified": "2026-12-23",
+  "hash": "76a30b82b02ba9fe",
+  "modified": "2026-12-27",
   "published": "2026-12-23"
  },
  "/apps/can-an-app-tell-me-how-risky-my-bike-route-is/": {
   "hash": "2e14a72bced7dce7",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/apps/can-claude-plan-a-bike-route/": {
+  "hash": "6b75405cd3b50e3d",
+  "modified": "2026-12-27",
+  "published": "2026-12-27"
  },
  "/apps/citymapper-or-defensive-pedal/": {
   "hash": "da3ca918c3aa3f81",
@@ -755,8 +760,8 @@
   "published": "2026-11-24"
  },
  "/de/apps/": {
-  "hash": "b4d8765db25f6d29",
-  "modified": "2026-12-24",
+  "hash": "5119defa994be266",
+  "modified": "2026-12-27",
   "published": "2026-12-04"
  },
  "/de/apps/alternativen-zu-citymapper-fuers-fahrrad/": {
@@ -898,6 +903,11 @@
   "hash": "462e0fa000d4cddd",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/de/apps/claude-fahrradroute/": {
+  "hash": "7fb6cfb0127a81c8",
+  "modified": "2026-12-27",
+  "published": "2026-12-27"
  },
  "/de/apps/defensive-pedal-100-risikofaktoren-vs-karten-apps/": {
   "hash": "694575c360ed7ff8",
@@ -1080,8 +1090,8 @@
   "published": "2026-12-06"
  },
  "/de/apps/ki-assistent-fahrradroute/": {
-  "hash": "5da71be77a982f9b",
-  "modified": "2026-12-23",
+  "hash": "c041cc4faf74a267",
+  "modified": "2026-12-27",
   "published": "2026-12-23"
  },
  "/de/apps/komoot-alternativen-london/": {
@@ -1995,8 +2005,8 @@
   "published": "2026-12-07"
  },
  "/es/apps/": {
-  "hash": "9c36e81f411f5406",
-  "modified": "2026-12-24",
+  "hash": "c9f8f7b45095aa6d",
+  "modified": "2026-12-27",
   "published": "2026-12-04"
  },
  "/es/apps/ademas-de-google-maps-para-la-bici/": {
@@ -2200,8 +2210,8 @@
   "published": "2026-12-08"
  },
  "/es/apps/asistente-ia-ruta-bici/": {
-  "hash": "116229ea8faa7278",
-  "modified": "2026-12-23",
+  "hash": "d8ec1699f2ff4ea9",
+  "modified": "2026-12-27",
   "published": "2026-12-23"
  },
  "/es/apps/avisar-de-un-peligro/": {
@@ -2233,6 +2243,11 @@
   "hash": "d683e4b22f29ae35",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/es/apps/claude-ruta-bici/": {
+  "hash": "a34ea01e3d5a0a23",
+  "modified": "2026-12-27",
+  "published": "2026-12-27"
  },
  "/es/apps/defensive-pedal-100-factores-de-riesgo-vs-apps-de-mapas/": {
   "hash": "6381cd4f3e2fe46e",
@@ -3230,8 +3245,8 @@
   "published": "2026-11-24"
  },
  "/fr/apps/": {
-  "hash": "609703077f944154",
-  "modified": "2026-12-24",
+  "hash": "c9029203c7ddaed2",
+  "modified": "2026-12-27",
   "published": "2026-12-04"
  },
  "/fr/apps/alternatives-a-citymapper-pour-le-velo/": {
@@ -3430,8 +3445,8 @@
   "published": "2026-12-06"
  },
  "/fr/apps/assistant-ia-itineraire-velo/": {
-  "hash": "16cad9c529b24c1b",
-  "modified": "2026-12-23",
+  "hash": "2faa97b75b3175bb",
+  "modified": "2026-12-27",
   "published": "2026-12-23"
  },
  "/fr/apps/batterie-telephone-navigation-velo/": {
@@ -3488,6 +3503,11 @@
   "hash": "a6b1182805a8d66a",
   "modified": "2026-12-08",
   "published": "2026-12-08"
+ },
+ "/fr/apps/claude-itineraire-velo/": {
+  "hash": "e22f958a7fbd7141",
+  "modified": "2026-12-27",
+  "published": "2026-12-27"
  },
  "/fr/apps/dans-quels-pays-fonctionne-defensive-pedal/": {
   "hash": "69d7a474b10076c5",
@@ -5585,8 +5605,8 @@
   "published": "2026-11-24"
  },
  "/ro/apps/": {
-  "hash": "9e3c2810b5f2efd8",
-  "modified": "2026-12-24",
+  "hash": "878b535804161bc6",
+  "modified": "2026-12-27",
   "published": "2026-12-04"
  },
  "/ro/apps/alternative-bikemap/": {
@@ -5775,8 +5795,8 @@
   "published": "2026-12-08"
  },
  "/ro/apps/asistent-ai-traseu-bicicleta/": {
-  "hash": "b287f3c55e172b97",
-  "modified": "2026-12-23",
+  "hash": "7cdda94010519000",
+  "modified": "2026-12-27",
   "published": "2026-12-23"
  },
  "/ro/apps/baterie-telefon-navigatie-bicicleta/": {
@@ -6108,6 +6128,11 @@
   "hash": "dd2cb6fc304402ba",
   "modified": "2026-12-23",
   "published": "2026-12-23"
+ },
+ "/ro/apps/claude-traseu-bicicleta/": {
+  "hash": "b928f61ecb09925e",
+  "modified": "2026-12-27",
+  "published": "2026-12-27"
  },
  "/ro/apps/cum-calculez-traseu-bicicleta/": {
   "hash": "b95ecf568d69af7d",

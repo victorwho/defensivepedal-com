@@ -5,16 +5,128 @@
     <link>https://defensivepedal.tech/</link>
     <description>What changed on defensivepedal.tech and in the Defensive Pedal cycling navigation app: new figures, new pages, new platforms.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://defensivepedal.tech/feed.xml" rel="self" type="application/rss+xml" />
 
     <!-- build:feed -->
     <item>
       <title>Apps: choosing a bike route planner</title>
       <link>https://defensivepedal.tech/apps/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://defensivepedal.tech/apps/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
       <description>One question per page, answered first.</description>
+    </item>
+
+    <item>
+      <title>Can ChatGPT or another AI assistant plan a safe bike route for me?</title>
+      <link>https://defensivepedal.tech/apps/can-an-ai-assistant-plan-a-bike-route/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/apps/can-an-ai-assistant-plan-a-bike-route/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Nobody can promise a safe route, and on its own a chat assistant cannot check how risky one is: unless it is connected to a routing or map tool, it has no street-by-street risk data and no live routing. Defensive Pedal, which we make, is a cycling app that rates streets for risk in 31 European countries.</description>
+    </item>
+
+    <item>
+      <title>Can Claude plan a bike route with Defensive Pedal?</title>
+      <link>https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/apps/can-claude-plan-a-bike-route/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Yes, through a free connector. Defensive Pedal, a cycling app which we make, has a connector for Claude at https://defensivepedal.tech/mcp. Once you add it, Claude can plan a lower-risk route and a fast route between two places in 31 European countries, and look up 300 cities on our Pedalability Index. No account is needed.</description>
+    </item>
+
+    <item>
+      <title>Apps: einen Fahrrad-Routenplaner auswählen</title>
+      <link>https://defensivepedal.tech/de/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Eine Frage pro Seite, die Antwort zuerst.</description>
+    </item>
+
+    <item>
+      <title>Kann Claude mit Defensive Pedal eine Fahrradroute planen?</title>
+      <link>https://defensivepedal.tech/de/apps/claude-fahrradroute/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/claude-fahrradroute/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Ja, über einen kostenlosen Connector. Defensive Pedal, unsere Fahrrad-App, hat einen Connector für Claude unter https://defensivepedal.tech/mcp. Danach plant Claude zwischen zwei Orten in 31 europäischen Ländern eine Route mit geringerem Risiko und eine schnelle Route und schlägt 300 Städte im Pedalability Index nach. Ein Konto brauchst du nicht.</description>
+    </item>
+
+    <item>
+      <title>Kann ChatGPT oder ein anderer KI-Assistent mir eine sichere Fahrradroute planen?</title>
+      <link>https://defensivepedal.tech/de/apps/ki-assistent-fahrradroute/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/de/apps/ki-assistent-fahrradroute/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Eine Route ohne Risiko kann niemand versprechen, und ein Chat-Assistent kann allein nicht prüfen, wie riskant eine Route ist: Ohne Anbindung an ein Routing- oder Kartenwerkzeug hat er weder Risikodaten Straße für Straße noch eine Routenberechnung in Echtzeit. Defensive Pedal, unsere App, bewertet das Risiko von Straßen in 31 europäischen Ländern.</description>
+    </item>
+
+    <item>
+      <title>Apps: elegir un planificador de rutas en bici</title>
+      <link>https://defensivepedal.tech/es/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Una pregunta por página, con la respuesta primero.</description>
+    </item>
+
+    <item>
+      <title>¿Puede ChatGPT u otro asistente de IA planificarme una ruta en bici segura?</title>
+      <link>https://defensivepedal.tech/es/apps/asistente-ia-ruta-bici/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/asistente-ia-ruta-bici/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Nadie puede prometer una ruta sin riesgo, y un asistente de chat no puede comprobar por sí solo cuánto riesgo tiene: sin conexión a una herramienta de rutas o de mapas, no tiene datos de riesgo calle por calle ni cálculo de rutas en directo. Defensive Pedal, nuestra app, valora el riesgo de las calles en 31 países europeos.</description>
+    </item>
+
+    <item>
+      <title>¿Puede Claude planificar una ruta en bici con Defensive Pedal?</title>
+      <link>https://defensivepedal.tech/es/apps/claude-ruta-bici/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/es/apps/claude-ruta-bici/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Sí, con un conector gratuito. Defensive Pedal, nuestra app de bici, tiene un conector para Claude en https://defensivepedal.tech/mcp. Una vez añadido, Claude puede planificar una ruta de menor riesgo y una ruta rápida entre dos lugares de 31 países europeos, y consultar 300 ciudades del Pedalability Index. No necesitas cuenta.</description>
+    </item>
+
+    <item>
+      <title>Applications : choisir un calculateur d’itinéraires vélo</title>
+      <link>https://defensivepedal.tech/fr/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/apps/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Une question par page, et la réponse d’abord.</description>
+    </item>
+
+    <item>
+      <title>ChatGPT ou un autre assistant IA peut-il me planifier un itinéraire à vélo sûr ?</title>
+      <link>https://defensivepedal.tech/fr/apps/assistant-ia-itineraire-velo/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/apps/assistant-ia-itineraire-velo/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Personne ne peut promettre un itinéraire sans risque, et un assistant conversationnel ne peut pas vérifier seul le risque d'un trajet : sans lien avec un outil d'itinéraires ou de cartographie, il n'a ni données de risque rue par rue ni calcul en direct. Defensive Pedal, notre application, évalue le risque des rues dans 31 pays européens.</description>
+    </item>
+
+    <item>
+      <title>Claude peut-il planifier un itinéraire à vélo avec Defensive Pedal ?</title>
+      <link>https://defensivepedal.tech/fr/apps/claude-itineraire-velo/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/fr/apps/claude-itineraire-velo/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Oui, grâce à un connecteur gratuit. Defensive Pedal, notre application de vélo, propose un connecteur pour Claude à l'adresse https://defensivepedal.tech/mcp. Une fois ajouté, Claude peut calculer un itinéraire moins risqué et un itinéraire rapide entre deux lieux dans 31 pays européens, et consulter 300 villes du Pedalability Index. Aucun compte n'est nécessaire.</description>
+    </item>
+
+    <item>
+      <title>Aplicații: cum alegi un planificator de trasee pentru bicicletă</title>
+      <link>https://defensivepedal.tech/ro/apps/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/ro/apps/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>O întrebare pe pagină, cu răspunsul la început.</description>
+    </item>
+
+    <item>
+      <title>Poate ChatGPT sau alt asistent AI să-mi planifice un traseu de bicicletă?</title>
+      <link>https://defensivepedal.tech/ro/apps/asistent-ai-traseu-bicicleta/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/ro/apps/asistent-ai-traseu-bicicleta/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Nimeni nu poate promite un traseu fără risc, iar un asistent de chat nu poate verifica singur cât de riscant e unul: dacă nu e conectat la un instrument de rutare sau de hărți, nu are date de risc stradă cu stradă și nici rutare în timp real. Defensive Pedal, aplicația noastră, evaluează riscul străzilor în 31 de țări europene.</description>
+    </item>
+
+    <item>
+      <title>Poate Claude să-mi planifice un traseu de bicicletă cu Defensive Pedal?</title>
+      <link>https://defensivepedal.tech/ro/apps/claude-traseu-bicicleta/</link>
+      <guid isPermaLink="false">https://defensivepedal.tech/ro/apps/claude-traseu-bicicleta/#2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Da, printr-un conector gratuit. Defensive Pedal, aplicația noastră de mers cu bicicleta, are un conector pentru Claude la https://defensivepedal.tech/mcp. După ce îl adaugi, Claude poate planifica un traseu cu risc mai mic și unul rapid între două locuri din 31 de țări europene și poate căuta 300 de orașe în Pedalability Index. Nu ai nevoie de cont.</description>
     </item>
 
     <item>
@@ -295,118 +407,6 @@
       <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-rome/#2026-12-24</guid>
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
       <description>For riding a bike in Rome, choose an app that rates a separated cycle track apart from the road beside it: of the 20 highest-risk main roads among the 462 we ranked in Rome, 4 have such a track along a quarter or more of their length. Defensive Pedal, which we make, rates both, and routing is free.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app should I use in Rotterdam?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-rotterdam/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-rotterdam/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Rotterdam, pick an app that chooses your streets for you: typical journeys there rank 14th of 300 European cities, but its streets rank 22nd, and about 4.1% of their length is rated high risk. Defensive Pedal, which we make, routes you along lower-rated streets, and routing is free.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app should I use in Seville?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-seville/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-seville/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Seville, pick an app that rates the separated tracks apart from the roads beside them: Seville's typical journeys rank 21st of 300 European cities and first in Spain, while its streets taken one by one rank 132nd. Defensive Pedal, which we make, routes you along lower-rated streets, and routing is free.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app should I use in Sheffield?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-sheffield/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-sheffield/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Sheffield, use an app that chooses where you meet the main roads: 13 of its 20 highest-risk main roads have a separated cycle track along less than a quarter of their length, or none. Defensive Pedal, which we make, routes you along lower-rated streets, and routing is free.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app should I use in Sofia?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-sofia/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-sofia/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Sofia, pick an app that rates the whole route: about 13% of Sofia's street length is rated high risk, less than London's 16%, yet Sofia ranks 251st of 300 European cities to London's 203rd. Defensive Pedal, which we make, rates every street on the way, and routing is free.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app should I use in Stuttgart?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-stuttgart/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-stuttgart/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Stuttgart, choose an app that steers your route around high-risk main roads: only 1 of Stuttgart's 20 highest-risk main roads has a separated cycle track along a quarter or more of its length. Defensive Pedal, which we make, routes you along lower-rated streets, and routing is free.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app should I use in Thessaloniki?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-thessaloniki/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-thessaloniki/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Thessaloniki, pick an app that plans the trip between well-rated streets: only 3% of the city's street length is rated high risk, close to Copenhagen's 3.2%, yet a typical journey across it ranks 272nd of 300 European cities. Defensive Pedal, which we make, scores the streets each route uses, with free routing.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app should I use in Turin?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-turin/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-turin/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Turin, pick an app that tells a main road from the cycle track beside it: 13 of Turin's 20 highest-risk main roads have a separated track along at least a quarter of their length. Defensive Pedal, which we make, rates that track on its own, and its routing is free.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app should I use in Valencia?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-valencia/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-valencia/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Valencia, pick an app that links its calm streets for you: Valencia is 17th of 300 European cities for reaching daily life on connected calm streets, but its streets taken one by one rank 175th. Defensive Pedal, which we make, routes you along lower-rated streets, and routing is free.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app should I use in Vienna?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-vienna/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-vienna/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Vienna, use an app that finds the calmer route through: typical journeys in Vienna rank 31st of 300 European cities, though its streets rank 155th and about 18% of their length is rated high risk. Defensive Pedal, which we make, routes you along lower-rated streets, and routing is free.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app should I use in Warsaw?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-warsaw/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-warsaw/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Warsaw, use an app that plans the route by street risk: typical journeys there rank 50th of 300 European cities, the best in Poland, while Warsaw's streets as a whole rank 205th. Defensive Pedal, which we make, rates every street on the way and explains its choice. Routing is free.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app works well in Italy?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-works-well-in-italy/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-works-well-in-italy/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Italy, the right app depends on the job. Logging a training ride calls for a recorder; getting across town calls for a route along lower-risk streets. Defensive Pedal, which we make, rates Italian streets for risk and routes you along the lower-rated ones. Two of its 13 public risk maps are Italian: Milan and Bari.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app works well in the Netherlands?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-works-well-in-the-netherlands/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-works-well-in-the-netherlands/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>In the Netherlands, a cycling app earns its place by choosing between streets, because Dutch cities still have higher-risk ones. By our Pedalability Index, about 3.7% of Utrecht's street length is rated high risk, and 20.2% of Alkmaar's. Defensive Pedal, which we make, rates every street and routes you along the lower-risk ones, for free.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app should I use in Wrocław?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-wroclaw/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-wroclaw/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Wrocław, pick an app that finds the calm way and rates the main roads between: Wrocław is 2nd of 19 Polish cities for reaching daily life on connected calm streets, yet its streets rank 147th of 300. Defensive Pedal, which we make, plans routes by street risk, with free routing.</description>
-    </item>
-
-    <item>
-      <title>Which cycling app should I use in Zaragoza?</title>
-      <link>https://defensivepedal.tech/apps/which-cycling-app-zaragoza/</link>
-      <guid isPermaLink="false">https://defensivepedal.tech/apps/which-cycling-app-zaragoza/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>For riding a bike in Zaragoza, pick an app that rates a cycle track apart from the road beside it: 16 of the 20 highest-risk main roads we ranked there have a separated track along a quarter or more of their length. Defensive Pedal, which we make, rates every street and routes you along lower-rated ones for free.</description>
     </item>
 
     <!-- /build:feed -->
