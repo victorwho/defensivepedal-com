@@ -6,6 +6,8 @@ const HOME_LINK = '</llms.txt>; rel="describedby"; type="text/plain", </methodol
   + '</sitemap.xml>; rel="sitemap"; type="application/xml", </feed.xml>; rel="alternate"; type="application/rss+xml"';
 
 const MCP_UPSTREAM = 'https://defpedal-api-iq7tejwjta-lm.a.run.app/mcp';
+// Public key that proves to the official MCP registry that we own this domain.
+const MCP_REGISTRY_AUTH = 'v=MCPv1; k=ed25519; p=njC1F/7R1NMpMnREXOEDaOC6jv796amKVTXlzU+YmRA=';
 
 export default {
   async fetch(request, env) {
@@ -17,6 +19,9 @@ export default {
     }
     // The Claude connector runs in the app's API; this gives it an address on our own domain.
     if (url.pathname === '/mcp') return fetch(new Request(MCP_UPSTREAM, request));
+    if (url.pathname === '/.well-known/mcp-registry-auth') {
+      return new Response(MCP_REGISTRY_AUTH, { headers: { 'content-type': 'text/plain; charset=utf-8' } });
+    }
     // Markdown only when the client ranks it above HTML; a crawler that merely lists it must still get the page.
     const accept = (request.headers.get('Accept') || '').toLowerCase();
     const q = (type) => {
